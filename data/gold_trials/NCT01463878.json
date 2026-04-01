@@ -1,0 +1,84 @@
+{
+  "trial_id": "NCT01463878",
+  "title": "Enteral Nutrition and Glycemic Variability Neurological Intensive Care Unit Study",
+  "sponsor": "Eastern Virginia Medical School",
+  "funding_type": "OTHER",
+  "phase": "PHASE4",
+  "indication": "Subarachnoid Hemorrhage",
+  "year": 2011,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT01463878"
+  ],
+  "data_availability": {
+    "ctgov_has_results": true,
+    "ctgov_has_participant_flow": true
+  },
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": 18,
+    "enrolled": 18,
+    "completed": 14
+  },
+  "primary_failure_node": "unknown",
+  "primary_failure_reason": "Unlikely to show statistical significance and slow recruitment.",
+  "failure_type": "administrative",
+  "predictable_upstream": true,
+  "intake_ownership": "unknown",
+  "recruitment_model": [
+    "unknown"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": null,
+    "requires_imaging_pre_enrollment": null,
+    "requires_run_in": null,
+    "requires_in_person_visit_pre_eligibility": null,
+    "requires_app_or_diary": null,
+    "requires_diagnosis_confirmation": null,
+    "requires_biomarker_or_central_testing": null
+  },
+  "burden_profile": {
+    "visit_burden": null,
+    "compliance_burden": null,
+    "tech_requirement": null,
+    "procedure_burden": null
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 4,
+      "source_text": "no longer met criteria for tube feed"
+    }
+  ],
+  "value_opportunity": {
+    "category": "unknown",
+    "strength": "unknown"
+  },
+  "derived_metrics": {
+    "completion_rate": 0.7777777777777778,
+    "completion_over_interest": null,
+    "enrollment_over_interest": null,
+    "total_attrition_pct": 22.22222222222222,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "pre_enrollment_failure_flag": null,
+    "predictable_failure_flag": null
+  },
+  "ctgov_status": {
+    "overall_status": "TERMINATED",
+    "why_stopped": "Unlikely to show statistical significance and slow recruitment.",
+    "why_stopped_category": "recruitment_failure"
+  },
+  "normalized_at_utc": "2026-03-31T20:41:54+00:00",
+  "enrichment": {
+    "funnel_llm": {
+      "source_used": "ctgov_text",
+      "fields_updated": [
+        "consented"
+      ],
+      "enriched_at_utc": "2026-03-31T22:30:32+00:00"
+    }
+  }
+}

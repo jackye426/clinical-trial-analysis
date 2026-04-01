@@ -1,0 +1,387 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00229008",
+      "orgStudyIdInfo": {
+        "id": "CR005140"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "BAP00248"
+        }
+      ],
+      "organization": {
+        "fullName": "Basilea Pharmaceutica",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Ceftobiprole in Hospital Acquired Pneumonia",
+      "officialTitle": "A Phase 3 Randomized Double-Blind Study Of Ceftobiprole Medocaril Versus Linezolid Plus Ceftazidime In The Treatment Of Nosocomial Pneumonia"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2012-08",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2005-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2007-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2007-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2005-09-27",
+      "studyFirstSubmitQcDate": "2005-09-27",
+      "studyFirstPostDateStruct": {
+        "date": "2005-09-29",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2011-06-02",
+      "dispFirstSubmitQcDate": "2011-06-02",
+      "dispFirstPostDateStruct": {
+        "date": "2011-06-09",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-08-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2012-09-03",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Basilea Pharmaceutica",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to compare the clinical cure rate of ceftobiprole medocaril (the water-soluble prodrug \\[form\\] of ceftobiprole) referred to as ceftobiprole versus a comparator in the treatment of patients with nosocomial pneumonia.",
+      "detailedDescription": "Ceftobiprole medocaril (the water-soluble prodrug \\[form\\] of ceftobiprole) referred to as ceftobiprole is a cephalosporin antibiotic with anti-MRSA (Methicillin-Resistant Staphylococcus Aureus) activity. Ceftobiprole is not yet approved for the treatment of nosocomial (hospital-acquired) pneumonia. This is a randomized, double-blind, multicenter study of ceftobiprole versus a comparator (linezolid plus ceftazidime) to assess the effectiveness and safety of ceftobiprole in patients with nosocomial pneumonia. The patients will be randomized to ceftobiprole plus placebo or the comparator. The primary endpoint is the clinical cure rate of ceftobiprole at the test-of-cure visit. The patients will receive either ceftobiprole plus placebo or the comparator for 7 to 14 days (unless extended at discretion of medical monitor). Patient safety will be monitored throughout the study. In December 2006, this study (BAP00248) and another similar study (BAP00307, see NCT00210964) were amended (changed) to create 1 study (BAP00248/307).Therefore, the results reported for this study will be combined with the results reported for study BAP00248 Patients will receive either ceftobiprole plus placebo or a comparator by intravenous infusion for 7 to 14 days (unless extended at discretion of medical monitor)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pneumonia"
+      ],
+      "keywords": [
+        "Ceftobiprole medocaril",
+        "Nosocomial Pneumonia",
+        "Ventilator-Associated Pneumonia",
+        "Cephalosporins",
+        "Methicillin-Resistant Staphylococcus Aureus"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 106,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "001",
+          "type": "EXPERIMENTAL",
+          "description": "ceftobiprole plus placebo ceftobiprole 500 mg every 8 hours as a 120 minute intravenous infusion and placebo administered every 12 hours as a 60-minute intravenous infusion for 7 to 14 days",
+          "interventionNames": [
+            "Drug: ceftobiprole plus placebo"
+          ]
+        },
+        {
+          "label": "002",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "linezolid plus ceftazidime linezolid 600 mg every 12 hours as a 60-minute intravenous infusion plus ceftazidime 2 g every 8 hours as a 120-minute intravenous infusion for 7 to 14 days",
+          "interventionNames": [
+            "Drug: linezolid plus ceftazidime"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ceftobiprole plus placebo",
+          "description": "ceftobiprole 500 mg every 8 hours as a 120 minute intravenous infusion and placebo administered every 12 hours as a 60-minute intravenous infusion for 7 to 14 days",
+          "armGroupLabels": [
+            "001"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "linezolid plus ceftazidime",
+          "description": "linezolid 600 mg every 12 hours as a 60-minute intravenous infusion plus ceftazidime 2 g every 8 hours as a 120-minute intravenous infusion for 7 to 14 days",
+          "armGroupLabels": [
+            "002"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical cure rate (the ratio of the number of clinically cured patients to the total number of patients in the population)",
+          "timeFrame": "7 to 14 days after the end of therapy (EOT)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Microbiological eradication rate",
+          "timeFrame": "At the TOC visit defined as 7-14 days after the EOT"
+        },
+        {
+          "measure": "Clinical cure rate",
+          "timeFrame": "At the late follow-up (LFU) visit defined as 28 to 35 days after the EOT"
+        },
+        {
+          "measure": "Microbiological eradication rates",
+          "timeFrame": "At the LFU visit defined as 28 to 35 days after the EOT"
+        },
+        {
+          "measure": "Pneumonia-specific mortality rates",
+          "timeFrame": "Within 30 days after the randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients suffering from nosocomial pneumonia or ventilator-associated pneumonia\n* Female patients must be postmenopausal for at least 1 year, surgically sterile, or practicing an effective method of birth control, before entry and throughout the study, and have a negative serum or urine pregnancy test at the screening\n\nExclusion Criteria:\n\n* Known or suspected hypersensitivity to any related antibiotic medications\n* Any known or suspected condition or concurrent treatment that would be contraindicated by the prescribing information\n* Treatment with any investigational drug within 30 days before enrollment\n* Prior enrollment to this study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Johnson & Johnson Pharmaceutical Research & Development, L.L. C. Clinical Trial",
+          "affiliation": "Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",
+          "role": "STUDY_DIRECTOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34155899",
+          "type": "DERIVED",
+          "citation": "Huang H, Gao L, Engelhardt M, Saulay M, Hamed K. A post hoc analysis of two Phase III trials showing the efficacy and tolerability of ceftobiprole in East Asian patients. Future Microbiol. 2021 Jul;16:783-796. doi: 10.2217/fmb-2021-0121. Epub 2021 Jun 22."
+        },
+        {
+          "pmid": "33960817",
+          "type": "DERIVED",
+          "citation": "Welte T, Scheeren TW, Overcash JS, Saulay M, Engelhardt M, Hamed K. Efficacy and safety of ceftobiprole in patients aged 65 years or older: a post hoc analysis of three Phase III studies. Future Microbiol. 2021 May;16:543-555. doi: 10.2217/fmb-2021-0042. Epub 2021 May 7."
+        },
+        {
+          "pmid": "30808293",
+          "type": "DERIVED",
+          "citation": "Scheeren TWL, Welte T, Saulay M, Engelhardt M, Santerre-Henriksen A, Hamed K. Early improvement in severely ill patients with pneumonia treated with ceftobiprole: a retrospective analysis of two major trials. BMC Infect Dis. 2019 Feb 26;19(1):195. doi: 10.1186/s12879-019-3820-y."
+        },
+        {
+          "pmid": "24723282",
+          "type": "DERIVED",
+          "citation": "Awad SS, Rodriguez AH, Chuang YC, Marjanek Z, Pareigis AJ, Reis G, Scheeren TW, Sanchez AS, Zhou X, Saulay M, Engelhardt M. A phase 3 randomized double-blind comparison of ceftobiprole medocaril versus ceftazidime plus linezolid for the treatment of hospital-acquired pneumonia. Clin Infect Dis. 2014 Jul 1;59(1):51-61. doi: 10.1093/cid/ciu219. Epub 2014 Apr 9."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Ceftobiprole in Hospital Acquired Pneumonia",
+          "url": "http://filehosting.pharmacm.com/DownloadService.ashx?client=CTR_JNJ_6051&studyid=635&filename=CR005032_CR005140_CSR.pdf"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Argentina",
+        "Brazil",
+        "Canada",
+        "Chile",
+        "China",
+        "Costa Rica",
+        "Czechia",
+        "Italy",
+        "Mexico",
+        "Peru",
+        "United States"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D000077299",
+          "term": "Healthcare-Associated Pneumonia"
+        },
+        {
+          "id": "D053717",
+          "term": "Pneumonia, Ventilator-Associated"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D003428",
+          "term": "Cross Infection"
+        },
+        {
+          "id": "D007049",
+          "term": "Iatrogenic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C443755",
+          "term": "ceftobiprole"
+        },
+        {
+          "id": "D000069349",
+          "term": "Linezolid"
+        },
+        {
+          "id": "D002442",
+          "term": "Ceftazidime"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000081",
+          "term": "Acetamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000085",
+          "term": "Acetates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D023303",
+          "term": "Oxazolidinones"
+        },
+        {
+          "id": "D010080",
+          "term": "Oxazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D002509",
+          "term": "Cephaloridine"
+        },
+        {
+          "id": "D002511",
+          "term": "Cephalosporins"
+        },
+        {
+          "id": "D047090",
+          "term": "beta-Lactams"
+        },
+        {
+          "id": "D007769",
+          "term": "Lactams"
+        },
+        {
+          "id": "D013843",
+          "term": "Thiazines"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

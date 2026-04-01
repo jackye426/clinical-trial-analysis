@@ -1,0 +1,1793 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04735393",
+      "orgStudyIdInfo": {
+        "id": "ADX-102-DED-021"
+      },
+      "organization": {
+        "fullName": "Aldeyra Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Multi-Center, Double-Masked, Randomized, Vehicle-Controlled, Parallel-Group Clinical Trial Evaluating the Safety of Reproxalap Ophthalmic Solution in Subjects With Dry Eye Disease",
+      "officialTitle": "A Multi-Center, Double-Masked, Randomized, Vehicle-Controlled, Parallel-Group Clinical Trial Evaluating the Safety of 0.25% Reproxalap Ophthalmic Solution in Subjects With Dry Eye Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-10-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-10-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-25",
+      "studyFirstSubmitQcDate": "2021-02-01",
+      "studyFirstPostDateStruct": {
+        "date": "2021-02-03",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-10-17",
+      "resultsFirstSubmitQcDate": "2025-11-14",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-11-26",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2023-05-31",
+      "dispFirstPostDateStruct": {
+        "date": "2025-11-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Aldeyra Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "A Multi-Center, Double-Masked, Randomized, Vehicle-Controlled, Parallel-Group Clinical Trial Evaluating the Safety of 0.25% Reproxalap Ophthalmic Solution in Subjects with Dry Eye Disease"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Dry Eye Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 757,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Reproxalap (0.25%) for six weeks",
+          "type": "EXPERIMENTAL",
+          "description": "Reproxalap four times daily (QID) for four weeks followed by two times daily (BID) for two weeks",
+          "interventionNames": [
+            "Drug: Reproxalap Ophthalmic Solution (0.25%)"
+          ]
+        },
+        {
+          "label": "Vehicle for six weeks",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Vehicle QID for four weeks followed by BID for two weeks",
+          "interventionNames": [
+            "Drug: Placebo Comparator"
+          ]
+        },
+        {
+          "label": "Reproxalap (0.25%) for 12 months",
+          "type": "EXPERIMENTAL",
+          "description": "Reproxalap (0.25%) QID for four weeks followed by BID for 11 months",
+          "interventionNames": [
+            "Drug: Reproxalap Ophthalmic Solution (0.25%)"
+          ]
+        },
+        {
+          "label": "Vehicle for 12 months",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Vehicle QID for four weeks followed by BID for 11 months",
+          "interventionNames": [
+            "Drug: Placebo Comparator"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Reproxalap Ophthalmic Solution (0.25%)",
+          "description": "Reproxalap Ophthalmic Solution (0.25%) administered for six weeks (QID for four weeks then BID for two weeks).",
+          "armGroupLabels": [
+            "Reproxalap (0.25%) for six weeks"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo Comparator",
+          "description": "Vehicle Ophthalmic Solution administered for six weeks (QID for four weeks then BID for two weeks).",
+          "armGroupLabels": [
+            "Vehicle for six weeks"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Reproxalap Ophthalmic Solution (0.25%)",
+          "description": "Reproxalap Ophthalmic Solution (0.25%) administered for one year (QID for four weeks then BID for 11 months).",
+          "armGroupLabels": [
+            "Reproxalap (0.25%) for 12 months"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo Comparator",
+          "description": "Vehicle Ophthalmic Solution administered for one year (QID for four weeks then BID for 11 months).",
+          "armGroupLabels": [
+            "Vehicle for 12 months"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Treatment-Emergent Serious Adverse Events (TE-SAEs) of Visual Acuity Decrease",
+          "description": "The proportion of 6-week safety population subjects that experience at least one visual acuity TE-SAE decrease (defined as an increase of 0.22 or greater in logMAR score) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (six weeks)"
+        },
+        {
+          "measure": "TE-SAEs of Increase in Intraocular Pressure",
+          "description": "The proportion of 6-week safety population subjects that experience at least one intraocular pressure TE-SAE (increase from baseline of greater than or equal to 10 mmHg and intraocular pressure of greater than 25 mmHg) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (six weeks)"
+        },
+        {
+          "measure": "TE-SAEs of the Cornea",
+          "description": "The proportion of 6-week safety population subjects that experience at least one cornea-related TE-SAE (detected via slit-lamp examination) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (six weeks)"
+        },
+        {
+          "measure": "TE-SAEs of the Retina",
+          "description": "The proportion 6-week safety population subjects that experience at least one retinal TE-SAE (detected via fundoscopy) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (six weeks)"
+        },
+        {
+          "measure": "TE-SAEs of Visual Acuity Decrease",
+          "description": "The proportion of 12-month safety population subjects that experience at least one visual acuity TE-SAE (defined as an increase of 0.22 or greater in logMAR score) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (12 months)"
+        },
+        {
+          "measure": "TE-SAEs of Increase in Intraocular Pressure",
+          "description": "The proportion of 12-month safety population subjects that experience at least one intraocular pressure TE-SAE (increase from baseline of greater than or equal to 10 mmHg and intraocular pressure of greater than 25 mmHg) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (12 months)"
+        },
+        {
+          "measure": "TE-SAEs of the Cornea",
+          "description": "The proportion of 12-month safety population subjects that experience at least one cornea-related TE-SAE (detected via slit-lamp examination) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (12 months)"
+        },
+        {
+          "measure": "TE-SAEs of the Retina",
+          "description": "The proportion 12-month safety population subjects that experience at least one retinal TE-SAE(detected via fundoscopy) categorized as probably or definitely related to test article.",
+          "timeFrame": "Safety assessment period (12-months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age (either gender and any race);\n* Reported history of dry eye for at least 6 months prior to Visit 1;\n* History of use or desire to use eye drops for dry eye symptoms within 6 months of Visit 1.\n\nExclusion Criteria:\n\n* Clinically significant slit lamp findings at Visit 1 that may include active blepharitis, meibomian gland dysfunction (MGD), lid margin inflammation, or active ocular allergies that require therapeutic treatment, and/or in the opinion of the investigator may interfere with study parameters;\n* Diagnosis of an ongoing ocular infection (bacterial, viral, or fungal), or active ocular inflammation at Visit 1;\n* Contact lens use within 7 days of Visit 1 or anticipate using contact lenses during the trial;\n* Eye drop use within 2 hours of Visit 1;\n* Previous laser-assisted in situ keratomileusis (LASIK) surgery within the last 12 months;\n* Cyclosporine 0.05% or 0.09% or lifitegrast 5.0% ophthalmic solution within 90 days of Visit 1;\n* Planned ocular and/or lid surgeries over the study period or any ocular surgery within 6 months of Visit 1;\n* Temporary punctal plugs during the study that have not been stable within 30 days of Visit 1.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Andover Eye Associates",
+          "city": "Andover",
+          "state": "Massachusetts",
+          "zip": "01810",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.65843,
+            "lon": -71.137
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "The 6-week safety population are subjects randomized and treated in either the 6-week or 12-month cohort. The 12-month safety population are subjects randomized and treated in the 12-month cohort. There was a total of 757 randomized subjects in the trial. There were 6 subjects randomized and not dosed.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Reproxalap",
+          "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+        },
+        {
+          "id": "FG001",
+          "title": "Vehicle",
+          "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "504"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "253"
+                }
+              ]
+            },
+            {
+              "type": "As Treated",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "There were 504 subjects assigned to reproxalap. Three subjects were assigned to reproxalap and never dosed. One subject was assigned to reproxalap and were also dosed with vehicle.",
+                  "numSubjects": "501"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "There were 253 subjects assigned to vehicle. Three subjects were assigned to vehicle and never dosed. Two subjects were assigned to vehicle and were also dosed with reproxalap.",
+                  "numSubjects": "250"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "273"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "161"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "231"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "92"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "46"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "24"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Not Detailed",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "71"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "28"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "56"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Trial terminated by Sponsor",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "49"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "29"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "6-week safety population",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Reproxalap (6-week)",
+          "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for two weeks."
+        },
+        {
+          "id": "BG001",
+          "title": "Vehicle (6-week)",
+          "description": "Vehicle was administered four times daily for four weeks followed by two times daily for two weeks."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "503"
+            },
+            {
+              "groupId": "BG001",
+              "value": "251"
+            },
+            {
+              "groupId": "BG002",
+              "value": "754"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "336"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "165"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "501"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "167"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "86"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "253"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55.7",
+                      "spread": "15.8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "56.9",
+                      "spread": "15.8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "56.0",
+                      "spread": "15.75"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "356"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "176"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "532"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "147"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "222"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "154"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "229"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "349"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "176"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "525"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "American Indian or Alaska Native",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "43"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "68"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "42"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "110"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Black or African American",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "54"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "80"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Native Hawaiian or Other Pacific Islander",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "White",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "343"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "162"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "505"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Multiple",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Treatment-Emergent Serious Adverse Events (TE-SAEs) of Visual Acuity Decrease",
+          "description": "The proportion of 6-week safety population subjects that experience at least one visual acuity TE-SAE decrease (defined as an increase of 0.22 or greater in logMAR score) categorized as probably or definitely related to test article.",
+          "populationDescription": "6-week safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (six weeks)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "503"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "251"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of Increase in Intraocular Pressure",
+          "description": "The proportion of 6-week safety population subjects that experience at least one intraocular pressure TE-SAE (increase from baseline of greater than or equal to 10 mmHg and intraocular pressure of greater than 25 mmHg) categorized as probably or definitely related to test article.",
+          "populationDescription": "6-week safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (six weeks)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "503"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "251"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of the Cornea",
+          "description": "The proportion of 6-week safety population subjects that experience at least one cornea-related TE-SAE (detected via slit-lamp examination) categorized as probably or definitely related to test article.",
+          "populationDescription": "6-week safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (six weeks)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "503"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "251"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of the Retina",
+          "description": "The proportion 6-week safety population subjects that experience at least one retinal TE-SAE (detected via fundoscopy) categorized as probably or definitely related to test article.",
+          "populationDescription": "6-week safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (six weeks)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "503"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "251"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "POST_HOC",
+          "title": "Change From Baseline in Visual Acuity",
+          "description": "Overall change from baseline in visual acuity logMAR score. Visual acuity values were averaged across both eyes for each participant.",
+          "populationDescription": "12-month primary safety analysis population",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "LogMAR",
+          "timeFrame": "Efficacy assessment period (12 months)",
+          "typeUnitsAnalyzed": "eyes",
+          "denomUnitsSelected": "eyes",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "296"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "145"
+                }
+              ]
+            },
+            {
+              "units": "eyes",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "592"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "290"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.030",
+                      "spread": "0.0035"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.016",
+                      "spread": "0.0046"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of Visual Acuity Decrease",
+          "description": "The proportion of 12-month safety population subjects that experience at least one visual acuity TE-SAE (defined as an increase of 0.22 or greater in logMAR score) categorized as probably or definitely related to test article.",
+          "populationDescription": "12-month safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (12 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "299"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "148"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of Increase in Intraocular Pressure",
+          "description": "The proportion of 12-month safety population subjects that experience at least one intraocular pressure TE-SAE (increase from baseline of greater than or equal to 10 mmHg and intraocular pressure of greater than 25 mmHg) categorized as probably or definitely related to test article.",
+          "populationDescription": "12-month safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (12 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "299"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "148"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of the Cornea",
+          "description": "The proportion of 12-month safety population subjects that experience at least one cornea-related TE-SAE (detected via slit-lamp examination) categorized as probably or definitely related to test article.",
+          "populationDescription": "12-month safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (12 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "299"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "148"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "TE-SAEs of the Retina",
+          "description": "The proportion 12-month safety population subjects that experience at least one retinal TE-SAE(detected via fundoscopy) categorized as probably or definitely related to test article.",
+          "populationDescription": "12-month safety population",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Safety assessment period (12-months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Reproxalap",
+              "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            },
+            {
+              "id": "OG001",
+              "title": "Vehicle",
+              "description": "Vehicle was administered four times daily for four weeks followed by two times daily for either two weeks or 11 months."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "299"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "148"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Safety assessment period (6 weeks or 12 months)",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Reproxalap (6-week)",
+          "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for two weeks.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 503,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 503,
+          "otherNumAffected": 205,
+          "otherNumAtRisk": 503
+        },
+        {
+          "id": "EG001",
+          "title": "Vehicle (6-week)",
+          "description": "Vehicle was administered four times daily for four weeks followed by two times daily for two weeks.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 251,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 251,
+          "otherNumAffected": 8,
+          "otherNumAtRisk": 251
+        },
+        {
+          "id": "EG002",
+          "title": "Reproxalap (12-month)",
+          "description": "Reproxalap was administered four times daily for four weeks followed by two times daily for 11 months.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 299,
+          "seriousNumAffected": 3,
+          "seriousNumAtRisk": 299,
+          "otherNumAffected": 127,
+          "otherNumAtRisk": 299
+        },
+        {
+          "id": "EG003",
+          "title": "Vehicle (12-month)",
+          "description": "Vehicle was administered four times daily for four weeks followed by two times daily for 11 months.",
+          "deathsNumAffected": 2,
+          "deathsNumAtRisk": 148,
+          "seriousNumAffected": 5,
+          "seriousNumAtRisk": 148,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 148
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Appendicitis",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "COVID-19 Infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Unknown cause of death",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Premature ventricular contractions",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Unstable Angina",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Worsening coronary artery disease",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Right tonsil squamous cell carcinoma",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Worsening of chronic back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Kidney infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 148
+            }
+          ]
+        },
+        {
+          "term": "Supraventricular Tachycardia",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "The SAE was deemed not related to study drug.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 148
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "General disorders and administration site conditions",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 205,
+              "numAffected": 205,
+              "numAtRisk": 503
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 251
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 127,
+              "numAffected": 127,
+              "numAtRisk": 299
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 148
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Director of Clinical Trials",
+        "organization": "Aldeyra Therapeutics, Inc.",
+        "email": "bcavanagh@aldeyra.com",
+        "phone": "781-257-3063"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2022-08-16",
+          "uploadDate": "2025-06-24T14:30",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 4528924
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2025-10-30",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015352",
+          "term": "Dry Eye Syndromes"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007766",
+          "term": "Lacrimal Apparatus Diseases"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

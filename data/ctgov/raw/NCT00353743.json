@@ -1,0 +1,340 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00353743",
+      "orgStudyIdInfo": {
+        "id": "05-452"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "GPPG 05-452"
+        }
+      ],
+      "organization": {
+        "fullName": "Hospital de Clinicas de Porto Alegre",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Use of Antibiotics After Hospital Discharge in Septic Abortion",
+      "officialTitle": "A Randomized Clinical Trial on the Use or Not of Antibiotics After Hospital Discharge in Septic Abortion.",
+      "acronym": "APA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2007-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Rate of cure was higher than expected, IRB suspended for no additional benefit",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2006-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2007-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2007-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2006-07-13",
+      "studyFirstSubmitQcDate": "2006-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2006-07-19",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2008-12-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2008-12-19",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Ricardo Francalacci Savaris",
+        "oldOrganization": "HCPA-UFRGS"
+      },
+      "leadSponsor": {
+        "name": "Hospital de Clinicas de Porto Alegre",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The use of antibiotics in post-partum infection has been abbreviated. After 48 hours of clinical improvement, the patient is discharged from the hospital without antibiotics. No trials has been found in cases of septic abortion.\n\nThe purpose of the present study is to verify the need of antibiotics after clinical improvement in cases of septic abortion.",
+      "detailedDescription": "Septic abortion is still a major cause of maternal mortality in developing countries. According to the WHO, 1 woman dies for every 270 illegal abortion (Ahman E, 2004). Infected abortion has an important role in maternal morbidity and mortality (Stubblefield PG, 1994). the diagnosis of infected abortion must be considered when a patient presents a history of delayed menses, vaginal bleeding, abdominal pain and fever (Brasil, 2000)\n\nPrompt diagnosis and treatment are paramount steps to prevent complications. At Hospital de Clínicas de Porto Alegre, the use of gentamycin plus clindamicin before curettage is preconized (Savaris R, 2006). Nevertheless, the time of treatment it is not well established, varying from 7-14 days (Brasil, 2000).\n\nA recent study with post-partum endometritis has shown that it is not necessary to extend the treatment to 14 days, after clinical improvement (Turnquest MA, 1998; French LM, 2004)\n\nA randomized clinical trial comparing placebo with the standard protocol of treatment would define weather both treatments are equivalent or not.\n\nComparison: The prolonged use of antibiotics, after intravenous use of antibiotics and clinical improvement, will be compared to the use of placebo in cases of septic abortion.\n\nSample size and ethical issues The study protocol was approved by the ethics committee of Hospital de Clínicas de Porto Alegre.\n\nTo compare equivalence between the 2 treatments we calculated the sample size considering an alpha error of 0.05, a beta error of 0.1, and difference between the two groups of no more than 10%. We expected a 99% clinical cure with the standard protocol, and 95% for the alternative one. These figures yield a minimum of 42 patients in each group. Interim analysis will performed at 58 for possible early stopping, if clinical cure was \\< 95%, or for sample size re-estimation.\n\nRandomization and treatment Subjects will be allocated in blocks of four at a time to create the allocation sequence. If the patient was eligible for the study, she will be allocated to one of the 2 treatments. The allocation will be concealed, coded and obtained from a central telephone number. Patients and those who assessed the outcomes were blind to group assignment. To avoid bias, both medications were manipulated by the hospital pharmacy and put in identically coded blisters and capsules.\n\nStatistical analysis Student´s t-test, Mann-Whitney test, and Fisher´s exact test will be used for statistical analysis. The rates of cure were analyzed by \"modified\" intention to treat (Keech AC, 2003) and per protocol with 95% confidence intervals."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Abortion, Septic"
+      ],
+      "keywords": [
+        "infected abortion",
+        "treatment period",
+        "doxycycline",
+        "metronidazole",
+        "placebo"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 56,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients that receive up to 10 days of doxycycline 200mg/day and metronidazole 500mg/day",
+          "interventionNames": [
+            "Drug: doxycycline plus metronidazole"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Patients that do not receive antibiotics, only placebo",
+          "interventionNames": [
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "placebo",
+          "armGroupLabels": [
+            "2"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "doxycycline plus metronidazole",
+          "description": "doxycycline 200mg/day plus metronidazole 500mg/day up to 10 days of treatment (additional to the hospital treatment)",
+          "armGroupLabels": [
+            "1"
+          ],
+          "otherNames": [
+            "Vibramicina",
+            "Flagyl"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical cure defined as no fever, no abdominal pain or bleeding.",
+          "timeFrame": "10 days after hospital discharge"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients admitted at the hospital with a diagnosis of infected abortion and about to be discharged from the hospital.\n* Use of intravenous antibiotics (gentamicin and clindamycin)\n* Improvement of the clinical conditions for at least 48 hours (no fever, eating and walking normally, reduced vaginal bleeding)\n\nExclusion Criteria:\n\n* Unwilling to participate in the study.\n* Use of antibiotics previously within one week.\n* Presence of tubo-ovarian abscess.\n* Known allergy to doxycycline or metronidazole.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ricardo F Savaris, MD, PhD",
+          "affiliation": "Hospital de Clínicas de Porto Alegre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hospital de Clínias de Porto Alegre",
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "zip": "90035-003",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "12369316",
+          "type": "BACKGROUND",
+          "citation": "Ahman E, Shah I. Unsafe abortion: worldwide estimates for 2000. Reprod Health Matters. 2002 May;10(19):13-7. doi: 10.1016/s0968-8080(02)00012-5."
+        },
+        {
+          "pmid": "8022443",
+          "type": "BACKGROUND",
+          "citation": "Stubblefield PG, Grimes DA. Septic abortion. N Engl J Med. 1994 Aug 4;331(5):310-4. doi: 10.1056/NEJM199408043310507."
+        },
+        {
+          "type": "BACKGROUND",
+          "citation": "Brasil.Ministério da Saúde. Abortamento infectado. In: Ministério da Saúde, ed. Urgências e emergências maternas: guia para diagnóstico e conduta em situações de risco de morte materna. 1 ed. Brasília: MS/FEBRASGO; 2000: 13-17."
+        },
+        {
+          "type": "BACKGROUND",
+          "citation": "Savaris R. Abortamento. In: Freitas FM, Costa SMH, Lopes JG, eds. Rotinas em Obstetrícia. 5 ed. Porto Alegre: Artmed; 2006: 70-77."
+        },
+        {
+          "pmid": "9822512",
+          "type": "BACKGROUND",
+          "citation": "Turnquest MA, How HY, Cook CR, O'Rourke TP, Cureton AC, Spinnato JA, Brown HL. Chorioamnionitis: is continuation of antibiotic therapy necessary after cesarean section? Am J Obstet Gynecol. 1998 Nov;179(5):1261-6. doi: 10.1016/s0002-9378(98)70143-7."
+        },
+        {
+          "pmid": "15495005",
+          "type": "BACKGROUND",
+          "citation": "French LM, Smaill FM. Antibiotic regimens for endometritis after delivery. Cochrane Database Syst Rev. 2004 Oct 18;(4):CD001067. doi: 10.1002/14651858.CD001067.pub2."
+        },
+        {
+          "pmid": "14558871",
+          "type": "BACKGROUND",
+          "citation": "Heritier SR, Gebski VJ, Keech AC. Inclusion of patients in clinical trial analysis: the intention-to-treat principle. Med J Aust. 2003 Oct 20;179(8):438-40. doi: 10.5694/j.1326-5377.2003.tb05627.x. No abstract available."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "location of the study",
+          "url": "http://www.hcpa.ufrgs.br"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000031",
+          "term": "Abortion, Septic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011251",
+          "term": "Pregnancy Complications, Infectious"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D000022",
+          "term": "Abortion, Spontaneous"
+        },
+        {
+          "id": "D011248",
+          "term": "Pregnancy Complications"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004318",
+          "term": "Doxycycline"
+        },
+        {
+          "id": "D008795",
+          "term": "Metronidazole"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013754",
+          "term": "Tetracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D009593",
+          "term": "Nitroimidazoles"
+        },
+        {
+          "id": "D009574",
+          "term": "Nitro Compounds"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

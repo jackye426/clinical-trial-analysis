@@ -1,0 +1,284 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02622945",
+      "orgStudyIdInfo": {
+        "id": "NA00078932"
+      },
+      "organization": {
+        "fullName": "Johns Hopkins University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Effects of Transcranial Direct Current Stimulation in Post-stroke Aphasia",
+      "officialTitle": "Transcranial Direct Current Stimulation in Acute and Chronic Post-stroke Aphasia"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-11",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Study could not recruit any participant",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-02"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2020-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2015-11-17",
+      "studyFirstSubmitQcDate": "2015-12-02",
+      "studyFirstPostDateStruct": {
+        "date": "2015-12-07",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-11-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-11-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Johns Hopkins University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to determine whether transcranial direct current stimulation (tDCS) paired with speech-language therapy is more beneficial than speech-language therapy alone in acute and chronic post-stroke aphasia.",
+      "detailedDescription": "This study aims to determine whether behavioral word-retrieval therapy coupled with anodal tDCS will improve the fluency and name retrieval performance of participants with post-stroke aphasia more efficiently and for greater duration than language therapy alone (i.e. in the sham condition).\n\ntDCS neuronal targets will be selected in this order:\n\n1. left posterior superior-middle temporal gyrus (an area critical for word retrieval and word comprehension),\n2. left posterior frontal areas found to be responsible for lexical selection if the first area is infarcted, or\n3. right cerebellum (important for learning, and consistently activated in naming task) if both of the other areas are infarcted.\n\nThe same areas will be stimulated during the first tDCS and sham periods. If the participant returns for a second period of tDCS and sham with language therapy, the right cerebellum will be stimulated (if it was the only uninfarcted target area investigators will stimulate this area again). For cerebellar stimulation, either anodal or cathodal will be used as studies show that anodal or cathodal stimulation has an effect on cognitive functions."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Aphasia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Active tDCS plus Speech-Language Therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Active tDCS will be applied at the beginning of 45min speech-language therapy session and will last for 20 min. Language therapy will be oral and written naming. This is a cross-over study so all participants will receive this arm but the order will be randomized.",
+          "interventionNames": [
+            "Device: Active tDCS plus Speech-Language Therapy"
+          ]
+        },
+        {
+          "label": "Sham plus Speech-Language Therapy",
+          "type": "SHAM_COMPARATOR",
+          "description": "Sham tDCS will be applied at the beginning of 45min speech-language therapy session. Language therapy will be oral and written naming. This is a cross-over study so all participants will receive this arm but the order will be randomized.",
+          "interventionNames": [
+            "Device: Sham plus Speech-Language Therapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Active tDCS plus Speech-Language Therapy",
+          "description": "Stimulation will be delivered by a battery-driven constant current stimulator. The electrical current will be administered to a pre-specified region of the brain not affected by the lesion(perilesional areas, right hemisphere or cerebellum). The stimulation will be delivered at an intensity of 2mA (estimated current density 0.04 mA/cm2; estimated total charge 0.048C/cm2) in a ramp-like fashion for a maximum of 20 minutes. Speech-language therapy will be oral and written naming.",
+          "armGroupLabels": [
+            "Active tDCS plus Speech-Language Therapy"
+          ],
+          "otherNames": [
+            "Active tDCS and speech-therapy"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Sham plus Speech-Language Therapy",
+          "description": "Speech-Language therapy will be administered during sham stimulation. Current will be administered in a ramp-line fashion but after the ramping the intensity will drop to 0 mA. Speech-language therapy will be oral and written naming.",
+          "armGroupLabels": [
+            "Sham plus Speech-Language Therapy"
+          ],
+          "otherNames": [
+            "Sham tDCS plus speech-therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in picture naming scores in trained and untrained items",
+          "timeFrame": "Before and after 15 sessions of intervention (3 weeks) and at 2 weeks and 2 months follow-ups"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in Philadelphia Naming Test: Picture naming of everyday objects, different from training set",
+          "timeFrame": "Before and after 15 sessions of intervention (3 weeks) and at 2 weeks and 2 months follow-ups"
+        },
+        {
+          "measure": "Change in Written naming of objects and actions",
+          "description": "The investigators will evaluate the absolute number as well as the percent change of the list of objects and actions assigned for intervention as trained and untrained items.",
+          "timeFrame": "Before and after 15 sessions of intervention (3 weeks) and at 2 weeks and 2 months follow-ups"
+        },
+        {
+          "measure": "Change in working memory (digit span)",
+          "timeFrame": "Before and after 15 sessions of intervention (3 weeks) and at 2 weeks and 2 months follow-ups"
+        },
+        {
+          "measure": "Change in verbal fluency",
+          "description": "The investigators will use letter (F, A, S) and semantic fluency measures (animals, fruits and vegetables) and the investigators will measure how many were added or omitted at follow-up intervals.",
+          "timeFrame": "Before and after 15 sessions of intervention (3 weeks) and at 2 weeks and 2 months follow-ups"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinically diagnosed with with post-stroke aphasia and word-retrieval deficits\n* Premorbid speakers of English\n* Diagnosis will be based on neuropsychological testing, language testing (most commonly the Western Aphasia Battery), MRI and clinical assessment\n* Stroke size: any l\n* Location: Left hemisphere strokes only from any etiology.\n* Time since stroke onset: 1 day to 20 years.\n\nExclusion Criteria:\n\n* uncorrected visual or hearing impairment by self report\n* other premorbid neurological disorder affecting the brain\n* any other language-based learning disorder or other neurodegenerative disorder such as Alzheimer's Disease or Primary Progressive Aphasia\n* premorbidly diagnosed with a developmental language disorder\n* Pregnant women will also be excluded",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Johns Hopkins Medicine",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21287",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "21842404",
+          "type": "BACKGROUND",
+          "citation": "Schlaug G, Marchina S, Wan CY. The use of non-invasive brain stimulation techniques to facilitate recovery from post-stroke aphasia. Neuropsychol Rev. 2011 Sep;21(3):288-301. doi: 10.1007/s11065-011-9181-y. Epub 2011 Aug 14."
+        },
+        {
+          "pmid": "23473936",
+          "type": "BACKGROUND",
+          "citation": "Dmochowski JP, Datta A, Huang Y, Richardson JD, Bikson M, Fridriksson J, Parra LC. Targeted transcranial direct current stimulation for rehabilitation after stroke. Neuroimage. 2013 Jul 15;75:12-19. doi: 10.1016/j.neuroimage.2013.02.049. Epub 2013 Mar 5."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001037",
+          "term": "Aphasia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013064",
+          "term": "Speech Disorders"
+        },
+        {
+          "id": "D007806",
+          "term": "Language Disorders"
+        },
+        {
+          "id": "D003147",
+          "term": "Communication Disorders"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013070",
+          "term": "Speech Therapy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012049",
+          "term": "Rehabilitation of Speech and Language Disorders"
+        },
+        {
+          "id": "D012046",
+          "term": "Rehabilitation"
+        },
+        {
+          "id": "D000359",
+          "term": "Aftercare"
+        },
+        {
+          "id": "D003266",
+          "term": "Continuity of Patient Care"
+        },
+        {
+          "id": "D005791",
+          "term": "Patient Care"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,204 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02382952",
+      "orgStudyIdInfo": {
+        "id": "14-2888"
+      },
+      "organization": {
+        "fullName": "University of North Carolina, Chapel Hill",
+        "class": "OTHER"
+      },
+      "briefTitle": "Pilot Study Differential Dissector™ for Blunt Dissection",
+      "officialTitle": "Pilot Study Differential Dissector™ for Blunt Dissection"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-07",
+      "overallStatus": "WITHDRAWN",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2016-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2015-03-03",
+      "studyFirstSubmitQcDate": "2015-03-03",
+      "studyFirstPostDateStruct": {
+        "date": "2015-03-09",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-08-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-08-05",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of North Carolina, Chapel Hill",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary purpose of this study is to evaluate the quality of blunt dissection during abdominal and pelvic surgery involving dissection of adhesions, separation of blood vessels and neurovascular structures while preserving the integrity of these structures."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Surgical Adhesions",
+        "Blood Loss, Surgical"
+      ],
+      "keywords": [
+        "Abdominal surgery",
+        "Pelvic surgery",
+        "Stoma takedown",
+        "Bowel resection",
+        "Lysis of abdominal adhesions"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Differential Dissector",
+          "type": "EXPERIMENTAL",
+          "description": "For patients in the study device group, blunt dissection will be performed with the Differential Dissector whenever the surgeon believes its use is appropriate.",
+          "interventionNames": [
+            "Device: Differential Dissector"
+          ]
+        },
+        {
+          "label": "Standard Dissection Method",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "For patients in the control group, blunt dissection will be performed by standard method.",
+          "interventionNames": [
+            "Other: Standard Dissection Method"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Differential Dissector",
+          "armGroupLabels": [
+            "Differential Dissector"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Standard Dissection Method",
+          "armGroupLabels": [
+            "Standard Dissection Method"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Operative Blood Loss",
+          "timeFrame": "From start of surgery to wound closure"
+        },
+        {
+          "measure": "Post-operative Blood Loss",
+          "timeFrame": "After surgical closure and drain insertion through drain removal"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age greater than 18\n* Patient will be undergoing open abdominal surgery\n* Patient willing and able to provide his/her own consent\n\nExclusion Criteria:\n\n* Current alcohol or other substance abuse\n* Current incarceration",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mark Koruda, MD",
+          "affiliation": "University of North Carolina, Chapel Hill",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000267",
+          "term": "Tissue Adhesions"
+        },
+        {
+          "id": "D016063",
+          "term": "Blood Loss, Surgical"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002921",
+          "term": "Cicatrix"
+        },
+        {
+          "id": "D005355",
+          "term": "Fibrosis"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D006470",
+          "term": "Hemorrhage"
+        },
+        {
+          "id": "D007431",
+          "term": "Intraoperative Complications"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

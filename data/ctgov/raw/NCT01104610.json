@@ -1,0 +1,297 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01104610",
+      "orgStudyIdInfo": {
+        "id": "OVO-2009"
+      },
+      "organization": {
+        "fullName": "Breas Medical S.A.R.L.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Target Volume Mode Controlled Ventilator in Obesity Hypoventilation Syndrome",
+      "officialTitle": "Target Volume With a Pressure Controlled Ventilator in Obesity Hypoventilation Syndrome With Persistent Oxygen Desaturations With Continuous Positive Airway Pressure",
+      "acronym": "OVO"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-07",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Stopped by the sponsor",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2009-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2012-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2012-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-04-14",
+      "studyFirstSubmitQcDate": "2010-04-14",
+      "studyFirstPostDateStruct": {
+        "date": "2010-04-15",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-07-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-07-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Breas Medical S.A.R.L.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to investigate the evolution of daytime partial pressure of carbon dioxide in the blood (PaCO2) after 6 weeks of noninvasive ventilation-pressure support ventilation (NIV-PSV) with target volume versus continuous positive airway pressure (CPAP) alone versus NIV-PSV.",
+      "detailedDescription": "Compare the efficacy between 3 ventilation modes (CPAP, PSV and PSV with Target Volume) on patients with obesity hypoventilation syndrome already treated with CPAP but with persistent desaturations."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Obesity Hypoventilation Syndrome"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "NIV-PSV without Target Volume",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Pressure Support Non Invasive Ventilation without Target Volume",
+          "interventionNames": [
+            "Device: Breas Vivo 40"
+          ]
+        },
+        {
+          "label": "NIV-PSV with Target Volume",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Non Invasive Pressure Support Ventilation with Target Volume set",
+          "interventionNames": [
+            "Device: Breas Vivo 40"
+          ]
+        },
+        {
+          "label": "NIV-CPAP",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Pressure Support Ventilation in CPAP mode",
+          "interventionNames": [
+            "Device: Breas Vivo 40"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Breas Vivo 40",
+          "description": "The Vivo 40 will be used either in CPAP mode, PSV mode without Target Volume or PSV mode with Target Volume",
+          "armGroupLabels": [
+            "NIV-CPAP",
+            "NIV-PSV with Target Volume",
+            "NIV-PSV without Target Volume"
+          ],
+          "otherNames": [
+            "Breas Vivo 40 target volume"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evolution of daytime PaCO2 of NIV without target volume, with Target volume and with CPAP alone",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Evolution in dyspnea scores (BDI/TDI and Simon Score)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Evolution of subjective and objective sleepness (Osler)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Cardiovascular parameters on Arterial strength (pulse velocity) and Endothelial function (Post ischemic test)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Evolution of blood inflammation (IL6, TNFα et CRP)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Evolution of insulin résistance",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Compliance (hours of treatment)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Evolution of quality of ventilation (Leaks, asynchronism, others events)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Sleep quality (PSG) between the 3 groups at 6 weeks",
+          "timeFrame": "6 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients from 20 to 75 years old.\n* Body mass index \\> 32 kg/m2\n* Nocturnal oxygen desaturation 5 mn ≤ 88% under CPAP,\n* PaCO2 \\> 5,9 kPa in diurnal, spontaneous ventilation\n\nExclusion Criteria:\n\n* Patients with COPD and VEMS/FVC \\< 65%\n* Patients with CHF and periodic breathing (Ejection Fraction \\<40%)\n* Patients with a recent respiratory decompensation in the month preceding inclusion",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "20 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jean-Louis Pepin, prof",
+          "affiliation": "University Hospital, Grenoble",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU",
+          "city": "Grenoble",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "GH Pitié-Salpétrière - Service de pneumologie et réanimation",
+          "city": "Paris",
+          "zip": "75651",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010845",
+          "term": "Obesity Hypoventilation Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020181",
+          "term": "Sleep Apnea, Obstructive"
+        },
+        {
+          "id": "D012891",
+          "term": "Sleep Apnea Syndromes"
+        },
+        {
+          "id": "D001049",
+          "term": "Apnea"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D007040",
+          "term": "Hypoventilation"
+        },
+        {
+          "id": "D012131",
+          "term": "Respiratory Insufficiency"
+        },
+        {
+          "id": "D020919",
+          "term": "Sleep Disorders, Intrinsic"
+        },
+        {
+          "id": "D020920",
+          "term": "Dyssomnias"
+        },
+        {
+          "id": "D012893",
+          "term": "Sleep Wake Disorders"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D009765",
+          "term": "Obesity"
+        },
+        {
+          "id": "D050177",
+          "term": "Overweight"
+        },
+        {
+          "id": "D044343",
+          "term": "Overnutrition"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

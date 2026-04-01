@@ -1,0 +1,465 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04511130",
+      "orgStudyIdInfo": {
+        "id": "MRKR-19-401"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "FD-R-7272",
+          "type": "OTHER_GRANT",
+          "domain": "Office of Orphan Products Development"
+        }
+      ],
+      "organization": {
+        "fullName": "Marker Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Efficacy of MT-401 in Patients With AML Following Stem Cell Transplant",
+      "officialTitle": "A Phase 2 Study of Donor-Derived Multi-Tumor-Associated Antigen Specific T Cells (MT-401) Administered to Patients With Acute Myeloid Leukemia (AML) Following Hematopoietic Stem Cell Transplantation",
+      "acronym": "ARTEMIS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Despite a plan to enroll \\~195-210 participants, the ARTEMIS study was closed due to the long vein-to-vein manufacturing timeline of MT-401 after 38 participants received the autologous MT-401.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-03-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-03-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-07-30",
+      "studyFirstSubmitQcDate": "2020-08-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-08-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-10-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Marker Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a Phase 2 multicenter study with a Safety Lead-in evaluating safety and efficacy of MT-401 administration to patients with AML, who have received their first allogeneic HSCT. The dose administered is 50 x 10\\^6 cells (flat dosing).",
+      "detailedDescription": "This study is in patients aged ≥18 years old undergoing or having relapsed after their first allogeneic HSCT (matched sibling, matched unrelated donor, or haploidentical transplants) for AML.\n\nPotential patients for the study may be screened/enrolled:\n\n• Prior to their first allogeneic HSCT.\n\nor\n\n• Patients experiencing their first relapse post-allogeneic transplant.\n\nPatients eligible for the study will be placed into one of two groups:\n\n* Adjuvant (Group 1): Patients screened prior to their HSCT with CR without minimal residual disease (CRMRD-) at 85-130 days post transplant will be randomized (1:1) in an unblinded fashion to:\n\n  * MT-401 (Arm A)\n  * SOC (Arm B)\n* Active Disease: (Group 2): Patients meeting the following criteria will be assigned to Group 2 and will receive MT 401:\n\n  * Patients who experience relapse (patients with MRD \\[MRD+\\] or frank relapse) at or prior to post-transplant Day 85-130\n  * Patients in Arm B of Group 1 (SOC) who develop relapse (MRD+ or frank relapse) post-HSCT (crossover patients)\n  * Patients who do not consent prior to HSCT but are experiencing their first relapse (MRD+ or frank relapse) and have the same donor available for manufacturing"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Myeloid Leukemia",
+        "Stem Cell Transplantation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 92,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MT-401 following HSCT",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment with MT-401 at 90 days following HSCT",
+          "interventionNames": [
+            "Drug: MT-401"
+          ]
+        },
+        {
+          "label": "Standard of Care following HSCT",
+          "type": "NO_INTERVENTION",
+          "description": "Standard of Care"
+        },
+        {
+          "label": "MT-401 following relapse",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment with MT-401 following relapse after first HSCT",
+          "interventionNames": [
+            "Drug: MT-401"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MT-401",
+          "description": "MT-401 (zedenoleucel) is an allogeneic multi-tumor-associated antigen (MultiTAA)-specific T cell product manufactured under Good Manufacturing Practice (GMP) using donor-derived T cells obtained from apheresis.",
+          "armGroupLabels": [
+            "MT-401 following HSCT",
+            "MT-401 following relapse"
+          ],
+          "otherNames": [
+            "zedenoleucel"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety Lead-In",
+          "description": "Number of participants with MT-401 Dose Limiting Toxicities (DLTs)",
+          "timeFrame": "Baseline through Cycle 1 (28 Days)"
+        },
+        {
+          "measure": "Phase 2 Adjuvant Group",
+          "description": "Relapse Free Survival (RFS), defined as the time from randomization to first disease recurrence or death from any cause.",
+          "timeFrame": "Up to 24 months after the first participant is randomized"
+        },
+        {
+          "measure": "Phase 2 Active Disease Group",
+          "description": "Complete Remission (CR), per European LeukemiaNet (ELN) 2017 criteria",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "measure": "Phase 2 Active Disease Group",
+          "description": "Duration of CR (DOCR), defined as the time from the first observation of CR through disease recurrence or death from any cause",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n1. First allogeneic HSCT, in ≤ CR2, and MRD negative prior to transplant (including matched sibling, MUD with at least 6 of 8 HLA markers, or haploidentical with at least 5 of 10 HLA markers) as:\n\n   * Adjuvant therapy for AML (Group 1) at 85-130 days post-HSCT defined as patients with CRMRD; or\n   * Treatment for refractory/relapsed AML (first relapse post-HSCT) when disease occurs after transplant (Group 2) defined as\n\n     * First relapse (MRD+ or frank relapse) post-HSCT\n     * Patients in Arm 1B (SOC) who experience first relapse (MRD+ or frank relapse) post HSCT\n   * Safety Lead-in defined as patients who fit all the criteria for Group 2 only\n2. Are ≥18 years of age\n3. Karnofsky/ Lansky score of ≥60\n4. Life expectancy ≥12 weeks\n5. Adequate blood, liver, and renal function\n\n   * Blood: Hemoglobin ≥7.0 g/dL (can be transfused)\n   * Liver: Bilirubin ≤2X upper limit of normal; aspartate aminotransferase ≤3X upper limit of normal\n   * Renal: Serum creatinine ≤2X upper limit of normal or measured or calculated creatinine clearance ≥45mL/min\n\n7\\. Patients are allowed to be on experimental conditioning regimens prior to transplant if no planned maintenance therapy post-transplant.\n\n8\\. In Group 2, patients may receive bridging therapy at the investigators' discretion in situations where MT-401 is not ready for administration or the treating physician believes the patient would benefit\n\nExclusion Criteria\n\n1. Clinically significant or severely symptomatic intercurrent infection\n2. Pregnant or lactating\n3. For Group 1, anti-neoplastic therapy after HSCT and prior to or during dosing of MT-401\n4. For Group 2, concomitant anti-neoplastic therapy during or after dosing of MT-401\n5. Evidence of acute or chronic GVHD ≥Grade 2 (exception: acute or chronic Grade 2 GVHD of skin allowed if stable) within one week prior to receiving MT-401",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Nishan Rajakumaraswamy, MD",
+          "affiliation": "Marker Therapeutics",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35249",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "City of Hope National Medical Center",
+          "city": "Duarte",
+          "state": "California",
+          "zip": "91010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          }
+        },
+        {
+          "facility": "Moores Cancer Center at University of Californa San Diego",
+          "city": "La Jolla",
+          "state": "California",
+          "zip": "92093",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "facility": "UCLA Department of Medicine",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90095",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Yale Cancer Center",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "zip": "06519",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          }
+        },
+        {
+          "facility": "Mayo Clinical Cancer Center-Florida",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "zip": "32224",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          }
+        },
+        {
+          "facility": "Moffitt Cancer Center",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "facility": "Winship Cancer Institute of Emory University",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "303222",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "University of Chicago",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "77027",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Iowa Hospitals & Clinics",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52242",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center-Rochester",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "facility": "John Theurer Cancer Center at Hackensack UMC",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "zip": "07601",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          }
+        },
+        {
+          "facility": "Weill Cornell Medicine | NewYork-Presbyterian",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10027",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10065",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Montefiore Medical Center",
+          "city": "The Bronx",
+          "state": "New York",
+          "zip": "10467",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          }
+        },
+        {
+          "facility": "Cleveland Clinic Taussig Cancer Center",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Baylor College of Medicine",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2022-11-22",
+          "uploadDate": "2025-10-02T08:25",
+          "filename": "Prot_000.pdf",
+          "size": 1543881
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2022-11-28",
+          "uploadDate": "2025-10-02T08:27",
+          "filename": "SAP_001.pdf",
+          "size": 823098
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2025-12-18",
+        "submissionInfos": [
+          {
+            "releaseDate": "2025-12-18",
+            "resetDate": "2026-01-09",
+            "mcpReleaseN": 19
+          },
+          {
+            "releaseDate": "2026-01-14",
+            "resetDate": "2026-01-30",
+            "mcpReleaseN": 20
+          }
+        ]
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015470",
+          "term": "Leukemia, Myeloid, Acute"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007951",
+          "term": "Leukemia, Myeloid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

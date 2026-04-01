@@ -1,0 +1,235 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05365464",
+      "orgStudyIdInfo": {
+        "id": "BL3HOPE"
+      },
+      "organization": {
+        "fullName": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      },
+      "briefTitle": "HOPE Trial hCG or Progesterone Effect on Recurrent Pregnancy Loss",
+      "officialTitle": "hCG or Progesterone Effect on Unexplained Recurrent Pregnancy Loss",
+      "acronym": "HOPE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-08",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Investigator still working on protocol and not sure when it will be ready",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-05",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2025-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-05-04",
+      "studyFirstSubmitQcDate": "2022-05-04",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Up to half of all cases of recurrent pregnancy loss are unexplained (uRPL). Evidence points towards endometriosis and progesterone resistance as an underlying cause of uRPL. Previous non-RCT studies have suggested the luteal hCG provides a useful treatment for uRPL. We propose performing a randomized controlled trial to compare mid-luteal hCG with oral progesterone to prevent early pregnancy losses. the endpoint will be ongoing pregnancy and live birth rates. Equal numbers of patients will be randomized to each group.",
+      "detailedDescription": "Fifty (50) patients with unexplained recurrent pregnancy loss, defined as 2 or more losses. Workup will exclude structural, genetic, hormonal, and anti-phospholipid syndrome-related causes of RPL. Women with unexplained RPL will be randomized to receive a mid-luteal injection of ovidril (250 ug) 1 week after ovulation vs prometrium (200 mg qhs) starting 4 days after ovulation. If pregnant, prometrium will be continued until 8 weeks of pregnancy. If pregnancy does not occur, subjects will be allowed to repeat this protocol for up to 3 cycles. Outcomes will be listed as \"not pregnant\", \"biochemical pregnancy\", \"miscarriage\" or \"ongoing pregnancy\" for each cycle. Endpoints of pregnant cycles will be compared for pregnancy rate, miscarriage rate, ongoing pregnancy rate and live birth rate."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Pregnancy Loss Without Current Pregnancy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "RCT",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Progesterone",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Women receive prometrium 200 mg qhs for up to 8 weeks",
+          "interventionNames": [
+            "Drug: Progesterone Pill"
+          ]
+        },
+        {
+          "label": "hCG",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "A single shot of hCG (ovidril 250 ug) will be given as a subcutaneous injection 1 week after ovulation",
+          "interventionNames": [
+            "Drug: hCG"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Progesterone Pill",
+          "description": "Orally active progesterone",
+          "armGroupLabels": [
+            "Progesterone"
+          ],
+          "otherNames": [
+            "Prometrium"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "hCG",
+          "description": "Given by subcutaneous injection",
+          "armGroupLabels": [
+            "hCG"
+          ],
+          "otherNames": [
+            "Ovidril"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Miscarriage",
+          "description": "Loss of pregnancy before 11 weeks of pregnancy",
+          "timeFrame": "4 to 11 weeks"
+        },
+        {
+          "measure": "Ongoing pregnancy",
+          "description": "Successgful pregnancy beyond 8 weeks of gestation with a heart beat",
+          "timeFrame": "8 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Live birth rate",
+          "description": "Viable successful delivery of a life baby",
+          "timeFrame": "40 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 2 first trimester losses\n* unexplained recurrent pregnancy loss\n\nExclusion Criteria:\n\n* Antiphospholipid syndrome\n* uterine septum\n* Asherman's syndrome\n* Paternal or maternal genetic abnormalities (i.e. balanced translocation)\n* Endocrine causes of RPL (thyroid, diabetes, hyperprolactinemia)",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "Pregnancy required",
+      "minimumAge": "18 Years",
+      "maximumAge": "42 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011374",
+          "term": "Progesterone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011282",
+          "term": "Pregnenediones"
+        },
+        {
+          "id": "D011283",
+          "term": "Pregnenes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D003339",
+          "term": "Corpus Luteum Hormones"
+        },
+        {
+          "id": "D042341",
+          "term": "Gonadal Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        },
+        {
+          "id": "D045167",
+          "term": "Progesterone Congeners"
+        },
+        {
+          "id": "D012739",
+          "term": "Gonadal Steroid Hormones"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

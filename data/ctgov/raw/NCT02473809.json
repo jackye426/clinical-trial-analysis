@@ -1,0 +1,362 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02473809",
+      "orgStudyIdInfo": {
+        "id": "07052015"
+      },
+      "organization": {
+        "fullName": "University of Aarhus",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Effect of Liraglutide on Bone Turnover, Bone Mass and Bone Cell Function",
+      "officialTitle": "The Effect of Liraglutide on Bone Turnover, Bone Mass and Bone Cell Function",
+      "acronym": "LIRABONE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-06-08",
+      "studyFirstSubmitQcDate": "2015-06-12",
+      "studyFirstPostDateStruct": {
+        "date": "2015-06-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-09-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-09-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Aarhus",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Aarhus University Hospital",
+          "class": "OTHER"
+        },
+        {
+          "name": "Novo Nordisk A/S",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to test whether liraglutide, a drug approved and widely used in the treatment of type 2 diabetes, has an effect on bone mass and bone cell function. Type 2 diabetes may cause multiple complications, and it is well known that patients with type 2 diabetes have a higher risk of fractures. If Liraglutide can be demonstrated to have a positive effect on bone, this may be one among other factors to consider before the decision about specific treatment of type 2 diabetes is made for the individual patient.",
+      "detailedDescription": "Background: Type 2 diabetes may cause complications such as ischemic heart disease, nephropathy, neuropathy, and retinopathy. Several epidemiologic and animal studies also suggest that fracture risk is increased in diabetes.\n\nBone is remodelled throughout life through bone resorption by the bone resorbing cells, the osteoclasts, and by bone formation by the bone forming cells, the osteoblasts. Bone remodelling can be monitored by biochemical markers of bone turnover and the effect of bone remodelling can be measured by changes in bone mineral density (BMD) by Dual X-ray absorptiometry (DXA) or bone structure by quantitative CT (QCT) or high resolution peripheral QCT (HRpQCT). The remodelling activity and the balance between resorption and formation are influenced by many factors including food consumption. The gut hormone glucagon-like polypeptide 1 (GLP-1) is released in relation to food intake and reduces serum levels of glucagon, increases serum levels of insulin, and reduces blood glucose in diabetes. Liraglutide is a GLP-1 analogue and has been approved for the treatment of type 2 diabetes.\n\nAim: To investigate the effect of the GLP-1 analogue Liraglutide on bone turnover, bone mass, and bone structure in patients with type 2 diabetes.\n\nMethods: The clinical study will be conducted as a randomised, double-blinded, placebo-controlled, prospective, clinical trial with comparative treatment regimes with either subcutaneous Liraglutide or subcutaneous placebo injections.\n\nPerspectives: The project will bring new knowledge about the possible effects of GLP-1 analogues on bone turnover and structure. This is important given that type 2 diabetes deteriorates bone health and increases risk of fractures. If Liraglutide can be demonstrated to have a positive effect on bone, this may be one among other factors to consider before the decision about specific treatment of type 2 diabetes is made for the individual patient."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Complications",
+        "Osteoporosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Liraglutide",
+          "type": "EXPERIMENTAL",
+          "description": "Liraglutide (\"Victoza\"), subcutaneous 1,8 mg once daily for 180 days",
+          "interventionNames": [
+            "Drug: Liraglutide"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Saline, subcutaneous once daily for 180 days",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Liraglutide",
+          "description": "Once daily",
+          "armGroupLabels": [
+            "Liraglutide"
+          ],
+          "otherNames": [
+            "Victoza"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Once daily",
+          "armGroupLabels": [
+            "Placebo"
+          ],
+          "otherNames": [
+            "Saline"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in collagen I cross-linked C-terminal telopeptide measured in serum",
+          "description": "Collagen I cross-linked C-terminal telopeptide has been chosen as primary endpoint as the expected mechanism of action is reduction in bone resorption, and as it is the most responsive bone resorption marker.",
+          "timeFrame": "Days 0, 7, 28, 90, 180"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in bone alkaline phosphatase measured in serum",
+          "timeFrame": "Days 0, 7, 28, 90, 180"
+        },
+        {
+          "measure": "Change in BMD evaluated by DXA",
+          "timeFrame": "Days 0, 90, 180"
+        },
+        {
+          "measure": "Change in bone structure evaluated by QCT and HRpQCT",
+          "timeFrame": "Days 0, 90, 180"
+        },
+        {
+          "measure": "Change in HbA1c",
+          "timeFrame": "Days 0, 180"
+        },
+        {
+          "measure": "Change in osteocalcin measured in serum",
+          "timeFrame": "Days 0, 7, 28, 90, 180"
+        },
+        {
+          "measure": "Change in procollagen type I N-terminal propeptide measured in serum",
+          "timeFrame": "Days 0, 7, 28, 90, 180"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Informed consent\n* Diagnosis of type 2 diabetes (HbA1c \\> 48 mmol/mol)\n* Age older than 30 years\n\nExclusion Criteria:\n\n* Type 1 diabetes\n* Treatment with insulin\n* Body weight \\> 140 kg\n* HbA1c \\> 75 mmol/mol\n* Treatment with GLP-1 analogues, Dipeptidyl peptidase-4 inhibitors, or glitazones\n* Chronic kidney disease\n* Hepatic disease\n* Pancreatitis\n* Inflammatory bowel disease\n* Osteoporosis\n* Family or personal history of medullary thyroid carcinoma\n* Treatment with glucocorticoids\n* Hormone replacement therapy\n* Diabetic gastroparesis\n* Pregnancy or lactation",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "30 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bente L Langdahl, MD PhD DMSc",
+          "affiliation": "Department of Endocrinology and Internal Medicine, Aarhus University Hospital, Denmark",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Department of Endocrinology and Internal Medicine, Aarhus University Hospital",
+          "city": "Aarhus",
+          "state": "Aarhus C",
+          "zip": "8000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 56.15674,
+            "lon": 10.21076
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "7479679",
+          "type": "BACKGROUND",
+          "citation": "Fehmann HC, Hering BJ, Wolf MJ, Brandhorst H, Brandhorst D, Bretzel RG, Federlin K, Goke B. The effects of glucagon-like peptide-I (GLP-I) on hormone secretion from isolated human pancreatic islets. Pancreas. 1995 Aug;11(2):196-200. doi: 10.1097/00006676-199508000-00014."
+        },
+        {
+          "pmid": "23023946",
+          "type": "BACKGROUND",
+          "citation": "Leslie WD, Rubin MR, Schwartz AV, Kanis JA. Type 2 diabetes and bone. J Bone Miner Res. 2012 Nov;27(11):2231-7. doi: 10.1002/jbmr.1759. Epub 2012 Sep 28."
+        },
+        {
+          "pmid": "17925191",
+          "type": "BACKGROUND",
+          "citation": "Schwartz AV, Sellmeyer DE. Diabetes, fracture, and bone fragility. Curr Osteoporos Rep. 2007 Sep;5(3):105-11. doi: 10.1007/s11914-007-0025-x."
+        },
+        {
+          "pmid": "17068657",
+          "type": "BACKGROUND",
+          "citation": "Vestergaard P. Discrepancies in bone mineral density and fracture risk in patients with type 1 and type 2 diabetes--a meta-analysis. Osteoporos Int. 2007 Apr;18(4):427-44. doi: 10.1007/s00198-006-0253-4. Epub 2006 Oct 27."
+        },
+        {
+          "pmid": "18039776",
+          "type": "BACKGROUND",
+          "citation": "Yamada C, Yamada Y, Tsukiyama K, Yamada K, Udagawa N, Takahashi N, Tanaka K, Drucker DJ, Seino Y, Inagaki N. The murine glucagon-like peptide-1 receptor is essential for control of bone resorption. Endocrinology. 2008 Feb;149(2):574-9. doi: 10.1210/en.2007-1292. Epub 2007 Nov 26."
+        },
+        {
+          "pmid": "21372151",
+          "type": "BACKGROUND",
+          "citation": "Nuche-Berenguer B, Lozano D, Gutierrez-Rojas I, Moreno P, Marinoso ML, Esbrit P, Villanueva-Penacarrillo ML. GLP-1 and exendin-4 can reverse hyperlipidic-related osteopenia. J Endocrinol. 2011 May;209(2):203-10. doi: 10.1530/JOE-11-0015. Epub 2011 Mar 3."
+        },
+        {
+          "pmid": "25074632",
+          "type": "BACKGROUND",
+          "citation": "Su B, Sheng H, Zhang M, Bu L, Yang P, Li L, Li F, Sheng C, Han Y, Qu S, Wang J. Risk of bone fractures associated with glucagon-like peptide-1 receptor agonists' treatment: a meta-analysis of randomized controlled trials. Endocrine. 2015 Feb;48(1):107-15. doi: 10.1007/s12020-014-0361-4. Epub 2014 Jul 30."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D048909",
+          "term": "Diabetes Complications"
+        },
+        {
+          "id": "D010024",
+          "term": "Osteoporosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001851",
+          "term": "Bone Diseases, Metabolic"
+        },
+        {
+          "id": "D001847",
+          "term": "Bone Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069450",
+          "term": "Liraglutide"
+        },
+        {
+          "id": "D012965",
+          "term": "Sodium Chloride"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D052216",
+          "term": "Glucagon-Like Peptide 1"
+        },
+        {
+          "id": "D004763",
+          "term": "Glucagon-Like Peptides"
+        },
+        {
+          "id": "D052336",
+          "term": "Proglucagon"
+        },
+        {
+          "id": "D005768",
+          "term": "Gastrointestinal Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        },
+        {
+          "id": "D002712",
+          "term": "Chlorides"
+        },
+        {
+          "id": "D006851",
+          "term": "Hydrochloric Acid"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017670",
+          "term": "Sodium Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

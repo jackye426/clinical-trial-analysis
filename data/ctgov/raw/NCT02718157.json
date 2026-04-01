@@ -1,0 +1,737 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02718157",
+      "orgStudyIdInfo": {
+        "id": "GenePOC-GBS_clinical-01"
+      },
+      "organization": {
+        "fullName": "Meridian Bioscience, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Validation of the GenePOC GBS Assay for the Detection of the Cfb Gene From Streptococcus Agalactiae Strains",
+      "officialTitle": "Prospective Study for Clinical Validation of the Molecular-Based GenePOC GBS Assay for the Detection of the Cfb Gene From Streptococcus Agalactiae Strains in Vaginal/Rectal Swab Specimens, After Lim Broth Enrichment, From Pregnant Women"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-08-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-02-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-02-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-03-15",
+      "studyFirstSubmitQcDate": "2016-03-18",
+      "studyFirstPostDateStruct": {
+        "date": "2016-03-24",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2018-10-16",
+      "resultsFirstSubmitQcDate": "2018-11-15",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-12-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-04-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-05-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Meridian Bioscience, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary purpose of this clinical investigation is to verify the performance of the GenePOC GBS Assay on the GenePOC Instrument. This will be achieved by comparing the Assay to the a Culture, a conventional method for detection of Streptococcus agalactiae in vaginal/rectal swab specimens from antepartum women.",
+      "detailedDescription": "The GenePOC GBS Test performed on the GenePOC System is a qualitative in vitro diagnostic (IVD) test designed to detect Group B Streptococcus (GBS) DNA from vaginal/rectal swabs from antepartum women following enrichment in Lim broth for 18-24 hours.\n\nThe GenePOC GBS Test utilizes automated sample preparation and real-time polymerase chain reaction (PCR) to detect a cfb gene sequence specific to the Streptococcus agalactiae genome. The GenePOC GBS Test is indicated for the identification of antepartum GBS colonization and does not provide susceptibility results. Culture isolates are needed for performing susceptibility testing as recommended for penicillin-allergic women.\n\nThe GenePOC GBS is an IVD system is comprised of the GenePOC Diagnostics System and the GenePOC Group B Step \\[GBS\\] Test, the components of which are:\n\n1. Instrument\n2. GBS disposable microfluidic cartridges (PIE) (described in this document as PIEs because of the shape of the cartridge)\n3. GBS Sample Buffer Tube (SBT)\n4. Sample Transfer Device (STD).\n\nThe GenePOC Instrument is fully automated and integrates sample lysis, dilution, amplification and detection of the target sequence in complex samples using real-time Polymerase chain reaction (rtPCR). User intervention is only required for discharging the patient sample into the SBT (sample Buffer Tube), transferring the sample into the PIE and for loading/unloading the PIEs into the instrument. The GenePOC instrument consists of a rotor to spin the PIEs, temperature control, fluorescence detection, a tactile user-friendly interface, two barcode readers, and integrated firmware and software to deliver results to the user. The PIE is a closed system that prevents the risk of contamination.\n\nLim Broth is used for the selective enrichment of group B streptococci (Streptococcus agalactiae). An aliquot of the broth is mixed with GenePOC Sample Buffer Tube Reagent (SBT), after which a sample is transferred to the GenePOC GBS PIE. The GenePOC GBS PIE is then automatically processed by the GenePOC Instrument.\n\nOn completion of a run, the user removes the processed PIEs from the instrument and discards them according to local biological waste management procedures.\n\nOne GenePOC instrument per site will be allocated. The purpose of the clinical investigation is to enroll sufficient specimens from four (4) Clinical Centers to obtain a total of 150 specimens positive for GBS based on the Reference Method final result.\n\nSubject Informed consent is not required for this clinical trial as the testing will be performed on excess de-identified specimens only."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Streptococcus Agalactiae Infection"
+      ],
+      "keywords": [
+        "Polymerase Chain Reaction (PCR)",
+        "GBS",
+        "Streptococcus agalactiae",
+        "Antepartum women"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 771,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Accuracy Testing",
+          "type": "EXPERIMENTAL",
+          "description": "Comparison between GenePOC PCR and Reference Method",
+          "interventionNames": [
+            "Device: Comparison between GenePOC PCR and Reference Method"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Comparison between GenePOC PCR and Reference Method",
+          "description": "Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain.",
+          "armGroupLabels": [
+            "Accuracy Testing"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Performance Characteristics",
+          "description": "To establish the performance characteristics of the GenePOC GBS System for its use in determining the presence of GBS in vaginal/rectal swab, after Lim Broth enrichment, specimens from antepartum pregnant women. Sensitivity and specificity will be established in comparison to the Reference Method.\n\nSensitivity performance results from the comparison of specimens being reported as positive by both method against the total number of specimen reported as positive on the Reference Method only. Sensitivity is reported as a percentage (i.e. concondant positives / concordant positive + discordant positive (\\[False Negative\\]).\n\nSpecificity performance results from the comparison of specimens being reported as negative by both method against the total number of specimen reported as negative on the Reference Method only. Specificity is reported as a percentage (i.e. concondant negatives / concordant negatives + discordant negatives (\\[False Positive\\]).",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Positive and Negative Predictive Values",
+          "description": "To estimate the Positive and Negative Predictive Values (PPV and NPV) of the GenePOC GBS System.\n\nPPV results from the comparison of specimens being reported as positive by both method against the total number of specimen reported as positive on the Investigational test only. PPV is reported as a percentage (i.e. concondant positives / concordant positive + discordant positive (\\[False Positive\\]).\n\nNPV results from the comparison of specimens being reported as negative by both method against the total number of specimen reported as negative on the Investigational test only. NPV is reported as a percentage (i.e. concondant negatives / concordant negatives + discordant negatives (\\[False Negative\\]).",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months"
+        },
+        {
+          "measure": "Unresolved Sample Results",
+          "description": "To estimate the rate of unresolved results for the GenePOC GBS System due to Sample Processing control failure (unresolved sample results).",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months"
+        },
+        {
+          "measure": "Indeterminate Sample Results",
+          "description": "To estimate the rate of indeterminate results for the GenePOC GBS Test due to an Instrument failure (indeterminate sample results).",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Antepartum pregnant women\n* 18 years old and more\n* Being at a gestation period of 35 to 37 weeks.\n* Vaginal/rectal swab specimen\n* Transport and storage times, and conditions (e.g. room temperature and/or refrigerated) within the labeled indications.\n\n  * Fresh specimens available to be tested with the GenePOC GBS System within 96 hours (4 days) of collection if kept at 2-25°C\n  * Fresh specimens must be tested with the Reference Method within 96 hours (4 days) of collection if kept at 2-25°C\n* The GenePOC GBS System and the Reference Method will be performed according to the GenePOC GBS Investigation Documents.\n* Materials use within their expiration date\n\nExclusion Criteria:\n\n* Non pregnant women\n* Less than 18 years old\n* Gestation not between 35-37 weeks\n* Transport and storage times and conditions that exceed these Study Protocol requirements\n* The GenePOC GBS System and the Reference Method not performed according to the GenePOC GBS Investigation Documents\n* Materials used beyond their expiration date\n* Specimens without all test results required by this Study Protocol. Specimens that are inadvertently entered into the study that do not meet the specimen inclusion criteria will be made non-compliant.\n* The GenePOC GBS System and the Reference Method not performed according to the GenePOC GBS Investigation Documents.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Patrice Allibert",
+          "affiliation": "Meridian Bioscience, Inc.",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Detroit Medical Center University Laboratories",
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        },
+        {
+          "facility": "Tricore Laboratory University of New Mexico",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87102",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "facility": "Mount Sinai Hospital Joseph and Wolf Lebovic Health Complex",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 1X5",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        },
+        {
+          "facility": "CHU de Québec - Université Laval",
+          "city": "Québec",
+          "zip": "G1V 4G2",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Accuracy Testing",
+          "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "771"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "609"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "162"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Accuracy Testing",
+          "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "771"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Canada",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "238"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "United States",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "771"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "533"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Performance Characteristics",
+          "description": "To establish the performance characteristics of the GenePOC GBS System for its use in determining the presence of GBS in vaginal/rectal swab, after Lim Broth enrichment, specimens from antepartum pregnant women. Sensitivity and specificity will be established in comparison to the Reference Method.\n\nSensitivity performance results from the comparison of specimens being reported as positive by both method against the total number of specimen reported as positive on the Reference Method only. Sensitivity is reported as a percentage (i.e. concondant positives / concordant positive + discordant positive (\\[False Negative\\]).\n\nSpecificity performance results from the comparison of specimens being reported as negative by both method against the total number of specimen reported as negative on the Reference Method only. Specificity is reported as a percentage (i.e. concondant negatives / concordant negatives + discordant negatives (\\[False Positive\\]).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of specimens",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Accuracy Testing",
+              "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "771"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Sensitivity",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "95.9",
+                      "lowerLimit": "91.7",
+                      "upperLimit": "98.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Specificity",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "95.5",
+                      "lowerLimit": "93.5",
+                      "upperLimit": "96.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Positive and Negative Predictive Values",
+          "description": "To estimate the Positive and Negative Predictive Values (PPV and NPV) of the GenePOC GBS System.\n\nPPV results from the comparison of specimens being reported as positive by both method against the total number of specimen reported as positive on the Investigational test only. PPV is reported as a percentage (i.e. concondant positives / concordant positive + discordant positive (\\[False Positive\\]).\n\nNPV results from the comparison of specimens being reported as negative by both method against the total number of specimen reported as negative on the Investigational test only. NPV is reported as a percentage (i.e. concondant negatives / concordant negatives + discordant negatives (\\[False Negative\\]).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of specimens",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Accuracy Testing",
+              "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "771"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "PPV",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85.8",
+                      "lowerLimit": "80.1",
+                      "upperLimit": "90.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "NPV",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98.8",
+                      "lowerLimit": "97.5",
+                      "upperLimit": "99.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Unresolved Sample Results",
+          "description": "To estimate the rate of unresolved results for the GenePOC GBS System due to Sample Processing control failure (unresolved sample results).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of Unresolved",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Accuracy Testing",
+              "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "771"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.74",
+                      "lowerLimit": "0.34",
+                      "upperLimit": "1.60"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Indeterminate Sample Results",
+          "description": "To estimate the rate of indeterminate results for the GenePOC GBS Test due to an Instrument failure (indeterminate sample results).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of Indeterminates",
+          "timeFrame": "At the time of the results with Reference Method is confirmed, up to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Accuracy Testing",
+              "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "771"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.48",
+                      "lowerLimit": "0.85",
+                      "upperLimit": "2.57"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "From 26 August 2016 to 01 November 2016. Adverse event were assessed at the time of individual patient enrollment and participation, which lasts approximately 1-2 minutes at most.",
+      "description": "Adverse event procedures were established at each site, but no adverse event was observed nor reported during the enrollment period.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Accuracy Testing",
+          "description": "Comparison between GenePOC PCR and Reference Method\n\nComparison between GenePOC PCR and Reference Method: Antepartum women swab specimen incubated in Lim Broth will be tested with the GenePOC GBS test on the GenePOC Instrument. The results will be compared to Reference Method defined as incubated Lim broth subcultured onto blood agar plate for observation of a Streptococcus agalactiae strain.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 771,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 771,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 771
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr Keith Chiasson, PhD",
+        "organization": "GenePOC",
+        "email": "keith.chiasson@genepoc.ca",
+        "phone": "418-650-3535",
+        "phoneExt": "322"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2017-01-05",
+          "uploadDate": "2018-10-16T07:27",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 618770
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013290",
+          "term": "Streptococcal Infections"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016908",
+          "term": "Gram-Positive Bacterial Infections"
+        },
+        {
+          "id": "D001424",
+          "term": "Bacterial Infections"
+        },
+        {
+          "id": "D001423",
+          "term": "Bacterial Infections and Mycoses"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

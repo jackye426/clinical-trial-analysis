@@ -1,0 +1,1325 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05258890",
+      "orgStudyIdInfo": {
+        "id": "2022P000444"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "5P30AG064199-03",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/5P30AG064199-03"
+        }
+      ],
+      "organization": {
+        "fullName": "Brigham and Women's Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "TEAMS-BP (The Enhancement of Social Networks to Augment Management of Stroke-Blood Pressure)",
+      "officialTitle": "TEAMS-BP (The Enhancement of Social Networks to Augment Management of Stroke-Blood Pressure): A Randomized Control Trial",
+      "acronym": "TEAMS-BP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow recruitment and poor retention despite several efforts to overcome these hurdles",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-05-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-01-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-01-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-02-17",
+      "studyFirstSubmitQcDate": "2022-02-17",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-28",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-11-22",
+      "resultsFirstSubmitQcDate": "2025-03-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-03-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Amar Dhand, MD DPhil",
+        "investigatorTitle": "Associate Professor of Neurology",
+        "investigatorAffiliation": "Brigham and Women's Hospital"
+      },
+      "leadSponsor": {
+        "name": "Brigham and Women's Hospital",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Institute on Aging (NIA)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to compare the efficacy of a social network intervention versus individual hypertension counseling to improve blood pressure control after stroke. The investigators hope to understand whether the involvement of family, friends and other members of individual's social network can help achieve better blood pressure after experiencing a stroke. Participants will be stratified to two groups according to network size (\\<5 vs 5 or more) and randomized to receive individual hypertension counseling (control) or the social network intervention. The primary outcome of the study will be the absolute reduction in systolic blood pressure at 3 months follow-up. The secondary outcomes will be attainment of a post-stroke hypertension treatment goal and patient-reported physical function."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stroke, Acute Ischemic",
+        "Hypertension"
+      ],
+      "keywords": [
+        "Social Networks"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 64,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Social Network Counseling",
+          "type": "EXPERIMENTAL",
+          "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.",
+          "interventionNames": [
+            "Other: Social Network Group Counseling"
+          ]
+        },
+        {
+          "label": "Individual Counseling",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.",
+          "interventionNames": [
+            "Other: Individual Counseling"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Social Network Group Counseling",
+          "description": "Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions.",
+          "armGroupLabels": [
+            "Social Network Counseling"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Individual Counseling",
+          "description": "The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions.",
+          "armGroupLabels": [
+            "Individual Counseling"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in Systolic Blood Pressure for Patient-Subjects",
+          "description": "Blood pressure was not collected for social network members.",
+          "timeFrame": "baseline and 3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Achievement of Post-stroke Hypertension Treatment Goal for Patient-Subjects",
+          "description": "This was evaluated as achieving a blood pressure of \\<130/80 mmHg. Blood pressure was not collected for social network members.",
+          "timeFrame": "3 months"
+        },
+        {
+          "measure": "Patient Reported Physical Function for Patient-Subjets",
+          "description": "This was evaluated for patient-subjects only (not collected for social network subjects), using the validated Patient-Reported Outcomes Measurement Information System (PROMIS) Physical Function (PF) scale.\n\nFor most PROMIS instruments, a score of 50 is the average for the United States general population with a standard deviation of 10 because calibration testing was performed on a large sample of the general population.\n\nThe T-score is provided with an error term (Standard Error or SE). The Standard Error is a statistical measure of variance and represents the \"margin of error\" for the T-score.\n\nA higher PROMIS T-score represents better physical function. A T-score of 60 indicates one SD better than the average physical function for the United States general population.",
+          "timeFrame": "3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. First acute ischemic stroke defined clinically with support from imaging if necessary\n2. 21 years of age or older\n3. Within 14 days after stroke\n4. History of hypertension or has been newly prescribed blood pressure medications during index admission\n\nExclusion Criteria:\n\n1. Prior ischemic or hemorrhagic stroke\n2. NIHSS \\> 21\n3. Significant aphasia (Score\\>1 on the language section of the NIHSS)\n4. Medical conditions for which death is likely within 6 months\n5. Does not have capacity to consent for the project or participate in survey interview\n6. Diagnosis of dementia\n7. Patient has no phone or incapable of using text messages\n8. Patient has opted out of participating in research noted within MGB Epic EHR system",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Amar Dhand, MD, PhD",
+          "affiliation": "Brigham and Women's Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Brigham and Women's Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40414088",
+          "type": "DERIVED",
+          "citation": "Dhand A, Crum K, Hanken KE, Bhatkhande G, Luo M, Corbin IM, Usmanov G, Rothfeld-Wehrwein Z, Dhongade V, Lin D, Slocum C, Haff N, Choudhry NK. Social network intervention to improve blood pressure control after stroke: The TEAMS-BP randomized clinical trial. Soc Sci Med. 2025 Sep;380:118231. doi: 10.1016/j.socscimed.2025.118231. Epub 2025 May 21."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "A total of 47 patients enrolled, but 2 patients withdrew prior to randomization. Social network members were only enrolled in the social network counseling arm. All consented patients' social network members were collected in the baseline questionnaire, prior to randomization. For patients who were randomized to individual counseling (n=21), network members were not enrolled. For patients who were randomized to social network counseling (n=24), network members were enrolled (n=17).",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Social Network Counseling",
+          "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions."
+        },
+        {
+          "id": "FG001",
+          "title": "Individual Counseling",
+          "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "41"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "21"
+                }
+              ]
+            },
+            {
+              "type": "Index Patients Who Started",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "21"
+                }
+              ]
+            },
+            {
+              "type": "Social Network Members Who Started Members",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "17"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "Per the protocol, social network members were not enrolled for patients randomized to this arm.",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "8 patients and 11 social networks members completed the study.",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "22"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "10"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Patient withdrawal",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "Patient lost to follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "Social network member withdrawal",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Social network member lost to follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Baseline Characteristics were not collected for social network members.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Social Network Counseling - Patients Only",
+          "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions."
+        },
+        {
+          "id": "BG001",
+          "title": "Individual Counseling - Patients Only",
+          "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            },
+            {
+              "groupId": "BG001",
+              "value": "21"
+            },
+            {
+              "groupId": "BG002",
+              "value": "45"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "64.41",
+                      "spread": "13.46"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "70.71",
+                      "spread": "10.41"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "67.36",
+                      "spread": "12.28"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Black/African American",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "White",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Hisapnic/Latino",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Not Hispanic/Latino",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Unknown",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Baseline Systolic Blood Pressure",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "mmHg",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "135.32",
+                      "spread": "21.74"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "145.81",
+                      "spread": "21.05"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "140.44",
+                      "spread": "21.55"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Education level",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Some high school or less",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "High school graduate",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Some college",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Associate degree",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bachelor's degree",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Graduate degree",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prefer not to answer",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Employment status",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Retired",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Employed",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-employed",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Marital Status",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Not married",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Married",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Social network size",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Network members",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4.92",
+                      "spread": "3.24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5.86",
+                      "spread": "4.45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5.36",
+                      "spread": "3.84"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in Systolic Blood Pressure for Patient-Subjects",
+          "description": "Blood pressure was not collected for social network members.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "mmHg",
+          "timeFrame": "baseline and 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Social Network Counseling",
+              "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions."
+            },
+            {
+              "id": "OG001",
+              "title": "Individual Counseling",
+              "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-10.82",
+                      "spread": "5.08"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-5.31",
+                      "spread": "6.10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Achievement of Post-stroke Hypertension Treatment Goal for Patient-Subjects",
+          "description": "This was evaluated as achieving a blood pressure of \\<130/80 mmHg. Blood pressure was not collected for social network members.",
+          "populationDescription": "This was only assessed for those patient subjects who completed the 3-month follow-up period.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Social Network Counseling",
+              "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions."
+            },
+            {
+              "id": "OG001",
+              "title": "Individual Counseling",
+              "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Patient Reported Physical Function for Patient-Subjets",
+          "description": "This was evaluated for patient-subjects only (not collected for social network subjects), using the validated Patient-Reported Outcomes Measurement Information System (PROMIS) Physical Function (PF) scale.\n\nFor most PROMIS instruments, a score of 50 is the average for the United States general population with a standard deviation of 10 because calibration testing was performed on a large sample of the general population.\n\nThe T-score is provided with an error term (Standard Error or SE). The Standard Error is a statistical measure of variance and represents the \"margin of error\" for the T-score.\n\nA higher PROMIS T-score represents better physical function. A T-score of 60 indicates one SD better than the average physical function for the United States general population.",
+          "populationDescription": "This was only assessed for those patient-subjects who completed the 3-month follow-up period.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "T-score on a scale",
+          "timeFrame": "3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Social Network Counseling",
+              "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions."
+            },
+            {
+              "id": "OG001",
+              "title": "Individual Counseling",
+              "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37.48",
+                      "spread": "12.88"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "45.25",
+                      "spread": "12.20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse events were collected from enrollment through the end of the 3 month study follow-up period.",
+      "description": "Adverse events were only collected for patient-subjects.\n\nThe social network members were enrolled as support for the enrolled index patient, and therefore, were not at risk of study-related adverse events since there was not an intervention targeting the social network members.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Social Network Counseling",
+          "description": "The index patient and influential social network members will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for teamwork counseling and blood pressure education.\n\nSocial Network Group Counseling: Researchers will identify the influential network members based on their network position, driving distance from the patient, speaking frequency, and whether they have high blood pressure. The index patient and social network members will meet with the study nurse on weeks 2, 6, and 12 after initial enrollment. The study nurse will begin the social network counseling session in which she will provide counseling on teamwork and blood pressure control. The teamwork specific topics will include how networks can work together as a team, communication tips for engaging with one another, spreading positive messages, and establishing the roles and responsibilities of each network team member. The blood pressure control specific topics will include the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. Patient and social network members will receive text messages every week in the weeks between sessions.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Individual Counseling",
+          "description": "The index patient will meet via Zoom 3 times over the course of 3 months with a clinical research nurse for blood pressure education.\n\nIndividual Counseling: The index patient will meet individually with the study nurse on weeks 2, 6, and 12 after initial enrollment. The nurse will provide counseling on the basics of blood pressure, taking and adjusting medications, monitoring blood pressure, reducing salt, and being physically active. The patient will receive text messages every week in the weeks between sessions.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 21,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 21,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 21
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Acute/subacute ischemic stroke",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 21
+            }
+          ]
+        },
+        {
+          "term": "Planned surgery of carotid artery",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 21
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Amar Dhand, MD, PhD",
+        "organization": "Brigham and Women's Hospital",
+        "email": "adhand@bwh.harvard.edu",
+        "phone": "617-732-7432"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2024-03-27",
+          "uploadDate": "2024-11-14T11:41",
+          "filename": "Prot_SAP_001.pdf",
+          "size": 577332
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2023-12-20",
+          "uploadDate": "2024-05-28T12:13",
+          "filename": "ICF_000.pdf",
+          "size": 269898
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000083242",
+          "term": "Ischemic Stroke"
+        },
+        {
+          "id": "D006973",
+          "term": "Hypertension"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

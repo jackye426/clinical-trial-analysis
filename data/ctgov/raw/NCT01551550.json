@@ -1,0 +1,794 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01551550",
+      "orgStudyIdInfo": {
+        "id": "P010-2, Version 4"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "R44EY019785",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/R44EY019785"
+        }
+      ],
+      "organization": {
+        "fullName": "BioTissue Holdings, Inc",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Shunt Tube Exposure Prevention Study",
+      "officialTitle": "Amniotic Membrane Versus Pericardium in Reducing Glaucoma Drainage Tube Exposure: A Randomized Clinical Trial",
+      "acronym": "STEPS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-08-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-03-08",
+      "studyFirstSubmitQcDate": "2012-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-12",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2019-08-22",
+      "resultsFirstSubmitQcDate": "2019-08-22",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-09-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-04-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "BioTissue Holdings, Inc",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "National Eye Institute (NEI)",
+          "class": "NIH"
+        },
+        {
+          "name": "Bascom Palmer Eye Institute",
+          "class": "OTHER"
+        },
+        {
+          "name": "The New York Eye & Ear Infirmary",
+          "class": "OTHER"
+        },
+        {
+          "name": "Columbia University",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multi-site randomized clinical trial to evaluate the long-term efficacy of the thicker amniotic membrane graft (AmnioGuard™, Bio-Tissue, Inc, Miami, FL) in reducing shunt tube exposure in patients undergoing glaucoma drainage device implantation.",
+      "detailedDescription": "Glaucoma drainage devices (GDDs) have been used in the treatment of high-risk refractory glaucoma. To avoid tube exposure, which may lead to serious eye infection, the implanted GDD tube must be covered by a patch graft, traditionally made of either donor sclera or pericardium. However, these patch grafts still carry a high rate of progressive thinning and erosion, a complication that the investigators speculate results from the lack of cellular infiltration from the surrounding host conjunctival stroma and poor integration of these patch grafts to the host tissue. The investigators further speculate that a thicker version of cryo-preserved amniotic membrane (AM), manufactured by Bio-Tissue, Inc.,could offer better tensile strength, be suitable for tectonic support, and have biological activities to promote cellular infiltration by the surrounding host conjunctival stroma, thus reducing progressive allogeneic patch graft thinning/erosion.\n\nThrough SBIR Phase I grant support (R43 EY19785), the investigators have evaluated the thicker AM as an alternative patch graft for covering the GDD tube during the primary implantation. The investigators further monitored the host cell interaction using anterior segment optical coherence tomography (OCT). The investigators have successfully accomplished the proposed aims of the above studies, which demonstrated the short-term stability/efficacy of AM in covering the tube in primary GDD surgery (Phase I-Aim 1) and confirmed the feasibility of using OCT to distinguish host cell infiltration into the AM after transplantation over the GDD tube (Phase I-Aim 2).\n\nIn this SBIR Phase II, the investigators propose to conduct a prospective, controlled study to compare the long-term safety and efficacy of the thicker AM (AmnioGuard™, Bio-Tissue, Inc, Miami, FL) to the pericardium (Tutoplast®, IOP Inc, Costa Mesa, CA) in securing the GDD tube and reducing tube exposure and graft thinning in patients with high risk glaucoma. The investigators will also study the risk factors that may contribute to GDD tube exposure.\n\nAccomplishment of this Phase II study will position AM as an effective alternative to the existing patch grafts to reduce tube exposure and enhance the success of GDD implantation, while providing a better aesthetic appearance and allowing visualization of the tube in patients with high risk glaucoma. The investigators speculate that such a graft might also have other clinical applications outside of covering GDD tubes."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Glaucoma"
+      ],
+      "keywords": [
+        "Glaucoma Drainage Device, Tube Exposure, Amniotic Membrane"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 82,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "GDD & Amniotic Membrane Graft",
+          "type": "EXPERIMENTAL",
+          "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.",
+          "interventionNames": [
+            "Procedure: GDD",
+            "Procedure: Amniotic Membrane Graft"
+          ]
+        },
+        {
+          "label": "GDD & Pericardial Graft",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.",
+          "interventionNames": [
+            "Procedure: GDD",
+            "Procedure: Pericardial Graft"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "GDD",
+          "description": "The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.",
+          "armGroupLabels": [
+            "GDD & Amniotic Membrane Graft",
+            "GDD & Pericardial Graft"
+          ],
+          "otherNames": [
+            "Glaucoma drainage device",
+            "Tube shunt",
+            "Shunt tube",
+            "Ahmed Valve",
+            "Baerveldt valve"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Amniotic Membrane Graft",
+          "description": "For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed.",
+          "armGroupLabels": [
+            "GDD & Amniotic Membrane Graft"
+          ],
+          "otherNames": [
+            "Amnioguard"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Pericardial Graft",
+          "description": "For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed.",
+          "armGroupLabels": [
+            "GDD & Pericardial Graft"
+          ],
+          "otherNames": [
+            "Tutoplast"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Tube Erosion",
+          "description": "Impending conjunctival erosion can be indicated by loss of conjunctival capillaries over the tube, usually 1 to 3 mm from the corneoscleral junction. Definitive tube exposure is accompanied by conjunctival tissue loss, graft melting.",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Glaucoma Drainage Device Failure",
+          "description": "GDD Failure, based on reoperation to control the IOP, and also include the defined by the following criteria: (1) IOP ≥21 mm Hg or not reduced by 30% below baseline on two consecutive follow-up visits after 3 months. (2) IOP ≤5 mm Hg on two consecutive follow-up visits after 3 months. (3) Additional glaucoma surgery. (4) Loss of light perception vision.",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with uncontrolled glaucoma undergoing GDD implantation and carry one of the following two strata of high risk factors:\n\n  1. Primary open angle glaucoma with previous conjunctival cutting surgery including prior failed trabeculectomy.\n  2. Secondary glaucoma, e.g., neovascular, uveitic, or post-traumatic glaucoma.\n* Age range: 21- 80 years old.\n* Both genders and all ethnic groups comparable with the local community.\n* Patients able and willing to cooperate with investigational plan.\n* Patients able and willing to complete postoperative follow-up.\n* Patients able to understand and willing to sign a written informed consent.\n\nExclusion Criteria:\n\n* Ocular infection within 14 days prior to prior to study entry.\n* No light perception vision\n* Previous cyclodestructive procedure.\n* Children under 21 (see Inclusion of Children).\n* Active drug or alcohol use or dependence that, in the opinion of the site investigator, would interfere with adherence to study requirements.\n* Inability or unwillingness of subject or legal guardian/representative to give written informed consent.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Hosam El Sheha, MD, PhD",
+          "affiliation": "BioTissue Holdings, Inc",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Bascom Palmer Eye Institute",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33136",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "New York Eye and Ear Infirmary",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10003",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Manhattan Eye, Ear, and Throat Hospital",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10021",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Harkness Eye Institute/ Columbia University",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10032",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "21563743",
+          "type": "RESULT",
+          "citation": "Anand A, Sheha H, Teng CC, Liebmann JM, Ritch R, Tello C. Use of amniotic membrane graft in glaucoma shunt surgery. Ophthalmic Surg Lasers Imaging. 2011 May-Jun;42(3):184-9. doi: 10.3928/15428877-20110426-01."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "GDD & Amniotic Membrane Graft",
+          "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nAmniotic Membrane Graft: For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed."
+        },
+        {
+          "id": "FG001",
+          "title": "GDD & Pericardial Graft",
+          "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nPericardial Graft: For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "41"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "41"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "41"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "40"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "GDD & Amniotic Membrane Graft",
+          "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nAmniotic Membrane Graft: For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed."
+        },
+        {
+          "id": "BG001",
+          "title": "GDD & Pericardial Graft",
+          "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nPericardial Graft: For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "41"
+            },
+            {
+              "groupId": "BG001",
+              "value": "40"
+            },
+            {
+              "groupId": "BG002",
+              "value": "81"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "yrs",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "65.4",
+                      "spread": "13.6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "68.9",
+                      "spread": "12.3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "67",
+                      "spread": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "50"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "28"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "49"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Participants With Tube Erosion",
+          "description": "Impending conjunctival erosion can be indicated by loss of conjunctival capillaries over the tube, usually 1 to 3 mm from the corneoscleral junction. Definitive tube exposure is accompanied by conjunctival tissue loss, graft melting.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "GDD & Amniotic Membrane Graft",
+              "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nAmniotic Membrane Graft: For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed."
+            },
+            {
+              "id": "OG001",
+              "title": "GDD & Pericardial Graft",
+              "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nPericardial Graft: For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "41"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "40"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Glaucoma Drainage Device Failure",
+          "description": "GDD Failure, based on reoperation to control the IOP, and also include the defined by the following criteria: (1) IOP ≥21 mm Hg or not reduced by 30% below baseline on two consecutive follow-up visits after 3 months. (2) IOP ≤5 mm Hg on two consecutive follow-up visits after 3 months. (3) Additional glaucoma surgery. (4) Loss of light perception vision.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "GDD & Amniotic Membrane Graft",
+              "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nAmniotic Membrane Graft: For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed."
+            },
+            {
+              "id": "OG001",
+              "title": "GDD & Pericardial Graft",
+              "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nPericardial Graft: For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "41"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "40"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "GDD & Amniotic Membrane Graft",
+          "description": "After GDD implantation, amniotic membrane graft (AmnioGuard™, Bio-Tissue inc, Miami, FL) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nAmniotic Membrane Graft: For subjects assigned to the treatment group, Amnioguard is used to cover the shunt tube. The conjunctiva is then closed.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 41,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 41
+        },
+        {
+          "id": "EG001",
+          "title": "GDD & Pericardial Graft",
+          "description": "After GDD implantation, a pericardial graft (Tutoplast®, IOP Inc, Costa Mesa, CA) is used to cover the GDD tube.\n\nGDD: The surgery includes conjunctival incision, placement and securing the GDD plate in one quadrant, paracentesis and tube insertion into the anterior chamber, tube fixation to the episclera.\n\nPericardial Graft: For subjects assigned to the control group Tutoplast is used to cover the tube. The conjunctiva is then closed.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 41,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 41
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Corneal Edema",
+          "organSystem": "Eye disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 41
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 41
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Medical Affairs",
+        "organization": "TissueTech",
+        "email": "info@tissuetech.com",
+        "phone": "(888) 296-8858"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005901",
+          "term": "Glaucoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009798",
+          "term": "Ocular Hypertension"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020327",
+          "term": "Glaucoma Drainage Implants"
+        },
+        {
+          "id": "C000597419",
+          "term": "Tutoplast"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019736",
+          "term": "Prostheses and Implants"
+        },
+        {
+          "id": "D004864",
+          "term": "Equipment and Supplies"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

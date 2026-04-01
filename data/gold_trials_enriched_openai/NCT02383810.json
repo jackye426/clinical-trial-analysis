@@ -1,0 +1,117 @@
+{
+  "trial_id": "NCT02383810",
+  "title": "Dose Finding Study in Colorectal Cancer Patients Receiving 5-FU-based Chemotherapy to Assess the Efficacy of Elsiglutide in the Prevention of Chemotherapy Induced Diarrhea (CID)",
+  "sponsor": "Helsinn Healthcare SA",
+  "funding_type": "INDUSTRY",
+  "phase": "PHASE2",
+  "indication": "Drug and/or Toxin-induced Diarrhea",
+  "year": 2015,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT02383810"
+  ],
+  "data_availability": {
+    "ctgov_has_results": true,
+    "ctgov_has_participant_flow": true,
+    "ai_enriched": true,
+    "ai_provider": "openai",
+    "ai_model": "gpt-4.1-nano",
+    "ai_evidence_notes": [
+      "participant_flow",
+      "enrollment_info",
+      "eligibility_criteria"
+    ]
+  },
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": null,
+    "enrolled": 498,
+    "completed": 467
+  },
+  "primary_failure_node": "interest_to_contacted",
+  "primary_failure_reason": null,
+  "failure_type": "unknown",
+  "predictable_upstream": null,
+  "intake_ownership": "unknown",
+  "recruitment_model": [
+    "community_outreach",
+    "site_gated"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": null,
+    "requires_imaging_pre_enrollment": null,
+    "requires_run_in": null,
+    "requires_in_person_visit_pre_eligibility": null,
+    "requires_app_or_diary": null,
+    "requires_diagnosis_confirmation": null,
+    "requires_biomarker_or_central_testing": null
+  },
+  "burden_profile": {
+    "visit_burden": null,
+    "compliance_burden": null,
+    "tech_requirement": null,
+    "procedure_burden": null
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 2,
+      "source_text": "Physician Decision"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "consent_refusal",
+      "count": 11,
+      "source_text": "Withdrawal by Subject"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "adverse_event",
+      "count": 13,
+      "source_text": "Adverse Event"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lost_to_follow_up",
+      "count": 2,
+      "source_text": "Lost to Follow-up"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 2,
+      "source_text": "other"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 1,
+      "source_text": "subject did not receive study treatment"
+    }
+  ],
+  "value_opportunity": {
+    "category": "unknown",
+    "high": null,
+    "medium": null,
+    "low": null,
+    "strength": "unknown"
+  },
+  "derived_metrics": {
+    "completion_rate": 0.9377510040160643,
+    "completion_over_interest": null,
+    "enrollment_over_interest": null,
+    "total_attrition_pct": 6.2248995983935735,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "pre_enrollment_failure_flag": null,
+    "predictable_failure_flag": null
+  },
+  "ctgov_status": {
+    "overall_status": "COMPLETED",
+    "why_stopped": null,
+    "why_stopped_category": null
+  },
+  "normalized_at_utc": "2026-03-31T20:41:55+00:00"
+}

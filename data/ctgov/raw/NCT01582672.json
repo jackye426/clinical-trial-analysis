@@ -1,0 +1,1537 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01582672",
+      "orgStudyIdInfo": {
+        "id": "AGS-003-007"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2012-000871-17",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Argos Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase 3 Trial of Autologous Dendritic Cell Immunotherapy Plus Standard Treatment of Advanced Renal Cell Carcinoma",
+      "officialTitle": "An International Phase 3 Randomized Trial of Autologous Dendritic Cell Immunotherapy (AGS-003) Plus Standard Treatment of Advanced Renal Cell Carcinoma (ADAPT)",
+      "acronym": "ADAPT"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-04-19",
+      "studyFirstSubmitQcDate": "2012-04-20",
+      "studyFirstPostDateStruct": {
+        "date": "2012-04-23",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-06-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-06-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Argos Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a trial of AGS-003, which is being studied as a possible treatment for Advanced Renal Cell Carcinoma. The purpose of this study is to determine whether there is an overall survival (OS) benefit between subjects treated with AGS-003 in combination with standard treatment versus subjects treated with standard treatment alone.",
+      "detailedDescription": "This study will investigate the combination of an autologous ribonucleic acid (RNA) electroporated dendritic cell (DC) based immunotherapy, AGS-003, plus standard treatment (initiating with sunitinib). The primary objective in this study is to determine the median OS achieved by this combination compared to the OS resulting from use of active control (standard treatment), in a population of adults with advanced renal cell carcinoma (RCC), with nephrectomy indicated, and with remaining metastatic disease."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Renal Cell Carcinoma",
+        "Renal Cell Carcinoma",
+        "Metastatic Renal Cell Carcinoma"
+      ],
+      "keywords": [
+        "RCC",
+        "Kidney Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 462,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "AGS-003 + Standard Treatment",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects on this arm will receive standard treatment for Renal Cell Carcinoma. In addition, subjects will receive AGS-003.",
+          "interventionNames": [
+            "Biological: AGS-003"
+          ]
+        },
+        {
+          "label": "Standard Treatment",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects on this arm will receive standard treatment for Renal Cell Carcinoma.",
+          "interventionNames": [
+            "Drug: Standard Treatment"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Standard Treatment",
+          "description": "Standard treatment for Renal Cell Carcinoma",
+          "armGroupLabels": [
+            "Standard Treatment"
+          ],
+          "otherNames": [
+            "Sunitinib"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "AGS-003",
+          "description": "Autologous Dendritic Cell product. Intradermal injections; 8 injections in the 1st year followed by quarterly boosters.",
+          "armGroupLabels": [
+            "AGS-003 + Standard Treatment"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival",
+          "description": "Duration from randomization to death",
+          "timeFrame": "From date of subject randomization to date of death; assessed up to 42 months or until 290 deaths have been accrued on study"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression Free Survival",
+          "timeFrame": "From date of subject randomization to date of progression; assessed up to 42 months"
+        },
+        {
+          "measure": "Tumor Response",
+          "description": "Monitor for evidence of the following tumor responses: Objective response rate, Duration of overall response, and Disease control rate.",
+          "timeFrame": "From date of subject randomization to date of progression; assessed up to 42 months"
+        },
+        {
+          "measure": "Monitor treatment emergent adverse events between both arms",
+          "description": "Compare adverse events between both arms.",
+          "timeFrame": "From safety baseline until either meeting a discontinuation criterion or death; assessed up to 42 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria for Tumor Collection:\n\n1. Diagnosis or clinical signs of advanced RCC\n2. Scheduled for cytoreductive or partial nephrectomy\n\nKey Exclusion Criteria for Tumor Collection:\n\n1. Known inability to undergo sunitinib treatment as currently labeled, due to pre-existing medical conditions\n2. Requirement for systemic chronic immunosuppressive drugs or corticosteroids\n3. Evidence of brain metastases prior to nephrectomy\n\nKey Inclusion Criteria for Treatment Study:\n\n1. Advanced disease, histologically assessed as RCC, with predominantly clear cell histology\n2. Metastatic disease (measurable or non-measurable) that can be monitored throughout the course of the study participation per RECIST 1.1\n3. Subjects who are candidates for standard first-line therapy initiating with sunitinib\n4. Time from diagnosis to treatment \\< 1 year\n5. Karnofsky performance status (KPS) ≥ 70%\n6. Life expectancy of 6 months or greater\n7. Resolution of all acute toxic effects of prior radiotherapy or surgical procedures to Grade ≤ 1 according to National Cancer Institute Common Terminology Criteria for Adverse Events Version 4.0\n8. Adequate hematologic, renal, hepatic, and coagulation function\n9. Negative serum pregnancy test for female subjects with reproductive potential, and agreement of all male and female subjects of reproductive potential to use a reliable form of contraception during the study and for 12 weeks after the last dose of study drug\n10. Normal ECG or clinically non-significant finding(s) at Screening\n11. Able to abstain from taking prohibited drugs, either prescription or non-prescription, during the treatment phase of the study\n12. Willingness and ability to comply with scheduled visits, treatment plans, laboratory tests, and other study procedures\n\nKey Exclusion Criteria for Treatment Study:\n\n1. Prior systemic therapy (including adjuvant or neoadjuvant) of any kind for RCC, including immunotherapy, chemotherapy, hormonal, or investigational therapy\n2. Prior history of malignancy within the preceding 3 years, except for adequately treated in situ carcinomas or non-melanoma skin cancer, adequately treated early stage breast cancer, superficial bladder cancer, and non-metastatic prostate cancer with a normal PSA\n3. History of or known brain metastases, spinal cord compression, or carcinomatous meningitis, or evidence of brain or leptomeningeal disease\n4. Patients with 4 or more of the following risk factors:\n\n   1. Hgb \\< LLN\n   2. Corrected calcium \\> 10.0 mg/dL\n   3. KPS \\< 80%\n   4. Neutrophils \\> ULN\n   5. Platelets \\> ULN\n5. Planned or elective surgical treatment post-nephrectomy for the direct management of RCC, within 28 days before Visit 1 (Week 0)\n6. NCI CTCAE Grade 3 hemorrhage \\< 28 days before Visit 1 (Day 0)\n7. Clinically significant cardiovascular conditions within 3 months prior to Randomization\n8. Significant gastrointestinal abnormalities\n9. Pre-existing thyroid abnormality with thyroid function that cannot be maintained in the normal range with medication\n10. Active autoimmune disease or condition requiring chronic immunosuppressive therapy\n11. Clinically significant infections, including human immunodeficiency virus, syphilis, and active hepatitis B or C\n12. Current treatment with an investigational therapy on another clinical trial\n13. Pregnancy or breastfeeding\n14. Any serious medical condition or illness considered by the investigator to constitute an unwarranted high risk for investigational treatment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Robert Figlin, MD, FACP",
+          "affiliation": "Cedars-Sinai Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Christopher G Wood, MD, FACP",
+          "affiliation": "M.D. Anderson Cancer Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "zip": "85259",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          }
+        },
+        {
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "zip": "72205",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.74648,
+            "lon": -92.28959
+          }
+        },
+        {
+          "city": "La Jolla",
+          "state": "California",
+          "zip": "92093",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90024",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90048",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "zip": "80909",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.83388,
+            "lon": -104.82136
+          }
+        },
+        {
+          "city": "Denver",
+          "state": "Colorado",
+          "zip": "80211",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          }
+        },
+        {
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33140",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30322",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "city": "Augusta",
+          "state": "Georgia",
+          "zip": "30912",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.47097,
+            "lon": -81.97484
+          }
+        },
+        {
+          "city": "Marietta",
+          "state": "Georgia",
+          "zip": "30060",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.9526,
+            "lon": -84.54993
+          }
+        },
+        {
+          "city": "Boise",
+          "state": "Idaho",
+          "zip": "83706",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.6135,
+            "lon": -116.20345
+          }
+        },
+        {
+          "city": "Meridian",
+          "state": "Idaho",
+          "zip": "83642",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.61211,
+            "lon": -116.39151
+          }
+        },
+        {
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "city": "Maywood",
+          "state": "Illinois",
+          "zip": "60153",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.8792,
+            "lon": -87.84312
+          }
+        },
+        {
+          "city": "Springfield",
+          "state": "Illinois",
+          "zip": "62702",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.80172,
+            "lon": -89.64371
+          }
+        },
+        {
+          "city": "Greenwood",
+          "state": "Indiana",
+          "zip": "46143",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.61366,
+            "lon": -86.10665
+          }
+        },
+        {
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46237",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52242",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "city": "Kansas City",
+          "state": "Kansas",
+          "zip": "66160",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.11417,
+            "lon": -94.62746
+          }
+        },
+        {
+          "city": "Wichita",
+          "state": "Kansas",
+          "zip": "67226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          }
+        },
+        {
+          "city": "Metairie",
+          "state": "Louisiana",
+          "zip": "70006",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.98409,
+            "lon": -90.15285
+          }
+        },
+        {
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "zip": "70112",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          }
+        },
+        {
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "zip": "70121",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          }
+        },
+        {
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21204",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "city": "Burlington",
+          "state": "Massachusetts",
+          "zip": "01805",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.50482,
+            "lon": -71.19561
+          }
+        },
+        {
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        },
+        {
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        },
+        {
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "zip": "49503",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          }
+        },
+        {
+          "city": "Lansing",
+          "state": "Michigan",
+          "zip": "48912",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.73253,
+            "lon": -84.55553
+          }
+        },
+        {
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68130",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68198",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "zip": "03756",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          }
+        },
+        {
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "zip": "07601",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          }
+        },
+        {
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87131",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "city": "Albany",
+          "state": "New York",
+          "zip": "12208",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          }
+        },
+        {
+          "city": "East Syracuse",
+          "state": "New York",
+          "zip": "13057",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.06534,
+            "lon": -76.07853
+          }
+        },
+        {
+          "city": "New Hyde Park",
+          "state": "New York",
+          "zip": "11040",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.7351,
+            "lon": -73.68791
+          }
+        },
+        {
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "city": "New York",
+          "state": "New York",
+          "zip": "10029",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "city": "Stony Brook",
+          "state": "New York",
+          "zip": "11794",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.92565,
+            "lon": -73.14094
+          }
+        },
+        {
+          "city": "Syracuse",
+          "state": "New York",
+          "zip": "13210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          }
+        },
+        {
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "zip": "28204",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22709,
+            "lon": -80.84313
+          }
+        },
+        {
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27710",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "zip": "27607",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.7721,
+            "lon": -78.63861
+          }
+        },
+        {
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45212",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "city": "Middletown",
+          "state": "Ohio",
+          "zip": "45042",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.51506,
+            "lon": -84.39828
+          }
+        },
+        {
+          "city": "Toledo",
+          "state": "Ohio",
+          "zip": "43623",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66394,
+            "lon": -83.55521
+          }
+        },
+        {
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "zip": "73104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        },
+        {
+          "city": "Portland",
+          "state": "Oregon",
+          "zip": "97213",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          }
+        },
+        {
+          "city": "Portland",
+          "state": "Oregon",
+          "zip": "97239",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          }
+        },
+        {
+          "city": "Springfield",
+          "state": "Oregon",
+          "zip": "97477",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.04624,
+            "lon": -123.02203
+          }
+        },
+        {
+          "city": "Allentown",
+          "state": "Pennsylvania",
+          "zip": "18103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.60843,
+            "lon": -75.49018
+          }
+        },
+        {
+          "city": "Danville",
+          "state": "Pennsylvania",
+          "zip": "17822",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.96342,
+            "lon": -76.61273
+          }
+        },
+        {
+          "city": "Easton",
+          "state": "Pennsylvania",
+          "zip": "18045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.68843,
+            "lon": -75.22073
+          }
+        },
+        {
+          "city": "Hershey",
+          "state": "Pennsylvania",
+          "zip": "17033",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.28592,
+            "lon": -76.65025
+          }
+        },
+        {
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19140",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15212",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02906",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "city": "Charleston",
+          "state": "South Carolina",
+          "zip": "29425",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          }
+        },
+        {
+          "city": "Greenville",
+          "state": "South Carolina",
+          "zip": "29605",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          }
+        },
+        {
+          "city": "Myrtle Beach",
+          "state": "South Carolina",
+          "zip": "29572",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.68906,
+            "lon": -78.88669
+          }
+        },
+        {
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "zip": "57105",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          }
+        },
+        {
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75231",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78240",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "zip": "84132",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          }
+        },
+        {
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "zip": "22908",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.02931,
+            "lon": -78.47668
+          }
+        },
+        {
+          "city": "Virginia Beach",
+          "state": "Virginia",
+          "zip": "23462",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.85293,
+            "lon": -75.97799
+          }
+        },
+        {
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98101",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98109",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        },
+        {
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        },
+        {
+          "city": "Winnipeg",
+          "state": "Manitoba",
+          "zip": "R3E 0V9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.8844,
+            "lon": -97.14704
+          }
+        },
+        {
+          "city": "Hamilton",
+          "state": "Ontario",
+          "zip": "L8N4A6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.25011,
+            "lon": -79.84963
+          }
+        },
+        {
+          "city": "London",
+          "state": "Ontario",
+          "zip": "N6A5W9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 42.98339,
+            "lon": -81.23304
+          }
+        },
+        {
+          "city": "Oshawa",
+          "state": "Ontario",
+          "zip": "L1G 2B9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.90012,
+            "lon": -78.84957
+          }
+        },
+        {
+          "city": "Ottawa",
+          "state": "Ontario",
+          "zip": "K1H8L6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.41117,
+            "lon": -75.69812
+          }
+        },
+        {
+          "city": "Greenfield Park",
+          "state": "Quebec",
+          "zip": "J4V2HI",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.48649,
+            "lon": -73.46223
+          }
+        },
+        {
+          "city": "Montreal",
+          "state": "Quebec",
+          "zip": "H2L4M1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          }
+        },
+        {
+          "city": "Montreal",
+          "state": "Quebec",
+          "zip": "H3T1E2",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          }
+        },
+        {
+          "city": "Québec",
+          "zip": "G1R3S1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          }
+        },
+        {
+          "city": "Hradec Králové",
+          "zip": "50005",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.20923,
+            "lon": 15.83277
+          }
+        },
+        {
+          "city": "Liberec",
+          "zip": "46063",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.76711,
+            "lon": 15.05619
+          }
+        },
+        {
+          "city": "Olomouc",
+          "zip": "77520",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          }
+        },
+        {
+          "city": "Prague",
+          "zip": "10034",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "city": "Prague",
+          "zip": "18081",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "city": "Budapest",
+          "zip": "H-1062",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Budapest",
+          "zip": "H-1122",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Debrecen",
+          "zip": "H-4032",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "city": "Haifa",
+          "zip": "31096",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          }
+        },
+        {
+          "city": "Jerusalem",
+          "zip": "91120",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "city": "Kfar Saba",
+          "zip": "44281",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.175,
+            "lon": 34.90694
+          }
+        },
+        {
+          "city": "Rehovot",
+          "zip": "76100",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.89421,
+            "lon": 34.81199
+          }
+        },
+        {
+          "city": "Tel Litwinsky",
+          "zip": "52621",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.05096,
+            "lon": 34.84588
+          }
+        },
+        {
+          "city": "Ẕerifin",
+          "zip": "70300",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.95731,
+            "lon": 34.84852
+          }
+        },
+        {
+          "city": "Roma",
+          "zip": "00152",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "city": "Rome",
+          "zip": "00144",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          }
+        },
+        {
+          "city": "Badalona",
+          "zip": "08916",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.45004,
+            "lon": 2.24741
+          }
+        },
+        {
+          "city": "Barcelona",
+          "zip": "08003",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Barcelona",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Madrid",
+          "zip": "28033",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "zip": "28046",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "zip": "28050",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Seville",
+          "zip": "41013",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          }
+        },
+        {
+          "city": "Valencia",
+          "zip": "46009",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "city": "Vigo",
+          "zip": "36204",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 42.23282,
+            "lon": -8.72264
+          }
+        },
+        {
+          "city": "Cambridge",
+          "zip": "CB20QQ",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.2,
+            "lon": 0.11667
+          }
+        },
+        {
+          "city": "Norwich",
+          "zip": "NR47UY",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.62783,
+            "lon": 1.29834
+          }
+        },
+        {
+          "city": "Preston",
+          "zip": "PR29HT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.76282,
+            "lon": -2.70452
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "32034074",
+          "type": "DERIVED",
+          "citation": "Figlin RA, Tannir NM, Uzzo RG, Tykodi SS, Chen DYT, Master V, Kapoor A, Vaena D, Lowrance W, Bratslavsky G, DeBenedette M, Gamble A, Plachco A, Norris MS, Horvatinovich J, Tcherepanova IY, Nicolette CA, Wood CG; ADAPT study group. Results of the ADAPT Phase 3 Study of Rocapuldencel-T in Combination with Sunitinib as First-Line Therapy in Patients with Metastatic Renal Cell Carcinoma. Clin Cancer Res. 2020 May 15;26(10):2327-2336. doi: 10.1158/1078-0432.CCR-19-2427. Epub 2020 Feb 7."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002292",
+          "term": "Carcinoma, Renal Cell"
+        },
+        {
+          "id": "D007680",
+          "term": "Kidney Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077210",
+          "term": "Sunitinib"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011758",
+          "term": "Pyrroles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

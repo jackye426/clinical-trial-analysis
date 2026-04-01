@@ -1,0 +1,996 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00941720",
+      "orgStudyIdInfo": {
+        "id": "CASE1A07"
+      },
+      "organization": {
+        "fullName": "Case Comprehensive Cancer Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Busulfan, Cyclophosphamide, and Autologous Stem Cell Transplant in Treating Patients With Multiple Myeloma",
+      "officialTitle": "A Study of Outcomes and Toxicity of Busulfex as Part of a High Dose Chemotherapy Preparative Regimen in Autologous Hematopoietic Stem Cell Transplantation for Patients With Plasma Cell Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2009-06-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-02-28",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-02-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-07-17",
+      "studyFirstSubmitQcDate": "2009-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2009-07-20",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2014-02-13",
+      "resultsFirstSubmitQcDate": "2014-02-19",
+      "resultsFirstPostDateStruct": {
+        "date": "2014-04-02",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2020-07-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Case Comprehensive Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Giving high-dose chemotherapy before an autologous stem cell transplant stops the growth of cancer cells by stopping them from dividing or killing them. An autologous stem cell transplant may be able to replace the blood-forming cells that were destroyed by the chemotherapy.\n\nPURPOSE: This phase II trial is studying how well giving busulfan together with cyclophosphamide followed by an autologous stem cell transplant works in treating patients with multiple myeloma.",
+      "detailedDescription": "OBJECTIVES:\n\nPrimary\n\n* To compare relapse-free survival and overall survival of patients with multiple myeloma treated with IV busulfan vs historical control patients treated with oral busulfan when administered with cyclophosphamide as a conditioning regimen prior to autologous hematopoietic stem cell transplantation.\n\nSecondary\n\n* To compare pulmonary toxicity rates of IV busulfan vs oral busulfan when administered with cyclophosphamide as a conditioning regimen prior to autologous hematopoietic stem cell transplantation.\n\nOUTLINE: Patients receive high-dose busulfan IV every 6 hours on days -8 to -4 and high-dose cyclophosphamide IV over 4 hours on days -3 and -2. Patients undergo autologous hematopoietic stem cell transplantation on day 0.\n\nAfter completion of study treatment, patients are followed up periodically."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma and Plasma Cell Neoplasm"
+      ],
+      "keywords": [
+        "stage I multiple myeloma",
+        "stage II multiple myeloma",
+        "stage III multiple myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 71,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Busulfan Treatment",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: busulfan",
+            "Drug: cyclophosphamide",
+            "Procedure: autologous hematopoietic stem cell transplantation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "busulfan",
+          "description": "IV busulfan 0.8 mg/kg every 6 hours x 16 doses",
+          "armGroupLabels": [
+            "Busulfan Treatment"
+          ],
+          "otherNames": [
+            "BSF",
+            "BU",
+            "Misulfan",
+            "Mitosan",
+            "Myeloleukon",
+            "Myelosan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "cyclophosphamide",
+          "description": "IV cyclophosphamide 60 mg/kg over 4 hours x 2 days",
+          "armGroupLabels": [
+            "Busulfan Treatment"
+          ],
+          "otherNames": [
+            "CPM",
+            "CTX",
+            "Cytoxan",
+            "Endoxan",
+            "Endoxana",
+            "Enduxan"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "autologous hematopoietic stem cell transplantation",
+          "description": "infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0",
+          "armGroupLabels": [
+            "Busulfan Treatment"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Relapse-free Survival",
+          "description": "Number of participants without progressive disease at the end of the study period, using the definitions for complete response, partial response and progressive disease from the International Myeloma Working Group .",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "Overall Survival",
+          "description": "Number of patients alive at the end of the study period",
+          "timeFrame": "at 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Pulmonary Toxicity",
+          "description": "Toxicity criteria will be assessed and graded according to the National Cancer Institute (NCI) Common Terminology Criteria (CTC) v3.0. Estimated using exact 95% binomial confidence intervals.",
+          "timeFrame": "At 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "INCLUSION CRITERIA:\n\n* Patients with a diagnosis of plasma cell myeloma\n* Patients with cardiac ejection fraction \\>= 45% or clearance by Cleveland Clinic Faculty (CCF) cardiologist\n* Patients with diffusion capacity of carbon monoxide (DLCO) \\>= 45% predicted or clearance by CCF pulmonologist\n* Patient with previously harvested peripheral blood progenitor cells with a minimum of 2 x 10\\^6 CD 34+ cells/kg harvested\n\nEXCLUSION CRITERIA:\n\n* Patients receiving total body irradiation\n* Non-myeloablative/reduced-intensity conditioning\n* Pregnant and breast feeding patients\n* Human immunodeficiency virus (HIV) positive\n* Patients with serum creatinine \\> 2.0\n* Prior Hematopoietic Stem Cell (HSC) transplant",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ronald M. Sobecks, MD",
+          "affiliation": "Cleveland Clinic Taussig Cancer Institute, Case Comprehensive Cancer Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Cleveland Clinic Taussig Cancer Institute, Case Comprehensive Cancer Center",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Busulfan Treatment",
+          "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "71"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "57"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "14"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Insurance denied participation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "ineligible",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Busulfan Treatment",
+          "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "57"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "58",
+                      "spread": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "33"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "47"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Relapse-free Survival",
+          "description": "Number of participants without progressive disease at the end of the study period, using the definitions for complete response, partial response and progressive disease from the International Myeloma Working Group .",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "at 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Busulfan Treatment",
+              "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "57"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "48"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Overall Survival",
+          "description": "Number of patients alive at the end of the study period",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "at 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Busulfan Treatment",
+              "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "57"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "53"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Pulmonary Toxicity",
+          "description": "Toxicity criteria will be assessed and graded according to the National Cancer Institute (NCI) Common Terminology Criteria (CTC) v3.0. Estimated using exact 95% binomial confidence intervals.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "At 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Busulfan Treatment",
+              "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "57"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.5",
+                      "lowerLimit": "0.4",
+                      "upperLimit": "12.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "100 days after off treatment",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Busulfan Treatment",
+          "description": "busulfan: IV busulfan 0.8 mg/kg every 6 hours x 16 doses\n\ncyclophosphamide: IV cyclophosphamide 60 mg/kg over 4 hours x 2 days\n\nautologous hematopoietic stem cell transplantation: infusion of autologous hematopoietic stem cells of at least 2.0 x 106 CD34+ cells/kg on day 0",
+          "seriousNumAffected": 12,
+          "seriousNumAtRisk": 57,
+          "otherNumAffected": 5,
+          "otherNumAtRisk": 57
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Adult Respiratory Distress Syndrome",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Allergic reaction - Angioedemia due to ACE Inhibitors",
+          "organSystem": "Immune system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Blood and lymphatic system disorders - other (Relapsed disease)",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Death NOS",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Dyspenia",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Injury, poisoning and procedural complications - Other (patient fell and hit head. Never recovered)",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Laryngeal edema",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Lung Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Catheter related infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Colitis - diverticulitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Dyspenia",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Fever",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        },
+        {
+          "term": "Gastrointestinal disorders - Clostridium difficile in urine and diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 57
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Ronald Sobecks",
+        "organization": "CCCC",
+        "email": "sobeckr@ccf.org",
+        "phone": "216-444-6833"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        },
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002066",
+          "term": "Busulfan"
+        },
+        {
+          "id": "D003520",
+          "term": "Cyclophosphamide"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002072",
+          "term": "Butylene Glycols"
+        },
+        {
+          "id": "D006018",
+          "term": "Glycols"
+        },
+        {
+          "id": "D000438",
+          "term": "Alcohols"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D008698",
+          "term": "Mesylates"
+        },
+        {
+          "id": "D000476",
+          "term": "Alkanesulfonates"
+        },
+        {
+          "id": "D017738",
+          "term": "Alkanesulfonic Acids"
+        },
+        {
+          "id": "D000473",
+          "term": "Alkanes"
+        },
+        {
+          "id": "D006839",
+          "term": "Hydrocarbons, Acyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D013451",
+          "term": "Sulfonic Acids"
+        },
+        {
+          "id": "D013456",
+          "term": "Sulfur Acids"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D010752",
+          "term": "Phosphoramide Mustards"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D063088",
+          "term": "Phosphoramides"
+        },
+        {
+          "id": "D009943",
+          "term": "Organophosphorus Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

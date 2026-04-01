@@ -1,0 +1,296 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01557764",
+      "orgStudyIdInfo": {
+        "id": "201206025"
+      },
+      "organization": {
+        "fullName": "Washington University School of Medicine",
+        "class": "OTHER"
+      },
+      "briefTitle": "Lapatinib With Trastuzumab in Treating Patients With HER2-Negative/HER2 Mutant Metastatic Breast Cancer",
+      "officialTitle": "A Phase II Study of Lapatinib in Combination With Trastuzumab in Metastatic HER2 Non-amplified But HER2 Mutant Breast Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-07",
+      "overallStatus": "WITHDRAWN",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-03",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2016-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-03-15",
+      "studyFirstSubmitQcDate": "2012-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-19",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-07-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-07-04",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Washington University School of Medicine",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies the effectiveness of lapatinib ditosylate (lapatinib) together with trastuzumab in treating patients with HER2-negative breast cancer that carries HER2 gene mutations. Lapatinib may kill tumor cells by blocking some of the enzymes needed for cell division and growth. Trastuzumab, a monoclonal antibody, may block the ability of tumor cells to grow and spread. Giving lapatinib together with trastuzumab may provide a more effective treatment for patients with this type of cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Neoplasms"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment (enzyme inhibitor and monoclonal antibody)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive lapatinib PO QD on days 1-21 and trastuzumab IV over 90 minutes on day 1 of a 21-day cycle. Treatment continues in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: lapatinib ditosylate",
+            "Biological: trastuzumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "lapatinib ditosylate",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Treatment (enzyme inhibitor and monoclonal antibody)"
+          ],
+          "otherNames": [
+            "GSK572016, GW-572016, GW2016, Lapatinib, Tykerb"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "trastuzumab",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Treatment (enzyme inhibitor and monoclonal antibody)"
+          ],
+          "otherNames": [
+            "anti-c-erB-2, Herceptin, MOAB HER2, MOAB HER2, monoclonal antibody c-erb-2, monoclonal antibody HER2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall clinical benefit rate (CBR; CD + PR + SD) of lapatinib and trastuzumab in patients with breast cancer that carry HER2 mutations",
+          "description": "Responses assessed using RECIST guidelines version 1.1; duration of SD must be \\>= 6 months; CBR and its 80% confidence interval will be calculated.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "PFS of patients treated with lapatinib and trastuzumab",
+          "description": "Assessed using RECIST guidelines version 1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Correlation of HER2 mutation with histology subtype (invasive lobular vs. invasive ductal cancer)",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Correlation of HER2 mutation with tumor grade (1-2 vs. 3)",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Correlation of HER2 mutation with tumor staging at initial diagnosis (I vs. II or III vs. IV)",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Correlation of HER2 mutation with disease free survival",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Occurrence of HER2 mutation in paired primary and metastatic sites",
+          "timeFrame": "Baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient must have histologically or cytologically confirmed metastatic breast cancer\n* The breast cancer has been tested negative for HER2 (0 or 1+ by immunohistochemistry \\[IHC\\] or non-amplified by fluorescence in-situ hybridization \\[FISH\\])\n* Patient may have measurable or evaluable disease\n* If given prior radiotherapy and/or prior chemotherapy, the patient must have completed radiation therapy and be at least 1 week from the last chemotherapy administration, with adequate recovery of bone marrow and organ functions, before starting lapatinib or trastuzumab\n\n  \\* Note that the HER2 sequencing analysis can be performed while patient is receiving other systemic therapies so the results could be used to determine whether the patient is eligible to receive lapatinib and trastuzumab when disease progresses from current therapy\n* Patient must have had at least one lines of systemic therapy for metastatic breast cancer\n* Patient must have disease that progressed on his/her most recent treatment regimen\n* Patient must be \\> 18 years of age.\n* Patient must have an Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2\n* Total bilirubin =\\< 1.5 x institutional upper limit of normal (IULN) unless due to Gilbert's syndrome\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamic pyruvate transaminase \\[SGPT\\]) =\\< 3.0 x IULN with/without liver metastases\n* Creatinine =\\< 1.5 x IULN\n* Patient must have a left ventricular ejection fraction (LVEF) \\>= institutional lower limit of normal (ILLN) to be eligible for study treatment; to avoid the cost of screening, patients with known recent LVEF \\< LLN or symptoms of congestive heart failure are not eligible for registration\n* Women of childbearing potential (WOCBP) and men must agree to use adequate contraception (hormonal or barrier method of birth control, abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is pregnant while participating in this study, she must inform her treating physician immediately\n* Patient (or legally authorized representative if applicable) must be able to understand and willing to sign an institutional review board (IRB) approved written informed consent document\n* Patients with known treated brain metastasis are eligible, but must have received radiation and be off steroids and stable for 3 months\n* Patients meeting all inclusion criteria listed above and exclusion criteria will be registered to undergo HER2 mutation analysis; only patients with mutations in HER2 either in the primary or metastatic tumor are eligible for study therapy with lapatinib and trastuzumab; those without mutations in HER2 are not eligible for study drug therapy; information and tissue collected from patients without HER2 mutations will be used for molecular epidemiology studies of HER2 negative breast cancer\n\nExclusion Criteria:\n\n* Patient must not be receiving any other investigational agents\n* Patient must not have an uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Patient must not have acute or currently active/requiring antiviral therapy hepatic or biliary disease (with the exception of patients with Gilbert's syndrome, asymptomatic gallstones, liver metastases, or stable chronic liver disease per investigator assessment)\n* Patient must not be pregnant and/or breastfeeding\n* Patient must not have a history of significant cardiac disease, cardiac risk factors, or uncontrolled arrhythmias\n* Patient must not have symptomatic intrinsic lung disease or extensive tumor involvement of the lungs resulting in dyspnea at rest",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Cynthia Ma, M.D., Ph.D.",
+          "affiliation": "Washington University School of Medicine",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Alvin J. Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine",
+          "url": "http://www.siteman.wustl.edu"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "United States"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077341",
+          "term": "Lapatinib"
+        },
+        {
+          "id": "C470405",
+          "term": "N-(3-chloro-4-((3-fluorobenzyl)oxy)phenyl-6-(5-((methylsulfonyl)ethyl)aminomethyl)-2-furyl)-4-quinazolinamine"
+        },
+        {
+          "id": "D000068878",
+          "term": "Trastuzumab"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011799",
+          "term": "Quinazolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

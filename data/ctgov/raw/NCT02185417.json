@@ -1,0 +1,2663 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02185417",
+      "orgStudyIdInfo": {
+        "id": "597"
+      },
+      "organization": {
+        "fullName": "VA Office of Research and Development",
+        "class": "FED"
+      },
+      "briefTitle": "Diuretic Comparison Project",
+      "officialTitle": "CSP #597 - Diuretic Comparison Project",
+      "acronym": "DCP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-06-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-10-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-12-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-06-30",
+      "studyFirstSubmitQcDate": "2014-07-03",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-09",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2023-10-10",
+      "resultsFirstSubmitQcDate": "2024-05-21",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-05-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-05-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-05-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "VA Office of Research and Development",
+        "class": "FED"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The Diuretic Comparison Project aimed to evaluate whether chlorthalidone, as compared with hydrochlorothiazide, would reduce the risk of major nonfatal cardiovascular disease outcomes and non-cancer-related deaths in older patients with hypertension who were receiving hydrochlorothiazide at baseline. The investigators incorporated the pragmatic methods used by the Department of Veterans Affairs (VA) Healthcare System to provide a real-world assessment of the effectiveness of chlorthalidone as compared with hydrochlorothiazide in routine clinical care.",
+      "detailedDescription": "Thiazide-type diuretics have been in use for more than 50 years and are considered as the first-line treatment for hypertension. Of the more than 1 million Veterans prescribed a thiazide-type diuretic each year, more than 95% receive hydrochlorothiazide, and fewer than 2.5% receive chlorthalidone. However, indirect evidence has been accumulating for many years that chlorthalidone may be more effective than hydrochlorothiazide at preventing cardiovascular events.\n\nThe Diuretic Comparison Project was conducted with a clinically integrated design (termed a \"point of care\" or \"pragmatic embedded\" trial). The key feature of our design was that, instead of employing local investigators, the investigators developed centralized trial procedures and implemented into the VA electronic health record (EHR) and healthcare delivery systems. This approach enabled us to conduct trial-related interactions and randomization with the use of data in the EHRs, centralize recruitment efforts without the use of site staff, eliminate the need for trial-related visits and procedures, and centralize data capture from administrative databases.\n\nThis study was performed to answer a question of whether chlorthalidone is more effective than hydrochlorothiazide at preventing cardiovascular outcomes. Consent was obtained from eligible participants who were willing to participate and their primary care providers. With provider assented to the patient undergoing randomization, 3,523 older patients with hypertension were randomized across 72 VA health care systems. Patients across the US (including Puerto Rico and District of Columbia) were enrolled. Participants were randomly assigned to continue with existing hydrochlorothiazide treatment regimen (25/50mg daily) or switch to a dose equivalent chlorthalidone (12.5/25 mg daily).\n\nThe primary outcome was the first occurrence of a composite outcome consisting of a nonfatal cardiovascular event or non-cancer related death. Nonfatal cardiovascular events included nonfatal myocardial infarction, stroke, hospitalization for heart failure, or urgent coronary revascularization for unstable angina."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hypertension"
+      ],
+      "keywords": [
+        "Hypertension",
+        "Cardiovascular outcomes",
+        "Pragmatic clinical trial",
+        "Point of care research"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20723,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Hydrochlorothiazide",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg).",
+          "interventionNames": [
+            "Drug: Hydrochlorothiazide (HCTZ)"
+          ]
+        },
+        {
+          "label": "Chlorthalidone",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg).",
+          "interventionNames": [
+            "Drug: Chlorthalidone (CTD)"
+          ]
+        },
+        {
+          "label": "Providers",
+          "type": "NO_INTERVENTION",
+          "description": "Providers were enrolled in order to contact their potentially eligible patients and were not included in the results"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Hydrochlorothiazide (HCTZ)",
+          "description": "Trial activities following study randomization were considered as usual care. Prescriptions of the allocated drug were managed by the primary care providers and patients would receive the prescribed mediations through the VA outpatient pharmacy services.",
+          "armGroupLabels": [
+            "Hydrochlorothiazide"
+          ],
+          "otherNames": [
+            "HCTZ"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Chlorthalidone (CTD)",
+          "description": "Trial activities following study randomization were considered as usual care. Prescriptions of the allocated drug were managed by the primary care providers and patients would receive the prescribed mediations through the VA outpatient pharmacy services.",
+          "armGroupLabels": [
+            "Chlorthalidone"
+          ],
+          "otherNames": [
+            "CTD"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time From Randomization to Composite Primary Outcome",
+          "description": "Time to study primary outcome was defined as years from randomization to the first occurrence of a composite endpoint, consisting of a nonfatal cardiovascular event or non-cancer related death. Nonfatal cardiovascular events included nonfatal myocardial infarction, stroke, hospitalization for heart failure, or urgent coronary revascularization for unstable angina. For participants who had a primary outcome, time to event was determined as the earliest admission or death date. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        },
+        {
+          "measure": "Proportion of Participants Had a Composite Primary Outcome",
+          "description": "The primary outcome was the first occurrence of a composite endpoint consisting of a nonfatal cardiovascular event or non-cancer related death. Nonfatal cardiovascular events included nonfatal myocardial infarction, stroke, hospitalization for heart failure, or urgent coronary revascularization for unstable angina. Time to the first event was computed based on the earliest hospital admission or death dates. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Proportion of Participants Had Nonfatal Myocardial Infarction",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        },
+        {
+          "measure": "Proportion of Participants Had Nonfatal Stroke",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        },
+        {
+          "measure": "Proportion of Participants Had Hospitalization for Heart Failure",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        },
+        {
+          "measure": "Proportion of Participants Had Unstable Angina Leading to Urgent Coronary Revascularization",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Collection of outcome data were performed from randomization until participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        },
+        {
+          "measure": "Proportion of Participants Deceased and Not Related to Cancer",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants)."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria\n\n* over age 65 years\n* receiving hydrochlorothiazide from the VA pharmacy at a daily dose of 25 or 50 mg\n* most recent SBP ≥120 mm Hg and no records of SBP \\<120 mm Hg in the past 90 days\n\nExclusion criteria:\n\n* impaired decision-making capacity rendering the patient unable to provide informed consent (i.e., if there is any question during the nurse's EHR chart review that the individual does not have the ability to make an autonomous decision or the PCP declines permission to randomize)\n* death expected within 6 months (inferred by PCP permission to randomize)\n* blood potassium level \\<3.1 or 3.5 (if taking digoxin) meq/L in the past 90 days\n* blood sodium level \\<130 meq/L in the past 90 days\n* enrolled in Medicare Part C (This exclusion only applied if there might be insufficient EHR data available to the study team)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "65 Years",
+      "stdAges": [
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Areef Ishani, MD MS",
+          "affiliation": "Minneapolis VA Health Care System, Minneapolis, MN",
+          "role": "STUDY_CHAIR"
+        },
+        {
+          "name": "William C Cushman, MD",
+          "affiliation": "Memphis VA Medical Center, Memphis, TN",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Birmingham VA Medical Center, Birmingham, AL",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35233",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "Alaska VA Healthcare System, Anchorage, AK",
+          "city": "Anchorage",
+          "state": "Alaska",
+          "zip": "99504",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 61.21806,
+            "lon": -149.90028
+          }
+        },
+        {
+          "facility": "Veterans Health Care System of the Ozarks, Fayetteville, AR",
+          "city": "Fayetteville",
+          "state": "Arkansas",
+          "zip": "72703",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.06258,
+            "lon": -94.15743
+          }
+        },
+        {
+          "facility": "Central Arkansas VHS John L. McClellan Memorial Veterans Hospital, Little Rock, AR",
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "zip": "72205-5484",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.74648,
+            "lon": -92.28959
+          }
+        },
+        {
+          "facility": "VA Central California Health Care System, Fresno, CA",
+          "city": "Fresno",
+          "state": "California",
+          "zip": "93703",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.74773,
+            "lon": -119.77237
+          }
+        },
+        {
+          "facility": "VA Long Beach Healthcare System, Long Beach, CA",
+          "city": "Long Beach",
+          "state": "California",
+          "zip": "90822",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.76696,
+            "lon": -118.18923
+          }
+        },
+        {
+          "facility": "VA Palo Alto Health Care System, Palo Alto, CA",
+          "city": "Palo Alto",
+          "state": "California",
+          "zip": "94304-1290",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.44188,
+            "lon": -122.14302
+          }
+        },
+        {
+          "facility": "VA Greater Los Angeles Healthcare System, West Los Angeles, CA",
+          "city": "West Los Angeles",
+          "state": "California",
+          "zip": "90073",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.0462,
+            "lon": -118.43068
+          }
+        },
+        {
+          "facility": "Rocky Mountain Regional VA Medical Center, Aurora, CO",
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "facility": "Grand Junction VA Medical Center, Grand Junction, CO",
+          "city": "Grand Junction",
+          "state": "Colorado",
+          "zip": "81501",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.06387,
+            "lon": -108.55065
+          }
+        },
+        {
+          "facility": "VA Connecticut Healthcare System West Haven Campus, West Haven, CT",
+          "city": "West Haven",
+          "state": "Connecticut",
+          "zip": "06516",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.27065,
+            "lon": -72.94705
+          }
+        },
+        {
+          "facility": "Wilmington VA Medical Center, Wilmington, DE",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "zip": "19805",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.74595,
+            "lon": -75.54659
+          }
+        },
+        {
+          "facility": "Washington DC VA Medical Center, Washington, DC",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "zip": "20422",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "Bay Pines VA Healthcare System, Pay Pines, FL",
+          "city": "Bay Pines",
+          "state": "Florida",
+          "zip": "33744",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.81419,
+            "lon": -82.77816
+          }
+        },
+        {
+          "facility": "North Florida/South Georgia Veterans Health System, Gainesville, FL",
+          "city": "Gainesville",
+          "state": "Florida",
+          "zip": "32608",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          }
+        },
+        {
+          "facility": "VA Pacific Islands Health Care System, Honolulu, HI",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "zip": "96819-1522",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 21.30694,
+            "lon": -157.85833
+          }
+        },
+        {
+          "facility": "Boise VA Medical Center, Boise, ID",
+          "city": "Boise",
+          "state": "Idaho",
+          "zip": "83702",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.6135,
+            "lon": -116.20345
+          }
+        },
+        {
+          "facility": "VA Illiana Health Care System, Danville, IL",
+          "city": "Danville",
+          "state": "Illinois",
+          "zip": "61832",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.12448,
+            "lon": -87.63002
+          }
+        },
+        {
+          "facility": "Edward Hines Jr. VA Hospital, Hines, IL",
+          "city": "Hines",
+          "state": "Illinois",
+          "zip": "60141-5000",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85364,
+            "lon": -87.8395
+          }
+        },
+        {
+          "facility": "Captain James A. Lovell Federal Health Care Center, North Chicago, IL",
+          "city": "North Chicago",
+          "state": "Illinois",
+          "zip": "60064",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.32558,
+            "lon": -87.84118
+          }
+        },
+        {
+          "facility": "Richard L. Roudebush VA Medical Center, Indianapolis, IN",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202-2884",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "VA Central Iowa Health Care System, Des Moines, IA",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "zip": "50310-5774",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.60054,
+            "lon": -93.60911
+          }
+        },
+        {
+          "facility": "Iowa City VA Health Care System, Iowa City, IA",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52246-2208",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "facility": "Maine VA Medical Center, Augusta, ME",
+          "city": "Togus",
+          "state": "Maine",
+          "zip": "04330",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.27451,
+            "lon": -69.7031
+          }
+        },
+        {
+          "facility": "Rehabilitation R&D Service, Baltimore, MD",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Edith Nourse Rogers Memorial Veterans Hospital, Bedford, MA",
+          "city": "Bedford",
+          "state": "Massachusetts",
+          "zip": "01730",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.49065,
+            "lon": -71.27617
+          }
+        },
+        {
+          "facility": "VA Boston Healthcare System Jamaica Plain Campus, Jamaica Plain, MA",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02130",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Aleda E. Lutz VA Medical Center, Saginaw, MI",
+          "city": "Saginaw",
+          "state": "Michigan",
+          "zip": "48602",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.41947,
+            "lon": -83.95081
+          }
+        },
+        {
+          "facility": "Minneapolis VA Health Care System, Minneapolis, MN",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55417-2309",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Minneapolis VA Health Care System, Minneapolis, MN",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55417",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "St. Cloud VA Health Care System, St. Cloud, MN",
+          "city": "Saint Cloud",
+          "state": "Minnesota",
+          "zip": "56303",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.5608,
+            "lon": -94.16249
+          }
+        },
+        {
+          "facility": "VA Gulf Coast Veterans Health Care System, Biloxi, MS",
+          "city": "Biloxi",
+          "state": "Mississippi",
+          "zip": "39531",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.39603,
+            "lon": -88.88531
+          }
+        },
+        {
+          "facility": "Kansas City VA Medical Center, Kansas City, MO",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "zip": "64128",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "St. Louis VA Medical Center John Cochran Division, St. Louis, MO",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "Omaha VA Nebraska-Western Iowa Health Care System, Omaha, NE",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68105-1873",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "facility": "Manchester VA Medical Center, Manchester, NH",
+          "city": "Manchester",
+          "state": "New Hampshire",
+          "zip": "03104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.99564,
+            "lon": -71.45479
+          }
+        },
+        {
+          "facility": "New Mexico VA Health Care System, Albuquerque, NM",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87108-5153",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "facility": "Albany VA Medical Center Samuel S. Stratton, Albany, NY",
+          "city": "Albany",
+          "state": "New York",
+          "zip": "12208",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          }
+        },
+        {
+          "facility": "Manhattan Campus of the VA NY Harbor Healthcare System, New York, NY",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Syracuse VA Medical Center, Syracuse, NY",
+          "city": "Syracuse",
+          "state": "New York",
+          "zip": "13210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          }
+        },
+        {
+          "facility": "Durham VA Medical Center, Durham, NC",
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27705",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "facility": "Fargo VA Healthcare System, Fargo, ND",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "zip": "58102",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 46.87719,
+            "lon": -96.7898
+          }
+        },
+        {
+          "facility": "Cincinnati VA Medical Center, Cincinnati, OH",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45220",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "Louis Stokes VA Medical Center, Cleveland, OH",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Dayton VA Medical Center, Dayton, OH",
+          "city": "Dayton",
+          "state": "Ohio",
+          "zip": "45428",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.75895,
+            "lon": -84.19161
+          }
+        },
+        {
+          "facility": "Jackson C. Montgomery VA Medical Center, Muskogee, OK",
+          "city": "Muskogee",
+          "state": "Oklahoma",
+          "zip": "74401",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.74788,
+            "lon": -95.36969
+          }
+        },
+        {
+          "facility": "VA Portland Health Care System, Portland, OR",
+          "city": "Portland",
+          "state": "Oregon",
+          "zip": "97239",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          }
+        },
+        {
+          "facility": "VA Roseburg Healthcare System, Roseburg, OR",
+          "city": "Roseburg",
+          "state": "Oregon",
+          "zip": "97471",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.2165,
+            "lon": -123.34174
+          }
+        },
+        {
+          "facility": "VA Southern Oregon Rehabilitation Center and Clinics, White City, OR",
+          "city": "White City",
+          "state": "Oregon",
+          "zip": "97503",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.43735,
+            "lon": -122.832
+          }
+        },
+        {
+          "facility": "Coatesville VA Medical Center, Coatesville, PA",
+          "city": "Coatesville",
+          "state": "Pennsylvania",
+          "zip": "19320",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.98316,
+            "lon": -75.82384
+          }
+        },
+        {
+          "facility": "Corporal Michael J. Crescenz VA Medical Center, Philadelphia, PA",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "VA Pittsburgh Healthcare System University Drive Division, Pittsburgh, PA",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15240",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "Wilkes-Barre VA Medical Center, Wilkes-Barre, PA",
+          "city": "Wilkes-Barre",
+          "state": "Pennsylvania",
+          "zip": "18711",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.24591,
+            "lon": -75.88131
+          }
+        },
+        {
+          "facility": "Ralph H. Johnson VA Medical Center, Charleston, SC",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "zip": "29401-5799",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          }
+        },
+        {
+          "facility": "Wm. Jennings Bryan Dorn VA Medical Center, Columbia, SC",
+          "city": "Columbia",
+          "state": "South Carolina",
+          "zip": "29209",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.00071,
+            "lon": -81.03481
+          }
+        },
+        {
+          "facility": "VA Black Hills Health Care System Fort Meade Campus, Fort Meade, SD",
+          "city": "Sturgis",
+          "state": "South Dakota",
+          "zip": "57741",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.40971,
+            "lon": -103.50908
+          }
+        },
+        {
+          "facility": "Memphis VA Medical Center, Memphis, TN",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "zip": "38104-2127",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          }
+        },
+        {
+          "facility": "Memphis VA Medical Center, Memphis, TN",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "zip": "38104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          }
+        },
+        {
+          "facility": "Tennessee Valley Healthcare System Nashville Campus, Nashville, TN",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37212-2637",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "VA North Texas Health Care System Dallas VA Medical Center, Dallas, TX",
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75216",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "Michael E. DeBakey VA Medical Center, Houston, TX",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "South Texas Health Care System, San Antonio, TX",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "White River Junction VA Medical Center, White River Junction, VT",
+          "city": "White River Junction",
+          "state": "Vermont",
+          "zip": "05009-0001",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.64896,
+            "lon": -72.31926
+          }
+        },
+        {
+          "facility": "Hampton VA Medical Center, Hampton, VA",
+          "city": "Hampton",
+          "state": "Virginia",
+          "zip": "23667",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.02987,
+            "lon": -76.34522
+          }
+        },
+        {
+          "facility": "Huntington VA Medical Center, Huntington, WV",
+          "city": "Huntington",
+          "state": "West Virginia",
+          "zip": "25704",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.41925,
+            "lon": -82.44515
+          }
+        },
+        {
+          "facility": "William S. Middleton Memorial Veterans Hospital, Madison, WI",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "zip": "53705",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          }
+        },
+        {
+          "facility": "Clement J. Zablocki VA Medical Center, Milwaukee, WI",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53295-1000",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        },
+        {
+          "facility": "Tomah VA Medical Center, Tomah, WI",
+          "city": "Tomah",
+          "state": "Wisconsin",
+          "zip": "54660",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.97858,
+            "lon": -90.50402
+          }
+        },
+        {
+          "facility": "Sheridan VA Medical Center, Sheridan, WY",
+          "city": "Sheridan",
+          "state": "Wyoming",
+          "zip": "82801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.79719,
+            "lon": -106.95618
+          }
+        },
+        {
+          "facility": "VA Caribbean Healthcare System, San Juan, PR",
+          "city": "San Juan",
+          "zip": "00921",
+          "country": "Puerto Rico",
+          "geoPoint": {
+            "lat": 18.46633,
+            "lon": -66.10572
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "35390512",
+          "type": "BACKGROUND",
+          "citation": "Ishani A, Leatherman SM, Woods P, Hau C, Klint A, Lew RA, Taylor AA, Glassman PA, Brophy MT, Fiore LD, Ferguson RE, Cushman WC. Design of a pragmatic clinical trial embedded in the Electronic Health Record: The VA's Diuretic Comparison Project. Contemp Clin Trials. 2022 May;116:106754. doi: 10.1016/j.cct.2022.106754. Epub 2022 Apr 4."
+        },
+        {
+          "pmid": "36992530",
+          "type": "BACKGROUND",
+          "citation": "Ferguson RE, Leatherman SM, Woods P, Hau C, Lew R, Cushman WC, Brophy MT, Fiore L, Ishani A. Practical issues in pragmatic trials: the implementation of the Diuretic Comparison Project. Clin Trials. 2023 Jun;20(3):276-283. doi: 10.1177/17407745231160553. Epub 2023 Mar 29."
+        },
+        {
+          "pmid": "36516076",
+          "type": "RESULT",
+          "citation": "Ishani A, Cushman WC, Leatherman SM, Lew RA, Woods P, Glassman PA, Taylor AA, Hau C, Klint A, Huang GD, Brophy MT, Fiore LD, Ferguson RE; Diuretic Comparison Project Writing Group. Chlorthalidone vs. Hydrochlorothiazide for Hypertension-Cardiovascular Events. N Engl J Med. 2022 Dec 29;387(26):2401-2410. doi: 10.1056/NEJMoa2212270. Epub 2022 Dec 14."
+        },
+        {
+          "pmid": "37656456",
+          "type": "RESULT",
+          "citation": "Hau C, Efird JT, Leatherman SM, Soloviev OV, Glassman PA, Woods PA, Ishani A, Cushman WC, Ferguson RE. A Centralized EHR-Based Model for the Recruitment of Rural and Lower Socioeconomic Participants in Pragmatic Trials: A Secondary Analysis of the Diuretic Comparison Project. JAMA Netw Open. 2023 Sep 5;6(9):e2332049. doi: 10.1001/jamanetworkopen.2023.32049."
+        },
+        {
+          "pmid": "41614323",
+          "type": "DERIVED",
+          "citation": "Anand ST, Hau C, Davenport MJ, Ishani A, Cushman WC, Glassman PA, Taylor AA, Lew RA, Ferguson RE, Leatherman SM. Per-Protocol Analysis of Chlorthalidone Versus Hydrochlorothiazide for Cardiovascular Event Prevention-Diuretic Comparison Project. J Am Heart Assoc. 2026 Feb 3;15(3):e046142. doi: 10.1161/JAHA.125.046142. Epub 2026 Jan 30."
+        },
+        {
+          "pmid": "40269774",
+          "type": "DERIVED",
+          "citation": "Leatherman SM, Beaudette-Zlatanova B, Robben G, Glassman PA, Woods P, Ferguson RE, Cushman WC, Ishani A. Provider experiences with and attitudes about an embedded pragmatic clinical trial. BMC Prim Care. 2025 Apr 23;26(1):121. doi: 10.1186/s12875-025-02799-w."
+        },
+        {
+          "pmid": "39656458",
+          "type": "DERIVED",
+          "citation": "Ishani A, Hau C, Raju S, Wise JK, Glassman PA, Taylor AA, Ferguson RE, Cushman WC, Leatherman SM. Chlorthalidone vs Hydrochlorothiazide and Kidney Outcomes in Patients With Hypertension: A Secondary Analysis of a Randomized Clinical Trial. JAMA Netw Open. 2024 Dec 2;7(12):e2449576. doi: 10.1001/jamanetworkopen.2024.49576."
+        },
+        {
+          "pmid": "38743423",
+          "type": "DERIVED",
+          "citation": "Ishani A, Hau C, Cushman WC, Leatherman SM, Lew RA, Glassman PA, Taylor AA, Ferguson RE. Chlorthalidone vs Hydrochlorothiazide for Hypertension Treatment After Myocardial Infarction or Stroke: A Secondary Analysis of a Randomized Clinical Trial. JAMA Netw Open. 2024 May 1;7(5):e2411081. doi: 10.1001/jamanetworkopen.2024.11081."
+        },
+        {
+          "pmid": "37244366",
+          "type": "DERIVED",
+          "citation": "Klint AL, Leatherman SM, Taylor O, Glassman PA, Ferguson RE, Cushman WC, Ishani A. Telephone informed consent in a pragmatic point-of-care clinical trial embedded in primary care. Contemp Clin Trials. 2023 Aug;131:107239. doi: 10.1016/j.cct.2023.107239. Epub 2023 May 25."
+        },
+        {
+          "pmid": "37137378",
+          "type": "DERIVED",
+          "citation": "Raju S, Hau C, Woods P, Flynn M, Sadatis C, McPherson J, Tella A, Ishani A, Ferguson RE, Leatherman SM. Ascertainment of stroke from administrative data to support a pragmatic embedded clinical trial. Contemp Clin Trials. 2023 Jul;130:107214. doi: 10.1016/j.cct.2023.107214. Epub 2023 May 1."
+        },
+        {
+          "pmid": "37031794",
+          "type": "DERIVED",
+          "citation": "Leatherman SM, Hau C, Klint A, Glassman PA, Taylor AA, Ferguson RE, Cushman WC, Ishani A. The impact of COVID-19 on a large pragmatic clinical trial embedded in primary care. Contemp Clin Trials. 2023 Jun;129:107179. doi: 10.1016/j.cct.2023.107179. Epub 2023 Apr 7."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "There is no IPD sharing plan description"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "After participants provided verbal informed consent, the patient's provider was sent an electronic order to sign if the provider assented to the patient undergoing study randomization. Provider participation involved agreeing to have their patients approached for trial recruitment by study staff, signing the study drug order, and managing their patient per usual care after randomization. Providers were not randomized.",
+      "recruitmentDetails": "A total of 72 VA health care systems were enlisted in the trial. A total of 6188 primary care providers were approached for participation in the trial and 4128 (69%) consented. Patients managed by the consented provider were electronically screened for study eligibility. Centralized study recruiters telephoned potential participants and obtained oral informed consent if the patient agreed to participate (n=16595). Of these, 13523 patients were randomized (started participant flow).",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Hydrochlorothiazide",
+          "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+        },
+        {
+          "id": "FG001",
+          "title": "Chlorthalidone",
+          "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+        },
+        {
+          "id": "FG002",
+          "title": "Providers",
+          "description": "Providers were enrolled in order to contact their potentially eligible patients and were not included in the results"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6767"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6756"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "4128"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6312"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6298"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "4128"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "455"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "458"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "448"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "446"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "7"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Analysis and report of baseline information according to the intention-to-treat principle. Baseline characteristics were not collected for providers.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Hydrochlorothiazide",
+          "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)"
+        },
+        {
+          "id": "BG001",
+          "title": "Chlorthalidone",
+          "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "6767"
+            },
+            {
+              "groupId": "BG001",
+              "value": "6756"
+            },
+            {
+              "groupId": "BG002",
+              "value": "13523"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "72.5",
+                      "spread": "5.3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "72.4",
+                      "spread": "5.4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "72.4",
+                      "spread": "5.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "211"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "220"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "431"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6556"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6536"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13092"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "257"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "237"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "494"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6268"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6281"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12549"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "242"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "238"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "480"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "28"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1023"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1004"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2027"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5225"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5229"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10454"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "145"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "151"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "296"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "361"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "357"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "718"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Puerto Rico",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "79"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "77"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "156"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6688"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6679"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13367"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "73.5",
+                      "spread": "5.3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "72.4",
+                      "spread": "5.4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "72.4",
+                      "spread": "5.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Body mass index",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "31.8",
+                      "spread": "5.9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "31.7",
+                      "spread": "5.8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31.8",
+                      "spread": "5.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Systolic blood pressure",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "mm Hg",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "139",
+                      "spread": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "139",
+                      "spread": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "139",
+                      "spread": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Current smoker",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1437"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1520"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2957"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Resided in rural area",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3079"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3043"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6122"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of diabetes",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3062"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2967"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6029"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of heart failure",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "526"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "525"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1051"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of myocardial infarction",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "258"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "230"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "488"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of stroke",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "495"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "534"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1029"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of myocardial infarction or stroke",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "722"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "733"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1455"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Estimated GFR<60 ml/min/1.73 m2",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1547"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1550"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3097"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Receiving hydrochlorothiazide at a daily dose of 25 mg",
+          "description": "Based on the latest prescription received before study randomization",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6402"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6379"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12781"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of antihypertensive drugs prescribed",
+          "description": "Based on prescriptions received within 182 day before randomization",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "drugs",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2.6",
+                      "spread": "1.0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2.6",
+                      "spread": "1.1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2.6",
+                      "spread": "1.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Time From Randomization to Composite Primary Outcome",
+          "description": "Time to study primary outcome was defined as years from randomization to the first occurrence of a composite endpoint, consisting of a nonfatal cardiovascular event or non-cancer related death. Nonfatal cardiovascular events included nonfatal myocardial infarction, stroke, hospitalization for heart failure, or urgent coronary revascularization for unstable angina. For participants who had a primary outcome, time to event was determined as the earliest admission or death date. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of primary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Years",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.5",
+                      "spread": "1.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.5",
+                      "spread": "1.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Primary analyses were performed with the use of unadjusted log-rank tests that were stratified according to VA health care system.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.45",
+              "statisticalMethod": "Log Rank",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "1.04",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.94",
+              "ciUpperLimit": "1.16"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Proportion of Participants Had Nonfatal Myocardial Infarction",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of secondary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "140"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "142"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Proportion of Participants Had Nonfatal Stroke",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of secondary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "83"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "83"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Proportion of Participants Had Hospitalization for Heart Failure",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of secondary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "232"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "242"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Proportion of Participants Had Unstable Angina Leading to Urgent Coronary Revascularization",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of secondary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Collection of outcome data were performed from randomization until participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Proportion of Participants Deceased and Not Related to Cancer",
+          "description": "Secondary outcomes were the individual components of the primary outcome. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of secondary outcome was performance according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "354"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "359"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Proportion of Participants Had a Composite Primary Outcome",
+          "description": "The primary outcome was the first occurrence of a composite endpoint consisting of a nonfatal cardiovascular event or non-cancer related death. Nonfatal cardiovascular events included nonfatal myocardial infarction, stroke, hospitalization for heart failure, or urgent coronary revascularization for unstable angina. Time to the first event was computed based on the earliest hospital admission or death dates. Ascertainment of study outcomes was made with the use of administrative and clinical data obtained from VA EHRs through June 1, 2022, from records of Medicare claims obtained from the Centers for Medicare and Medicaid Services through 2021, and from National Death Index records through 2019. Trial outcomes were ascertained with the use of validated EHR phenotypes and, when needed, manual adjudication. Manually adjudicated outcomes were evaluated by investigators and staff who were unaware of group assignment.",
+          "populationDescription": "Analysis of primary outcome was performed according to the intention-to-treat principle.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Outcome data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Hydrochlorothiazide",
+              "description": "Participants remained on the existing hydrochlorothiazide treatment regimen (a daily dose of 25 or 50 mg)."
+            },
+            {
+              "id": "OG001",
+              "title": "Chlorthalidone",
+              "description": "Participants switched to an equivalent dose of chlorthalidone (a daily dose of 12.5 or 25 mg)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "6767"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "6756"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "675"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "702"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Safety data collection was performed from study randomization until the participants deceased, withdrawn, or reached end of study (Up to 5.4 years for the first patient enrolled and an average of 2.4 years for all participants).",
+      "description": "Adverse events (AE) were collected based on the 21 CFR 312.32, International Conference on Harmonisation (ICH) for Clinical Safety Data Management (ICH-E2A), and Cooperative Studies Program (CSP) Global standard operating procedure definitions. All-cause mortality and hospitalization were monitored and reported as serious adverse events. Expected adverse events of interest were specified in the study protocol and captured from VA electronic medical records. AEs were not collected for providers.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Hydrochlorothiazide",
+          "description": "Hydrochlorothiazide daily dose of 50 mg or 25 mg for duration of study\n\nHydrochlorothiazide (HCTZ): Thiazide-type diuretic. Daily dose of 50 or 25 mg for duration of the study.",
+          "deathsNumAffected": 448,
+          "deathsNumAtRisk": 6767,
+          "seriousNumAffected": 1977,
+          "seriousNumAtRisk": 6767,
+          "otherNumAffected": 1229,
+          "otherNumAtRisk": 6767
+        },
+        {
+          "id": "EG001",
+          "title": "Chlorthalidone",
+          "description": "Chlorthalidone daily dose of 25 mg or 12.5 mg for duration of study\n\nChlorthalidone: Thiazide-type diuretic. Daily dose of 25 or 12.5 mg for duration of the study.",
+          "deathsNumAffected": 446,
+          "deathsNumAtRisk": 6756,
+          "seriousNumAffected": 1990,
+          "seriousNumAtRisk": 6756,
+          "otherNumAffected": 1397,
+          "otherNumAtRisk": 6756
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "All-cause hospitalization",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1826,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1825,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "All-cause mortality",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 448,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 446,
+              "numAtRisk": 6756
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "New allergic or adverse reaction to thiazide-type diuretic",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 21,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 109,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "Hypokalemia",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 298,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 406,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "Hyponatremia",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 362,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 366,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "Renal failure",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 58,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 61,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "New onset of diabetes",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 240,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 258,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "Acute gout episode",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 100,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 101,
+              "numAtRisk": 6756
+            }
+          ]
+        },
+        {
+          "term": "Hospitalization for acute kidney injury",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 512,
+              "numAtRisk": 6767
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 495,
+              "numAtRisk": 6756
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "This trial had several important limitations:\n\n* most patients treated with hydrochlorothiazide, including the VA population, received 12.5 to 25 mg, and only 5% in this trial had been receiving 50 mg of hydrochlorothiazide at baseline.\n* only a subset of follow-up data from Medicare and NDI were available at the time of reporting."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Sarah Leatherman",
+        "organization": "Boston VAHCS",
+        "email": "sarah.leatherman@va.gov",
+        "phone": "857-364-4201"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2022-10-26",
+          "uploadDate": "2023-07-26T12:23",
+          "filename": "Prot_000.pdf",
+          "size": 1074260
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2022-10-27",
+          "uploadDate": "2023-11-15T16:46",
+          "filename": "SAP_003.pdf",
+          "size": 302977
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2021-02-19",
+          "uploadDate": "2024-01-17T13:20",
+          "filename": "ICF_004.pdf",
+          "size": 499425
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006973",
+          "term": "Hypertension"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006852",
+          "term": "Hydrochlorothiazide"
+        },
+        {
+          "id": "D002752",
+          "term": "Chlorthalidone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002740",
+          "term": "Chlorothiazide"
+        },
+        {
+          "id": "D001581",
+          "term": "Benzothiadiazines"
+        },
+        {
+          "id": "D013449",
+          "term": "Sulfonamides"
+        },
+        {
+          "id": "D013450",
+          "term": "Sulfones"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D049971",
+          "term": "Thiazides"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D000096926",
+          "term": "Benzenesulfonamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D001577",
+          "term": "Benzophenones"
+        },
+        {
+          "id": "D010797",
+          "term": "Phthalimides"
+        },
+        {
+          "id": "D007094",
+          "term": "Imides"
+        },
+        {
+          "id": "D007659",
+          "term": "Ketones"
+        },
+        {
+          "id": "D054833",
+          "term": "Isoindoles"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

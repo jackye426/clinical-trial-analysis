@@ -1,0 +1,190 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04114708",
+      "orgStudyIdInfo": {
+        "id": "19-01185"
+      },
+      "organization": {
+        "fullName": "NYU Langone Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "MRI Review of ACLR With and Without Lateral Extra-articular Tenodesis",
+      "officialTitle": "MRI Review of ACLR With and Without Lateral Extra-articular Tenodesis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-07",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-10",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2022-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-09-24",
+      "studyFirstSubmitQcDate": "2019-10-01",
+      "studyFirstPostDateStruct": {
+        "date": "2019-10-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-07-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-07-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "NYU Langone Health",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the proposed study is to evaluate the effect of lateral extra-articular tenodesis (LET) on anterior cruciate ligament reconstruction through evaluation of postoperative magnetic resonance imaging (MRI). This will be a single-center non-randomized controlled study. The study is comparing postoperative graft MRI findings in two cohorts: patients undergoing isolated ACLR and patients undergoing ACLR with lateral extra-articular tenodesis (LET). Postoperative MRIs will be obtained at 6, 9 and 12 months postoperatively."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ruptured Achilles Tendon"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ACLR",
+          "type": "OTHER",
+          "description": "All patients will undergo an anatomic ACLR via a standardized fashion using BTB autogaft graft.",
+          "interventionNames": [
+            "Diagnostic Test: Anterior cruciate ligament Reconstruction (ACLR)"
+          ]
+        },
+        {
+          "label": "ACLR with lateral extra-articular tenodesis",
+          "type": "OTHER",
+          "description": "All LETs will be performed in a standardized fashion using the modified Lameire technique.",
+          "interventionNames": [
+            "Diagnostic Test: ACLR with lateral extra-articular tenodesis (LET)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Anterior cruciate ligament Reconstruction (ACLR)",
+          "description": "All patients will undergo an anatomic ACLR via a standardized fashion using BTB autograft.",
+          "armGroupLabels": [
+            "ACLR"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "ACLR with lateral extra-articular tenodesis (LET)",
+          "description": "All LETs will be performed in a standardized fashion using the modified Lameire technique. All patients will undergo an anatomic ACLR via a standardized fashion using BTB autogaft graft.",
+          "armGroupLabels": [
+            "ACLR with lateral extra-articular tenodesis"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determine if ACLR supplementation with LET results in superior MRI findings relative to ACLR alone",
+          "description": "MRI findings will be compared in patients receiving ACLR+LET versus just ACLR",
+          "timeFrame": "1 Year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Graft Failure",
+          "description": "Defined as either symptomatic instability requiring revision or symptomatic instability with positive pivot shift or asymmetrical pivot shift greater than the contralateral side.",
+          "timeFrame": "1 Year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* ACL deficient knee\n* skeletally mature (as defined by closed growth plates on plain radiograph)\n* at least 13 years of age\n* less than 26 years of age\n* not pregnant\n* two or more of following criteria: competitive pivoting sport, grade 2 pivot shift or - greater, generalized ligament laxity (beighton score of 4 or greater )\n* no concomitant lateral meniscus tear\n\nExclusion Criteria:\n\n* knee with intact ACL\n* skeletally immature (as defined by open physis on plain radiograph)\n* less than two of following criteria: competitive pivoting sport, grade 2 pivot shift or - greater, generalized ligament laxity (beighton score of 4 or greater )\n* pregnant\n* less than 13 years of age\n* older than age 25\n* previous ACL repair\n* concomitant lateral meniscus tear\n* unable to speak english or perform informed consent\n* multiligamentous knee injury (two or more ligaments requiring surgical attention)\n* varus or valgus malalignment greater than 3 degrees",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "13 Years",
+      "maximumAge": "25 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michael Alaia, MD",
+          "affiliation": "New York Langone Health",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "NYU Langone Health",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Individual participant data that underlie the results reported in this article, after deidentification (text, tables, figures, and appendices).",
+      "infoTypes": [
+        "SAP"
+      ],
+      "timeFrame": "Beginning 9 months and ending 36 months following article publication or as required by a condition of awards and agreements supporting the research.",
+      "accessCriteria": "Requests should be directed to david.bloom@nyulangone.org To gain access, data requestors will need to sign a data access agreement."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

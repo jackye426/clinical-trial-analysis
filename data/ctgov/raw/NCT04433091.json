@@ -1,0 +1,1034 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04433091",
+      "orgStudyIdInfo": {
+        "id": "192520"
+      },
+      "organization": {
+        "fullName": "Vanderbilt University Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "2-Hydroxybenzylamine (2-HOBA) to Prevent Early Recurrence of Atrial Fibrillation After Catheter-based Ablation",
+      "officialTitle": "2-Hydroxybenzylamine (2-HOBA) to Prevent Early Recurrence of Atrial Fibrillation After Catheter- Based Ablation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-05-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-01-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-01-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-06-03",
+      "studyFirstSubmitQcDate": "2020-06-11",
+      "studyFirstPostDateStruct": {
+        "date": "2020-06-16",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-10-15",
+      "resultsFirstSubmitQcDate": "2024-11-13",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-11-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "M. Benjamin Shoemaker",
+        "investigatorTitle": "Assoc Professor",
+        "investigatorAffiliation": "Vanderbilt University Medical Center"
+      },
+      "leadSponsor": {
+        "name": "Vanderbilt University Medical Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "American Heart Association",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The proposed studies will test this hypothesis by randomizing patients with AF to 2-HOBA or placebo 7 days prior to AF ablation to allow 2-HOBA to reach steady-state levels. We hypothesize that tissue injury from AF ablation causes a large release of ROS that react with lipids to generate IsoLGs (Figure 2). In the absence of 2-HOBA, IsoLGs will react within seconds to form IsoLG-macromolecule adducts in atrial tissue, promoting early recurrence of AF. In the presence of 2-HOBA, IsoLGs will rapidly react to form IsoLG-macromolecule adducts in atrial tissue, promoting early recurrence of AF. In the presence of 2-HOBA, IsoLG will preferentially bind to and therefore be inactivated by 2-HOBA thereby sparing injury to the atrial tissue caused by oxidative stress and its contribution to early recurrence of AF. Early recurrence of AF will be measured by ECGs that are recorded once per day by a smartwatch (Apple Watch, Apple Inc., Cupertino, CA) with additional ECGs recorded by the participant if they experience symptoms of AF, or if the smartwatch alerts the participant of a possible AF episode via its auto-detection AF monitoring algorithm. The Apple Watch's AF algorithm is based on sampling of heart rate and variability and will give an audible alarm if those parameters indicate a possible episode of AF. The smartwatch records a single-lead ECG if the participant touches the watch with their contralateral hand. The day and time of the episode is also stored by the smartwatch. At the end of the 28-day follow-up period, study personnel will review the stored ECGs. Blood will be drawn prior to ablation and on post-procedure Day 1 for measurement of IsoLG-adduct levels. DNA will be extracted to explore a pharmacogenomic interaction with haplotypes at the chromosome 4q25 AF risk locus, which: 1) is strongly associated with the development of AF and the early recurrence of AF after ablation27; and 2) has been reported to be a regulator of an anti-oxidant gene program in response to cardiac injury.",
+      "detailedDescription": "The proposed double-blind, randomized, placebo-controlled trial of 2-HOBA in patients undergoing AF ablation is designed to address the following Specific Aims:\n\nSpecific Aim 1: To test the hypothesis that treatment with 2-HOBA reduces early recurrence of AF (clinical endpoint)\n\nSpecific Aim 2: To test the hypothesis that treatment with 2-HOBA reduces circulating levels of IsoLG-adducts (biochemical endpoint)\n\nSpecific Aim 3: To explore the idea that genetic variation at the 4q25 (PITX2) AF susceptibility locus modulates the clinical and biochemical response to 2-HOBA"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Atrial Fibrillation"
+      ],
+      "keywords": [
+        "Ablation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "This will be a double-blind, randomized study. Eligible subjects will be randomized according to a permuted block scheme with a block size of balancing interval, varying randomly according to the outcome of a computer-generated random number. This ensures that the cumulative number of assignments to each treatment (2-HOBA or placebo) will be in balance after each block of assignments had been made. A statistician will design the randomization table and enable the randomization tool within REDCap. After a patient enrolls for the study, the study nurse will determine the treatment assignment using the randomization tool in REDCap.",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "maskingDescription": "The participant, care provider and investigator will all be blinded to the assigned treatment arm.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 95,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "2-HOBA",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.",
+          "interventionNames": [
+            "Drug: 2-Hydroxybenzylamine"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation",
+          "interventionNames": [
+            "Other: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "2-Hydroxybenzylamine",
+          "description": "2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation.",
+          "armGroupLabels": [
+            "2-HOBA"
+          ],
+          "otherNames": [
+            "2- HOBA"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "Placebo will be given TID for seven days prior to ablation and 28 days post ablation.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Patients Atrial Fibrillation",
+          "description": "Participants will wear a smartwatch linked to an iPhone to continually record heart rate, variability and detection of arrhythmias.\n\nParticipants will record a daily ECG each morning upon waking via the watch. In addition, participants will be notified by the smartwatch of 1) detection of atrial fibrillation or atrial flutter, 2) persistent high HR (\\> 110 bpm) outside of exercise",
+          "timeFrame": "Post-ablation through 28 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The Change in IsoLG-adducts Levels From AF Pre-ablation to Post-procedure Day #1",
+          "description": "Circulating IsoLG adducts can be measured in the blood at different periods of time.",
+          "timeFrame": "Pre-ablation and Post-procedure day #1"
+        },
+        {
+          "measure": "Exploratory Secondary Outcome",
+          "description": "AF burden obtained from smartwatch as defined by the percentage of time in AF compared to the time the smartwatch was worn.",
+          "timeFrame": "28 days post ablation"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* First time AF ablation with radiofrequency or cryo ablation\n* Repeat AF ablation if the patient has persistent AF and ablation of non-pulmonary vein substrate is planned (e.g. posterior wall ablation, mitral or roof line, etc)\n* Able to provide written, informed consent\n* 22 years of age or older\n\nExclusion Criteria:\n\n* Planned surgical or hybrid (surgical + catheter) ablation\n* Amiodarone within past 3 months\n* Use of oral steroids or colchicine\n* Pro-inflammatory, rheumatologic disorder (e.g. RA, SLE, IBD, psoriasis, ankylosing spondylitis)\n* NYHA Class III/IV Heart Failure\n* LVEF \\<35%\n* Active ischemia\n* Hypertrophic Cardiomyopathy\n* Cardiac or thoracic surgery within 6 months\n* Expected life span \\< 1 year\n* Creatinine clearance \\<30 ml/min\n* Prior or planned heart transplantation\n* Pregnant women\n* Aspirin allergy\n* Current use of MAO-I",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "22 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ben Shoemaker, MD",
+          "affiliation": "Vanderbilt University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Vanderbilt University Medical",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34454591",
+          "type": "DERIVED",
+          "citation": "O'Neill MJ, Yoneda ZT, Crawford DM, Ye F, Ao M, Pitchford LM, Rathmacher JA, Murray KT, Akers WS, Roden DM, Michaud GF, Shoemaker MB. 2-Hydroxybenzylamine (2-HOBA) to prevent early recurrence of atrial fibrillation after catheter ablation: protocol for a randomized controlled trial including detection of AF using a wearable device. Trials. 2021 Aug 28;22(1):576. doi: 10.1186/s13063-021-05553-6."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "95 participants signed consent. 89 participants were randomized. 6 were withdrawn after enrollment and never randomized.",
+      "recruitmentDetails": "Eligible subjects will be identified through EPIC. The study team will approach the patient in person in Arrhythmia Clinic or by phone prior to AF ablation. Information describing the study, will be provided. The risks and benefits will be described along with potential treatment advances. Informed consent will be obtained with the option of phone consent with electronic signature.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "2-HOBA",
+          "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "46"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "43"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "43"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "39"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawn .",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "2-HOBA",
+          "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "43"
+            },
+            {
+              "groupId": "BG001",
+              "value": "39"
+            },
+            {
+              "groupId": "BG002",
+              "value": "82"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "51"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "INTER_QUARTILE_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "64",
+                      "lowerLimit": "57",
+                      "upperLimit": "66"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63",
+                      "lowerLimit": "57.5",
+                      "upperLimit": "70"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "63",
+                      "lowerLimit": "57",
+                      "upperLimit": "69"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "29"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "53"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "82"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "82"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "82"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Patients Atrial Fibrillation",
+          "description": "Participants will wear a smartwatch linked to an iPhone to continually record heart rate, variability and detection of arrhythmias.\n\nParticipants will record a daily ECG each morning upon waking via the watch. In addition, participants will be notified by the smartwatch of 1) detection of atrial fibrillation or atrial flutter, 2) persistent high HR (\\> 110 bpm) outside of exercise",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Post-ablation through 28 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "2-HOBA",
+              "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "The Change in IsoLG-adducts Levels From AF Pre-ablation to Post-procedure Day #1",
+          "description": "Circulating IsoLG adducts can be measured in the blood at different periods of time.",
+          "populationDescription": "This outcome required blood draw collections 1 day post ablation. During the Covid pandemic, this became impractical on approx. half the patients. IsoLG levels were only collected and analyzed on patients for whom blood samples were available.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "percentage of IsoLG in circ. monocytes",
+          "timeFrame": "Pre-ablation and Post-procedure day #1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "2-HOBA",
+              "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "23"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "22"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.37",
+                      "lowerLimit": ".86",
+                      "upperLimit": "27.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.52",
+                      "lowerLimit": ".9",
+                      "upperLimit": "38.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Exploratory Secondary Outcome",
+          "description": "AF burden obtained from smartwatch as defined by the percentage of time in AF compared to the time the smartwatch was worn.",
+          "populationDescription": "The Apple Watch tracings were available to adjudicate recurrence in the final study cohort. However, burden required more data collection. Two of the participants were unable to provide the data. 1 participant refused.\n\nOutcome measure three part B required blood draw collections 1 day post ablation. During the Covid pandemic, this became impractical on \\~half the patients. Outcome measure B (isoLG levels) were only collected and analyzed on patients for whom blood samples were available",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "percentage of time in AF",
+          "timeFrame": "28 days post ablation",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "2-HOBA",
+              "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "42"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "36"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0",
+                      "lowerLimit": "0",
+                      "upperLimit": "0.007"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0",
+                      "lowerLimit": "0",
+                      "upperLimit": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "First 28 days",
+      "description": "Adverse event information was collected for any untoward or unfavorable medical occurrence in a participant, including any abnormal sign (for example, abnormal physical exam or laboratory finding), symptom, or disease, temporally associated with the participant's participation in the research, only if it was considered related to the participant's participation in the research. Adverse events were collected from the time the consent was signed through participant completion.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "2-HOBA",
+          "description": "2-Hydroxybenzylamine(2-HOBA) 250 mg three tabs TID (po) for seven days prior to ablation and 28 days post ablation.\n\n2-Hydroxybenzylamine: 2-HOBA (2-Hydroxybenzlamine) 750mg will be given TID seven days prior to ablation and 28 days post ablation.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 43,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 43,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 43
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Placebo- three tabs TID (po) for seven days prior to ablation and 28 days post-ablation\n\nPlacebo: Placebo will be given TID for seven days prior to ablation and 28 days post ablation.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 39,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 39,
+          "otherNumAffected": 7,
+          "otherNumAtRisk": 39
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "nausea",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 43
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 5,
+              "numAtRisk": 39
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "headache",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 43
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 39
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "M.Benjamin Shoemaker,MD MSCI",
+        "organization": "Vanderbilt University Medical Center",
+        "email": "moore.b.shoemaker@vumc.org",
+        "phone": "615-322-2318"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2021-02-02",
+          "uploadDate": "2024-10-11T11:45",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 804044
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-11-07",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001281",
+          "term": "Atrial Fibrillation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001145",
+          "term": "Arrhythmias, Cardiac"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C032416",
+          "term": "2-(aminomethyl)phenol"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

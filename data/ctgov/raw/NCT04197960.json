@@ -1,0 +1,304 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04197960",
+      "orgStudyIdInfo": {
+        "id": "301jrcsk-lp"
+      },
+      "organization": {
+        "fullName": "Chinese PLA General Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Microwave Ablation and Surgical Resection for Micropapillary Thyroid Carcinoma",
+      "officialTitle": "A Prospective Multicenter Study to Compare the Therapeutic Outcomes of Microwave Ablation With Surgical Resection for Micropapillary Thyroid Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-12-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-12-04",
+      "studyFirstSubmitQcDate": "2019-12-11",
+      "studyFirstPostDateStruct": {
+        "date": "2019-12-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-07-31",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Ping Liang",
+        "investigatorTitle": "Professor",
+        "investigatorAffiliation": "Chinese PLA General Hospital"
+      },
+      "leadSponsor": {
+        "name": "Chinese PLA General Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The study aimed to compare the efficacy and safety of papillary thyroid microcarcinoma (PTMC) treated with microwave ablation(MWA) and surgery resection (SR), and to explore the tumor characteristics suitable for each treatment methods (such as with and without capsular invasion). The investigators organized 18 hospitals to participate in this multicenter study. Patients meeting following indications will be included in this study: 1. Biopsy pathology proved PTMC, but not high-risk subtype; 2. solitary mPTC, without US-detected gross extrathyroid extension; 3. no evidence of metastasis; 4 willing to participate in this study and perform regular follow-up. Patients themselves decide to receive MWA or SR for mPTC after medical consultation. Baseline characteristic including age, gender, thyroid function et al. will be collected. The treatment protocols of MWA and SR were according to the Chinese and international guidelines. The primary outcomes were the disease progression, including local tumor recurrence, lymph node metastasis, and distant metastasis. The secondary outcomes include thyroid function, complication rate, blood loss et al. Investigators will follow up enrolled patients and collect and upload data according to the trial. Treatment outcomes of tumor with and without US-detected capsular invasion was analyzes as subgroups.",
+      "detailedDescription": "The treatment protocols of MWA and SR were according to the Chinese and international guidelines. MWA need to ablate all tumors including at least 2mm safe margin except for tumors adjacent to thyroid capsule. SR basic protocol is lobectomy. All patients need to receive levothyroxine therapy to keep TSH lower than 0.5 mU/L. Patients in both groups underwent regular medical imaging and laboratory tests 1 month, 3-month, 6-month, 12-month, 18-month, 24-month and 36-month after treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Papillary Thyroid Carcinoma"
+      ],
+      "keywords": [
+        "Papillary Thyroid Carcinoma",
+        "Microwave ablation",
+        "Surgical resection"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 973,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "microwave ablation",
+          "type": "EXPERIMENTAL",
+          "description": "ablate all tumors including at least 2mm safe margin except for tumors adjacent to thyroid capsule.",
+          "interventionNames": [
+            "Procedure: Microwave ablation"
+          ]
+        },
+        {
+          "label": "surgical resection",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "thyroid lobectomy, total thyroidectomy, central lymph node dissection",
+          "interventionNames": [
+            "Procedure: Surgical resection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Microwave ablation",
+          "description": "Use thermal energy to destroy tumor",
+          "armGroupLabels": [
+            "microwave ablation"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Surgical resection",
+          "description": "Resect tumors",
+          "armGroupLabels": [
+            "surgical resection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "local tumor progression",
+          "description": "the number of patients with tumor progression around the treated area",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "lymph node metastasis",
+          "description": "the number of patients with lymph node metastasis",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "distant metastasis",
+          "description": "the number of patients with thyroid cancer metastasizing to distant tissues or organs",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "New thyroid cancer",
+          "description": "the number of patients with new recurrent malignant thyroid tumor in other area of thyroid gland",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "Disease progression",
+          "description": "the number of patients with local tumor progression, lymph node metastasis, new cancers or lymph node metastasis.",
+          "timeFrame": "2-year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "complication rate",
+          "description": "complication rate encouned during or after procedures",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "blood loss",
+          "description": "the volume of blood loss during procedures",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "free thyroxine",
+          "description": "change of free thyroxine concentration",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "free triiodothyronine",
+          "description": "change of free triiodothyronine concentration",
+          "timeFrame": "2-year"
+        },
+        {
+          "measure": "thyroid-stimulating hormone",
+          "description": "change of thyroid-stimulating hormone concentration",
+          "timeFrame": "2-year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Biopsy pathology proved micropapillary thyroid carcinoma(mPTC), but not high-risk subtype\n* Solitary mPTC, without US-detected gross extrathyroid extension\n* No evidence of metastasis\n* Willing to participate in this study and perform regular follow-up\n\nExclusion Criteria:\n\n* Severe blood coagulation dysfunction (platelet count \\< 50x109/L cells or INR\\>1.5)\n* Acute or severe chronic renal failure, pulmonary insufficiency or heart dysfunction\n* Poor control of blood pressure(systolic pressure≥150mmHg or diastolic pressure≥95mmHg)\n* Poor control of blood glucose(fasting glucose\\>10mmol/L)\n* The opposite vocal cords dysfunction\n* Diagnosed with other malignant tumors\n* Pregnant and lactating women\n* Other conditions that investigator believe are not appropriate to be enrolled",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ping Liang",
+          "affiliation": "Chinese PLA General Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Chinese PLA General Hospital",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "zip": "100853",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "41800228",
+          "type": "DERIVED",
+          "citation": "Dou J, Zheng L, Han Z, Che Y, Wang S, Cong Z, Hao Y, Zhou Y, Huo S, Liang P. Microwave Ablation Versus Thyroid Lobectomy for Solitary cT1aN0M0 Papillary Thyroid Carcinoma: A Prospective Multicenter Cohort Study. Mayo Clin Proc Innov Qual Outcomes. 2026 Feb 27;10(2):100696. doi: 10.1016/j.mayocpiqo.2026.100696. eCollection 2026 Apr."
+        },
+        {
+          "pmid": "36880949",
+          "type": "DERIVED",
+          "citation": "Zheng L, Dou JP, Han ZY, Liu FY, Yu J, Cheng ZG, Yu XL, Wang H, Cong ZB, Wang SR, Yu MA, Xu ZF, Che Y, Nan B, Liu C, Hao Y, Wang X, Liu Y, Zhou Y, Liang P. Microwave Ablation for Papillary Thyroid Microcarcinoma with and without US-detected Capsule Invasion: A Multicenter Prospective Cohort Study. Radiology. 2023 May;307(3):e220661. doi: 10.1148/radiol.220661. Epub 2023 Mar 7."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077273",
+          "term": "Thyroid Cancer, Papillary"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000231",
+          "term": "Adenocarcinoma, Papillary"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D013964",
+          "term": "Thyroid Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D013959",
+          "term": "Thyroid Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

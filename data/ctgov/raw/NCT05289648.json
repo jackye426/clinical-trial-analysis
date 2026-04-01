@@ -1,0 +1,331 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05289648",
+      "orgStudyIdInfo": {
+        "id": "301014"
+      },
+      "organization": {
+        "fullName": "Sir Mortimer B. Davis - Jewish General Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Niraparib in High-grade Endometrial Cancer Trial",
+      "officialTitle": "The Molecular and the Clinical Effects of Preoperative Niraparib in Patients with High-grade Endometrial Cancer: Phase 0 Exploratory Trial",
+      "acronym": "NIREC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Unable to obtain funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-05-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-10-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-02-18",
+      "studyFirstSubmitQcDate": "2022-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2022-03-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-12-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-12-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Shannon Salvador",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Sir Mortimer B. Davis - Jewish General Hospital"
+      },
+      "leadSponsor": {
+        "name": "Sir Mortimer B. Davis - Jewish General Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The study will investigate the effect of niraparib on tumor tissue in chemotherapy naïve, newly diagnosed, high-grade endometrial cancer patients. Biomarkers of cognate molecular pathways as well as investigational assays will be used to study the antineoplastic effect of the drug.",
+      "detailedDescription": "Niraparib is a FDA approved Poly(ADP-ribose) polymerase inhibitor (PARPi) for the treatment of platinum-sensitive ovarian serous carcinoma. The safety profile of niraparib was established in phase III clinical trials. The therapeutic effect of niraparib on serous endometrial carcinoma is now being investigated in several clinical trials. However, the antineoplastic effect and the safety profile of niraparib in chemotherapy naïve high-grade endometrial cancer patients is unknown. By employing a phase 0 exploratory trial design, the investigators will study the niraparib's effect on endometrial cancer in chemotherapy naïve patients using molecular biomarkers as sentinels for the antineoplastic effect. Women diagnosed by endometrial biopsy with high-grade endometrial cancer will receive niraparib for 28 days. Staging surgery will be performed 4-6 weeks after the diagnosis (standard of care). The investigators will use the pre-operative biopsy and the surgical specimen to perform comparative multidimensional analysis of endometrial tumors before and after exposure to niraparib."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrial Cancer",
+        "Serous Adenocarcinoma",
+        "Uterine Neoplasm"
+      ],
+      "keywords": [
+        "Biomarker",
+        "Chemotherapy naïve",
+        "Synthetic lethality",
+        "Phase 0"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Preoperative Niraparib",
+          "type": "EXPERIMENTAL",
+          "description": "Single arm. Following the initial assessment and endometrial biopsy the participants will receive niraparib for 28 days. After the treatment period the patients will be surgically staged. All participants will receive the standard of care.",
+          "interventionNames": [
+            "Drug: Niraparib oral capsule"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Niraparib oral capsule",
+          "description": "Low dose oral niraparib capsules (2 x 100 mg) once a day for 28 days",
+          "armGroupLabels": [
+            "Preoperative Niraparib"
+          ],
+          "otherNames": [
+            "Zejula"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Tumor cells proliferation before and after the treatment",
+          "description": "Cancer cell proliferation will be quantitatively assessed using immunohistochemical staining for cell-cycle proteins.\n\nKi-67 (MIB) stains nuclei of cells in G1-S-G2 phases of the cell-cycle. The proliferation index will be calculated as percent of tumor positive cells. The primary outcome fold change in proliferation index after exposure to niraparib. The quantification will be done by image analysis software with pathologist supervision.",
+          "timeFrame": "Day 30 (day of surgery)"
+        },
+        {
+          "measure": "Cell cycle arrest",
+          "description": "The levels of different cell-cycle related proteins increase and decrease throughout the cell cycle, each having its own expression pattern.\n\nTumor specimens will be stained for Cyclin D1, Geminin and p21 proteins. The proportion of positive nuclei of each marker after exposure to niraparib will be estimated. The results will be integrated to study the effect of niraparib on endometrial cancer cells proliferation.",
+          "timeFrame": "Day 30 (day of surgery)"
+        },
+        {
+          "measure": "Apoptosis marker",
+          "description": "Cleaved caspase-3 (cCas-3) marks cells that activated the programmed cell-death process. cCas-3 positive tumor cells will be compared before and after the exposure to niraparib.",
+          "timeFrame": "Day 30 (day of surgery)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Endometrial thickness",
+          "description": "Comparison of the thickness of endometrial lining before and after treatment",
+          "timeFrame": "Day 1 and Day 28"
+        },
+        {
+          "measure": "CA-125 cancer tumor marker",
+          "description": "Investigation of the effect of preoperative niraparib on CA125 levels in patients with high grade endometrial carcinoma",
+          "timeFrame": "Day 1 and Day 28"
+        },
+        {
+          "measure": "Adverse effects of Niraparib",
+          "description": "Assessment of adverse effects of niraparib in chemotherapy naïve patients according to CTCAE 5.0",
+          "timeFrame": "every week from day 1 and 21 days after the surgery"
+        },
+        {
+          "measure": "Patient Reported Outcomes - General Oncology",
+          "description": "Patients' well being will be assessed by a validated questionnaire: Functional Assessment of Cancer Therapy - General (FACT-G). https://www.facit.org",
+          "timeFrame": "Day 1 and Day 28"
+        },
+        {
+          "measure": "Patient Reported Outcomes - Endometrial Cancer",
+          "description": "Patients' well being will be assessed by a validated questionnaire: Functional Assessment of Cancer Therapy - Endometrial (FACT-en). https://www.facit.org",
+          "timeFrame": "Day 1 and Day 28"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Alternation in genes expression",
+          "description": "Gene expression profile by RNA sequencing extracted from snap-frozen tumor tissue. Unsupervised hierarchical clustering of 2-fold changed genes will be used to detect the pathways affected by niraparib treatment.",
+          "timeFrame": "Day 30 (day of surgery)"
+        },
+        {
+          "measure": "Genomic analysis",
+          "description": "Mutational signature and the altered genes of the DNA repair pathway will be identified by DNA next generation sequencing. Genomic findings will be correlated with molecular analysis for discovery of biomarkers for niraparib sensitivity in chemotherapy-naïve endometrial cells.",
+          "timeFrame": "Day 30 (day of surgery)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients must be female ≥18 years of age, able to understand the study procedures and agree to participate in the study by providing written informed consent\n2. Histological and staging criteria:\n\n   Patients must have histologically diagnosed\n   1. Grade 3 endometrioid, serous or clear cell endometrial carcinoma, carcinosarcoma, undifferentiated carcinoma in Stage I-III according to International Federation of Gynecology and Obstetrics (FIGO) classification.\n   2. Grade 2 endometrioid carcinoma with abnormal TP53 by immunohistochemistry.\n3. Surgical criteria: patients with operable disease are eligible\n4. Patients of childbearing potential must have a negative serum pregnancy test (beta human chorionic gonadotropin \\[hCG\\]) within 7 days prior to receiving the first dose of niraparib.\n5. Patients must be postmenopausal, free from menses for \\>1 year, surgically sterilized, or willing to use adequate contraception to prevent pregnancy or must agree to abstain from activities that could result in pregnancy throughout the study, starting with enrollment through 3 months after the last dose of niraparib.\n6. Patients must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n7. Patients must have adequate organ function, defined as follows:\n\n   1. Absolute neutrophil count ≥ 1,500/µL\n   2. Platelets ≥ 100,000/µL\n   3. Hemoglobin ≥ 10 g/dL\n   4. Serum creatinine ≤ 1.5 x upper limit of normal (ULN) or calculated creatinine clearance ≥ 60 mL/min using the Cockcroft-Gault equation\n   5. Total bilirubin ≤ 1.5 x ULN\n   6. Aspartate aminotransferase and alanine aminotransferase ≤ 2.0 x ULN\n8. Patients must be able to take oral medications\n\nExclusion Criteria:\n\n1. Histology:\n\n   1. Grade 1 endometrioid carcinoma OR\n   2. Grade 2 endometrioid carcinoma with wild type TP53 OR\n   3. Grade 2 endometrioid carcinoma with an unknown TP53 status\n2. Patient did not consent for the study biopsy and one of the following:\n\n   * the original endometrial biopsy tissue block could not be assessed by the study site pathologist\n   * the original endometrial biopsy tissue block does not contain sufficient tumor tissue\n3. Patient is pregnant, breastfeeding, or expecting to conceive children, while receiving study treatment and for 3 months after the last dose of study treatment;\n4. Patient has a known hypersensitivity to the components of niraparib or its excipients;\n5. Patient is simultaneously enrolled in any clinical trial of niraparib or any other investigational therapy;\n6. Patient has had any known ≥Grade 3 anemia, neutropenia or thrombocytopenia due to any prior medication that persisted \\>4 weeks;\n7. Patient has any known history or current diagnosis of myelodysplastic syndrome (MDS) or acute myelocytic anemia (AML);\n8. Patient has undergone major surgery (per investigator judgment) within 3 weeks of starting the study or patient has not recovered from any effects of any major surgery;\n9. Patient has a condition (such as transfusion dependent anemia or thrombocytopenia), therapy, or laboratory abnormality that might confound the study results or interfere with the patient's participation for the full duration of the study treatment, including:\n\n   1. Patient received a transfusion (platelets or red blood cells) within 2 weeks of the first dose of study treatment;\n   2. Patient received colony-stimulating factors (eg, granulocyte colony stimulating factor \\[G-CSF\\], granulocyte macrophage colony-stimulating factor \\[GM-CSF\\] or recombinant erythropoietin) within 2 weeks prior to the first dose of study treatment.\n10. Another concurrent invasive neoplastic disease (including ovarian), diagnosis of cancer in the last 5 years (except for non-melanoma skin cancer), patient previously had cancer (\\> 5 years) but she is not considered cured or still treated.\n11. Patient is considered a poor medical risk due to a serious, uncontrolled medical disorder, non-malignant systemic disease, or active, uncontrolled infection;\n\n    \\- Examples include, but are not limited to, uncontrolled ventricular arrhythmia, recent (within 90 days) myocardial infarction, uncontrolled major seizure disorder, unstable spinal cord compression, superior vena cava syndrome, or any psychiatric disorder that prohibits obtaining informed consent.\n12. Patient is immunocompromised (patients with splenectomy are allowed).\n13. Patient has known, active hepatic disease (ie, hepatitis B or C).\n14. Patient has a corrected QT interval (QTc) prolongation \\> 470 milliseconds at screening; - If a patient has a prolonged QTc interval and the prolongation is deemed to be due to a pacemaker upon investigator evaluation (ie, the patient otherwise has no cardiac abnormalities), then the patient may be eligible to participate in the study following approval of a cardiology specialist.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Shannon Salvador, MD MSc",
+          "affiliation": "McGill University, Jewish General Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Walter Gotlieb, MD PhD",
+          "affiliation": "McGill University, Jewish General Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "30413523",
+          "type": "BACKGROUND",
+          "citation": "de Jonge MM, Auguste A, van Wijk LM, Schouten PC, Meijers M, Ter Haar NT, Smit VTHBM, Nout RA, Glaire MA, Church DN, Vrieling H, Job B, Boursin Y, de Kroon CD, Rouleau E, Leary A, Vreeswijk MPG, Bosse T. Frequent Homologous Recombination Deficiency in High-grade Endometrial Carcinomas. Clin Cancer Res. 2019 Feb 1;25(3):1087-1097. doi: 10.1158/1078-0432.CCR-18-1443. Epub 2018 Nov 9."
+        },
+        {
+          "pmid": "31388127",
+          "type": "BACKGROUND",
+          "citation": "Urick ME, Bell DW. Clinical actionability of molecular targets in endometrial cancer. Nat Rev Cancer. 2019 Sep;19(9):510-521. doi: 10.1038/s41568-019-0177-x. Epub 2019 Aug 6."
+        },
+        {
+          "pmid": "27717299",
+          "type": "BACKGROUND",
+          "citation": "Mirza MR, Monk BJ, Herrstedt J, Oza AM, Mahner S, Redondo A, Fabbro M, Ledermann JA, Lorusso D, Vergote I, Ben-Baruch NE, Marth C, Madry R, Christensen RD, Berek JS, Dorum A, Tinker AV, du Bois A, Gonzalez-Martin A, Follana P, Benigno B, Rosenberg P, Gilbert L, Rimel BJ, Buscema J, Balser JP, Agarwal S, Matulonis UA; ENGOT-OV16/NOVA Investigators. Niraparib Maintenance Therapy in Platinum-Sensitive, Recurrent Ovarian Cancer. N Engl J Med. 2016 Dec 1;375(22):2154-2164. doi: 10.1056/NEJMoa1611310. Epub 2016 Oct 7."
+        },
+        {
+          "pmid": "32988624",
+          "type": "BACKGROUND",
+          "citation": "Romero I, Rubio MJ, Medina M, Matias-Guiu X, Santacana M, Schoenenberger JA, Guerra EM, Cortes A, Minig L, Coronado P, Cueva JF, Gomez L, Malfettone A, Sampayo M, Llombart-Cussac A, Poveda A. An olaparib window-of-opportunity trial in patients with early-stage endometrial carcinoma: POLEN study. Gynecol Oncol. 2020 Dec;159(3):721-731. doi: 10.1016/j.ygyno.2020.09.013. Epub 2020 Sep 26."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        },
+        {
+          "id": "D018284",
+          "term": "Cystadenocarcinoma, Serous"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D003536",
+          "term": "Cystadenocarcinoma"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D018297",
+          "term": "Neoplasms, Cystic, Mucinous, and Serous"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C545685",
+          "term": "niraparib"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

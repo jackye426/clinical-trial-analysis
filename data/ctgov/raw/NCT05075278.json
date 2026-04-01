@@ -1,0 +1,247 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05075278",
+      "orgStudyIdInfo": {
+        "id": "1734757"
+      },
+      "organization": {
+        "fullName": "Rhode Island Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Supervision Models in Training Environments",
+      "officialTitle": "Assessing the Quality and Effectiveness of Two Common Supervision Models in Training Environments Using a Validated Supervision Instrument",
+      "acronym": "VSI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-07-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-07-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-07-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-29",
+      "studyFirstSubmitQcDate": "2021-09-29",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-02-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-02-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Rhode Island Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Attending physicians often supervise novice junior residents in a direct one-to-one format. Alternatively, a senior resident can be paired with a new trainee under the non-direct (but immediately available) supervision of an attending physician. Resident supervision has been considered an important step towards independent practice. Both models are ubiquitous in the United States, but no study to date has been performed if one model is better than the other with respect to supervision scores.",
+      "detailedDescription": "Supervision of residents is a cornerstone of ACGME accreditation and a critical focus of any training program. A nine-faceted, validated survey has been used to assess quality and effectiveness of supervision in training environments. Residents that assign poor scores for faculty members also tend to poorly evaluate the department-at-large. Further, residents that evaluate supervisors unfavorably also tend to report more patient safety mishaps in the context of a less safe work environment. Previous literature that used this supervision scale concluded that residents who reported mean department-wide supervision scores less than 3 (frequent) reported significantly more frequent occurrences of mistakes with negative consequences to patients and medication errors.\n\nAttending physicians often supervise novice junior residents in a direct one-to-one format. Alternatively, a senior resident can be paired with a new trainee under the non-direct (but immediately available) supervision of an attending physician. Resident supervision has been considered an important step towards independent practice.. Both models are ubiquitous in the United States, but no study to date has been performed if one model is better than the other with respect to supervision scores."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Supervision",
+        "Anesthesia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Attending physician for direct 1:1 supervision",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will be assigned to an attending physician for direct 1:1 supervision. The participants will fill out a survey at the end of the day for 16 consecutive days.",
+          "interventionNames": [
+            "Behavioral: Survey"
+          ]
+        },
+        {
+          "label": "Senior resident for direct 1:1 supervision",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will be assigned to an senior resident as a direct supervisor with oversight from an attending physician (in accordance with CMS/ACGME staffing criteria). The participants will fill out a survey at the end of the day for 16 consecutive days.",
+          "interventionNames": [
+            "Behavioral: Survey"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Survey",
+          "description": "A survey will be completed by the participants at the conclusion of each day.",
+          "armGroupLabels": [
+            "Attending physician for direct 1:1 supervision",
+            "Senior resident for direct 1:1 supervision"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Supervision evaluation questionnaire",
+          "description": "A series of questions pertaining to planning perianesthesia care, feedback, availability, opportunities, stimulating patient based learning, professionalism, interpersonal skills, presence, and safety. It questions are scored using a 4-point Likert scale (never = 1, rarely = 2, frequently = 3, and always = 4). A score less than 3 is associated with more frequent occurrences of mistakes.",
+          "timeFrame": "At the conclusion of each day for 16 consecutive days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Spielberger State-Trait Anxiety Inventory Short Form",
+          "description": "(Strongly agree=5, Agree=4, Neither=3, Disagree=2, Strongly Disagree=1).",
+          "timeFrame": "At the conclusion of each day for 16 consecutive days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* New incoming anesthesia residents assigned to healthy patients (ASA physical status classifications of 1 or 2).\n\nExclusion Criteria:\n\n* New incoming anesthesia residents assigned to patients with ASA physical status classifications 3 or greater.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Christopher Malgieri, MD",
+          "affiliation": "Rhode Island Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Rhode Island Hospital",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "23385057",
+          "type": "BACKGROUND",
+          "citation": "De Oliveira GS Jr, Rahmani R, Fitzgerald PC, Chang R, McCarthy RJ. The association between frequency of self-reported medical errors and anesthesia trainee supervision: a survey of United States anesthesiology residents-in-training. Anesth Analg. 2013 Apr;116(4):892-7. doi: 10.1213/ANE.0b013e318277dd65. Epub 2013 Feb 5."
+        },
+        {
+          "pmid": "25268396",
+          "type": "BACKGROUND",
+          "citation": "De Oliveira GS Jr, Dexter F, Bialek JM, McCarthy RJ. Reliability and validity of assessing subspecialty level of faculty anesthesiologists' supervision of anesthesiology residents. Anesth Analg. 2015 Jan;120(1):209-213. doi: 10.1213/ANE.0000000000000453."
+        },
+        {
+          "pmid": "31058020",
+          "type": "BACKGROUND",
+          "citation": "Riveros Perez E, Jimenez E, Yang N, Rocuts A. Evaluation of Anesthesiology Residents' Supervision Skills: A Tool to Assess Transition Towards Independent Practice. Cureus. 2019 Feb 26;11(2):e4137. doi: 10.7759/cureus.4137."
+        },
+        {
+          "pmid": "18806047",
+          "type": "RESULT",
+          "citation": "de Oliveira Filho GR, Dal Mago AJ, Garcia JH, Goldschmidt R. An instrument designed for faculty supervision evaluation by anesthesia residents and its psychometric properties. Anesth Analg. 2008 Oct;107(4):1316-22. doi: 10.1213/ane.0b013e318182fbdd."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011795",
+          "term": "Surveys and Questionnaires"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

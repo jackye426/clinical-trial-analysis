@@ -1,0 +1,244 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06677918",
+      "orgStudyIdInfo": {
+        "id": "EP395-006"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2024-516187-29-00",
+          "type": "CTIS"
+        },
+        {
+          "id": "U1111-1310-4490",
+          "type": "OTHER",
+          "domain": "WHO UTN Number"
+        }
+      ],
+      "organization": {
+        "fullName": "EpiEndo Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Clinical Trial Investigating the Effects of EP395 Following an Inhaled Endotoxin Challenge in Healthy Adults",
+      "officialTitle": "A Randomised, Double-blind, Placebo-controlled Trial to Assess the Effects of EP395 Following an Inhaled Endotoxin Challenge in Healthy Adults"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-08-25",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-08-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-11-05",
+      "studyFirstSubmitQcDate": "2024-11-05",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "EpiEndo Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "FGK Clinical Research GmbH",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this clinical trial is to assess the effect of EP395 in a model of lung inflammation (inhaled lipopolysaccharide, which causes temporary inflammation in the airways). In addition, further information on the safety and tolerability of EP395 will be collected.",
+      "detailedDescription": "This is a randomized, double-blind, placebo-controlled trial in healthy adults. The study will assess the effect of repeated doses of EP395 on blood and lung markers of inflammation after inhaled lipopolysaccharide (LPS). It will also assess the safety, tolerability and systemic exposure of EP395.\n\nParticipants will be randomized to receive EP395 or placebo (taken orally) for 21 days. On Day 21, participants will inhale LPS to induce airway inflammation. Blood and sputum (phlegm) samples will be taken before and after the LPS challenge to measure inflammatory markers. A final safety follow-up visit will be performed on Day 37.\n\nDepending on the results from the first cohort of participants (Cohort A), a second cohort may be recruited to test a lower dose of EP395 (Cohort B)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy Volunteer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "During the study, study participants, investigators, the sponsor, and all other persons involved in the conduct of the study will be blinded to treatment.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "EP395",
+          "type": "EXPERIMENTAL",
+          "description": "EP395 repeated doses (oral administration). Cohort A: daily (1 capsule) for 21 days. Cohort B (optional): every other day (1 capsule) for 21 days",
+          "interventionNames": [
+            "Drug: EP395"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Matched placebo capsule (oral administration). Cohort A: daily (1 capsule) for 21 days. Cohort B (optional): every other day (1 capsule) for 21 days",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EP395",
+          "description": "Capsule for oral use",
+          "armGroupLabels": [
+            "EP395"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Capsule for oral use",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Blood surfactant protein-D (SP-D)",
+          "description": "Change from baseline (pre-LPS) in blood SP-D on Day 21.",
+          "timeFrame": "Day 21"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Blood biomarkers of immune response and systemic inflammation",
+          "description": "Change from baseline (pre-LPS) in blood biomarkers on Day 21.",
+          "timeFrame": "Day 21"
+        },
+        {
+          "measure": "Lung inflammatory markers in exhaled particles (PEx)",
+          "description": "Change from baseline (pre-LPS) in PEx biomarkers on Day 21.",
+          "timeFrame": "Day 21"
+        },
+        {
+          "measure": "Plasma levels of EP395",
+          "timeFrame": "Day 1, 7, 13, 21 and 22"
+        },
+        {
+          "measure": "Assessment of adverse event (AE) occurrence",
+          "timeFrame": "Day 1 to Day 37"
+        },
+        {
+          "measure": "Electrocardiogram (ECG) recording",
+          "description": "12-lead ECG recording to determine ventricular rate, ECG heart rate, RR interval, PR interval, QRS duration, QT interval (uncorrected), and QT interval corrected by Fredericia's formula (QTcF).\n\nAbsolute values and changes from baseline will be summarized for all assessed time points.",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, 22 and 37"
+        },
+        {
+          "measure": "Assessment of laboratory values (haematology)",
+          "description": "Absolute values and changes from baseline will be summarized for all assessed time points .",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, and 37"
+        },
+        {
+          "measure": "Assessment of laboratory values (blood biochemistry)",
+          "description": "Absolute values and changes from baseline will be summarized for all assessed time points.",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, and 37"
+        },
+        {
+          "measure": "Vital signs - Heart rate",
+          "description": "Absolute values and changes from baseline will be summarized for all assessed time points.",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, and 37"
+        },
+        {
+          "measure": "Vital signs: Systolic and diastolic blood pressure",
+          "description": "Absolute values and changes from baseline will be summarized for all assessed time points.",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, and 37"
+        },
+        {
+          "measure": "Vital signs - Body temperature",
+          "description": "Absolute values and changes from baseline will be summarized for all assessed time points.",
+          "timeFrame": "Screening, Day 1, 7, 13, 21, and 37"
+        },
+        {
+          "measure": "Physical Examination",
+          "description": "Standard routine physical examination. Clinically significant changes will be reported as AEs.",
+          "timeFrame": "Screening, Day 1, 13, 21, and 37"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Willing and able to understand the requirements and restrictions of the study, and to provide voluntary, written informed consent.\n2. Aged ≥18 and ≤55 years at the time of signing the consent form.\n3. Body mass index (BMI) of ≥19.0 and ≤31.0 kg/m\\^2 at Screening.\n4. Medically healthy without abnormal clinically significant medical history, physical findings, vital signs, ECG and laboratory values at the time of Screening, as judged by the investigator.\n5. Non-smoker, or former smoker with less than 10 pack years who stopped smoking (including e-cigarettes) at least 6 months before Screening.\n6. Normal pulmonary function test (spirometry) adjusted for sex, height, and age.\n7. Women of childbearing potential (WOCBP) must have a negative pregnancy test at Screening (blood) and Day 1 (urine) and must agree to use, highly effective measures of contraceptive control during trial participation and until 90 days after the last intake of study drug.\n\nWomen defined as of non-childbearing potential are postmenopausal (no menses for at least 1 year without alternative medical cause or surgically sterile women (tubal ligation, hysterectomy, or bilateral oophorectomy).\n\nMen must agree to use a condom during sexual intercourse with WOCBP during treatment and for 90 days after the last IMP intake and should not donate sperm during this time.\n\nExclusion Criteria:\n\n1. History of any clinically significant disease or disorder which, in the opinion of the investigator, may either put the participant at risk because of participation in the trial, or influence the results, or the participant's ability to participate in the trial.\n2. Any clinically significant illness, medical/surgical procedure or trauma within 4 weeks of the first administration of study drug.\n3. Recent infection, including but not limited to SARS-CoV-2, within 14 days prior to the sputum screening collection or Day 1.\n4. Presence or history of lung disease, e.g., asthma or COPD.\n5. History of or active tuberculosis at the time of Screening based on participant anamnesis. Participants who have been living together with another person with active tuberculosis at any time over the past 10 years will also be excluded.\n6. Clinically significant abnormality on 12-lead ECG at Screening or Day 1 pre-dose.\n7. Abnormal renal function at Screening.\n8. Elevated liver values of Aspartate aminotransferase (AST) or alanine aminotransferase (ALT) greater than 1.5 x upper limit of normal at Screening.\n9. Use of prescription or non-prescription medications or herbal remedies within 28 days prior to Day 1, or unable to refrain from prescription or non-prescription medications or herbal remedies during the trial, with the exception of hormone replacement therapy, contraception and occasional use of paracetamol.\n10. Live vaccine within 28 days or any other vaccine within 14 days prior to Day 1 until 28 days after the final dose.\n11. Any positive result at Screening for serum hepatitis B, hepatitis C or human immunodeficiency virus (HIV).\n12. Positive drugs of abuse, smoking, or alcohol test at Screening or Day 1.\n13. History of alcohol abuse or excessive intake of alcohol, as judged by the investigator.\n14. Presence or history of drug abuse, as judged by the investigator.\n15. Pregnant, currently breastfeeding, or intend to become pregnant during the course of the trial.\n16. Known hypersensitivity to LPS, macrolides or EP395 or any of the study products.\n17. Any clinically significant allergy, as judged by the investigator.\n18. Planned treatment or treatment with another investigational drug within 5 half-lives or 3 months before the first administration of study drug, whichever is longer. Participants consented and screened, but not dosed in a previous clinical trial are not excluded.\n19. Blood donation (or corresponding blood loss) greater than 400 mL, during the 3 months before the first administration of study drug.\n20. Employees of the sponsor or employees or relatives of the investigator.\n21. The investigator considers the participant unlikely to comply with trial procedures, restrictions and requirements.\n22. Withdrawal of consent before randomisation (despite meeting the other eligibility criteria).",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "55 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fraunhofer Institute for Toxicology and Experimental Medicine ITEM, Division of Clinical Airway Research",
+          "city": "Hanover",
+          "zip": "30625",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.37052,
+            "lon": 9.73322
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

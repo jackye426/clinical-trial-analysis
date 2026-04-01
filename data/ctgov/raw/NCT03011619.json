@@ -1,0 +1,207 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03011619",
+      "orgStudyIdInfo": {
+        "id": "16-01404"
+      },
+      "organization": {
+        "fullName": "NYU Langone Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "Brief CBT for the Treatment of Depression During Inpatient Hospitalization",
+      "officialTitle": "Brief CBT for the Treatment of Depression During Inpatient Hospitalization"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-03",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "PI left institution",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-04-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-04-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-04-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-01-04",
+      "studyFirstSubmitQcDate": "2017-01-04",
+      "studyFirstPostDateStruct": {
+        "date": "2017-01-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-03-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-03-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "NYU Langone Health",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Moderately to severely depressed subjects will be randomized to the \"Control Group,\" who will receive care as usual, or the \"CBT Group,\" who will receive care as usual in addition to the manualized course of Cognitive Behavioral Therapy (CBT).",
+      "detailedDescription": "Participants assigned to the CBT condition will receive the usual standard of care during an inpatient psychiatric hospitalization. This includes but is not limited to medication management, group therapy, and individual therapy. If a patient is randomly assigned to the enhanced CBT group, manualized CBT, including a sequence of sessions that builds upon prior sessions and planned exercises, including worksheets and journal entries.The training M.D., who is a treating physician on HCC-10, will also intermittently and randomly observe the CBT sessions to ensure the manual properly is being followed. Although the control condition may contain elements of CBT as per the clinician completing the therapy, it is not manualized, does not include specific exercises to be completed between sessions, and is not a course that builds upon skills from the previous day, as in the CBT condition. Participants assigned to the control condition will receive the usual standard of care during an inpatient psychiatric hospitalization. This includes but is not limited to medication management, group therapy, and individual therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Depression"
+      ],
+      "keywords": [
+        "Depression",
+        "Cognitive Behavioral Therapy (CBT)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Control Condition",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "usual standard of care during an inpatient psychiatric hospitalization; medication management, group therapy, and individual therapy.",
+          "interventionNames": [
+            "Behavioral: Usual Standard of Care"
+          ]
+        },
+        {
+          "label": "CBT Condition",
+          "type": "EXPERIMENTAL",
+          "description": "If a patient is randomly assigned to the enhanced CBT group, they will participate in manualized CBT, including a sequence of sessions that builds upon prior sessions and planned exercises, including worksheets and journal entries.",
+          "interventionNames": [
+            "Behavioral: Usual Standard of Care",
+            "Behavioral: Cognitive Behavioral Therapy Condition (CBT)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Usual Standard of Care",
+          "description": "medication management, group therapy, and individual therapy.",
+          "armGroupLabels": [
+            "CBT Condition",
+            "Control Condition"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Cognitive Behavioral Therapy Condition (CBT)",
+          "description": "CBT, including a sequence of sessions that builds upon prior sessions and planned exercises, including worksheets and journal entries.",
+          "armGroupLabels": [
+            "CBT Condition"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Montgomery-Ashberg Depression Scale (MADRS)",
+          "description": "A ten-item clinician-administered questionnaire used to measure the severity of depressive symptoms in patients with mood disorders. The ten questions rate the severity of symptoms on scale of 0 (not present), 2 (mild), 4 (moderate), and 6 (severe). It is designed to be sensitive to change, so is often the scale of choice when interventions, such as psychotherapies, electroconvulsive therapy, or drug trials, are being studied.",
+          "timeFrame": "15 Minutes"
+        },
+        {
+          "measure": "Hamilton Rating Scale for Depression (HAM-D)",
+          "description": "Clinician-administered semi-structured interview with 17 questions. It is designed to measure the severity of depressive symptoms in patients with a primary depressive illness.",
+          "timeFrame": "20 Minutes"
+        },
+        {
+          "measure": "Clinical Global Impression Severity Scale (CGI-S)",
+          "description": "Single-item rating scale of the clinician's assessment of the global severity of depressive symptoms in relation to the clinician's total experience with depressed patients. Severity is rated on a 7-point scale ranging from 1 (normal, not at all ill) to 7 (among the most extremely ill)",
+          "timeFrame": "20 Minutes"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosed with depression according to Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-V) criteria on initial assessment on the unit.\n* Demonstrates at least moderate degree of depressive symptoms on MADRS, HAM-D, and CGI-S.\n* Provides written informed consent.\n\nExclusion Criteria:\n\n* A mental illness other than depression that is the primary cause of treatment, as determined by the Principal Investigator.\n* A cognitive or neurologic disorder that inhibits ability to engage in CBT.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jacqueline Sergie, MD",
+          "affiliation": "NYU School of Medicine",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "New York University School of Medicine",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003863",
+          "term": "Depression"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001526",
+          "term": "Behavioral Symptoms"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

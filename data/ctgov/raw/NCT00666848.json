@@ -1,0 +1,850 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00666848",
+      "orgStudyIdInfo": {
+        "id": "070977"
+      },
+      "organization": {
+        "fullName": "Vanderbilt University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Effect of Sitagliptin and an ACE Inhibitor on Blood Pressure in Metabolic Syndrome",
+      "officialTitle": "Effect of Sitagliptin on the Blood Pressure Response to ACE Inhibition in the Metabolic Syndrome"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2012-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2009-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-04-23",
+      "studyFirstSubmitQcDate": "2008-04-24",
+      "studyFirstPostDateStruct": {
+        "date": "2008-04-25",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2011-09-04",
+      "resultsFirstSubmitQcDate": "2012-04-12",
+      "resultsFirstPostDateStruct": {
+        "date": "2012-05-11",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-04-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2012-05-11",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Nancy J. Brown",
+        "investigatorTitle": "Robert H. Williams Professor of Medicine and Pharmacology",
+        "investigatorAffiliation": "Vanderbilt University"
+      },
+      "leadSponsor": {
+        "name": "Vanderbilt University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will measure the effect of the anti-diabetic agent sitagliptin on blood pressure in individuals with the metabolic syndrome. We will also measure the effect of sitagliptin on blood pressure in people already taking a blood pressure medication called an ACE inhibitor.",
+      "detailedDescription": "The prevalence of metabolic syndrome and Type 2 diabetes mellitus (T2DM) has reached epidemic proportions in developed countries and is closely associated with hypertension. As new oral hypoglycemic agents become available for clinical use, practitioners wishing to treat both hyperglycemia and hypertension will use varieties of combinations of medications. In this setting, understanding interactions and additive effects of these medications becomes essential. Sitagliptin, a selective dipeptidyl peptidase-IV (DPP-4) inhibitor, improves glycemic control in patients with T2DM by decreasing the degradation of the incretin hormones. The incretin hormones glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP) augment nutrient mediated insulin release. To date there have been two reports of a blood pressure lowering effect of the DPP-4 inhibitor vildagliptin, but no mechanism for this effect has been proposed.\n\nSpecific Aim 1: To test the hypothesis that the DPP-4 inhibitor sitagliptin lowers blood pressure compared to placebo therapy in subjects with the metabolic syndrome.\n\nSpecific Aim 2: To test the hypothesis that the DPP-4 inhibitor sitagliptin potentiates the blood pressure response to acute ACE-inhibition."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metabolic Syndrome",
+        "Hypertension"
+      ],
+      "keywords": [
+        "Metabolic syndrome",
+        "Hypertension",
+        "Sitagliptin",
+        "Enalapril"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "2 (enalapril 5mg)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior .",
+          "interventionNames": [
+            "Drug: Enalapril 5mg",
+            "Drug: Sitagliptin"
+          ]
+        },
+        {
+          "label": "1 (placebo)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior.",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Sitagliptin"
+          ]
+        },
+        {
+          "label": "3 (enalapril 10mg)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior.",
+          "interventionNames": [
+            "Drug: Enalapril 10mg",
+            "Drug: Sitagliptin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Enalapril 0mg after 5 days of placebo versus after 5 days sitagliptin 100mg/d",
+          "armGroupLabels": [
+            "1 (placebo)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Enalapril 5mg",
+          "description": "Enalapril 5 mg after 5 days placebo versus after 5 days sitagliptin 100mg/d",
+          "armGroupLabels": [
+            "2 (enalapril 5mg)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Enalapril 10mg",
+          "description": "Enalapril 10mg after 5 days placebo versus after 5 days sitagliptin 100 mg/d",
+          "armGroupLabels": [
+            "3 (enalapril 10mg)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Sitagliptin",
+          "description": "Sitagliptin 100mg/day for 5 days crossed over to placebo daily for 5 days prior to arms.",
+          "armGroupLabels": [
+            "1 (placebo)",
+            "2 (enalapril 5mg)",
+            "3 (enalapril 10mg)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in MAP During Placebo",
+          "description": "The change in mean arterial pressure (MAP) in response to placebo or enalapril after pretreatment with 5 days of placebo",
+          "timeFrame": "just prior to drug administration and 8 hours after drug administration"
+        },
+        {
+          "measure": "Change in MAP During Sitagliptin",
+          "description": "Mean change in mean arterial pressure in response to placebo or enalapril in the presence of 5 days of sitagliptin 100mg/day",
+          "timeFrame": "just prior to drug administration and 8 hours following treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Ambulatory subjects, 18 to 70 years of age, inclusive\n* For female subjects, the following criteria must be met:\n\n  * Postmenopausal for at least 1 year, or\n  * Status-post surgical sterilization, or\n  * If of childbearing potential, utilization of barrier contraceptive and willingness to undergo beta-hcg testing prior to drug treatment and on every study day\n* Metabolic syndrome as defined by 3 or more of the following:\n\n  * Fasting plasma glucose of at least 100 mg/dL (5.6 mmol/L)\n  * Serum triglycerides of at least 150 mg/dL (1.7 mmol/L)\n  * Serum HDL less than or equal to 40 mg/dL in men or less than 50 mg/dL in women or on cholesterol-lowering medications\n  * Blood pressure of at least 130/85 mmHg or on blood-pressure lowering medications\n  * Waist girth of more than 102 cm in med or 88 cm in women\n* Statin therapy for hypercholesterolemia must be a steady dose for 6 months prior to study day\n\nExclusion Criteria:\n\n* Diabetes type 1 or type 2, as defined by a fasting glucose of 126 mg/dL or greater or the use of anti-diabetic medication\n* History of reported or recorded hypoglycemia (plasma glucose less than 70 mg/dL)\n* Use of hormone replacement therapy\n* In hypertensive patients, a seated systolic blood pressure greater than 179 mmHg or a seated diastolic blood pressure greater than 110 mmHg\n* Pregnancy\n* Breast-feeding\n* Cardiovascular disease such as myocardial infarction within 6 months prior to enrollment, presence of angina pectoris, significant arrhythmia, congestive heart failure (LV hypertrophy acceptable), deep vein thrombosis, pulmonary embolism, second or third degree heart block, mitral valve stenosis, aortic stenosis or hypertrophic cardiomyopathy\n* Treatment with anticoagulants\n* History of serious neurological disease such as cerebral hemorrhage, stroke, or transient ischemic attack\n* History or presence of immunological or hematological disorders\n* Diagnosis of current asthma\n* History of angioedema associated with use of ACE-I\n* Clinically significant gastrointestinal impairment that could interfere with drug absorption\n* Impaired hepatic function (aspartate amino transaminase \\[AST\\] and/or alanine amino transferase \\[ALT\\] \\> 2.0 x upper limit of normal range)\n* Impaired renal function (serum creatinine \\> 1.5 mg/dl)\n* Hematocrit \\<35%\n* Any underlying or acute disease requiring regular medication which could possibly pose a threat to the subject or make implementation of the protocol or interpretation of the study results difficult\n* Treatment with chronic systemic glucocorticoid therapy (more than 7 consecutive days in 1 month)\n* Treatment with lithium salts\n* History of alcohol or drug abuse\n* Treatment with any investigational drug in the 1 month preceding the study\n* Mental conditions rendering the subject unable to understand the nature, scope and possible consequences of the study\n* Inability to comply with the protocol, e.g. uncooperative attitude, inability to return for follow-up visits, and unlikelihood of completing the study\n* Oral contraceptives",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Nancy J Brown, M.D.",
+          "affiliation": "Vanderbilt University Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "20679179",
+          "type": "RESULT",
+          "citation": "Marney A, Kunchakarra S, Byrne L, Brown NJ. Interactive hemodynamic effects of dipeptidyl peptidase-IV inhibition and angiotensin-converting enzyme inhibition in humans. Hypertension. 2010 Oct;56(4):728-33. doi: 10.1161/HYPERTENSIONAHA.110.156554. Epub 2010 Aug 2."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Subjects received a placebo pill for 5 days prior then arm 1,2,or3 and crossed over to sitagliptin 100mg/day for 5 days prior to arm 1,2,or3. This is a parallel cross over study. 43 subjects were consented. 15 did not meet inclusion criteria. 3 withdrew before randomization.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "2 (Enalapril 5mg)",
+          "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior ."
+        },
+        {
+          "id": "FG001",
+          "title": "1 (Placebo)",
+          "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior."
+        },
+        {
+          "id": "FG002",
+          "title": "3 (Enalapril 10mg)",
+          "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "15 didn't meet inclusion criteria. 3 withdrew before randomized. 1 withdrawn before randomized.",
+                  "numSubjects": "8"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "15 didn't meet inclusion criteria. 3 withdrew before randomized. 1 withdrawn before randomized.",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG002",
+                  "comment": "15 didn't meet inclusion criteria. 3 withdrew before randomized. 1 withdrawn before randomized.",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "finished Aim 2",
+                  "numSubjects": "8"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "finished Aim 1",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG002",
+                  "comment": "finished Aim 3",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "2 (Enalapril 5mg)",
+          "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior ."
+        },
+        {
+          "id": "BG001",
+          "title": "1 (Placebo)",
+          "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior."
+        },
+        {
+          "id": "BG002",
+          "title": "3 (Enalapril 10mg)",
+          "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior."
+        },
+        {
+          "id": "BG003",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "8"
+            },
+            {
+              "groupId": "BG001",
+              "value": "9"
+            },
+            {
+              "groupId": "BG002",
+              "value": "7"
+            },
+            {
+              "groupId": "BG003",
+              "value": "24"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "23"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "42",
+                      "spread": "9.8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "44",
+                      "spread": "13.9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "41",
+                      "spread": "9.1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "43",
+                      "spread": "2.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "11"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in MAP During Placebo",
+          "description": "The change in mean arterial pressure (MAP) in response to placebo or enalapril after pretreatment with 5 days of placebo",
+          "reportingStatus": "POSTED",
+          "anticipatedPostingDate": "2011-06",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "mmHg",
+          "timeFrame": "just prior to drug administration and 8 hours after drug administration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "2 (Enalapril 5mg)",
+              "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior ."
+            },
+            {
+              "id": "OG001",
+              "title": "1 (Placebo)",
+              "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior."
+            },
+            {
+              "id": "OG002",
+              "title": "3 (Enalapril 10mg)",
+              "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.9",
+                      "spread": "2.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2.7",
+                      "spread": "2.1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-7.9",
+                      "spread": "2.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change in MAP During Sitagliptin",
+          "description": "Mean change in mean arterial pressure in response to placebo or enalapril in the presence of 5 days of sitagliptin 100mg/day",
+          "reportingStatus": "POSTED",
+          "anticipatedPostingDate": "2011-06",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "mmHg",
+          "timeFrame": "just prior to drug administration and 8 hours following treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "2 (Enalapril 5mg)",
+              "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior ."
+            },
+            {
+              "id": "OG001",
+              "title": "1 (Placebo)",
+              "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior."
+            },
+            {
+              "id": "OG002",
+              "title": "3 (Enalapril 10mg)",
+              "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-5.7",
+                      "spread": "2.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-2.3",
+                      "spread": "2.0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-0.9",
+                      "spread": "2.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "2 years.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "2 (Enalapril 5mg)",
+          "description": "Subjects received Enalapril 5mg on study day and a placebo pill for 5 days prior or subjects received enalapril 5mg on study day and sitagliptin 100mg/day for 5 days prior .",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 8,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 8
+        },
+        {
+          "id": "EG001",
+          "title": "1 (Placebo)",
+          "description": "Subjects received a placebo pill on study day and received a placebo pill for 5 days prior or subjects received a Placebo pill on study day and sitagliptin 100mg for 5 days prior.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 9,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 9
+        },
+        {
+          "id": "EG002",
+          "title": "3 (Enalapril 10mg)",
+          "description": "Subjects received Enalapril 10mg on study day and a placebo pill for 5 days prior, or subjects received Enalapril 10mg on study day and sitagliptin 100mg for 5 days prior.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 7,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 7
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Nancy J. Brown, M.D.",
+        "organization": "Vanderbilt University School of Medicine",
+        "email": "nancy.j.brown@vanderbilt.edu",
+        "phone": "615-343-8701"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D024821",
+          "term": "Metabolic Syndrome"
+        },
+        {
+          "id": "D006973",
+          "term": "Hypertension"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007333",
+          "term": "Insulin Resistance"
+        },
+        {
+          "id": "D006946",
+          "term": "Hyperinsulinism"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004656",
+          "term": "Enalapril"
+        },
+        {
+          "id": "D000068900",
+          "term": "Sitagliptin Phosphate"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004151",
+          "term": "Dipeptides"
+        },
+        {
+          "id": "D009842",
+          "term": "Oligopeptides"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D014230",
+          "term": "Triazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011719",
+          "term": "Pyrazines"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

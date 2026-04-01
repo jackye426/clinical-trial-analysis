@@ -1,0 +1,1488 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02285855",
+      "orgStudyIdInfo": {
+        "id": "2014-0255"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "NCI-2015-00287",
+          "type": "REGISTRY",
+          "domain": "NCI CTRP"
+        }
+      ],
+      "organization": {
+        "fullName": "M.D. Anderson Cancer Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Metformin in Non Small Cell Lung Cancer (NSCLC)",
+      "officialTitle": "Tumor Mutation Status Will Predict Metabolic Response to Metformin in Non Small Cell Lung Cancer (NSCLC)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Poor Accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-02-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-01-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-01-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-11-05",
+      "studyFirstSubmitQcDate": "2014-11-05",
+      "studyFirstPostDateStruct": {
+        "date": "2014-11-07",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2019-10-08",
+      "resultsFirstSubmitQcDate": "2019-12-17",
+      "resultsFirstPostDateStruct": {
+        "date": "2020-01-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-12-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-01-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "M.D. Anderson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical research study is to learn if giving metformin in combination with radiation therapy is more effective than radiation therapy alone. In this study, participants will receive either metformin or a placebo. A placebo is not a drug. It looks like the study drug but is not designed to treat any disease or illness. It is designed to be compared with a study drug to learn if the study drug has any real effect.\n\nThis is an investigational study. Metformin is FDA approved for the treatment of diabetes. Its use in this study to be given with radiation therapy to treat lung cancer is investigational. The study doctor can explain how the study drug is designed to work.\n\nUp to 70 participants will be enrolled in this study. All will take part at MD Anderson."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Lung Cancer",
+        "Non small cell lung cancer",
+        "Stereotactic body radiotherapy",
+        "SBRT",
+        "XRT",
+        "Radiation therapy",
+        "Metformin",
+        "Metformin ER",
+        "Placebo",
+        "Sugar pill",
+        "Lung adenocarcinoma",
+        "Genotypes",
+        "Genetic mutations"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Stereotactic body Radiotherapy (SBRT) + Metformin",
+          "type": "EXPERIMENTAL",
+          "description": "Participants randomized to Metformin treatment receive Metformin for 3 weeks prior to SBRT treatment and for 1 week during SBRT treatment. Metformin administered at a dose of 2000 mg by mouth in divided dose daily (500 mg am, 1000 mg noon, 500 mg pm). To reduce GI toxicity, participants start Metformin at 1000 mg daily in a divided dose (500mg am, 500 mg pm) for 1 week. SBRTdelivered per standard of care practice.",
+          "interventionNames": [
+            "Drug: Metformin",
+            "Radiation: Stereotactic body Radiotherapy (SBRT)"
+          ]
+        },
+        {
+          "label": "Stereotactic Body Radiotherapy (SBRT) + Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants randomized to placebo treatment 3 weeks prior to SBRT treatment and for 1 week during SBRT treatment. Placebo administered by mouth three times a day. SBRT delivered per standard of care practice.",
+          "interventionNames": [
+            "Other: Placebo",
+            "Radiation: Stereotactic body Radiotherapy (SBRT)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Metformin",
+          "description": "Metformin treatment given at a dose of 2000 mg by mouth in divided dose daily (500 mg am, 1000 mg noon, 500 mg pm). To reduce GI toxicity, participants start Metformin at 1000 mg daily in a divided dose (500mg am, 500 mg pm) for 1 week.",
+          "armGroupLabels": [
+            "Stereotactic body Radiotherapy (SBRT) + Metformin"
+          ],
+          "otherNames": [
+            "Metformin ER"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "Placebo treatment given 3 weeks prior to SBRT treatment and for 1 week during SBRT treatment. Placebo administered by mouth three times a day.",
+          "armGroupLabels": [
+            "Stereotactic Body Radiotherapy (SBRT) + Placebo"
+          ],
+          "otherNames": [
+            "Sugar pill"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Stereotactic body Radiotherapy (SBRT)",
+          "description": "SBRT delivered per standard of care practice as determined by participant's physician.",
+          "armGroupLabels": [
+            "Stereotactic Body Radiotherapy (SBRT) + Placebo",
+            "Stereotactic body Radiotherapy (SBRT) + Metformin"
+          ],
+          "otherNames": [
+            "SBRT",
+            "XRT"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "RECIST and PERCIST Tumor Response",
+          "description": "The primary objective is the effect of metformin on response in NSCLC patients treated with hypofractionated RT. All patients will receive FDG-PET/CT scan at baseline (prior to metformin start), prior to RT and at 6 months (+/- 30 days) following RT. PET/CT imaging using \\[18F\\]-2-fluoro-2-deoxyglucose positron emission tomography (18F-FDG), using a standard approved radiopharmaceutical dose and administration selected by the nuclear medicine physician (120 min). Response will be determined at 6 months post-treatment via relative change from pre-treatment tumor by Response Evaluation Criteria in Solid Tumor (RECIST) by complete response (CR), partial response (PR) and stable disease (SD) and PET Response Criteria in Solid Tumors (PERCIST) by stable metabolic disease (SMD), progressive metabolic disease (PMD) and complete metabolic response(CMR).",
+          "timeFrame": "From baseline (prior to metformin start) to Post-Radiotherapy (RT) Treatment, assessed up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with pathologic diagnosis of lung NSCLC or squamous cell carcinoma.\n2. Patients are to be treated with hypofractionated RT.\n3. Patient is not a surgical candidate due to medical comorbidities determined by a thoracic surgeon or patient refusal\n4. Patient plans to receive treatment at MD Anderson\n5. Patients must sign informed consent\n6. Patient must have adequate renal function within 30 days prior to registration, defined as serum creatinine within normal institutional limits or creatinine clearance at least 60 ml/min\n\nExclusion Criteria:\n\n1. Patient has: random glucose \\>200 mg/dl or is taking an oral hypoglycemic agent or insulin at the time of study entry\n2. Patient has a history of lactic acidosis, chronic kidney disease or a creatinine \\>/= 1.2 mg/dl\n3. Women who are pregnant or breast feeding, as treatment involves unforeseeable risks to the participant, embryo, fetus, or nursing infant\n4. Patients with history of allergic reaction to metformin",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Stephen G. Chun, MD",
+          "affiliation": "M.D. Anderson Cancer Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "31990759",
+          "type": "DERIVED",
+          "citation": "Chun SG, Liao Z, Jeter MD, Chang JY, Lin SH, Komaki RU, Guerrero TM, Mayo RC, Korah BM, Koshy SM, Heymach JV, Koong AC, Skinner HD. Metabolic Responses to Metformin in Inoperable Early-stage Non-Small Cell Lung Cancer Treated With Stereotactic Radiotherapy: Results of a Randomized Phase II Clinical Trial. Am J Clin Oncol. 2020 Apr;43(4):231-235. doi: 10.1097/COC.0000000000000632."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "University of Texas MD Anderson Cancer Center Website",
+          "url": "http://www.mdanderson.org"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "A total of 27 patients were consented to this study, but 9 patients withdrew consent prior to protocol medication or treatment. 18 patients randomized and treated under this protocol.",
+      "recruitmentDetails": "A total of 18 lung non-small cell lung cancer (NSCLC) patients were consented and randomized. Eligible criteria: pathologic diagnosis of AJCC Stage I-II, cT1-T2N0M0, can be treated with hypofractionated radiotherapy, not a surgical candidate, have adequate renal function within 30 days prior to registration, and plans to receive treatment at MDACC.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Metformin Arm",
+          "description": "Patients randomized to metformin arm will receive 3 weeks of daily metformin (500 mg, am, 1000 mg, noon, 500 mg, pm) and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with metformin."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo Arm",
+          "description": "Patients randomized to placebo treatment will receive 3 weeks of daily placebo and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with placebo."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Randomized",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "14"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "A total of 18 stage I non-small cell lung cancer (NSCLC) patients were consented and randomized. Metformin Arm 16 patients and Placebo Arm 2 patients.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Metformin Arm",
+          "description": "Patients randomized to metformin arm will receive 3 weeks of daily metformin (500 mg, am, 1000 mg, noon, 500 mg, pm) and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with metformin."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo Arm",
+          "description": "Patients randomized to placebo treatment will receive 3 weeks of daily placebo and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with placebo."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "16"
+            },
+            {
+              "groupId": "BG001",
+              "value": "2"
+            },
+            {
+              "groupId": "BG002",
+              "value": "18"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "Years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "73.3",
+                      "lowerLimit": "52",
+                      "upperLimit": "84"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "69.3",
+                      "lowerLimit": "68",
+                      "upperLimit": "71"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "71.3",
+                      "lowerLimit": "52",
+                      "upperLimit": "84"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "16"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "16"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Total 15 patients completed treatment under the protocol and evaluable for data analysis.",
+          "description": "Three patients can not complete the treatment ( Metformin Arm in 2 and Placebo Arm in 1). There were 15 patients completed treatment. Randomized to placebo in 1 and to metformin in 14. American Joint Committee on Cancer \\[AJCC\\] 7th Ed: Stage IA: T1a, b N0 M0 Stage IB: T2a N0 M0 , T1a: primary tumor ≤2 cm, T1b: primary tumor \\>2-3 cm, T2a: primary tumor \\>3-5 cm, The earlier TNM staging, the better treatment outcome",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "(AJJC) Disease Stage 1A",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "(AJJC) Disease Stage 1B",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "(AJJC) Disease T Stage T1a",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "(AJJC) Disease T Stage T1b",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "(AJJC) Disease T Stage T2a",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tumor Histology Adenocarcinoma",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tumor Histology Squamous Cell Carcinoma",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tumor Histology Poorly differentiated carcinoma",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "RECIST and PERCIST Tumor Response",
+          "description": "The primary objective is the effect of metformin on response in NSCLC patients treated with hypofractionated RT. All patients will receive FDG-PET/CT scan at baseline (prior to metformin start), prior to RT and at 6 months (+/- 30 days) following RT. PET/CT imaging using \\[18F\\]-2-fluoro-2-deoxyglucose positron emission tomography (18F-FDG), using a standard approved radiopharmaceutical dose and administration selected by the nuclear medicine physician (120 min). Response will be determined at 6 months post-treatment via relative change from pre-treatment tumor by Response Evaluation Criteria in Solid Tumor (RECIST) by complete response (CR), partial response (PR) and stable disease (SD) and PET Response Criteria in Solid Tumors (PERCIST) by stable metabolic disease (SMD), progressive metabolic disease (PMD) and complete metabolic response(CMR).",
+          "populationDescription": "Three participants did not complete the treatment ( Metformin Arm in 2 and Placebo Arm in 1). 15 participants randomized and completed ( Placebo Arm in 1 and Metformin Arm in 14). One participant died prior post treatment 6 months evaluation.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From baseline (prior to metformin start) to Post-Radiotherapy (RT) Treatment, assessed up to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Metformin Arm",
+              "description": "Patients randomized to metformin arm will receive 3 weeks of daily metformin (500 mg, am, 1000 mg, noon, 500 mg, pm) and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with metformin."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo Arm",
+              "description": "Patients randomized to placebo treatment will receive 3 weeks of daily placebo and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with placebo."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "14"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Mid-treatment RECIST tumor response (SD)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post-treatment (6 mo.) RECIST tumor response(CR)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post-treatment (6 mo.) RECIST tumor response(PR)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post-treatment (6 mo.) RECIST tumor response(SD)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mid-treamtment PERCIST tumor response: (SMD)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mid-treamtment PERCIST tumor response: (PMD)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mid-treamtment PERCIST tumor response: (PMR)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post- treatment (6 mo.) PERCIST (CMR)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post- treatment (6 mo.) PERCIST (PMD)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Post- treatment (6 mo.) PERCIST (PMR)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "From the time of registration through study completion and follow up, assessed up to 6 months",
+      "description": "Adverse Events report based on Common Terminology Criteria for Adverse Events, version 4.0 (CTCAE 4.0). All in the study patient encounter or treatment areas should have access to a copy of these criteria from the start of protocol treatment. Attributable to the protocol treatment (definitely, probably, or possibly related) should be reported as well.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Metformin Arm",
+          "description": "Patients randomized to metformin arm will receive 3 weeks of daily metformin (500 mg, am, 1000 mg, noon, 500 mg, pm) and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with metformin.",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 14,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 14,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 14
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo Arm",
+          "description": "Patients randomized to placebo treatment will receive 3 weeks of daily placebo and then SBRT to a total dose of 50-70 Gy in 4-15 daily treatment fractions with placebo.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 1,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE 4.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 14
+            },
+            {
+              "groupId": "EG001",
+              "numAtRisk": 1
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Stephen Chun/Assistant Professor, Radiation Oncology",
+        "organization": "UT MD Anderson Cancer Center",
+        "email": "sgchun@mdanderson.org",
+        "phone": "713- 563-9600"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2017-01-26",
+          "uploadDate": "2019-10-08T17:06",
+          "filename": "Prot_000.pdf",
+          "size": 427692
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2017-01-26",
+          "uploadDate": "2019-10-08T17:07",
+          "filename": "SAP_001.pdf",
+          "size": 99094
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D000077192",
+          "term": "Adenocarcinoma of Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008687",
+          "term": "Metformin"
+        },
+        {
+          "id": "D000073893",
+          "term": "Sugars"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001645",
+          "term": "Biguanides"
+        },
+        {
+          "id": "D006146",
+          "term": "Guanidines"
+        },
+        {
+          "id": "D000578",
+          "term": "Amidines"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

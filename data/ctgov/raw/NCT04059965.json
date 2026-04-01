@@ -1,0 +1,311 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04059965",
+      "orgStudyIdInfo": {
+        "id": "P0534218"
+      },
+      "organization": {
+        "fullName": "University of California, San Francisco",
+        "class": "OTHER"
+      },
+      "briefTitle": "AntiCoagulation Tracking InterVention and Evaluation",
+      "officialTitle": "AntiCoagulation Tracking InterVention and Evaluation: Using a Customized Panel Management Platform to Improve Outcomes for Patients on Anticoagulation",
+      "acronym": "ACTIVE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-08",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-10-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-09-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2025-09-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-05-27",
+      "studyFirstSubmitQcDate": "2019-08-15",
+      "studyFirstPostDateStruct": {
+        "date": "2019-08-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-08-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-08-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of California, San Francisco",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Anticoagulants are a leading cause of acute injury from adverse drug events, leading to \\~20,000 serious injuries reported to the Food and Drug Administration per year and more than 220,000 emergency department visits annually. Therefore, we propose to implement a health information technology (HIT) population management tool at two distinct anticoagulation clinics that will allow the care team to assign and track tasks essential for timely patient monitoring. We will examine its effect on anticoagulation management outcomes through a randomized trial, hypothesizing that such interventions can be effective as well as cost-effective strategies to improve patient safety in the context of anticoagulation management services."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anticoagulation",
+        "Atrial Fibrillation",
+        "Atrial Flutter",
+        "Pulmonary Embolus/Emboli",
+        "Deep Vein Thrombosis",
+        "Stroke",
+        "Hypercoagulability"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Intervention Arm",
+          "type": "EXPERIMENTAL",
+          "description": "This cohort of patients will receive panel management through a customize software that integrates with the electronic health record",
+          "interventionNames": [
+            "Other: Panel Management for Anticoagulation Therapy"
+          ]
+        },
+        {
+          "label": "Control Arm",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "This cohort of patients will receive usual care",
+          "interventionNames": [
+            "Other: Usual Care"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Panel Management for Anticoagulation Therapy",
+          "description": "Patients in the intervention arm will receive notifications reminding them of upcoming labs and appointments. We hypothesize this will improve adherence and therapeutic control and reduce risk for bleeds and/or strokes",
+          "armGroupLabels": [
+            "Intervention Arm"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Usual Care",
+          "description": "Patients will receive standard, protocolized care in their respective anticoagulation clinics",
+          "armGroupLabels": [
+            "Control Arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time in Therapeutic Range",
+          "description": "Using the Rosendaal method, we will assess the proportion of the treatment duration that the patient's International Normalized Ratio is within the goal therapeutic range.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Proportion Time in Range",
+          "description": "Simple ratio of proportion of time patient's International Normalized Ratio is in goal range.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Time from initiation to therapeutic INR (TWTR)",
+          "description": "Time to achieve first therapeutic international normalized ratio",
+          "timeFrame": "Study Period (average of 2 years)"
+        },
+        {
+          "measure": "Adverse events",
+          "description": "Incidence of bleeds, deep vein thrombosis, pulmonary embolism, and stroke)",
+          "timeFrame": "Study Period (average of 2 years)"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Time from out-of-range to patient contact (T2C)",
+          "description": "Time it takes clinicians to respond to abnormal test results",
+          "timeFrame": "Study Period (average of 2 years)"
+        },
+        {
+          "measure": "Adherence to monitoring guidelines",
+          "description": "Proportion of patients who receive follow-up in a timely manner as defined by treatment guidelines",
+          "timeFrame": "Study Period (average of 2 years)"
+        },
+        {
+          "measure": "Attendance/ no-show rate",
+          "description": "Rate of missed appointments",
+          "timeFrame": "Study Period (average of 2 years)"
+        },
+        {
+          "measure": "Timely discontinuation of treatment",
+          "description": "Timeliness of treatment duration assessed as percentage of time on therapy in excess of what was prescribed",
+          "timeFrame": "Study Period (average of 2 years)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults (age ≥18 years)\n* those prescribed an anticoagulation medication at Zuckerberg San Francisco General Hospital or University of California, San Francisco Health\n\nExclusion Criteria:\n\n* Minors (age\\<18)\n* those not prescribed anticoagulation medication at ZSFG or UCSF Health",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Urmimala Sarkar, MD, MPH",
+          "affiliation": "University of California, San Francisco",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001281",
+          "term": "Atrial Fibrillation"
+        },
+        {
+          "id": "D001282",
+          "term": "Atrial Flutter"
+        },
+        {
+          "id": "D011655",
+          "term": "Pulmonary Embolism"
+        },
+        {
+          "id": "D004617",
+          "term": "Embolism"
+        },
+        {
+          "id": "D020246",
+          "term": "Venous Thrombosis"
+        },
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D019851",
+          "term": "Thrombophilia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001145",
+          "term": "Arrhythmias, Cardiac"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D016769",
+          "term": "Embolism and Thrombosis"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D013927",
+          "term": "Thrombosis"
+        },
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

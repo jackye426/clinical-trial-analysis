@@ -1,0 +1,310 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00513864",
+      "orgStudyIdInfo": {
+        "id": "3919"
+      },
+      "organization": {
+        "fullName": "Children's National Research Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Assessment of Opioid Analgesia in Sickle Cell",
+      "officialTitle": "Non-Invasive Assessment of Opioid Analgesia in Children With Sickle Cell Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2006-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2012-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2012-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2007-08-08",
+      "studyFirstSubmitQcDate": "2007-08-08",
+      "studyFirstPostDateStruct": {
+        "date": "2007-08-09",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-12-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-12-23",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Julia Finkel",
+        "investigatorTitle": "MD",
+        "investigatorAffiliation": "Children's National Research Institute"
+      },
+      "leadSponsor": {
+        "name": "Children's National Research Institute",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "To develop and validate a non-invasive, in vivo, phenotyping method for CYP2D6 using the non-injurious neuroselective electrical stimulation technique: pain perception threshold/pain tolerance threshold (PPT/PTT) in children and adolescents with sickle cell disease.",
+      "detailedDescription": "Codeine is a pro-drug with its analgesic activity being dependent on the metabolism of codeine to morphine. The metabolism of codeine to morphine is catalyzed by the cytochrome P450 enzyme 2D6 (CYP2D6) of which there are over 70 genetic variants leading to differing metabolic capabilities within populations. It is hypothesized that the changes in PPT/PTT will vary based on the individuals ability to convert morphine to codeine.\n\nIneffective analgesic management of patients with sickle cell disease remains a major problem in the management of the disorder in both adults and children. The pharmacological treatment of acute and chronic pain conditions resulting from vaso-occlusive crises in children with sickle cell disease typically involves the use of opioids. In the outpatient setting, this is most commonly achieved with administration of codeine and/or tramadol, both substrates of cytochrome P450 2D6 (CYP2D6). Currently these drugs are used in this patient population without any information concerning the patient's capacity to metabolize these CYP2D6 substrates which may lead to over and under treatment of pain depending on their CYP2D6 activity. The proposed objectives in this application will address this issue by the development of a pharmacodynamic assessment tool that will objectively assess the response to morphine in terms of analgesic response (pharmacodynamic assessment). This new tool might also serve as a non-invasive technique for CYP2D6 phenotyping if CYP2D6 substrates are used for pain therapy by assessing specifically morphine response. Development of this novel assessment tool will result in improved opioid analgesic therapy in this population. Future anticipated studies will examine the application of this technique in the determination of opioid tolerance and hyperalgesia."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Sickle Cell Disease"
+      ],
+      "keywords": [
+        "Opioid Analgesics",
+        "Morphine",
+        "Codeine",
+        "Sickle Cell Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "CYP2D6-",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "This arm consists of subjects that are poor metabolizers (PM) and intermediate metabolizers (IM).",
+          "interventionNames": [
+            "Drug: Dextromethorphan",
+            "Drug: Codeine",
+            "Drug: Morphine"
+          ]
+        },
+        {
+          "label": "CYP2D6+",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Extensive metabolizers (EM) of codeine",
+          "interventionNames": [
+            "Drug: Dextromethorphan",
+            "Drug: Codeine",
+            "Drug: Morphine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Dextromethorphan",
+          "description": "one time dose - 0.3mg/kg PO",
+          "armGroupLabels": [
+            "CYP2D6+",
+            "CYP2D6-"
+          ],
+          "otherNames": [
+            "(+)-3-methoxy-17-methyl-9α,13α,14α-morphinan",
+            "DXM"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Codeine",
+          "description": "one time dose - 2mg/kg PO",
+          "armGroupLabels": [
+            "CYP2D6+",
+            "CYP2D6-"
+          ],
+          "otherNames": [
+            "3-methylmorphine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Morphine",
+          "description": "one time dose - 0.15mg/kg IV",
+          "armGroupLabels": [
+            "CYP2D6+",
+            "CYP2D6-"
+          ],
+          "otherNames": [
+            "MS Contin",
+            "MSIR"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pain Tolerance Threshold",
+          "description": "5 measurements over 8 hours; 2 separate days",
+          "timeFrame": "5 seconds"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The subject is 7 to 18 years of age\n* The subject is of African American descent\n* The subject has sickle cell disease (HbSS)\n* The subject has a history of vaso-occlusive crisis occurring within the 6 months prior to enrollment requiring opioid analgesia use\n* The subject is willing to remain at the research site for the duration of each study session.\n* The subject's parent / legal guardian has provided written informed consent to study participation\n* The subject has provided written assent to study participation\n\nExclusion Criteria:\n\n* The subject is a pregnant or lactation female (if post-menarchal, a negative pregnancy test must be confirmed on the day that any drug is administered (i.e., morphine, dextromethorphan or codeine)\n* The subject has a history of smoking\n* The subject has a history of alcohol use within the last 24 hours prior to testing session(s)\n* The subject has a medical history of neuropathic pain, gastrointestinal, hepatic or renal disease\n* The subject has a history of medication use including herbal therapies that are known to inhibit or induce CYP2D6 or morphine\n* The subject has known or suspected hypersensitivities / allergies to codeine, morphine or dextromethorphan\n* The subject is in active, vaso-occlusive crisis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "7 Years",
+      "maximumAge": "18 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Julia C. Finkel, M.D.",
+          "affiliation": "Children's National Medical Center-PPRU",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Children's National Medical Center",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "zip": "20010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000755",
+          "term": "Anemia, Sickle Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000745",
+          "term": "Anemia, Hemolytic, Congenital"
+        },
+        {
+          "id": "D000743",
+          "term": "Anemia, Hemolytic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006453",
+          "term": "Hemoglobinopathies"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003915",
+          "term": "Dextromethorphan"
+        },
+        {
+          "id": "D003061",
+          "term": "Codeine"
+        },
+        {
+          "id": "D009020",
+          "term": "Morphine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009019",
+          "term": "Morphinans"
+        },
+        {
+          "id": "D053610",
+          "term": "Opiate Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D006572",
+          "term": "Heterocyclic Compounds, Bridged-Ring"
+        },
+        {
+          "id": "D006576",
+          "term": "Heterocyclic Compounds, 4 or More Rings"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D010616",
+          "term": "Phenanthrenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D009022",
+          "term": "Morphine Derivatives"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

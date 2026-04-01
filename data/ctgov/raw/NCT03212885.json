@@ -1,0 +1,276 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03212885",
+      "orgStudyIdInfo": {
+        "id": "16-1443"
+      },
+      "organization": {
+        "fullName": "University of Colorado, Denver",
+        "class": "OTHER"
+      },
+      "briefTitle": "Stimulation of the Rostral Zona Incerta for Parkinson's Disease",
+      "officialTitle": "Deep Brain Stimulation (DBS) of the Rostral Zona Incerta (rZI) for Parkinson's Disease (PD): Clinical Efficacy and Evaluation of Adverse Effects"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-07-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-01-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-02-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-07-07",
+      "studyFirstSubmitQcDate": "2017-07-07",
+      "studyFirstPostDateStruct": {
+        "date": "2017-07-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-05-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-05-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Colorado, Denver",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Patients with Parkinson's Disease who undergo Deep Brain Stimulation surgery receive symptom relief due to electrical stimulation of the brain. The target for the stimulation, in many cases, is the subthalamic nucleus (STN). The brain area just above the STN is called the rostral Zona Incerta (rZI). The rZI may be a potential target for deep brain stimulation, in combination with the STN.",
+      "detailedDescription": "Deep brain stimulation (DBS) of an area of the brain called the subthalamic nucleus (STN) is an effective treatment in Parkinson's disease (PD). However, stimulating the STN can lead to unwanted side effects that involve muscle movements (dyskinesias) and behavior and mood problems. DBS of a different brain structure, called the rostral zona incerta (rZI), has been demonstrated to be as effective as stimulating the STN, without any unwanted side effects in several studies. However, there is great variability in reported efficacy and adverse effects of rZI stimulation likely due to challenges in locating this area in the brain. The goals of this study are 1) to develop an improved method for targeting the rZI 2) determine efficacy of rZI with STN stimulation compared with STN stimulation alone, 3) evaluate any stimulation adverse effects of combined stimulation of the rZI and STN."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Parkinson Disease"
+      ],
+      "keywords": [
+        "Deep Brain Stimulation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "STN Monopolar Stimulation",
+          "interventionNames": [
+            "Device: Deep Brain Stimulation"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "EXPERIMENTAL",
+          "description": "rZI + STN stimulation",
+          "interventionNames": [
+            "Device: Deep Brain Stimulation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Deep Brain Stimulation",
+          "description": "Electrode that provides electrical stimulation to deep brain structures for relief of Parkinson's Disease symptoms.",
+          "armGroupLabels": [
+            "1",
+            "2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Motor testing",
+          "description": "Blinded UPDRS testing",
+          "timeFrame": "1 week"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Dyskinesias",
+          "description": "Unified Dyskinesia Rating Scale",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Cognition",
+          "description": "Montreal Cognitive Assessment",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Depression",
+          "description": "Hamilton Depression Rating Scale",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Anxiety",
+          "description": "Hamilton Anxiety Rating Scale",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Suicide",
+          "description": "Columbia Suicide Severity Ratting Scale",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Non-motor features of Parkinson's disease",
+          "description": "Movement Disorder Society-UPDRS I",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Motor aspects of daily living",
+          "description": "Movement Disorder Society-UPDRS II",
+          "timeFrame": "1 week"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Parkinson's Disease,\n* No current deep brain stimulating electrodes\n\nExclusion Criteria:\n\n* Other movement disorders,\n* Parkinson's Disease with already implanted electrode.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Drew S Kern, MD",
+          "affiliation": "University of Colorado, Denver",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Colorado",
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010300",
+          "term": "Parkinson Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020734",
+          "term": "Parkinsonian Disorders"
+        },
+        {
+          "id": "D001480",
+          "term": "Basal Ganglia Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D009069",
+          "term": "Movement Disorders"
+        },
+        {
+          "id": "D000080874",
+          "term": "Synucleinopathies"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D046690",
+          "term": "Deep Brain Stimulation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004599",
+          "term": "Electric Stimulation Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

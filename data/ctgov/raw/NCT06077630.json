@@ -1,0 +1,223 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06077630",
+      "orgStudyIdInfo": {
+        "id": "4084"
+      },
+      "organization": {
+        "fullName": "Hospital General de Niños Pedro de Elizalde",
+        "class": "OTHER"
+      },
+      "briefTitle": "Non-attendance Prediction Models to Pediatric Outpatient Appointments",
+      "officialTitle": "Non-attendance to Pediatric Outpatient Appointments: Prevalence, Associated Factors and Prediction Models"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-10-05",
+      "studyFirstSubmitQcDate": "2023-10-05",
+      "studyFirstPostDateStruct": {
+        "date": "2023-10-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-11-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-11-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Mariano Esteban Ibarra",
+        "investigatorTitle": "Staff Pediatrician",
+        "investigatorAffiliation": "Hospital General de Niños Pedro de Elizalde"
+      },
+      "leadSponsor": {
+        "name": "Hospital General de Niños Pedro de Elizalde",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Non-attendance to pediatric outpatient appointments is a frequent and relevant public health problem.\n\nUsing different approaches it is possible to build non-attendance predictive models and these models can be used to guide strategies aimed at reducing no-shows. However, predictive models have limitations and it is unclear which is the best method to generate them. Regardless of the strategy used to build the predictive model, discrimination, measured as area under the curve, has a ceiling around 0.80. This implies that the models do not have a 100% discrimination capacity for no-show and therefore, in a proportion of cases they will be wrong. This classification error limits all models diagnostic performance and therefore, their application in real life situations. Despite all this, the limitations of predictive models are little explored.\n\nTaking into account the negative effects of non-attendance, the possibility of generating predictive models and using them to guide strategies to reduce non-attendance, we propose to generate non-attendance predictive models for outpatient appointments using traditional logistic regression and machine learning techniques, evaluate their diagnostic performance and finally, identify and characterize the population misclassified by predictive models."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Attendance, Patient",
+        "No-Show Patients"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 300000,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Attended appointments",
+          "description": "An appointment scheduled by a patient that was attended",
+          "interventionNames": [
+            "Other: No intervention"
+          ]
+        },
+        {
+          "label": "Not-attended appointments",
+          "description": "An appointment scheduled by a patient that was not-attended, regardless of the cause",
+          "interventionNames": [
+            "Other: No intervention"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "No intervention",
+          "description": "There is no intervention, observational study",
+          "armGroupLabels": [
+            "Attended appointments",
+            "Not-attended appointments"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Predictive Model non-attendance discrimination",
+          "description": "Area Under the ROC Curve",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Predictive Model non-attendance calibration",
+          "description": "Calibration chart with predicted vs observed probability.",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Predictive Model non-attendance diagnostic performance",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Characterize the appointments misclassified by predictive models (FP)",
+          "description": "False positive appointments prevalence",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Characterize the appointments misclassified by predictive models (FN)",
+          "description": "False negative appointments prevalence",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* pediatric outpatient appointments\n\nExclusion Criteria:\n\n* appointments generated for system benchmarking or appointments with missing data",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "maximumAge": "18 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ],
+      "studyPopulation": "All scheduled pediatric outpatient appointments between January 1 2017 and 31 december 2018 will be included. The sample will be randomized to allocate a generation cohort (two-thirds of the sample) and a validation cohort (one third of the sample).",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mariano Ibarra, MD, Mag",
+          "affiliation": "Hospital General de Niños Pedro de Elizalde",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Diego H Giunta, MD, MPH, PhD",
+          "affiliation": "Hospital Italiano de Buenos Aires",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Arda Yilal, Engineer",
+          "affiliation": "Karolinska Institutet",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Leticia Peroni, MD, Mag",
+          "affiliation": "Hospital Italiano de Buenos Aires",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Lucia Perez, MD",
+          "affiliation": "Hospital Italiano de Buenos Aires",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000067455",
+          "term": "No-Show Patients"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010349",
+          "term": "Patient Compliance"
+        },
+        {
+          "id": "D010342",
+          "term": "Patient Acceptance of Health Care"
+        },
+        {
+          "id": "D000074822",
+          "term": "Treatment Adherence and Compliance"
+        },
+        {
+          "id": "D015438",
+          "term": "Health Behavior"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

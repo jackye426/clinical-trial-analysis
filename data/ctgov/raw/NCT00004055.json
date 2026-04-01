@@ -1,0 +1,553 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00004055",
+      "orgStudyIdInfo": {
+        "id": "NCCTG-982052"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "CDR0000067251",
+          "type": "REGISTRY",
+          "domain": "PDQ (Physician Data Query)"
+        }
+      ],
+      "organization": {
+        "fullName": "Alliance for Clinical Trials in Oncology",
+        "class": "OTHER"
+      },
+      "briefTitle": "Topotecan, Paclitaxel, and Filgrastim in Treating Patients With Previously Untreated Extensive-Stage Small Cell Lung Cancer",
+      "officialTitle": "Phase II Trial of Oral Topotecan and Paclitaxel With G-CSF (Filgrastim) Support in Patients With Previously Untreated Extensive-Stage Small Cell Lung Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "1999-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2004-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2004-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "1999-12-10",
+      "studyFirstSubmitQcDate": "2004-06-02",
+      "studyFirstPostDateStruct": {
+        "date": "2004-06-03",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-07-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-07-13",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Alliance for Clinical Trials in Oncology",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die. Colony-stimulating factors such as filgrastim may increase the number of immune cells found in bone marrow or peripheral blood and may help a person's immune system recover from the side effects of chemotherapy.\n\nPURPOSE: Phase II trial to study the effectiveness of topotecan, paclitaxel, and filgrastim in treating patients who have previously untreated extensive-stage small cell lung cancer.",
+      "detailedDescription": "OBJECTIVES: I. Evaluate oral topotecan and paclitaxel in terms of toxicity and complete and partial response rate in patients with previously untreated extensive stage small cell lung cancer. II. Determine preliminary estimates of survival in this patient population in response to this regimen.\n\nOUTLINE: Patients receive oral topotecan on days 1-5 followed by paclitaxel IV over 3 hours on day 5. Beginning 24-48 hours after chemotherapy, patients receive filgrastim (G-CSF) subcutaneously daily for up to 10 days until blood counts recover. Treatment repeats every 4 weeks for 6 courses in the absence of disease progression. Patients who develop CNS progressive disease only should receive whole brain radiotherapy before continuing study treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "extensive stage small cell lung cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "topotecan + paclitaxel + filgrastim",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive oral topotecan on days 1-5 followed by paclitaxel IV over 3 hours on day 5. Beginning 24-48 hours after chemotherapy, patients receive filgrastim (G-CSF) subcutaneously daily for up to 10 days until blood counts recover. Treatment repeats every 4 weeks for 6 courses in the absence of disease progression. Patients who develop CNS progressive disease only should receive whole brain radiotherapy before continuing study treatment.",
+          "interventionNames": [
+            "Biological: filgrastim",
+            "Drug: paclitaxel",
+            "Drug: topotecan hydrochloride"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "filgrastim",
+          "armGroupLabels": [
+            "topotecan + paclitaxel + filgrastim"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "paclitaxel",
+          "armGroupLabels": [
+            "topotecan + paclitaxel + filgrastim"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "topotecan hydrochloride",
+          "armGroupLabels": [
+            "topotecan + paclitaxel + filgrastim"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "response rate",
+          "timeFrame": "Up to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "survival",
+          "timeFrame": "Up to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS: Histologically or cytologically confirmed previously untreated small cell lung cancer No mixed histology Extensive disease Metastatic disease outside the chest Contralateral supraclavicular nodes or contralateral hilar nodes outside a single radiation port OR Cytologically proven malignant pleural effusion Measurable or evaluable disease No untreated CNS metastases CNS metastases previously treated with whole brain radiotherapy allowed\n\nPATIENT CHARACTERISTICS: Age: 18 and over Performance status: ECOG 0-2 Life expectancy: Not specified Hematopoietic: Absolute neutrophil count at least 1,500/mm3 Platelet count at least 100,000/mm3 Hepatic: AST no greater than 5 times upper limit of normal (ULN) Alkaline phosphatase no greater than 5 times ULN Total bilirubin no greater than 1.5 times ULN OR Direct bilirubin normal Renal: Creatinine no greater than ULN OR Creatinine clearance at least 50 mL/min Cardiovascular: No uncontrolled angina pectoris No congestive heart failure within the past 3 months, unless ejection fraction greater than 40% No uncontrolled arrhythmias No myocardial infarction within the past 3 months Other: No significant infection No hypersensitivity to E. coli derivatives No other malignancy within the past 3 years except nonmelanoma skin cancer, carcinoma in situ of the cervix, or localized prostate cancer Not pregnant or nursing Fertile patients must use effective contraception\n\nPRIOR CONCURRENT THERAPY: Biologic therapy: Not specified Chemotherapy: At least 10 years since prior chemotherapy No prior nitrosourea based chemotherapy Endocrine therapy: Not specified Radiotherapy: See Disease Characteristics At least 10 years since prior thoracic radiotherapy No more than 3 fractions of prior thoracic radiotherapy for superior vena cava syndrome Prior palliative radiotherapy except to the chest allowed No prior radiotherapy to at least 20% bone marrow No concurrent radiotherapy (including thoracic), except whole brain radiotherapy for CNS progression Surgery: At least 3 weeks since prior major surgery",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "James R. Jett, MD",
+          "affiliation": "Mayo Clinic",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CCOP - Scottsdale Oncology Program",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "zip": "85259-5404",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          }
+        },
+        {
+          "facility": "CCOP - Illinois Oncology Research Association",
+          "city": "Peoria",
+          "state": "Illinois",
+          "zip": "61602",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          }
+        },
+        {
+          "facility": "CCOP - Carle Cancer Center",
+          "city": "Urbana",
+          "state": "Illinois",
+          "zip": "61801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.11059,
+            "lon": -88.20727
+          }
+        },
+        {
+          "facility": "CCOP - Cedar Rapids Oncology Project",
+          "city": "Cedar Rapids",
+          "state": "Iowa",
+          "zip": "52403-1206",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.00833,
+            "lon": -91.64407
+          }
+        },
+        {
+          "facility": "CCOP - Iowa Oncology Research Association",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "zip": "50309-1016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.60054,
+            "lon": -93.60911
+          }
+        },
+        {
+          "facility": "Siouxland Hematology-Oncology",
+          "city": "Sioux City",
+          "state": "Iowa",
+          "zip": "51101-1733",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.49999,
+            "lon": -96.40031
+          }
+        },
+        {
+          "facility": "CCOP - Wichita",
+          "city": "Wichita",
+          "state": "Kansas",
+          "zip": "67214-3882",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          }
+        },
+        {
+          "facility": "CCOP - Duluth",
+          "city": "Duluth",
+          "state": "Minnesota",
+          "zip": "55805",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 46.78327,
+            "lon": -92.10658
+          }
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "facility": "CentraCare Clinic",
+          "city": "Saint Cloud",
+          "state": "Minnesota",
+          "zip": "56303",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.5608,
+            "lon": -94.16249
+          }
+        },
+        {
+          "facility": "CCOP - Metro-Minnesota",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "zip": "55416",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.9483,
+            "lon": -93.34801
+          }
+        },
+        {
+          "facility": "CCOP - Missouri Valley Cancer Consortium",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68131",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "facility": "Quain & Ramstad Clinic, P.C.",
+          "city": "Bismarck",
+          "state": "North Dakota",
+          "zip": "58501",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 46.80833,
+            "lon": -100.78374
+          }
+        },
+        {
+          "facility": "CCOP - Merit Care Hospital",
+          "city": "Fargo",
+          "state": "North Dakota",
+          "zip": "58122",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 46.87719,
+            "lon": -96.7898
+          }
+        },
+        {
+          "facility": "Altru Health Systems",
+          "city": "Grand Forks",
+          "state": "North Dakota",
+          "zip": "58201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.92526,
+            "lon": -97.03285
+          }
+        },
+        {
+          "facility": "CCOP - Toledo Community Hospital Oncology Program",
+          "city": "Toledo",
+          "state": "Ohio",
+          "zip": "43623-3456",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66394,
+            "lon": -83.55521
+          }
+        },
+        {
+          "facility": "CCOP - Geisinger Clinical and Medical Center",
+          "city": "Danville",
+          "state": "Pennsylvania",
+          "zip": "17822-2001",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.96342,
+            "lon": -76.61273
+          }
+        },
+        {
+          "facility": "Rapid City Regional Hospital",
+          "city": "Rapid City",
+          "state": "South Dakota",
+          "zip": "57709",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.08054,
+            "lon": -103.23101
+          }
+        },
+        {
+          "facility": "CCOP - Sioux Community Cancer Consortium",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "zip": "57105-1080",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "20960500",
+          "type": "BACKGROUND",
+          "citation": "Foster NR, Qi Y, Shi Q, Krook JE, Kugler JW, Jett JR, Molina JR, Schild SE, Adjei AA, Mandrekar SJ. Tumor response and progression-free survival as potential surrogate endpoints for overall survival in extensive stage small-cell lung cancer: findings on the basis of North Central Cancer Treatment Group trials. Cancer. 2011 Mar 15;117(6):1262-71. doi: 10.1002/cncr.25526. Epub 2010 Oct 19."
+        },
+        {
+          "pmid": "16755177",
+          "type": "RESULT",
+          "citation": "Molina JR, Jett JR, Foster N, Lair BS, Carroll TJ, Tazelaar HD, Hillman S, Mailliard JA, Bernath AM Jr, Nikcevich D. Phase II NCCTG trial of oral topotecan and paclitaxel with G-CSF (filgrastim) support in patients with previously untreated extensive-stage small cell lung cancer. Am J Clin Oncol. 2006 Jun;29(3):246-51. doi: 10.1097/01.coc.0000217566.11742.b5."
+        },
+        {
+          "type": "RESULT",
+          "citation": "Jett JR, Bernath AM Jr, Hillman SL, et al.: Oral topotecan and paclitaxel with G-CSF support in patients with untreated extensive stage small cell (ED-SCLC): a phase II trial of the NCCTG. [Abstract] Proceedings of the American Society of Clinical Oncology 21: A-1301, 2002."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069585",
+          "term": "Filgrastim"
+        },
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D016179",
+          "term": "Granulocyte Colony-Stimulating Factor"
+        },
+        {
+          "id": "D003115",
+          "term": "Colony-Stimulating Factors"
+        },
+        {
+          "id": "D006023",
+          "term": "Glycoproteins"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D016298",
+          "term": "Hematopoietic Cell Growth Factors"
+        },
+        {
+          "id": "D016207",
+          "term": "Cytokines"
+        },
+        {
+          "id": "D036341",
+          "term": "Intercellular Signaling Peptides and Proteins"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        },
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,246 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02928744",
+      "orgStudyIdInfo": {
+        "id": "2011/43"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2011-A00964-37",
+          "type": "OTHER",
+          "domain": "AFSSAPS"
+        }
+      ],
+      "organization": {
+        "fullName": "Hopital Foch",
+        "class": "OTHER"
+      },
+      "briefTitle": "Evaluation of the Reversibility of the Bronchial Obstruction by Impulse Oscillometry Technique in Chronic Obstructive Pulmonary Disease (COPD): Correlation With Functional Features Measured by Plethysmography and Dyspnoea",
+      "acronym": "OSCILLOREVERS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Recruitment difficulties",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-12"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-10-07",
+      "studyFirstSubmitQcDate": "2016-10-07",
+      "studyFirstPostDateStruct": {
+        "date": "2016-10-10",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-10-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-10-12",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Hopital Foch",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Limitation of expiratory flows is considered as the main determiner of dynamic distension and dyspnoea in chronic obstructive pulmonary disease (COPD). The analysis of proximal and distal resistances should allow to better appreciate the functional impact.\n\nThis study should also allow to specify the best parameters in respiratory functional explorations useful for the follow-up in COPD and to specify the relevance of functional indications other than the forced expiration volume at 1 second (FEV1) or the functional residual capacity (FRC) to estimate in a more relevant way the clinical improve with the increase of the therapeutic load (increase of posology, association of two bronchodilatators, addition of an anti-inflammatory drug, thus etc…) at already handled patients suffering from a persistent dyspnoea insufficiently relieved."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "COPD"
+      ],
+      "keywords": [
+        "Resistance",
+        "Forced oscillations",
+        "Dyspnea"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "COPD",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Other: COPD"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "COPD",
+          "description": "Plethysmography",
+          "armGroupLabels": [
+            "COPD"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "COPD",
+          "description": "Forced oscillations",
+          "armGroupLabels": [
+            "COPD"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of obstruction reversibility",
+          "timeFrame": "2 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* COPD with dyspnoea with Medical Research Council scale (MRC) \\>1,\n* No exacerbation for 6 weeks\n* No bronchodilatator short action(share) (ß 2 agonist or ipratropium) within 6 hours before the respiratory evaluation and the test of reversibility.\n* Patient under current treatment (ß2 long-acting agonist (LABA) or anticholinergic long-acting (LLAMA(LAMA)) or LABA-corticoid association inhaled (CSI), or triples LABA-CSI-LAMA association) stable for at least 4 weeks, and taken for at least the 1 hour the day of the visit\n* Having given a written consent\n\nExclusion Criteria:\n\n* Patient Under 18\n* Other respiratory illness\n* Clinically significant left cardiac failure\n* Obesity with BMI \\> 35 kg / m2)\n* Unable to perform respiratory evaluations\n* Contraindication to the salbutamol or to the ipratropium bromide or to one of its components\n* Pregnant or breast-feeding woman\n* Unable to agree\n* No social security scheme",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Hélène Neveu",
+          "affiliation": "Hôpital Foch",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHRU",
+          "city": "Lille",
+          "zip": "59000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Hôpital Foch",
+          "city": "Suresnes",
+          "zip": "92150",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.87143,
+            "lon": 2.22929
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "38280281",
+          "type": "DERIVED",
+          "citation": "Le Rouzic O, Picaud M, Salvator H, Bautin N, Devillier P, Perez T. Residual reversibility in COPD patients already on long-acting bronchodilator: The OscilloRevers Study. Respir Med Res. 2024 Jun;85:101082. doi: 10.1016/j.resmer.2023.101082. Epub 2024 Jan 26."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D029424",
+          "term": "Pulmonary Disease, Chronic Obstructive"
+        },
+        {
+          "id": "D004417",
+          "term": "Dyspnea"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

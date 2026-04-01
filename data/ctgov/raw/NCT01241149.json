@@ -1,0 +1,169 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01241149",
+      "orgStudyIdInfo": {
+        "id": "CIP# 10.0090"
+      },
+      "organization": {
+        "fullName": "United States Naval Medical Center, Portsmouth",
+        "class": "FED"
+      },
+      "briefTitle": "Prospective Evaluation of Symptom Resolution in Acid Versus Non-acid Reflux Disease Following Anti-reflux Surgery",
+      "officialTitle": "Prospective Evaluation of Symptom Resolution in Acid Versus Non-acid Reflux Disease Following Anti-reflux Surgery."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unable to recruit a sufficient number of subjects.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-03-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-03-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-11-15",
+      "studyFirstSubmitQcDate": "2010-11-15",
+      "studyFirstPostDateStruct": {
+        "date": "2010-11-16",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2025-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "United States Naval Medical Center, Portsmouth",
+        "class": "FED"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Gastroesophageal reflux disease (GERD) is a common ailment affecting a significant portion of the US population. With the advent and increased use of esophageal impedance monitoring, both acid and nonacid reflux disease can be better diagnosed and treated. Patients with severe symptoms or symptoms refractory to medical management may be offered anti-reflux surgery for optimal treatment. Though there are a handful of studies evaluating the efficacy of anti-reflux surgery on those patients with acid or non-acid related reflux disease, the comparison between acid and non-acid reflux disease following surgery is lacking. We propose a prospective study comparing clinical outcomes from those patients with acid versus non-acid reflux disease following anti-reflux surgery with the use of validated and disease specific quality of life surveys."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-acid Reflux Disease"
+      ],
+      "keywords": [
+        "Nissen fundoplication",
+        "non-acid reflux disease",
+        "anti-reflux surgery"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Normal pH, abnormal Impedance",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "After 24hr pH-metry and impedance, those patients with normal pH (i.e. DeMeester score \\<14.7) but with abnormal impedance scores will be offered anti-reflux surgery",
+          "interventionNames": [
+            "Procedure: anti-reflux surgery"
+          ]
+        },
+        {
+          "label": "Abnormal pH",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "After 24hr pH-metry and impedance, those with abnormal pH scores (i.e. DeMeester score \\>14.7)will be offered anti-reflux surgery",
+          "interventionNames": [
+            "Procedure: anti-reflux surgery"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "anti-reflux surgery",
+          "description": "Anti-reflux surgery (Laparoscopic Nissen Fundoplication)",
+          "armGroupLabels": [
+            "Abnormal pH",
+            "Normal pH, abnormal Impedance"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Effectiveness of anti-reflux surgery",
+          "description": "To prospectively evaluate the effectiveness of anti-reflux surgery, as measured by symptom reduction, in the treatment of nonacid reflux disease compared prospectively with acid reflux disease.",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who are offered anti-reflux surgical treatment with elevated DeMeester scores or with low (less than 14.7) DeMeester scores, but with positive impedance scores (positive symptom index associated with reflux episodes).\n\nExclusion Criteria:\n\n* • Previous major upper gastrointestinal surgery (includes esophagus, stomach, and duodenum) - previous cholecystectomy (gallbladder removal) is not considered a major upper GI surgery\n\n  * Presence of paraesophageal hernia (type II - type IV)\n  * Presence of large hiatal hernia \\>5cm\n  * Presence of peptic strictures\n  * History of severe esophageal motility disorders such as:\n\n    * achalasia\n    * diffuse esophageal spasms\n    * scleroderma\n    * poorly-controlled diabetes mellitus\n    * autonomic or peripheral neuropathy\n    * myopathy\n  * Pregnancy (As a standard operating procedure, women of child-bearing age will undergo a urine pregnancy test the morning of surgery because anti-reflux surgery is considered an elective case, where pregnancy is a relative contraindication.)\n  * BMI greater than 40\n  * Undergoes Collis gastroplasty during surgery\n  * Conversion to an open procedure\n  * Age less than 18 years old",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "17 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ellie Mentler, MD",
+          "affiliation": "United States Naval Medical Center, Portsmouth",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Naval Medical Center Portsmouth",
+          "city": "Portsmouth",
+          "state": "Virginia",
+          "zip": "23708",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.83543,
+            "lon": -76.29827
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,269 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02756715",
+      "orgStudyIdInfo": {
+        "id": "KUH1160100"
+      },
+      "organization": {
+        "fullName": "Konkuk University Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Effect of Anesthetics Agents on Vascular Injury and Level of Syndecan-1 During Knee Surgery",
+      "officialTitle": "The Effect of Anesthetics Agents on Vascular Injury and Level of Syndecan-1 During Knee Surgery"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-05-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-03-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-02-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-04-28",
+      "studyFirstSubmitQcDate": "2016-04-28",
+      "studyFirstPostDateStruct": {
+        "date": "2016-04-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2020-02-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Seong-Hyop Kim",
+        "investigatorTitle": "Associate Professor",
+        "investigatorAffiliation": "Konkuk University Medical Center"
+      },
+      "leadSponsor": {
+        "name": "Konkuk University Medical Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Ischeic reperfusion injury lead to a cellular dyfunction and increase in soluble glycocalyx of blood flow. syndecan-1 was a marker of glycocalyx.\n\nThe purpose of this study is to prove the variation of level of serum syndecan-1 between preoperative and postoperative period.",
+      "detailedDescription": "The patients were allocated randomly to receive propofol or desflurane. Also, a total of 6ml of blood sample was obtained for total 6 times in consecutive order.\n\n1. Preoperation (immediate before anesthesia induction)\n2. Immediate before tourniquet off\n3. 5 min after tourniquet off\n4. PACU\n5. postoperative 6 hours\n6. postoperative 24 hours\n\nSerum in blood will be obtained and level of serum cytokine will be evaluated by enzyme-linked immunosorbent assay"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ischemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "propofol group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "The patient who anesthetized by using propofol.",
+          "interventionNames": [
+            "Drug: propofol group"
+          ]
+        },
+        {
+          "label": "Desflurane group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "The patient who anesthetized by using sevoflurane.",
+          "interventionNames": [
+            "Drug: Desflurane group"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "propofol group",
+          "description": "Patient will be anesthetized by using propofol infusion during operation.",
+          "armGroupLabels": [
+            "propofol group"
+          ],
+          "otherNames": [
+            "Propofol"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Desflurane group",
+          "description": "Patient will be anesthetized by using desflurane inhalation during operation.",
+          "armGroupLabels": [
+            "Desflurane group"
+          ],
+          "otherNames": [
+            "Desflurane"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Syndecan-1",
+          "description": "change of level of syndecan-1 (scores range from 0 to 100)",
+          "timeFrame": "Preoperative time, Immediate before tourniquet off,5 min after tourniquet off,PACU, postoperation after 6hours, postoperation after 24hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* patients who was planned to undergo knee surgery.\n\nExclusion Criteria:\n\n* age \\< 20 years old\n* history of previous cancer\n* history of previous peripheral vascular disease\n* Emergency surgery",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "20 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Seong-Hyop Kim, M.D,Ph.D",
+          "affiliation": "Konkuk University Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Konkuk University Medical Center",
+          "city": "Seoul",
+          "zip": "143-729",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "33564684",
+          "type": "DERIVED",
+          "citation": "Oh CS, Choi JM, Park EH, Piao L, Park HJ, Rhee KY, Kim SH. Impact of Anesthetic Agents on Endothelial Glycocalyx Injury during Total Knee Arthroplasty: Desflurane- vs. Propofol-Based Anesthesia-A Prospective Randomized Controlled Trial. Biomed Res Int. 2021 Jan 23;2021:8880267. doi: 10.1155/2021/8880267. eCollection 2021."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007511",
+          "term": "Ischemia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015742",
+          "term": "Propofol"
+        },
+        {
+          "id": "D000077335",
+          "term": "Desflurane"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010636",
+          "term": "Phenols"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D005019",
+          "term": "Ethyl Ethers"
+        },
+        {
+          "id": "D004987",
+          "term": "Ethers"
+        },
+        {
+          "id": "D008738",
+          "term": "Methyl Ethers"
+        },
+        {
+          "id": "D006845",
+          "term": "Hydrocarbons, Fluorinated"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

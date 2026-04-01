@@ -1,0 +1,2341 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02433613",
+      "orgStudyIdInfo": {
+        "id": "GOLD AF"
+      },
+      "organization": {
+        "fullName": "Medtronic Cardiac Ablation Solutions",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Postmarket Evaluation of the Phased Radio Frequency Ablation System (GOLD AF Registry)",
+      "officialTitle": "Postmarket Evaluation of the Phased Radio Frequency Ablation System (GOLD AF Registry)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-11-20",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-03-17",
+      "studyFirstSubmitQcDate": "2015-04-29",
+      "studyFirstPostDateStruct": {
+        "date": "2015-05-05",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2020-03-29",
+      "resultsFirstSubmitQcDate": "2020-04-21",
+      "resultsFirstPostDateStruct": {
+        "date": "2020-05-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Medtronic Cardiac Ablation Solutions",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "IHF GmbH - Institut für Herzinfarktforschung",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Prospective, multi-center, single-arm, non-interventional and open-label registry. The purpose of the registry is to document use of Phased Radio Frequency Ablation (RFA) (hereafter \"Phased RFA\") System in a real world patient population with atrial fibrillation (AF) and evaluate its performance.\n\nGold AF will enroll a minimum of 1,000 patients who undergo Phased RFA in approximately 38 sites in Western, Central Europe, Israel and South Korea.",
+      "detailedDescription": "This registry will collect data prospectively on patients with paroxysmal, persistent and longstanding persistent atrial fibrillation (hereafter \"AF\") undergoing Phased RFA treatment. Phased RFA will be applied according to the 'Intended Use' in CE mark (European Conformity) release and product packaging.\n\nThe treatment will be performed according to routine hospital practice and no additional tests are required specific to the registry. This registry will serve as a tool to collect clinical data in order to expand the knowledge base of safety, effectiveness and functionality of the Medtronic Phased RFA System in a real world patient population.\n\nThe key measures collected for the patients will be inclusive of, but are not limited to, clinical data pertaining to AF and individual disease state(s) characterized by form of AF and underline diseases, Phased RFA procedure details including timing and catheters in use, procedure and system related adverse events, AF recurrence, re-ablations and left atrial flutter rate after the index Phased RFA procedure. Additionally, this study will provide further information in the evolving anticoagulation strategies (e.g. continuous versus bridging and vitamin K antagonist versus novel oral anticoagulants) in the setting of AF ablations. Patients will be followed minimum for 12 months and maximum for 14 months after the Phased RFA ablation procedure. The twelve month follow-up can be done by telephone if it is not standard of care in the hospital's practice. During the twelve month follow-up patients will be interviewed with a quality of life questionnaire and results will be compared to the quality of life questionaire completed before the procedure."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Atrial Fibrillation"
+      ],
+      "keywords": [
+        "Pulmonary Vein Isolation",
+        "Phased Radiofrequency Ablation"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "12 Months",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 1071,
+        "type": "ACTUAL"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Estimate Phased RFA (Radio Frequency Ablation) Mid-term Success Rate",
+          "description": "Success rate will be estimated as time to first event: AF recurrence and/or left Atrial Flutter. Parameters of interest include: re-ablations, ECG/EGM (electrogram) recorded AF, electrical and pharmacological cardioversions.",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Estimate Phased RFA Mid-term Safety",
+          "description": "Estimate major procedure/system related complications of Phased RFA",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Acute Procedural Success Rate",
+          "description": "Procedure considered successful if all PVs (pulmonary veins) were isolated (entrance and/or exit block confirmation per vein) and procedure was not declined due to technical issues related to Phased RFA system",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Procedural Efficiency - Procedure Duration, Laboratory Occupancy Duration and Fluoroscopy Time",
+          "description": "Parameters to measure the efficiency: procedure duration, laboratory occupancy duration, fluoroscopy time",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Peri-procedural Anticoagulation Therapy - Activated Clotting Time",
+          "description": "Characterize anticoagulation therapy: activated clotting time (ACT) during the procedure. Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Phased RFA Catheters Used",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA"
+        },
+        {
+          "measure": "Quality of Life Dynamic - AFEQT Score at 12 Months",
+          "description": "Quality of life will be captured using the Atrial Fibrillation Effect on Quality of Life (AFEQT) questionnaire. It is a standardized, disease-specific, reliable and responsive measure of health-related quality of life in subjects with AF. The AFEQT is a self-reported questionnaire with responses on a 7-point Likert scale. The 20-item instrument is divided into three domains (4-item symptom score, 8-item daily activities score, 6-item treatment concerns score) plus two treatment satisfaction questions.In countries where no validated version is available yet (e.g. Israel, Portugal), the AFEQT questionnaire will not be applied or will be additionally validated for the country official languages according to local requirements and regulations.\n\nOverall or subscale range from 0 to 100. A score of 0 corresponds to complete disability (or responding \"extremely\" limited, difficult or bothersome to all questions answered), while a score of 100 corresponds to no disability).",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months, 12 month reported"
+        },
+        {
+          "measure": "Procedural Efficiency - Number of Catheters Used",
+          "description": "Parameters to measure the efficiency: Phased RFA consumables used",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Procedural Efficiency - Number of Adjunctive Devices Used",
+          "description": "Parameters to measure the efficiency: adjunctive devices used",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Peri-procedural Anticoagulation Therapy - International Normalized Ratio (INR)",
+          "description": "Characterize anticoagulation therapy: international normalized ratio (INR). Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding. The INR is derived from prothrombin time (PT) which is calculated as a ratio of the patient's PT to a control PT standardized for the potency of the thromboplastin reagent developed by the World Health Organization (WHO) using the following formula: INR = Patient PT ÷ Control PT. INR can be used to assess the risk of bleeding or the coagulation status of the patients.",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Peri-procedural Anticoagulation Therapy - Percent of Participants With Previous and Peri-Procedural Anticoagulation Therapy",
+          "description": "Characterize anticoagulation therapy: utilization of vitamin K antagonists (VKA), novel oral anticoagulants (NOAC), peri -procedural \"bridging\" vs \"no bridging\" strategy. Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Number Total Cardioversions",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA"
+        },
+        {
+          "measure": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Percentage of Persistent AF Participants With Cardioversions for AF Within Last 12 Months",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration"
+        },
+        {
+          "measure": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Percentage of Catheters Used Per Participant Procedure",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Patient with AF who is scheduled for Phased RFA procedure\n* Patient signed patient informed consent or patient data release form\n* Age ≥18 years old To avoid enrollment bias in this cohort of patient and reflect \"real world\" clinical practice for Phased RFA no exclusion criteria will be defined.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Eligible are all patients with paroxysmal, persistent and long-standing persistent AF who fulfill all inclusion criteria.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Lucas Boersma, MD, Ph.D",
+          "affiliation": "St. Antonious",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Meleze Hocini, MD",
+          "affiliation": "Hôpital Cardiologique du Haut-Lévêque",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU Angers",
+          "city": "Angers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "CHU de Bordeaux",
+          "city": "Bordeaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CMC Parly 2",
+          "city": "Le Chesnay",
+          "zip": "78150",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.8222,
+            "lon": 2.12213
+          }
+        },
+        {
+          "facility": "Centre Cardiologique du Nord",
+          "city": "Saint-Denis",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.93564,
+            "lon": 2.35387
+          }
+        },
+        {
+          "facility": "Jo Ann Medical Center",
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          }
+        },
+        {
+          "facility": "St. Johannes Hospital",
+          "city": "Dortmund",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.51494,
+            "lon": 7.466
+          }
+        },
+        {
+          "facility": "Evangelisches Krankenhaus",
+          "city": "Düsseldorf",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.22172,
+            "lon": 6.77616
+          }
+        },
+        {
+          "facility": "Helios Klinikum Erfurt",
+          "city": "Erfurt",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.97734,
+            "lon": 11.03536
+          }
+        },
+        {
+          "facility": "Herz- und Gefäßzentrum Oberallgäu-Kempten",
+          "city": "Kempten",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.96729,
+            "lon": 7.93702
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Münster",
+          "city": "Münster",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.96236,
+            "lon": 7.62571
+          }
+        },
+        {
+          "facility": "St. Vincenz-Krankenhaus Paderborn",
+          "city": "Paderborn",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.71905,
+            "lon": 8.75439
+          }
+        },
+        {
+          "facility": "General Hospital Alexandra",
+          "city": "Athens",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "Military Hospital",
+          "city": "Budapest",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "University of Debrecen",
+          "city": "Debrecen",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "facility": "The Barzilai Medical Center Ashkleon",
+          "city": "Ashkelon",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.66926,
+            "lon": 34.57149
+          }
+        },
+        {
+          "facility": "Soroka University Medical Center",
+          "city": "Beersheba",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.25181,
+            "lon": 34.7913
+          }
+        },
+        {
+          "facility": "Hadassah Medical Center",
+          "city": "Jerusalem",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "facility": "Kaplan Medical Center",
+          "city": "Rehovot",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.89421,
+            "lon": 34.81199
+          }
+        },
+        {
+          "facility": "A.O. Papa Giovanni XXIII",
+          "city": "Bergamo",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.69601,
+            "lon": 9.66721
+          }
+        },
+        {
+          "facility": "Az. Osped. Pugliese Ciaccio",
+          "city": "Catanzaro",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 38.88247,
+            "lon": 16.60086
+          }
+        },
+        {
+          "facility": "Ospedale Mater Salutis",
+          "city": "Legnago",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.19365,
+            "lon": 11.30227
+          }
+        },
+        {
+          "facility": "A.O. Osped. S.Gerardo",
+          "city": "Monza",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.58005,
+            "lon": 9.27246
+          }
+        },
+        {
+          "facility": "A.O. San Camillo Forlanini",
+          "city": "Rome",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          }
+        },
+        {
+          "facility": "Medisch Centrum Leeuwarden B.V.",
+          "city": "Leeuwarden",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 53.20271,
+            "lon": 5.80973
+          }
+        },
+        {
+          "facility": "St. Antonius Ziekenhuis",
+          "city": "Nieuwegein",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.02917,
+            "lon": 5.08056
+          }
+        },
+        {
+          "facility": "Samodzielny Publiczny Szpital Kliniczny Nr 4",
+          "city": "Lublin",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.25058,
+            "lon": 22.57009
+          }
+        },
+        {
+          "facility": "Samodzielny Publiczny Szpital Kliniczny Nr 2",
+          "city": "Szczecin",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.42894,
+            "lon": 14.55302
+          }
+        },
+        {
+          "facility": "Samodzielny Publiczny Centralny Szpital Kliniczny",
+          "city": "Warsaw",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "4 Wojskowy Szpital Kliniczny",
+          "city": "Wroclaw",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          }
+        },
+        {
+          "facility": "Centro Hospitalar Lisboa Notre - Hospital de Santa Maria E.P.E.",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "geoPoint": {
+            "lat": 38.72509,
+            "lon": -9.1498
+          }
+        },
+        {
+          "facility": "Sejong General Hospital",
+          "city": "Bucheon-si",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.49889,
+            "lon": 126.78306
+          }
+        },
+        {
+          "facility": "Keimyung University Dongsan Hospital",
+          "city": "Daegu",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 35.87028,
+            "lon": 128.59111
+          }
+        },
+        {
+          "facility": "Yeungnam University Hospital",
+          "city": "Daegu",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 35.87028,
+            "lon": 128.59111
+          }
+        },
+        {
+          "facility": "Chonnam National University Hospital",
+          "city": "Gwangju",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 35.15472,
+            "lon": 126.91556
+          }
+        },
+        {
+          "facility": "Asan Medical Center",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Samsung Medical Center",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Hospital Donostia",
+          "city": "Donostia / San Sebastian",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.31283,
+            "lon": -1.97499
+          }
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Maranon",
+          "city": "Madrid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital Universitario 12 de Octubre",
+          "city": "Madrid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hirslanden Klinik St. Anna AG",
+          "city": "Zurich",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          }
+        },
+        {
+          "facility": "Eastbourne District General Hospital",
+          "city": "Eastbourne",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 50.76871,
+            "lon": 0.28453
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Phased RFA System",
+          "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP (electrophysiology) laboratories utilizing the Phased AF system was collected."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1071"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1054"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "17"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Phased RFA System",
+          "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "1054"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "60.6",
+                      "spread": "10.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "341"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "713"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Hungary",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "United Kingdom",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Portugal",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Switzerland",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "33"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Spain",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "73"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Greece",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Netherlands",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "181"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "South Korea",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "73"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Poland",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "123"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Italy",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "182"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Israel",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Georgia",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "France",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "42"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Germany",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "213"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Body-Mass-Index (BMI)",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m2",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "27.8",
+                      "spread": "4.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Atrial Fibrillation (AF) Status",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Paroxysmal Atrial Fibrillation (PAF)",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "740"
+                    }
+                  ]
+                },
+                {
+                  "title": "Persistent Atrial Fibrillation",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "279"
+                    }
+                  ]
+                },
+                {
+                  "title": "Longstanding persistent Atrial Fibrillation",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Symptomatic Atrial Fibrillation",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1054"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1007"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Estimate Phased RFA (Radio Frequency Ablation) Mid-term Success Rate",
+          "description": "Success rate will be estimated as time to first event: AF recurrence and/or left Atrial Flutter. Parameters of interest include: re-ablations, ECG/EGM (electrogram) recorded AF, electrical and pharmacological cardioversions.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "185.1",
+                      "spread": "76.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Estimate Phased RFA Mid-term Safety",
+          "description": "Estimate major procedure/system related complications of Phased RFA",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "events",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Acute Procedural Success Rate",
+          "description": "Procedure considered successful if all PVs (pulmonary veins) were isolated (entrance and/or exit block confirmation per vein) and procedure was not declined due to technical issues related to Phased RFA system",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "% of procedural success rate",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1036"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "94.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Procedural Efficiency - Procedure Duration, Laboratory Occupancy Duration and Fluoroscopy Time",
+          "description": "Parameters to measure the efficiency: procedure duration, laboratory occupancy duration, fluoroscopy time",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Minutes",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1048"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "General Procedure Time",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "107.0",
+                      "spread": "39.5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Duration of PVAC ablation",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "58.0",
+                      "spread": "28.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Time from delivery to cathlab to 3D Mapping",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "171.1",
+                      "spread": "66.1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cathlab Occupancy Time",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "154.7",
+                      "spread": "49.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Total Fluoroscopy Time",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25.0",
+                      "spread": "15.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Peri-procedural Anticoagulation Therapy - Activated Clotting Time",
+          "description": "Characterize anticoagulation therapy: activated clotting time (ACT) during the procedure. Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "seconds",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Highest activated clotting time (ACT)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "356.9",
+                      "spread": "115.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Lowest ACT",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "274.4",
+                      "spread": "95.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Phased RFA Catheters Used",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "populationDescription": "Patients with persistent AF only",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "catheter",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "279"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.1",
+                      "spread": "1.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Quality of Life Dynamic - AFEQT Score at 12 Months",
+          "description": "Quality of life will be captured using the Atrial Fibrillation Effect on Quality of Life (AFEQT) questionnaire. It is a standardized, disease-specific, reliable and responsive measure of health-related quality of life in subjects with AF. The AFEQT is a self-reported questionnaire with responses on a 7-point Likert scale. The 20-item instrument is divided into three domains (4-item symptom score, 8-item daily activities score, 6-item treatment concerns score) plus two treatment satisfaction questions.In countries where no validated version is available yet (e.g. Israel, Portugal), the AFEQT questionnaire will not be applied or will be additionally validated for the country official languages according to local requirements and regulations.\n\nOverall or subscale range from 0 to 100. A score of 0 corresponds to complete disability (or responding \"extremely\" limited, difficult or bothersome to all questions answered), while a score of 100 corresponds to no disability).",
+          "populationDescription": "911 patients filled in validated language versions of the AFEQT; 143 patients filled in not validated language versions; AFEQT score at baseline available for 954 patients. The response on the AFEQT are scored on a 1 to 7 Likert scale, 1 = \"not at all\" to 7 = \"Extremely\".",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months, 12 month reported",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "AFEQT Score at Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "954"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "56.6",
+                      "spread": "20.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AFEQT Score at 12 Months Follow-Up (site visit)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "204"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "82.6",
+                      "spread": "18.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AFEQT Score at 12 Months Follow-Up (phone call)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "499"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85.4",
+                      "spread": "18.6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Changes in QoL Score Baseline to 12 M FU (visit)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "199"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24.5",
+                      "spread": "23.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Changes in QoL Score Baseline to 12 M FU (phone)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "459"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29.1",
+                      "spread": "24.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Procedural Efficiency - Number of Catheters Used",
+          "description": "Parameters to measure the efficiency: Phased RFA consumables used",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "catheters",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "typeUnitsAnalyzed": "procedures",
+          "denomUnitsSelected": "procedures",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1048"
+                }
+              ]
+            },
+            {
+              "units": "procedures",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.2",
+                      "spread": "1.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Procedural Efficiency - Number of Adjunctive Devices Used",
+          "description": "Parameters to measure the efficiency: adjunctive devices used",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "procedures",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "typeUnitsAnalyzed": "procedures",
+          "denomUnitsSelected": "procedures",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1048"
+                }
+              ]
+            },
+            {
+              "units": "procedures",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "209"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Peri-procedural Anticoagulation Therapy - International Normalized Ratio (INR)",
+          "description": "Characterize anticoagulation therapy: international normalized ratio (INR). Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding. The INR is derived from prothrombin time (PT) which is calculated as a ratio of the patient's PT to a control PT standardized for the potency of the thromboplastin reagent developed by the World Health Organization (WHO) using the following formula: INR = Patient PT ÷ Control PT. INR can be used to assess the risk of bleeding or the coagulation status of the patients.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "ratio",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.4",
+                      "spread": "0.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Peri-procedural Anticoagulation Therapy - Percent of Participants With Previous and Peri-Procedural Anticoagulation Therapy",
+          "description": "Characterize anticoagulation therapy: utilization of vitamin K antagonists (VKA), novel oral anticoagulants (NOAC), peri -procedural \"bridging\" vs \"no bridging\" strategy. Correlate anticoagulation therapy with thromboembolic events and bleeding the peri -procedural thromboembolic events and bleeding",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of patients",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1054"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Oral anticoagulants discontinued before procedure",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "53.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Previously treated with VKA",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "23.2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Previously treated with NOACs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "63.5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Major procedure related event (stroke)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Number Total Cardioversions",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "populationDescription": "Patients with persistent AF only",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "cardioversions",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "279"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.0",
+                      "spread": "1.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Percentage of Persistent AF Participants With Cardioversions for AF Within Last 12 Months",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "populationDescription": "Patients with persistent AF only",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of persistent AF patients",
+          "timeFrame": "Patient will be followed in the Catheterization Laboratory (hereafter \"CathLab\")/operating room during approximately 2 hours of Phased RFA procedure duration",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "279"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Single Catheter PVAC (Pulmonary Vein Ablation Catheter) GOLD Utilization in Persistent AF Ablation - Percentage of Catheters Used Per Participant Procedure",
+          "description": "Evaluate which tools participating centers use (MAAC (Multi-Array Ablation Catheter) and/or MASC (Multi-Array Septal Catheter) and/or PVAC GOLD) in persistent and long standing persistent AF and to verify patient's characteristics, procedure approaches and estimates outcome across participating sites. The main interest is if PVAC GOLD catheter can be utilized as a single catheter for patients with persistent AF and analyze AF recurrence rate in this group",
+          "populationDescription": "Persistent AF patients only",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of patient procedures",
+          "timeFrame": "Patient will be followed for minimum 12 months, maximum 14 months after index Phased RFA",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Phased RFA System",
+              "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "279"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Phased RFA catheters used",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "100"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MAAC catheters used",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MASC catheters used",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other catheters",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse Events (AEs) including their relatedness to the respective procedure, were documented starting from the first documented procedure until the 12-month FU (follow-up). Analysis was performed at 30 days and 12 months after procedure.",
+      "description": "For the analysis, only adjudicated Adverse Event (AE) data and coded AE data (from free text fields) were used. In addition, TIA (transient ischaemic attack)/stroke events were taken from from the general follow-up forms to calculate procedure safety.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Phased RFA System",
+          "description": "Observation study / registry with one patient group. Data on the use of the Phased AF system in the \"real world\" clinical practice / daily routine of EP laboratories utilizing the Phased AF system was collected.",
+          "deathsNumAffected": 4,
+          "deathsNumAtRisk": 1071,
+          "seriousNumAffected": 42,
+          "seriousNumAtRisk": 1071,
+          "otherNumAffected": 63,
+          "otherNumAtRisk": 1071
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Pneumothorax",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Vascular access complication",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 14,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Other diagnosis",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Classified as other",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 19,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Stroke",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Left Atrial Fibrillation",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Acute Coronary Syndrome",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Phrenic Nerve Damage",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Vascular Access Complication",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Other (diagnosis)",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Other",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 51,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Left Atrial Fibrillation",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Acute Coronary Syndrome",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Pulmonary Vein (PV) Stenosis",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Transient Ischaemic Attack (TIA)",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        },
+        {
+          "term": "Bleeding",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 1071
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "Details are described in the project specific Publication Plan."
+      },
+      "pointOfContact": {
+        "title": "Dr. Ralf Meyer",
+        "organization": "Medtronic GmbH",
+        "email": "ralf.meyer@medtronic.com",
+        "phone": "01755810431"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2016-08-25",
+          "uploadDate": "2019-09-27T06:15",
+          "filename": "Prot_001.pdf",
+          "size": 10960427
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2018-12-19",
+          "uploadDate": "2019-09-18T05:55",
+          "filename": "SAP_000.pdf",
+          "size": 7627570
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001281",
+          "term": "Atrial Fibrillation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001145",
+          "term": "Arrhythmias, Cardiac"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

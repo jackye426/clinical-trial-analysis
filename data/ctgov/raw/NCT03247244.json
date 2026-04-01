@@ -1,0 +1,359 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03247244",
+      "orgStudyIdInfo": {
+        "id": "14-7726"
+      },
+      "organization": {
+        "fullName": "University Health Network, Toronto",
+        "class": "OTHER"
+      },
+      "briefTitle": "Safety and Efficacy of Cannabis in Tourette Syndrome",
+      "officialTitle": "A Double-blind, Randomized, Placebo-controlled Crossover Pilot Trial of Medical Cannabis in Adults With Tourette Syndrome"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Recruitment/enrollment took too long",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-01-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-06-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-01-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-07-25",
+      "studyFirstSubmitQcDate": "2017-08-08",
+      "studyFirstPostDateStruct": {
+        "date": "2017-08-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-01-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-01-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Health Network, Toronto",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "For many individuals with Tourette syndrome (TS), available medications do not help with their symptoms, or cause significant side effects. Two small controlled trials have investigated the effect of oral delta-9-tetrahydrocannabinol (THC), a principal psychoactive ingredient of cannabis, in TS patients. While these trials have shown promising results, the effect sizes were not as large and consistent as those reported by patients with regards to inhaled cannabis (smoked or vaporized). Indeed, based on anecdotal evidence, patients have much greater improvement in their symptoms using inhaled cannabis than using cannabinoid pharmaceuticals. However, there have been no controlled trials of inhaled medical cannabis for TS to date. Furthermore, various medical cannabis products are authorized in Canada with different contents of THC and cannabidiol (CBD), another primary cannabinoid. No data exists regarding the dosing, efficacy and safety of these products in the treatment of TS. To gather such data, a double-blind, randomized, crossover pilot trial will be conducted to compare the efficacy and safety of three vaporized medical cannabis products with different THC and CBD contents, as well as placebo, in adults with TS. As well, the PK/PD profile of THC and CBD of the products will be assessed and correlated with tic symptoms"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Tourette Syndrome"
+      ],
+      "keywords": [
+        "Cannabis",
+        "Tics",
+        "Tourette Syndrome"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "interventionModelDescription": "There are four treatment schemes. All subjects will be randomized in a 1:1:1:1 ratio to one of the four treatment schemes. Participants will receive a single dose of each of the 3 cannabis products + placebo, with the order determine by their assigned treatment arm.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "maskingDescription": "The participants, investigators and analysts will be masked as to the treatment arm and product of each participant and visit. Only the pharmacists will be aware of the strain.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "OTHER",
+          "description": "Three cannabis drug product formulations with different THC and CBD contents and placebo will be used in the following order: A (THC 10%, CBD \\<0.5%), B (THC 8.6%, CBD 8.6%), C (THC 0.6%, CBD 14%) and placebo D (THC \\<0.3%, CBD \\<0.3%).",
+          "interventionNames": [
+            "Drug: Cannabis"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "OTHER",
+          "description": "Three cannabis drug product formulations with different THC and CBD contents and placebo will be used in the following order: B (THC 8.6%, CBD 8.6%), placebo D (THC \\<0.3%, CBD \\<0.3%), A (THC 10%, CBD \\<0.5%), C (THC 0.6%, CBD 14%).",
+          "interventionNames": [
+            "Drug: Cannabis"
+          ]
+        },
+        {
+          "label": "3",
+          "type": "OTHER",
+          "description": "Three cannabis drug product formulations with different THC and CBD contents and placebo will be used in the following order: C (THC 0.6%, CBD 14%), A (THC 10%, CBD \\<0.5%), placebo D (THC \\<0.3%, CBD \\<0.3%), B (THC 8.6%, CBD 8.6%).",
+          "interventionNames": [
+            "Drug: Cannabis"
+          ]
+        },
+        {
+          "label": "4",
+          "type": "OTHER",
+          "description": "Three cannabis drug product formulations with different THC and CBD contents and placebo will be used in the following order: placebo D (THC \\<0.3%, CBD \\<0.3%), C (THC 0.6%, CBD 14%), B (THC 8.6%, CBD 8.6%), A (THC 10%, CBD \\<0.5%).",
+          "interventionNames": [
+            "Drug: Cannabis"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cannabis",
+          "description": "THC 10%, CBD \\<0.5%",
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "otherNames": [
+            "Marijuana"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cannabis",
+          "description": "THC 8.6%, CBD 8.6%",
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "otherNames": [
+            "Marijuana"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cannabis",
+          "description": "THC 0.6%, CBD 14%",
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "otherNames": [
+            "Marijuana"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Modified Rush Video-Based Tic Rating Scale",
+          "description": "Can be used to assess changes in frequency and severity of tics",
+          "timeFrame": "10 minutes"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The Marijuana Effect Expectancy Questionnaire (MEEQ)",
+          "description": "To assess tolerability of cannabis products",
+          "timeFrame": "6 hours"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Area under the plasma concentration versus time curve of CBD and 11-OH-THC",
+          "description": "Determine a temporal relationship between changes in THC/CBD plasma concentrations and tic severity",
+          "timeFrame": "6 hours"
+        },
+        {
+          "measure": "Premonitory Urge for Tics Scale (PUTS)",
+          "description": "Assesses the intensity of premonitory urges",
+          "timeFrame": "1 hour"
+        },
+        {
+          "measure": "Clinical Global Impression- Improvement Scale (CGI-I)",
+          "description": "Assesses how improved symptoms are after an intervention",
+          "timeFrame": "1 hour"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female adult, 18-65 years of age (inclusive) at the time of signing the informed consent.\n* The subject meets current DSM-5 diagnostic criteria for TS\\[6\\], diagnosed by a neuropsychiatrist with expertise in TS and related conditions.\n* YGTSS-TTS ≥16, frequency subscore = 5 and intensity subscore ≥ 2. In addition, tic free intervals do not last more than two minutes based on both self-reporting and observation by clinician at both screening and Week 0 (randomization). This requirement is for the purpose of minimizing the potential for floor effects given the relatively short window for assessing effect on symptoms in this single-dose trial.\n* The subject is able and willing to refrain from using any non-study cannabis during the screening and treatment phases of the study.\n* Females of childbearing potential (defined by menarche and not having undergone surgical sterilization/hysterectomy) must have a negative pregnancy test, must be practicing acceptable double-barrier methods of contraception (or can confirm abstinence at each scheduled visit), and must not be breast feeding.\n* Written informed consent must be obtained from the subject prior to the initiation of any protocol-required procedures.\n* The subject is able to comprehend and satisfactorily comply with the protocol requirements.\n\nExclusion Criteria:\n\n* • The subject and/or his/her family have a history of psychosis, schizophrenia or bipolar disorder.\n\n  * Sexually active females of childbearing potential who will not commit to utilizing 2 of the approved birth control methods or who will not remain abstinent during the trial; Females who are breast-feeding and/or who have a positive serum pregnancy test result prior at the time of screening.\n  * The subject represents a significant risk of committing suicide (current suicide plan or attempt in past 2 years) or committing homicide.\n  * The subject has a history of serious head injury, seizure disorder, or developmental delay (intelligence quotient≤85).\n  * The subject has either of: cardiovascular disease; respiratory disease such as chronic obstructive pulmonary disease (COPD) or lung cancer (asthma is not an exclusionary criterion); hepatitis.\n  * The subject has a current or past history of substance abuse within the last 5 years, with the exception of cannabis.\n  * The subject is using cannabis regularly for the treatment of TS.\n  * The subject has any abnormal laboratory tests and vital sign results which in the investigator's judgment is medically significant and would impact the safety of the subject or the interpretation of the study results.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Paul Sandor, MD",
+          "affiliation": "University Health Network, Toronto",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Toronto Western Hospital - Tourette Syndrome Neurodevelopmental Clinic",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5T2S8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "36040329",
+          "type": "DERIVED",
+          "citation": "Abi-Jaoude E, Bhikram T, Parveen F, Levenbach J, Lafreniere-Roula M, Sandor P. A Double-Blind, Randomized, Controlled Crossover Trial of Cannabis in Adults with Tourette Syndrome. Cannabis Cannabinoid Res. 2023 Oct;8(5):835-845. doi: 10.1089/can.2022.0091. Epub 2022 Aug 30."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005879",
+          "term": "Tourette Syndrome"
+        },
+        {
+          "id": "D002189",
+          "term": "Marijuana Abuse"
+        },
+        {
+          "id": "D020323",
+          "term": "Tics"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001480",
+          "term": "Basal Ganglia Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D013981",
+          "term": "Tic Disorders"
+        },
+        {
+          "id": "D009069",
+          "term": "Movement Disorders"
+        },
+        {
+          "id": "D020271",
+          "term": "Heredodegenerative Disorders, Nervous System"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D065886",
+          "term": "Neurodevelopmental Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D019966",
+          "term": "Substance-Related Disorders"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D020820",
+          "term": "Dyskinesias"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C587251",
+          "term": "nabiximols"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

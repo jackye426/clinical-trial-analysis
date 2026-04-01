@@ -1,0 +1,226 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01860274",
+      "orgStudyIdInfo": {
+        "id": "00-06"
+      },
+      "organization": {
+        "fullName": "Cardiochirurgia E.H.",
+        "class": "OTHER"
+      },
+      "briefTitle": "Meshed Vein Graft Patency Trial - VEST",
+      "officialTitle": "External Mesh of Vein Grafts In Coronary Artery Bypass Grating: Early Patency and Clinical Outcome"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-09-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-06-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-05-20",
+      "studyFirstSubmitQcDate": "2013-05-21",
+      "studyFirstPostDateStruct": {
+        "date": "2013-05-22",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-03-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-03-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Cardiochirurgia E.H.",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The study hypothesis is that a meshed conduit made of safen vein allows a better patency at mid-long term than a safen vein alone.\n\nTo test this hypothesis the investigators plan a prospective, randomized study, comparing grafts to the diagonal, in cases of vessel diameter under 1.5mm. A control angiography will be performed one year after the operation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "keywords": [
+        "Mesh",
+        "Graft",
+        "Patency"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 102,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "External Mesh",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Device: External Mesh for vein grafts"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "External Mesh for vein grafts",
+          "armGroupLabels": [
+            "External Mesh"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Patency",
+          "description": "Patency of graft at CT Scan",
+          "timeFrame": "6 to 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Major Adverse Cardiac and Cerebrovascular Events (MACCE)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Vein graft lumen uniformity",
+          "timeFrame": "6 to 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical Indication for elective Coronary Artery Bypass Grafting with at least one vein graft\n* Coronary artery with critical stenosis (over 70%)\n\nExclusion Criteria:\n\n\\-",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Luca Weltert, MD",
+          "affiliation": "European Hospital - Rome",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Ruggero De Paulis, MD",
+          "affiliation": "European Hospital - Rome",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "European Hospital",
+          "city": "Rome",
+          "zip": "00149",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          }
+        },
+        {
+          "facility": "Mauriziano Hospital",
+          "city": "Turin",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.07049,
+            "lon": 7.68682
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "33845865",
+          "type": "DERIVED",
+          "citation": "Weltert LP, Audisio K, Bellisaro A, Bardi G, Flocco R, De Paulis R, Centofanti P. External stenting of vein grafts in coronary artery bypass grating: interim results from a two centers prospective study. J Cardiothorac Surg. 2021 Apr 12;16(1):74. doi: 10.1186/s13019-021-01406-0."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

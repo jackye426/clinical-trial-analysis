@@ -1,0 +1,325 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01480817",
+      "orgStudyIdInfo": {
+        "id": "STAP"
+      },
+      "organization": {
+        "fullName": "Seoul National University Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Sorafenib VS TACE in HCC Patients With Portal Vein Invasion",
+      "officialTitle": "An Open Label, Phase 2 Trial Comparing Sorafenib And TACE in Advanced Hepatocellular Carcinoma With Portal Vein Invasion"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Difficulty of participant enrollment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-11-20",
+      "studyFirstSubmitQcDate": "2011-11-24",
+      "studyFirstPostDateStruct": {
+        "date": "2011-11-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-04-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-04-29",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Seoul National University Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The investigators are going to compare the therapeutic effect of sorafenib and transarterial chemoembolization in advanced hepatocellular carcinoma with major branch of portal vein invasion.",
+      "detailedDescription": "TACE is an established therapy for patients with unresectable hepatocellular carcinoma (HCC) and has been shown to significantly improve survival in these patients compared to no treatment. Moreover, TACE can be performed safely and may improve the overall survival of patients with HCC and major branch of portal vein invasion. Sorafenib, already approved for HCC, could lead to significantly improvement in tumor control and survival in patients with advanced stage HCC. So far there are no head to head comparison reports about the efficacy of Sorafenib and TACE. Here the investigators evaluate the efficacy of sorafenib and TACE in advanced HCC with major branch of portal vein invasion."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hepatocellular Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Sorafenib",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Sorafenib 400mg po bid",
+          "interventionNames": [
+            "Drug: Sorafenib"
+          ]
+        },
+        {
+          "label": "TACE for HCC with portal vein invasion",
+          "type": "EXPERIMENTAL",
+          "description": "Antineoplastic agents are directly injected into the hepatic artery, allowing high intratumoral concentrations of drugs and thereby reducing systemic side effects. The mixture of chemotherapeutic agents and iodized oil is almost completely retained in neoplastic nodules and can remain in HCC tissue for a long time. Subsequent mechanical embolization of the artery feeding the neoplasm causes ischemic damage to the tumor and prolongs the duration of the effects of chemotherapeutic agents.",
+          "interventionNames": [
+            "Procedure: TACE for HCC with portal vein invasion"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Sorafenib",
+          "description": "Sorafenib 400mg po bid",
+          "armGroupLabels": [
+            "Sorafenib"
+          ],
+          "otherNames": [
+            "Nexavar"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "TACE for HCC with portal vein invasion",
+          "description": "The volume of iodized oil ranged from 2 to 12 mL, and the amount of doxorubicin ranged from 10 to 60 mg. Gelatin sponge particles were mixed with mitomycin and contrast material.Cisplatin was infused at the tumor feeder vessels as a solution with a concentration of 0.5 mg/mL at a rate of 5-10 mL/min. The total amount of cisplatin used ranged from 50 to 100 mg depending on the patient's body weight and the level of infusion.",
+          "armGroupLabels": [
+            "TACE for HCC with portal vein invasion"
+          ],
+          "otherNames": [
+            "TACE"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time to Progression (Efficacy)",
+          "timeFrame": "every 6 weeks up to 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "overall survival",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "objective tumor response rate",
+          "description": "Determined by dynamic-perfusion CT scan at the end of each cycle",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "objective tumor control rate",
+          "description": "Determined by dynamic-perfusion CT scan at the end of each cycle",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "progression-free survival",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "the adverse event rate and examine the toxicities",
+          "description": "The investigators will evaluate the adverse event according to Common Toxicity Criteria(version 4.0)by National Cancer Institute of National Institutes of Health",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "Change of perfusion parameter",
+          "timeFrame": "every 6 weeks up to 3 years"
+        },
+        {
+          "measure": "Alpha feto protein (AFP) responsiveness",
+          "description": "AFP responder : 20% reduction from baseline AFP level after 6 weeks of treatment",
+          "timeFrame": "every 6 weeks up to 3 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. 80 \\> Age \\>= 18 years.\n2. Child-Pugh class A (class B could be included when Childs score is 7).\n3. Hepatocellular carcinoma with major branch of portal vein invasion on dynamic CT or MRI\n\n   * not only newly diagnosed treatment-naive patients,\n   * but also HCC patients previously treated with other therapies in case of development of major branch of portal vein invasion\n4. Adequate bone marrow, liver and renal function as assessed by the following laboratory requirements:\n\n   * White blood cell counts (WBC) \\>= 2,000 /μl, Absolute neutrophil count (ANC) \\> 1,200/μl\n   * Hemoglobin \\>= 8.0 g/dl\n   * Platelet count \\> 50,000/μl\n   * Serum creatinine \\< 1.7 mg/dl\n   * Total bilirubin =\\< 3.0 mg/dl\n   * Prothrombin Time (PT)-international normalized ratio (INR) =\\< 2.3 or Prothrombin Time (PT)-sec =\\< 6 sec\n5. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2.\n\nExclusion Criteria:\n\n1. Child-Pugh score \\>= 8.\n2. Age \\< 18 or \\>= 80 years.\n3. ECOG Performance Status \\>= 3.\n4. Recipient of living donor or deceased donor liver transplantation\n5. Patients unable to understand the contents of informed consent or refuse to sign the informed consent.\n6. Patients with evidence of uncontrolled or severe medical conditions requiring treatment.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "79 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jung-Hwan Yoon, M.D., Ph.D.",
+          "affiliation": "Seoul National University Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Seoul National University Hospital",
+          "city": "Seoul",
+          "zip": "110-744",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006528",
+          "term": "Carcinoma, Hepatocellular"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008113",
+          "term": "Liver Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D008107",
+          "term": "Liver Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077157",
+          "term": "Sorafenib"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010671",
+          "term": "Phenylurea Compounds"
+        },
+        {
+          "id": "D014508",
+          "term": "Urea"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009536",
+          "term": "Niacinamide"
+        },
+        {
+          "id": "D009539",
+          "term": "Nicotinic Acids"
+        },
+        {
+          "id": "D000147",
+          "term": "Acids, Heterocyclic"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011725",
+          "term": "Pyridines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

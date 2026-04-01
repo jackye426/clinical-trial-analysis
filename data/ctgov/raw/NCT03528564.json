@@ -1,0 +1,467 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03528564",
+      "orgStudyIdInfo": {
+        "id": "HOPE-Hb"
+      },
+      "organization": {
+        "fullName": "Unity Health Toronto",
+        "class": "OTHER"
+      },
+      "briefTitle": "Hemoglobin Optimization to Prevent Transfusion and Adverse Events in Perioperative Patients With Iron Restricted Anemia",
+      "officialTitle": "A Randomized Double-Blinded Phase II Study to Determine Treatment Protocol for Hemoglobin Optimization to Prevent Transfusion and Adverse Events in Perioperative Patients With Iron Restricted Anemia",
+      "acronym": "HOPE-Hb"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The primary reasoning is that we were unable to demonstrate feasibility, prior to and because of the impact of COVID on our research programs.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-07-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-05-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-05-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-04-09",
+      "studyFirstSubmitQcDate": "2018-05-04",
+      "studyFirstPostDateStruct": {
+        "date": "2018-05-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-06-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-06-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Unity Health Toronto",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The HOPE-Hb trial is a phase II study to determine the feasibility and impact of a combination treatment (intravenous iron plus erythropoietin) versus intravenous iron treatment alone on preoperative hemoglobin concentration before hip or knee arthroplasty.",
+      "detailedDescription": "The purpose of the HOPE-Hb trial is to determine the feasibility and efficacy of intravenous iron plus erythropoietin versus intravenous iron alone for the treatment of iron restrictive anemia (iron deficiency anemia and anemia of chronic inflammation) prior to unilateral total hip or knee arthroplasty surgery. Half of the study population will be randomly assigned to receive intravenous iron (Venofer; iron sucrose) and Eprex (subcutaneous epoetin alfa), while the other half will be randomized to receive Venofer (intravenous iron sucrose) and placebo (subcutaneous saline). This trial will be conducted in two phases. The vanguard phase will be conducted at a single site with a primary outcome of evaluating feasibility of the study. The full study phase will be conducted at four sites with a primary outcome of determining the impact of a combination treatment (intravenous iron plus erythropoietin) versus intravenous iron treatment alone on preoperative hemoglobin concentration. This study will also examine the RBC transfusion rate and clinical outcomes such as death, stroke, myocardial infarction, pulmonary embolism, infection, kidney injury, and deep vein thrombosis as secondary outcomes.\n\nPreoperatively, patients will be administered a total of 900mg of intravenous iron (Venofer, iron sucrose) over three visits (3-6 weeks before surgery). Then patients will be randomized to receive either two administrations of 40,000 IU of Erythropoietin (Eprex; Epoeitin alfa) or an identical placebo (saline) over two study visits (2-3 weeks before surgery). Study participants will be followed-up for 12 weeks after surgery.\n\nStudy assessments and potential adverse events reporting will be undertaken at each study visit."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anemia, Iron Deficiency",
+        "Anemia of Chronic Disease",
+        "Hip Arthropathy",
+        "Knee Arthropathy"
+      ],
+      "keywords": [
+        "Preoperative Anemia",
+        "Intravenous Iron",
+        "Erythropoietin"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Epoetin alfa",
+          "type": "EXPERIMENTAL",
+          "description": "Preoperative treatment of anemia with iron sucrose (Venofer) plus Epoetin Alfa (Eprex)",
+          "interventionNames": [
+            "Drug: Iron sucrose",
+            "Drug: Epoetin Alfa"
+          ]
+        },
+        {
+          "label": "Intravenous Iron",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Preoperative treatment of anemia with iron sucrose (Venofer) plus placebo (saline)",
+          "interventionNames": [
+            "Drug: Iron sucrose",
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Iron sucrose",
+          "description": "Intravenous iron to be administered to all patients (9 x 5 mL Single Dose Vials @ 20mg elemental iron/mL; 900 mg total)",
+          "armGroupLabels": [
+            "Epoetin alfa",
+            "Intravenous Iron"
+          ],
+          "otherNames": [
+            "Venofer"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Epoetin Alfa",
+          "description": "Erythropoietin to be administered to half of study participants (40,000 IU x 1-2 subcutaneous injections)",
+          "armGroupLabels": [
+            "Epoetin alfa"
+          ],
+          "otherNames": [
+            "Eprex"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Saline to be administered to half of study participants (equal volume to Eprex x 1-2 subcutaneous injections)",
+          "armGroupLabels": [
+            "Intravenous Iron"
+          ],
+          "otherNames": [
+            "Saline"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Vanguard Phase (Initial 12 patients): Feasibility of using Erythropoietin + Intravenous Iron to Treat Preoperative Iron Restrictive Anemia",
+          "description": "The primary outcome of the vanguard phase is to determine the feasibility of using erythropoietin + intravenous iron to treat preoperative iron restrictive anemia. Feasibility will be measured according to subject enrollment rates, with adherence to the treatment schedule of \\>80%.",
+          "timeFrame": "18 weeks from randomization"
+        },
+        {
+          "measure": "Full Study: Preoperative Hemoglobin Concentration",
+          "description": "The primary outcome of the full study is preoperative hemoglobin concentration, as measured on the day of surgery in patients with iron restricted anemia.",
+          "timeFrame": "6 weeks from randomization"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Post-Treatment Hemoglobin Concentration",
+          "description": "Change in post-treatment hemoglobin concentration from baseline",
+          "timeFrame": "12 weeks from randomization"
+        },
+        {
+          "measure": "Change in Hemoglobin Concentration from Initiation of Treatment",
+          "description": "Rate of hemoglobin change from initiation of treatment to final preoperative hemoglobin",
+          "timeFrame": "6 weeks from randomization"
+        },
+        {
+          "measure": "Postoperative Hemoglobin Concentration",
+          "description": "Hemoglobin concentration on postoperative day 2 (prior to hospital discharge); and 4-6 weeks after surgery",
+          "timeFrame": "0 weeks from surgery and 12 weeks from surgery"
+        },
+        {
+          "measure": "Red Blood Cell Transfusions",
+          "description": "Rate of RBC transfusion and number of units transfused during surgery and up to 6 weeks postoperatively",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Deep Vein Thrombosis",
+          "description": "Incidence of DVT up to 12 weeks postoperatively",
+          "timeFrame": "12 weeks from surgery"
+        },
+        {
+          "measure": "Composite of Morbidity",
+          "description": "Incidence of a composite clinical outcome including death, stroke, myocardial infarction, pulmonary embolism, infection, acute kidney injury, and deep vein thrombosis from treatment to up to 3 months post surgery",
+          "timeFrame": "3 months from surgery"
+        },
+        {
+          "measure": "Surgical Wound Infection",
+          "description": "Incidence of superficial and deep wound infection from treatment to 4-6 weeks post surgery",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Assessment of Iron Status",
+          "description": "Hematological outcomes for treatment efficacy including: Hb, ferritin, hepcidin, and transferrin saturation (TSAT) pre-operatively and 4-6 weeks postoperatively",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Digit Span Test",
+          "description": "Cognitive assessment of memory span",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "California Verbal Learning Test",
+          "description": "Cognitive assessment of word learning, recall and recognition, as well as episodic memory",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Neuropsychological Impairment Scale",
+          "description": "A subjective cognitive assessment of cognitive functioning. This is a 95-item questionnaire, with all items rated on a scale from 0 (not at all) to 5 (extremely). From the 95 total items, 80 items describe neurophysiological symptoms (Global measure of impairment; GMI), 10 items describe affective disturbance, and 5 items assess test-taking attitudes. A total GMI score can range from 0-320, with higher scores indicating an increased impairment index.",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Trail Making Test",
+          "description": "Cognitive assessment of processing speed",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Digit Symbol",
+          "description": "Cognitive assessment of response speed, sustained attention, and visual spatial skills",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Montreal Cognitive Assessment",
+          "description": "Cognitive assessment of global cognitive functioning",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Stroop Colour and Word Test",
+          "description": "Cognitive assessment of processing speed",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Wisconsin Card Sorting Test",
+          "description": "Cognitive assessment of a participant's ability to set-shift (display flexibility in the face of changing conditions)",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Hospital Anxiety and Depression Scale",
+          "description": "Cognitive assessment of anxiety and depression levels. A total score between 0-7 indicates normal levels of depression or anxiety; a total score between 8-10 indicates borderline abnormal levels of anxiety or depression; and a total score between 11-21 indicates abnormal levels of depression or anxiety",
+          "timeFrame": "6 weeks from surgery"
+        },
+        {
+          "measure": "Cost Analysis",
+          "description": "Assessment of relative cost of treatment and cost savings associated with transfusion avoidance will be assessed (see projected cost analysis; appended)",
+          "timeFrame": "12 weeks from randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older at the time of consent\n* Undergoing unilateral total hip or knee arthroplasty surgery (primary)\n* Hemoglobin concentration of less than 120g/L; but greater than 60g/L\n\nExclusion Criteria:\n\n* Anemia attributed to something other than iron deficiency anemo/ACI:\n* Any other diagnosed or suspected cause of anemia (e.g. macrocytic anemia , lead toxicity, myelodysplastic syndrome)\n* Suspected of having acute blood loss due to any diagnosed condition (e.g. malignancy or gastric ulcer)\n* Mean Cell Volume (MCV) \\> 97fL\n* Known deficiency of vitamin B12 and/or folate\n* A known history of acquired iron overload, haemochromatosis, thalassemia or other hereditary hemoglobinopathy.\n* Received an erythropoiesis stimulating agent, IV iron therapy, or red blood cell transfusion in the previous 12 weeks (from the time of consent), or planned use prior to operation\n* Blood pressure measured at \\>180mmHg systolic or \\>100mmHg diastolic\n* Known current or prior history of liver disease or elevation of alanine transaminase (ALT), or aspartate transaminase (AST) more than two times the upper limit of normal\n* A known hypersensitivity to IV iron or erythropoietin alfa (Eprex)\n* Renal dialysis (current or historical)\n* Active infection (currently receiving antibiotics)\n* Not eligible for venous thromboembolism prophylaxis\n* Prior history of seizures or medical conditions associated with a predisposition to seizure activity such as central nervous system infections and brain metastases\n* History of thromboembolic disease or active coronary artery disease\n* Women who are pregnant or lactating (women of childbearing potential must be surgically sterile, or more than 1 year postmenopausal, or else must have a negative pregnancy test prior to randomization)\n* Recipient of an investigational drug within the past 30 days\n* Inability to speak, read, or understand the English language (required for cognitive testing)\n* Participation in a preoperative autologous blood donation program for current operation",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Gregory MT Hare, MD PhD",
+          "affiliation": "St. Michael's Hospital; University of Toronto",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "St. Michael's Hosptial",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5B1W8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D018798",
+          "term": "Anemia, Iron-Deficiency"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000747",
+          "term": "Anemia, Hypochromic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D000090463",
+          "term": "Iron Deficiencies"
+        },
+        {
+          "id": "D019189",
+          "term": "Iron Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077605",
+          "term": "Ferric Oxide, Saccharated"
+        },
+        {
+          "id": "D000068817",
+          "term": "Epoetin Alfa"
+        },
+        {
+          "id": "D012965",
+          "term": "Sodium Chloride"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005290",
+          "term": "Ferric Compounds"
+        },
+        {
+          "id": "D058085",
+          "term": "Iron Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D005937",
+          "term": "Glucaric Acid"
+        },
+        {
+          "id": "D013400",
+          "term": "Sugar Acids"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D006880",
+          "term": "Hydroxy Acids"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D004921",
+          "term": "Erythropoietin"
+        },
+        {
+          "id": "D003115",
+          "term": "Colony-Stimulating Factors"
+        },
+        {
+          "id": "D006023",
+          "term": "Glycoproteins"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D016298",
+          "term": "Hematopoietic Cell Growth Factors"
+        },
+        {
+          "id": "D016207",
+          "term": "Cytokines"
+        },
+        {
+          "id": "D036341",
+          "term": "Intercellular Signaling Peptides and Proteins"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        },
+        {
+          "id": "D002712",
+          "term": "Chlorides"
+        },
+        {
+          "id": "D006851",
+          "term": "Hydrochloric Acid"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D017670",
+          "term": "Sodium Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

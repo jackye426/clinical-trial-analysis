@@ -1,0 +1,305 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05887843",
+      "orgStudyIdInfo": {
+        "id": "SAN-0791"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2023-000362-34",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Sandoz",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study to Compare the Pharmacokinetics of Fixed-Dose Combination of Mometasone + Azelastine Nasal Spray to Mometasone and Azelastine Nasal Sprays in Adolescents and Young Adults With Seasonal Allergic Rhinitis",
+      "officialTitle": "An Open-label, Single-Dose, Three-way Crossover Study to Compare the Pharmacokinetics of Fixed-Dose Combination of Mometasone + Azelastine Nasal Spray to Mometasone and Azelastine Nasal Sprays in Adolescents (12 to 17 Years of Age) and Young Adults (18 to 24 Years of Age) With Seasonal Allergic Rhinitis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Business decision (no safety concerns).",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-06-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-09-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-09-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-05-24",
+      "studyFirstSubmitQcDate": "2023-05-24",
+      "studyFirstPostDateStruct": {
+        "date": "2023-06-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-09-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-09-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sandoz",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will compare the PK parameters of the combination test formulation to monotherapy reference products (mometasone furoate and azelastine hydrochloride) in adolescents and young adult patients with seasonal allergic rhinitis."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Seasonal Allergic Rhinitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Mometasone + Azelastine, then Mometasone Furoate, then Azelastine Hydrochloride",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Mometasone + Azelastine",
+            "Drug: Mometasone Furoate",
+            "Drug: Azelastine Hydrochloride"
+          ]
+        },
+        {
+          "label": "Mometasone Furoate, then Azelastine Hydrochloride, then Mometasone + Azelastine",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Mometasone + Azelastine",
+            "Drug: Mometasone Furoate",
+            "Drug: Azelastine Hydrochloride"
+          ]
+        },
+        {
+          "label": "Azelastine Hydrochloride, then Mometasone + Azelastine, then Mometasone Furoate",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Mometasone + Azelastine",
+            "Drug: Mometasone Furoate",
+            "Drug: Azelastine Hydrochloride"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Mometasone + Azelastine",
+          "description": "Mometasone + Azelastine, 50 μg/140 μg (per actuation) liquid, nasal spray, two actuations administered in each nostril",
+          "armGroupLabels": [
+            "Azelastine Hydrochloride, then Mometasone + Azelastine, then Mometasone Furoate",
+            "Mometasone + Azelastine, then Mometasone Furoate, then Azelastine Hydrochloride",
+            "Mometasone Furoate, then Azelastine Hydrochloride, then Mometasone + Azelastine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mometasone Furoate",
+          "description": "Mometasone Furoate 50 μg (per actuation) nasal spray, two actuations administered in each nostril",
+          "armGroupLabels": [
+            "Azelastine Hydrochloride, then Mometasone + Azelastine, then Mometasone Furoate",
+            "Mometasone + Azelastine, then Mometasone Furoate, then Azelastine Hydrochloride",
+            "Mometasone Furoate, then Azelastine Hydrochloride, then Mometasone + Azelastine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Azelastine Hydrochloride",
+          "description": "Azelastine Hydrochloride 140 μg (per actuation) nasal spray, two actuations administered in each nostril",
+          "armGroupLabels": [
+            "Azelastine Hydrochloride, then Mometasone + Azelastine, then Mometasone Furoate",
+            "Mometasone + Azelastine, then Mometasone Furoate, then Azelastine Hydrochloride",
+            "Mometasone Furoate, then Azelastine Hydrochloride, then Mometasone + Azelastine"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "AUCt",
+          "description": "The area under the analyte concentration versus time curve, from time zero (0) to the time of the last measurable analyte concentration (t), as calculated by the linear up/log down variant of the trapezoidal method.",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        },
+        {
+          "measure": "AUCinf",
+          "description": "The area under the analyte concentration versus time curve from time zero to infinity. AUCinf = AUCt + Ct/Kel, where Ct is the last measurable analyte concentration.",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        },
+        {
+          "measure": "Cmax",
+          "description": "Maximum measured analyte concentration over the sampling period.",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        },
+        {
+          "measure": "Tmax",
+          "description": "Time of the maximum measured analyte concentration over the sampling period.",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        },
+        {
+          "measure": "Kel",
+          "description": "The apparent first-order elimination rate constant",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        },
+        {
+          "measure": "Thalf",
+          "description": "The apparent elimination half-life",
+          "timeFrame": "From time 0 hours (prior to dosing), up to 48 or 72 hours post dose"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Non-smoking, adolescent or young adult male and female subjects with seasonal allergic rhinitis.\n2. Willing to use acceptable, effective methods of contraception.\n3. Be informed of the nature of the study and give written consent (adults) / assent and consent by legal guardian(s)/parent(s) (adolescents) prior to any study procedure.\n\nExclusion Criteria:\n\n1. Known history or presence of clinically significant disease or any other condition which, in the opinion of the Investigator, would jeopardize the safety of the subject or impact the validity of the study results.\n2. Known history or presence of hypersensitivity or idiosyncratic reaction to mometasone, azelastine, or any other drug substances with similar activity.\n3. Unable to tolerate direct venipuncture.\n4. Positive test result for HIV, Hepatitis B surface antigen, or Hepatitis C antibody.\n5. Positive test result for urine drugs of abuse or urine cotinine.\n6. Presence of nostril or septum piercing.\n7. Use of tobacco or nicotine-containing products within 6 months prior to drug administration.\n8. Females who are pregnant, breast-feeding, or have used hormonal contraceptives within 21 days (oral and transdermal) or 6 months (implanted, injected, intravaginal, or intrauterine) prior to drug administration.\n9. Donation or loss of whole blood (including clinical trials) within 30 days prior to drug administration (or 56 days for ≥500 mL).\n10. Participation in a clinical trial that involved administration of an investigational medicinal product within 30 days prior to drug administration, or recent participation in a clinical investigation that, in the opinion of the Investigator, would jeopardize subject safety or the integrity of the study results.\n11. Received any type of live vaccine within 30 days prior to drug administration.\n12. Use of medication within 30 days prior to drug administration.\n13. On a special diet within 30 days prior to drug administration.\n14. Have had a tattoo or body piercing within 30 days prior to drug administration.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "maximumAge": "24 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Sandoz Investigational Site",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006255",
+          "term": "Rhinitis, Allergic, Seasonal"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D065631",
+          "term": "Rhinitis, Allergic"
+        },
+        {
+          "id": "D012220",
+          "term": "Rhinitis"
+        },
+        {
+          "id": "D009668",
+          "term": "Nose Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000068656",
+          "term": "Mometasone Furoate"
+        },
+        {
+          "id": "C020976",
+          "term": "azelastine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011244",
+          "term": "Pregnadienediols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

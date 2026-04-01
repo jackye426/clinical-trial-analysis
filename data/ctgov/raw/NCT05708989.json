@@ -1,0 +1,392 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05708989",
+      "orgStudyIdInfo": {
+        "id": "STUDY20220033"
+      },
+      "organization": {
+        "fullName": "University Hospitals Cleveland Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Caudal vs. Pudendal Block in Peds GU",
+      "officialTitle": "Caudal vs. Pudendal Block for Early Postoperative Pain Control in a Pediatric Population Undergoing Lower Genitourinary Surgery"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-07",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "PI leaving institution",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-03-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2025-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-01-23",
+      "studyFirstSubmitQcDate": "2023-01-23",
+      "studyFirstPostDateStruct": {
+        "date": "2023-02-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-07-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-07-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospitals Cleveland Medical Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will compare two techniques to minimize pain during and after penile surgery in children undergoing certain urologic surgeries. These two approaches include the caudal nerve block and the pudendal nerve block."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hypospadias",
+        "Penile Torsion",
+        "Chordee",
+        "Phimosis"
+      ],
+      "keywords": [
+        "caudal block",
+        "pudendal block",
+        "regional anesthesia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Caudal Block",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients will receive a caudal block prior to surgery.",
+          "interventionNames": [
+            "Procedure: Caudal Block",
+            "Drug: Injectable 1 ml/kg of 0.25% ropivacaine with 1mcg/kg dexmedetomidine"
+          ]
+        },
+        {
+          "label": "Pudendal Block",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will receive a pudendal block prior to surgery.",
+          "interventionNames": [
+            "Procedure: Ultrasound-guided Pudendal Block",
+            "Drug: Injection of 0.5 ml/kg per side of injectable 0.2-0.3% ropivacaine with 0.5 mcg/kg dexmetomedine."
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Caudal Block",
+          "description": "Injectable 1 ml/kg of 0.25% ropivacaine with 1mcg/kg dexmedetomidine into caudal spinal space. First attempt will be landmark-guided into the caudal spine region. Subsequent attempt(s) may be done using ultrasound.",
+          "armGroupLabels": [
+            "Caudal Block"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Ultrasound-guided Pudendal Block",
+          "description": "Injection of 0.5 ml/kg per side of injectable 0.2-0.3% ropivacaine with 0.5 mcg/kg dexmetomedine. Ultrasound-guided injection into each pudendal nerve region through skin of buttocks.",
+          "armGroupLabels": [
+            "Pudendal Block"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Injectable 1 ml/kg of 0.25% ropivacaine with 1mcg/kg dexmedetomidine",
+          "description": "Injectable 1 ml/kg of 0.25% ropivacaine with 1mcg/kg dexmedetomidine into caudal spinal space. First attempt will be landmark-guided into the caudal spine region. Subsequent attempt(s) may be done using ultrasound.",
+          "armGroupLabels": [
+            "Caudal Block"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Injection of 0.5 ml/kg per side of injectable 0.2-0.3% ropivacaine with 0.5 mcg/kg dexmetomedine.",
+          "description": "Injection of 0.5 ml/kg per side of injectable 0.2-0.3% ropivacaine with 0.5 mcg/kg dexmetomedine. Ultrasound-guided injection into each pudendal nerve region through skin of buttocks.",
+          "armGroupLabels": [
+            "Pudendal Block"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rescue Narcotic Administration",
+          "description": "Dose (mg) of postoperative rescue opioid",
+          "timeFrame": "During post-operative in-hospital recovery, approximately 1 hour"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Non-Narcotic Rescue Administration at 24 hours",
+          "description": "Dose (mg) of non-narcotic rescue medication",
+          "timeFrame": "During first day after surgery, approximately 24 hours"
+        },
+        {
+          "measure": "Non-Narcotic Rescue Administration at 48 hours",
+          "description": "Dose (mg) of non-narcotic rescue medication",
+          "timeFrame": "During second day after surgery, approximately 48 hours"
+        },
+        {
+          "measure": "Non-Narcotic Rescue Administration at 72 hours",
+          "description": "Dose (mg) of non-narcotic rescue medication",
+          "timeFrame": "During third day after surgery, approximately 72 hours"
+        },
+        {
+          "measure": "Number of participants with at least one adverse event (AE) as measured by patient report",
+          "description": "Adverse events will include any AE related to study procedure",
+          "timeFrame": "End of study, up to 3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Undergoing penile genitourinary surgery\n* ASA class 1-3\n\nExclusion Criteria:\n\n* Female patients\n* Male children \\<6 months or \\>/= 3 years of age\n* ASA class \\>3\n* Surgery at satellite location (non-Prentiss)\n* Concurrent non-lower GU tract surgery\n* Sacrospinal abnormality\n* History of chronic pain requiring opioid analgesics\n* Inability to tolerate and receive acetaminophen, non-steroidal anti-inflammatory drugs (NSAIDs), alpha-2 agonists, or local anesthetics\n* History of malignant hyperthermia\n* History of coagulopathy",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "6 Months",
+      "maximumAge": "3 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jessica H Hannick, MD, MSc",
+          "affiliation": "University Hospitals Cleveland Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "UH Rainbow Babies and Children's Hospital",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "30795645",
+          "type": "BACKGROUND",
+          "citation": "Wren AA, Ross AC, D'Souza G, Almgren C, Feinstein A, Marshall A, Golianu B. Multidisciplinary Pain Management for Pediatric Patients with Acute and Chronic Pain: A Foundational Treatment Approach When Prescribing Opioids. Children (Basel). 2019 Feb 21;6(2):33. doi: 10.3390/children6020033."
+        },
+        {
+          "pmid": "31415045",
+          "type": "BACKGROUND",
+          "citation": "Vargas A, Sawardekar A, Suresh S. Updates on pediatric regional anesthesia safety data. Curr Opin Anaesthesiol. 2019 Oct;32(5):649-652. doi: 10.1097/ACO.0000000000000768."
+        },
+        {
+          "pmid": "30857607",
+          "type": "BACKGROUND",
+          "citation": "Wiegele M, Marhofer P, Lonnqvist PA. Caudal epidural blocks in paediatric patients: a review and practical considerations. Br J Anaesth. 2019 Apr;122(4):509-517. doi: 10.1016/j.bja.2018.11.030. Epub 2019 Feb 1."
+        },
+        {
+          "pmid": "32819811",
+          "type": "BACKGROUND",
+          "citation": "Okoro C, Huang H, Cannon S, Low D, Liston DE, Richards MJ, Lendvay TS. The pudendal nerve block for ambulatory urology: What's old is new again. A quality improvement project. J Pediatr Urol. 2020 Oct;16(5):594.e1-594.e7. doi: 10.1016/j.jpurol.2020.07.025. Epub 2020 Jul 24."
+        },
+        {
+          "pmid": "33452203",
+          "type": "BACKGROUND",
+          "citation": "Shah UJ, Nguyen D, Karuppiaah N, Martin J, Sehmbi H. Efficacy and safety of caudal dexmedetomidine in pediatric infra-umbilical surgery: a meta-analysis and trial-sequential analysis of randomized controlled trials. Reg Anesth Pain Med. 2021 May;46(5):422-432. doi: 10.1136/rapm-2020-102024. Epub 2021 Jan 15."
+        },
+        {
+          "pmid": "29205687",
+          "type": "BACKGROUND",
+          "citation": "Gaudet-Ferrand I, De La Arena P, Bringuier S, Raux O, Hertz L, Kalfa N, Sola C, Dadure C. Ultrasound-guided pudendal nerve block in children: A new technique of ultrasound-guided transperineal approach. Paediatr Anaesth. 2018 Jan;28(1):53-58. doi: 10.1111/pan.13286. Epub 2017 Dec 5."
+        },
+        {
+          "pmid": "27501015",
+          "type": "BACKGROUND",
+          "citation": "Kendigelen P, Tutuncu AC, Emre S, Altindas F, Kaya G. Pudendal Versus Caudal Block in Children Undergoing Hypospadias Surgery: A Randomized Controlled Trial. Reg Anesth Pain Med. 2016 Sep-Oct;41(5):610-5. doi: 10.1097/AAP.0000000000000447."
+        },
+        {
+          "pmid": "24257391",
+          "type": "BACKGROUND",
+          "citation": "Naja ZM, Ziade FM, Kamel R, El-Kayali S, Daoud N, El-Rajab MA. The effectiveness of pudendal nerve block versus caudal block anesthesia for hypospadias in children. Anesth Analg. 2013 Dec;117(6):1401-7. doi: 10.1213/ANE.0b013e3182a8ee52."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007021",
+          "term": "Hypospadias"
+        },
+        {
+          "id": "D010688",
+          "term": "Phimosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014564",
+          "term": "Urogenital Abnormalities"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D010409",
+          "term": "Penile Diseases"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007267",
+          "term": "Injections"
+        },
+        {
+          "id": "D000077212",
+          "term": "Ropivacaine"
+        },
+        {
+          "id": "D020927",
+          "term": "Dexmedetomidine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004333",
+          "term": "Drug Administration Routes"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D000813",
+          "term": "Anilides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000814",
+          "term": "Aniline Compounds"
+        },
+        {
+          "id": "D000588",
+          "term": "Amines"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

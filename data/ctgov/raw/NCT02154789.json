@@ -1,0 +1,310 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02154789",
+      "orgStudyIdInfo": {
+        "id": "2013-005338-39"
+      },
+      "organization": {
+        "fullName": "University of Edinburgh",
+        "class": "OTHER"
+      },
+      "briefTitle": "An Assessment of Intra-lesional 3% Polidocanol Solution in the Treatment of Digital Myxoid Cyst",
+      "officialTitle": "An Assessment of Intra-lesional 3% Polidocanol Solution in the Treatment of Digital Myxoid Cysts"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-05",
+      "overallStatus": "TERMINATED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-07-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-10-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-10-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-05-15",
+      "studyFirstSubmitQcDate": "2014-05-30",
+      "studyFirstPostDateStruct": {
+        "date": "2014-06-03",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2024-05-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-05-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Edinburgh",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "NHS Lothian",
+          "class": "OTHER_GOV"
+        },
+        {
+          "name": "Foundation for Skin Research",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Digital myxoid cysts arise from degeneration in the connective tissue of the digit joint, usually the last joint of the finger or toe, often due to underlying joint arthritis. They may connect with the joint. Pressure from the cyst can result in deformity of the digit's nail and trauma to the cyst results in leakage of the fluid, representing a potential source of entry for infection. Cysts can be tender and interfere with the digit's function. A variety of treatments are available, from simple extrusion which is rarely successful, to more destructive cryotherapy, infra-red coagulation and formal excision under local anaesthetic. These latter three approaches can result in considerable scarring. Sclerosant injection of polidocanol in one small non-randomised trial has been reported to be a well tolerated efficacious treatment with minimal scarring and long-term resolution. Following a pilot study, the investigators aim to trial this treatment to assess efficacy in a larger population."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ganglion Cysts"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "polidocanol",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: polidocanol"
+          ]
+        },
+        {
+          "label": "cryotherapy",
+          "type": "ACTIVE_COMPARATOR",
+          "interventionNames": [
+            "Procedure: cryotherapy"
+          ]
+        },
+        {
+          "label": "infra-red coagulation",
+          "type": "ACTIVE_COMPARATOR",
+          "interventionNames": [
+            "Procedure: infra-red coagulation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "polidocanol",
+          "armGroupLabels": [
+            "polidocanol"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "infra-red coagulation",
+          "armGroupLabels": [
+            "infra-red coagulation"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "cryotherapy",
+          "armGroupLabels": [
+            "cryotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "cyst resolution at 6 weeks",
+          "description": "Is there a difference in the percentage of participants with cyst resolution at 6 weeks post treatment in those treated with polidocanol compared to those treated with the current conventional treatments of cryotherapy and infra-red coagulation?",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "cyst resolution at 12 and 52 weeks",
+          "description": "In those participants treated with polidocanol compared to cryotherapy and also compared to infra-red coagulation is there a difference in the percentage of participants with cyst resolution at 12 and 52 weeks post initial treatment",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "difference in scarring",
+          "description": "In those participants treated with polidocanol compared to cryotherapy and also compared to infra-red coagulation is there a difference in clinically apparent scarring",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "pain scores on a visual analogue scale",
+          "description": "In those participants treated with polidocanol compared to cryotherapy and also compared to infra-red coagulation is there a difference in procedure pain/discomfort",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "procedure satisfaction on a visual analogue scale",
+          "description": "In those participants treated with polidocanol compared to cryotherapy and also compared to infra-red coagulation is there a difference in procedure satisfaction",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* All patients referred to dermatology in NHS Lothian or NHS Fife who have a visible Digital Myxoid Cyst affective the dital phalynx of the toes or fingers.\n* The patient must have the ability to give informed consent\n\nExclusion Criteria:\n\n* History of sensitivity to polidocanol or other sclerosants\n* Age less than 18\n* Inability to give informed consent\n* Inability to report side effects experienced\n* Cyst not clearly visible\n* Cyst not fluid-filled",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Stephen A Holme, MBChB",
+          "affiliation": "University of Edinburgh",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Queen Margaret Hospital, Whitefield Road",
+          "city": "Dunfermline",
+          "state": "Fife",
+          "zip": "KY12",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 56.07156,
+            "lon": -3.45887
+          }
+        },
+        {
+          "facility": "Department of Dermatology, Royal Infirmary",
+          "city": "Edinburgh",
+          "state": "Midlothian",
+          "zip": "EH3 9HA",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 55.95206,
+            "lon": -3.19648
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D045888",
+          "term": "Ganglion Cysts"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003560",
+          "term": "Cysts"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D017520",
+          "term": "Mucinoses"
+        },
+        {
+          "id": "D003240",
+          "term": "Connective Tissue Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077423",
+          "term": "Polidocanol"
+        },
+        {
+          "id": "D017679",
+          "term": "Cryotherapy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011092",
+          "term": "Polyethylene Glycols"
+        },
+        {
+          "id": "D005026",
+          "term": "Ethylene Glycols"
+        },
+        {
+          "id": "D006018",
+          "term": "Glycols"
+        },
+        {
+          "id": "D000438",
+          "term": "Alcohols"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011108",
+          "term": "Polymers"
+        },
+        {
+          "id": "D046911",
+          "term": "Macromolecular Substances"
+        },
+        {
+          "id": "D001697",
+          "term": "Biomedical and Dental Materials"
+        },
+        {
+          "id": "D008420",
+          "term": "Manufactured Materials"
+        },
+        {
+          "id": "D013676",
+          "term": "Technology, Industry, and Agriculture"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

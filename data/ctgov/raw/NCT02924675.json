@@ -1,0 +1,296 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02924675",
+      "orgStudyIdInfo": {
+        "id": "2013_21"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2014-000505-12",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "Interest of Pregabalin (Lyrica) on the Treatment of Reflex Earache in Head and Neck Cancer.",
+      "officialTitle": "Interest of Pregabalin (Lyrica) on the Treatment of Reflex Earache in Head and Neck Cancer.",
+      "acronym": "LYRORL"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "not sufficiency recruitment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-06-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-12-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-12-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-10-04",
+      "studyFirstSubmitQcDate": "2016-10-04",
+      "studyFirstPostDateStruct": {
+        "date": "2016-10-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-10-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-10-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Referred otalgia is one of the symptoms of oropharynx and hypopharynx cancer. It can be primary (otodynia) or secondary (referred otalgia and projected pain). The mechanism of referred otalgia involves several non adjacent nerve territories as those of head, neck or ear. Referred otalgia is a projected pain due to injury (most of the time cancer) localized far from the ear but sharing the same innervation. In this contest, the otoscopy is normal.\n\nFour cranial nerves participate in the sensory innervation of the external ear: the trigeminal nerve (V) via the auriculo temporal nerve (V3), the facial nerve (VII) for the Ramsay-Hunt's zone with the conch, tragus, antitragus, a part of the anthelix, of the external auditory meatus and of the eardrum, the glossopharyngeal nerve (IX) via the Jacobson's nerve for the external ear canal and the C2 and C3 cervical plexus. However, there are important interindividual anatomical variations.\n\nThe relationship between referred otalgia and probable nerve damage has been described. In he oropharynx and hypopharynx, the proximity of the sensory innervation of the ear can then explain the otalgia during the cancer progression. Then referred otalgia has a neuropathic component.\n\nIn the literature, the curative treatment of referred otalgia is the cancer treatment. However, the high intensity of referred otalgia leads the patients to a large consumption of analgesics in particular of opioids. These latter are particularly adapted for pain resulting from excess of nociceptive stimulation. Pregabalin (Lyrica®) is an analogue of gamma aminobutyric acid. This molecule binds to alpha subunit 2 delta 1 calcium dependent voltage channels in the central nervous system. its effectiveness has been demonstrated for the treatment of neuropathic pain on diabetic neuropathy, post herpetic neuralgia, lesions in the bone marrow but also the postoperative pain when the molecule is administered after the surgery. The anti hyperalgesic activity of pregabalin is at a dosage of 150mg/day in two or three daily doses.\n\nThe purpose of this study was to evaluate the activity of pregabalin administered orally for three weeks after the anesthesia consultation on the intensity of the pain of referred otalgia and on its neuropathic component."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Earache"
+      ],
+      "keywords": [
+        "neuropathic pain, ent cancer, pregabalin"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "pregabalin group",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Pregabalin"
+          ]
+        },
+        {
+          "label": "Placebo group",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Pregabalin",
+          "description": "150mg daily in three doses during three weeks",
+          "armGroupLabels": [
+            "pregabalin group"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Three doses daily with lactose",
+          "armGroupLabels": [
+            "Placebo group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "decreased intensity of pain in referred otalgia",
+          "description": "diminution of the pain intensity numerical rating scale (NRS)",
+          "timeFrame": "three weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "neuropathic pain",
+          "description": "diminution of the Neuropathic Pain Scale Inventory (NPSI)",
+          "timeFrame": "Three weeks"
+        },
+        {
+          "measure": "Numeric rating Scale",
+          "description": "referred otalgia after surgery: intensity",
+          "timeFrame": "one, three and six months"
+        },
+        {
+          "measure": "Neuropathic Pain Symptom Inventory",
+          "description": "referred otalgia after surgery: presence",
+          "timeFrame": "one, three and six months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* referred otalgia\n* ENT cancer\n* ASA score 1,2 or 3\n* understanding protocol\n* information and free and informed consent\n\nExclusion Criteria:\n\n* ASA score 4 et 5\n* allergy or intolerance of pregabalin\n* creatinin clearance inferior of 50ml/min (Cockcroft formula)\n* liver failure\n* cardiac failure\n* history epilepsy\n* ant hyperalgesic treatment\n* minor or disabled adult\n* intellectual disabilities that prevent the understanding of the protocol\n* uncooperative patient\n* pregnant women\n* patient participating in another research protocol\n* lactose intolerant patient",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Gilles Lebuffe, MD, PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHRU, Hôpital Claude Huriez",
+          "city": "Lille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004433",
+          "term": "Earache"
+        },
+        {
+          "id": "D009437",
+          "term": "Neuralgia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004427",
+          "term": "Ear Diseases"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010523",
+          "term": "Peripheral Nervous System Diseases"
+        },
+        {
+          "id": "D009468",
+          "term": "Neuromuscular Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069583",
+          "term": "Pregabalin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005680",
+          "term": "gamma-Aminobutyric Acid"
+        },
+        {
+          "id": "D000613",
+          "term": "Aminobutyrates"
+        },
+        {
+          "id": "D002087",
+          "term": "Butyrates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

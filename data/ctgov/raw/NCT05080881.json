@@ -1,0 +1,292 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05080881",
+      "orgStudyIdInfo": {
+        "id": "D18144"
+      },
+      "organization": {
+        "fullName": "Dartmouth-Hitchcock Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Noninvasive Monitor of Vascular Volume Fluid Shifts",
+      "officialTitle": "Noninvasive Monitor of Vascular Volume Fluid Shifts"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-04",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Sponsor decided to close the study.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-12-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-12-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-12-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-22",
+      "studyFirstSubmitQcDate": "2021-10-04",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-04-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-04-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "James C. Leiter",
+        "investigatorTitle": "Principal Investigator, Professor of Molecular and Systems Biology",
+        "investigatorAffiliation": "Dartmouth-Hitchcock Medical Center"
+      },
+      "leadSponsor": {
+        "name": "Dartmouth-Hitchcock Medical Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Blood volume measurements are a critical step in the emergency care of trauma patients. The typical approach to this is to rely on historical information, physical examination and metrics such as heart rate. There is currently no good real-time measure to track blood volume. This study investigates the use of phonocardiography (listening to the sounds made by the heart) to track changes in central blood volume.",
+      "detailedDescription": "Blood draw subjects:\n\nParticipation in this study group may last up to 60 minutes. Participants will begin with a brief medical exam to determine eligibility. This will include a review of any history of cardiovascular disease and of medications. Prior to a scheduled blood draw, eligible participates will have physiological measurements taken, which may include phonocardiographic measurements, cardiac output, plethysmography (volume changes), multifrequency bioimpedance, thoracic impedance, heart rate, blood pressure, pulse oximetry, continuous non-invasive hematocrit measurement, and respiration. The phonocardiographic measurements may be taken with both a commercial and a custom-built device. These are all non-invasive measurements. After 15 minutes of baseline measurements, a blood draw will proceed normally while the physiological measurements continue. After the participant is finished donating blood, the participant will be asked to stay in place for an additional 15 minutes to continue to collect physiological data. Participants are asked not to eat or drink during the 15 minutes as this will provide better data collection. The information collected as data for this study includes: information about medical history, body measurements, and physiological measurements."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Blood Loss"
+      ],
+      "keywords": [
+        "phonocardiographic measurements"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Blood draw",
+          "type": "EXPERIMENTAL",
+          "description": "All blood draw subjects will have baseline data collected over 15 minutes. The participants with then donate blood. For 15 minutes after the blood donation, the participant will stay in place and will continue to have data collected.",
+          "interventionNames": [
+            "Diagnostic Test: phonocardiographic measurement: InnoVital Systems",
+            "Diagnostic Test: phonocardiographic measurement: ThinkLabs StethOne",
+            "Diagnostic Test: physiological measurements: BIOPAC",
+            "Diagnostic Test: physiological measurements: Masimo Radical-7",
+            "Diagnostic Test: physiological measurements: CoVa Monitoring System 2",
+            "Diagnostic Test: Thoracic impedance"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "phonocardiographic measurement: InnoVital Systems",
+          "description": "The instrument consists of one or more low-profile microphones in plastic housings with nitrile or silicon diaphragms. These sensors convert heart sounds into analog signals that will be acquired by the BIOPAC data acquisition system.",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "InnoVital Systems"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "phonocardiographic measurement: ThinkLabs StethOne",
+          "description": "This device senses heart sounds and may be listened to using headphones and converted to an analog signal and saved using the BIOPAC data acquisition system.",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "ThinkLabs StethOne"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "physiological measurements: BIOPAC",
+          "description": "Non-invasive blood pressure, electrocardiogram, heart rate, respiratory rate, and leg circumference - This is a commercially available device used regularly in health care settings to monitor continual blood pressure and heart rate.",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "BIOPAC"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "physiological measurements: Masimo Radical-7",
+          "description": "A commercially available device for pulse oximetry and continuous non-invasive hematocrit measurement.",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "Masimo Radical-7"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "physiological measurements: CoVa Monitoring System 2",
+          "description": "This device will be used for thoracic bioimpedance and other physiological measures. This is a commercially available device. It also measures ECG, heart rate, heart rate variability, estimated stroke volume, and estimated cardiac output. The study team may measure either while body bioimpedance or thoracic bioimpedance.",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "CoVa Monitoring System 2"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Thoracic impedance",
+          "description": "Thoracic impedance is measured using the Starling device (https://usstarling.baxter.com/starling-system). Baxter uses a series of proprietary algorithms to infer stroke volume and cardiac output from thoracis impedance. Calculated values will be recorded, but the main variable that will be recorded is simply the temporal profile of thoracic impedance during the manipulations in each group (changing lower body negative pressure or therapeutic phlebotomy).",
+          "armGroupLabels": [
+            "Blood draw"
+          ],
+          "otherNames": [
+            "Baxter"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in cardiac cycle time intervals",
+          "description": "Cardiac systolic and diastolic times",
+          "timeFrame": "Through study completion; 3 hours"
+        },
+        {
+          "measure": "Change in phonographic characteristics - amplitude",
+          "description": "Size of cardiac systolic and diastolic heart tones",
+          "timeFrame": "Through study completion; 3 hours"
+        },
+        {
+          "measure": "Change in phonographic characteristics - frequency",
+          "description": "Frequency content of cardiac tones",
+          "timeFrame": "Through study completion; 3 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Lower Body Negative Pressure (LBNP) participants:\n\nInclusion Criteria:\n\n* In generally good health\n* Free of systemic diseases\n* No contraindications to LBNP exposure.\n* No prior history of cardiovascular disease\n* Normal resting systolic blood pressure (SBP, 100-140 mm Hg) and diastolic blood pressure (DBP, 60-90 mm Hg).\n\nExclusion Criteria:\n\n* Individuals who, after lying supine for five minutes, show a greater than 10 mm Hg drop in systolic pressure or a greater than 20 beats/minute increase in heart rate with standing during pre-enrollment evaluation\n\nBlood draw participants:\n\nInclusion Criteria:\n\n* In generally good health\n* Free of systemic diseases\n* No current or prior history of cardiovascular disease or cardiovascular reactive drugs\n* Blood donors through the DHMC blood donation center\n* Healthy volunteers\n* People who are taking part in another study where about 500 ml of blood is being drawn\n* Therapeutic phlebotomy patients (hemochromatosis or polycythemia vera patients)\n\nExclusion Criteria:\n\n* Pregnancy",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "49 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "James C Leiter, M.D.",
+          "affiliation": "Dartmouth-Hitchcock Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Dartmouth Hitchcock Medical Center",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "zip": "03756",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "There are no data to share."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006470",
+          "term": "Hemorrhage"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002307",
+          "term": "Cardiography, Impedance"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006334",
+          "term": "Heart Function Tests"
+        },
+        {
+          "id": "D003935",
+          "term": "Diagnostic Techniques, Cardiovascular"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D010992",
+          "term": "Plethysmography, Impedance"
+        },
+        {
+          "id": "D010991",
+          "term": "Plethysmography"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

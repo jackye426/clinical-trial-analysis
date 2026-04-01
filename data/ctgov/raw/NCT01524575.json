@@ -1,0 +1,273 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01524575",
+      "orgStudyIdInfo": {
+        "id": "CRCH0904"
+      },
+      "organization": {
+        "fullName": "University of Hawaii",
+        "class": "OTHER"
+      },
+      "briefTitle": "Gemcitabine and Oxaliplatin in the Management of Metastatic Pancreatic Cancers With Low Expression of ERCC1",
+      "officialTitle": "Phase II Study of Gemcitabine and Oxaliplatin in the Management of Metastatic Pancreatic Cancers With Low Expression of ERCC1 (Excision Repair Cross-complementation Group 1)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-09",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "the trial was never opened and then withdrawn permanently",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2014-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-01-26",
+      "studyFirstSubmitQcDate": "2012-01-30",
+      "studyFirstPostDateStruct": {
+        "date": "2012-02-02",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-09-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-09-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Hawaii",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to improve and personalize pancreatic cancer care to deliver the most effective therapy while avoiding unnecessary exposure to potential side effects. Excision repair cross-complementation group 1 (ERCC1) protein and mRNA expression predicts response to oxaliplatin - patients whose cancers make small amounts of ERCC1 are much more likely to respond to cisplatin than those whose tumors produce large amounts. The hypothesis is that the combination of gemcitabine and oxaliplatin is a uniquely effective regimen for patients with metastatic pancreatic cancer whose tumors have a low expression of ERCC1."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Pancreatic Cancer",
+        "ERCC1"
+      ],
+      "keywords": [
+        "pancreatic cancer",
+        "ERCC1",
+        "oxaliplatin",
+        "gemcitabine"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ERCC1 high expression",
+          "type": "NO_INTERVENTION",
+          "description": "Patients with ERCC1 high expression tumors will be treated at discretion of investigator"
+        },
+        {
+          "label": "ERCC1 low expression",
+          "type": "EXPERIMENTAL",
+          "description": "Patients with ERCC1 low expression will be treated with gemcitabine and oxaliplatin",
+          "interventionNames": [
+            "Drug: gemcitabine and oxaliplatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "gemcitabine and oxaliplatin",
+          "description": "Excision repair cross-complementation group 1 (ERCC1) protein and mRNA expression predicts response to oxaliplatin - patients whose cancers make small amounts of ERCC1 are much more likely to respond to cisplatin than those whose tumors produce large amounts.",
+          "armGroupLabels": [
+            "ERCC1 low expression"
+          ],
+          "otherNames": [
+            "gemcitabine 1000mg/m2 IV q2week and oxaliplatin 85mg/m2 IV q2week"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "6 month overall survival",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "Assessments every 2 months until 2 years or death"
+        },
+        {
+          "measure": "Progression free survival",
+          "timeFrame": "Assessments every 2 months with CT scan until progression by RECIST criteria up to maximum of 2 years"
+        },
+        {
+          "measure": "Best confirmed response",
+          "timeFrame": "Assessments every 2 months with CT scan until progression by RECIST criteria up to maximum of 2 years"
+        },
+        {
+          "measure": "Duration of overall response",
+          "timeFrame": "Assessments every 2 months with CT scan until progression by RECIST criteria up to maximum of 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed metastatic pancreatic adenocarcinoma\n* Patients must not have had prior chemotherapy or biologic therapy for metastatic pancreatic cancer\n* Prior adjuvant chemotherapy for completely resected disease or chemoradiotherapy for locally advanced disease is allowed but must have been administered \\> 6 months prior to registration\n* ECOG Performance Status of 0, 1, or 2\n* Adequate hematologic, hepatic and renal function\n\nExclusion Criteria:\n\n* Pregnant or nursing women\n* No other prior malignancy is allowed except for the following: adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, or any other cancer from which the patient has been disease-free for 5 years\n* Patients must not have known brain metastases\n* Any other condition that in the opinion of the Investigator may render the patient at excessive risk for treatment complications",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jared D Acoba, MD",
+          "affiliation": "University of Hawaii Cancer Research Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Hawaii",
+          "city": "Honolulu",
+          "state": "Hawaii",
+          "zip": "96813",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 21.30694,
+            "lon": -157.85833
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D000077150",
+          "term": "Oxaliplatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,236 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06503887",
+      "orgStudyIdInfo": {
+        "id": "CEHDF1914"
+      },
+      "organization": {
+        "fullName": "Saint-Joseph University",
+        "class": "OTHER"
+      },
+      "briefTitle": "COVID-19 and Intestinal Microbiota in Children",
+      "officialTitle": "SARS-CoV-2, Intestinal Microbiota and Mucosal Response in Lebanese Children"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-04-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-09-25",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-09-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-11",
+      "studyFirstSubmitQcDate": "2024-07-11",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-07-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-07-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Saint-Joseph University",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Université Paris Cité",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "SARS-CoV-2 is the causative agent of the COVID-19 pandemic. It appears to cause only mild to moderate upper respiratory symptoms in children, in addition to gastrointestinal symptoms resulting from its penetration into intestinal cells. Viral respiratory infections are often accompanied by a change in the composition of the gut microbiota (GM). Additionally, intestinal metabolites and integrity appear to be altered. This work aims to study the composition of the GM of Lebanese children, currently (n=14) and previously (n=33) infected with SARS-CoV-2 and to compare it to pre-pandemic controls (n=39). Furthermore, the correlation between the composition of the GM and the intestinal homeostasis are evaluated. Clinical data and stool samples were collected from children aged 1 month to 12 years. The bacterial profile is determined by quantitative PCR and 16S rRNA sequencing. Levels of secretory immunoglobulin A (sIgA), fecal calprotectin, beta defensin type 2 (hBD-2), short-chain fatty acids (SCFAs), tryptophan derivatives, and bile acids are also evaluated. Given the well-established relationship between the GM and the immune system, the results of this study could serve as a potential basis for the implementation of personalized nutrition and biotic supplementations aimed at restoring the host-microbiota symbiosis, pointing to the prevention and treatment of COVID-19"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "SARS-CoV2 Infection, COVID-19, Gut Microbiota, Mucosal Response, Children"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITHOUT_DNA",
+        "description": "Stool sample collection from enrolled children"
+      },
+      "enrollmentInfo": {
+        "count": 86,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Infected Children",
+          "description": "collection of the stool sample within a week after a positive PCR or antigen test for SARS-CoV-2",
+          "interventionNames": [
+            "Other: Stool sample collection"
+          ]
+        },
+        {
+          "label": "recovered",
+          "description": "represent the group of children who were infected before the stool collection",
+          "interventionNames": [
+            "Other: Stool sample collection"
+          ]
+        },
+        {
+          "label": "Controls",
+          "description": "children enrolled and stool sample taken before the covid-19 pandemic",
+          "interventionNames": [
+            "Other: Stool sample collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Stool sample collection",
+          "description": "Following the approval of the legal guardians, a stool collection container was given to the parents in order to collect the stools. Stools were kept at 4ºC for 24h max, then transported to the laboratory, aliquoted and stored at -80ºC for further analysis",
+          "armGroupLabels": [
+            "Controls",
+            "Infected Children",
+            "recovered"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Analysis of the gut microbiota in covid-19 children",
+          "description": "Quantify and analyse the composition of the gut microbiota if Lebanese infected Children",
+          "timeFrame": "june 2024"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Effect on covid infection on mucosal barrier",
+          "description": "Evaluation of the consequences of the infection on the mucosal barrier",
+          "timeFrame": "june 2024"
+        },
+        {
+          "measure": "correlation between gut microbiota and mucosal response",
+          "description": "examine the correlation between the composition of the gut microbiota and the mucosal response",
+          "timeFrame": "september 2024"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Within age limits\n* positive PCR\n\nExclusion Criteria:\n\n* metabolic disorders, hepatic disorders, immunodeficiency, allergy, autoimmune diseases, IBD, food intolerance, antibiotic administration within 3 months, pro and prebiotic administration within 3 months",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "1 Month",
+      "maximumAge": "12 Years",
+      "stdAges": [
+        "CHILD"
+      ],
+      "studyPopulation": "children aged between 1 month and 12 years are enrolled in the study. Sample from the control group were collected before the pandemic (for a previous study).\n\nFor the infected and recovered children, a positive PCR test is is required for their enrollment in the study.\n\nAll the children are healthy and do not suffer from any disease or comorbidity",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Saint Joseph university",
+          "city": "Beirut",
+          "country": "Lebanon",
+          "geoPoint": {
+            "lat": 33.89332,
+            "lon": 35.50157
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

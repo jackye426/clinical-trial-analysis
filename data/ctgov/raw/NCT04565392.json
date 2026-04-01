@@ -1,0 +1,301 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04565392",
+      "orgStudyIdInfo": {
+        "id": "Pykonsult 201"
+      },
+      "organization": {
+        "fullName": "drpykessupplements.com",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Remotely-conducted Trial of Famotidine vs Placebo for Patients at Home With Coronavirus (COVID) of 2019 (COVID-19)",
+      "officialTitle": "Proof-of-concept Randomized Placebo-controlled Trial of Famotidine for Outpatients With COVID-19",
+      "acronym": "Pepcid4COV19"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-05-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-11-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2022-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-09-21",
+      "studyFirstSubmitQcDate": "2020-09-21",
+      "studyFirstPostDateStruct": {
+        "date": "2020-09-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-12-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-12-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "drpykessupplements.com",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Kit for reading vital signs (thermometer, wrist blood pressure device, finger oximeter) and with study drug is overnighted to qualified subjects with early symptoms of COVID-19. Subjects take a 20-milligram (mg) tab of famotidine or matching placebo twice a day, increase to 1 tablet every 8 hours if not better the 2nd day, and continue same for 30 days. Vital signs, symptoms, compliance etc are rechecked daily for the 30 days and once again 60 days after starting study drug. Consent, baseline, and follow-up are handled via internet plus calls/texts/virtual visits from study nurse or doctor as needed for clarifications and compliance.",
+      "detailedDescription": "If an Over-The-Counter (OTC) medication could prevent worsening and hospitalization for COVID-19, it could stop the devastation wrought by the pandemic, and do so at a low cost. One OTC medication has a pre-clinical and clinical rationale to help: famotidine. For this study, 150 subjects are randomly assigned 50:50 to blinded treatment with 1 (20-milligram) tablet famotidine or matching placebo twice a day and can increase to 1 tablet three times a day. This internet-driven study requires subjects to maintain contact with and follow advice of their local MD, so it does not increase their risks from the disease. Baseline eligibility checklist follows informed consent. Subjects must have at least 5 of the standard symptoms of COVID19, be willing to keep taking study medicine and reporting results daily for 30 days, must start within the first 6 days of symptoms, and must have a study partner to complete their follow-up in case they become unable. The rate of subjects worsening or getting hospitalized is the main outcome measure."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Covid19"
+      ],
+      "keywords": [
+        "famotidine",
+        "Internet trial"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Parallel double-blind placebo-controlled interventional trial",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "maskingDescription": "study medication is Pepcid AC or matching placebo",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "famotidine",
+          "type": "EXPERIMENTAL",
+          "description": "A 20-milligram tablet of Pepcid in the morning and evening the first day, to be increased thereafter to one tablet every 8 hours if not improving",
+          "interventionNames": [
+            "Drug: Famotidine 20 milligram tablet"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "A placebo tablet to match a 20-milligram (mg) tablet of Pepcid in the morning and evening the first day, to be increased thereafter to one tablet every 8 hours if not improving",
+          "interventionNames": [
+            "Drug: Famotidine 20 milligram tablet"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Famotidine 20 milligram tablet",
+          "description": "1 tablet every 12 hours and increase to 1 tablet every 8 hours if not improved by the second day of treatment",
+          "armGroupLabels": [
+            "Placebo",
+            "famotidine"
+          ],
+          "otherNames": [
+            "Pepcid"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical Course Binary Outcome",
+          "description": "Proportion of patients who self-rate as 6 on Patients Global Impression or are hospitalized for COVID-19 or similar symptoms or seek medical help for worsening symptoms, or get short of breath and have oxygen saturation below 90%, or die of COVID-19",
+          "timeFrame": "30th (last) day of treatment, or if discontinues treatment early, last observation carried forward"
+        },
+        {
+          "measure": "Serious Adverse Events",
+          "description": "Proportion of patients who report a serious adverse event, i.e., one that causes hospitalization or death",
+          "timeFrame": "30th (last) day of treatment, or if discontinues treatment early, last observation carried forward]"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to symptomatic recovery",
+          "description": "Proportion who answer the daily Global Recovery Question affirmatively: \"Have you returned to your usual health (before your COVID-19 illness)? yes/no\" if verified on the same day's evaluation by at least one category of improvement in each of the symptoms endorsed at baseline on the SCL18 (see Outcome 4).",
+          "timeFrame": "There is no baseline rating. Outcome is rated on the 30th (last) day of treatment, or if discontinues treatment early, last observation carried forward"
+        },
+        {
+          "measure": "SCL18 (self-check list of 18 symptoms of COVID-19)",
+          "description": "a) mean change in total (18-item) score since baseline; b) proportion self-rating each item (symptom) at a lower or 0 intensity value than at baseline; c) subtotal on: Major Acute Physical Symptoms (SCL18 #2, Pains in heart or chest, #4 Nausea, vomiting or upset stomach, #6 Sore throat, #7 Cough, #9 Chills or shivering, #11 Diarrhea, or #13, Trouble getting your breath), d) physical symptoms (first 13 items of SCL18), f) cognitive symptoms (last 5 items of SCL18). Each item is rated as (0) not at all, (1) a little bit (2) moderately, (3) quite a bit, or (4) extremely",
+          "timeFrame": "Change from baseline at 30th (last) day of treatment, or if discontinues treatment early, last observation carried forward"
+        },
+        {
+          "measure": "Patient's Global Impression of Change",
+          "description": "Proportions rating Patient's Global Impression of Change: as 1-4; as 1-3; as 1-2; as 6 (answer set: 1, very much improved, 2/much improved, 3/moderately improved, 4/minimally improved, 5/about the same, 6/worse)",
+          "timeFrame": "There is no rating at baseline. Outcome is for the 30th (last) day of treatment, or if discontinues treatment early, last observation carried forward"
+        },
+        {
+          "measure": "Adverse Events",
+          "description": "Proportions of patients reporting new or worsening symptoms: a) any adverse event; b) the expected adverse events for famotidine (headache, dizziness, constipation, diarrhea); c) other adverse events, grouped by type",
+          "timeFrame": "30th (last) day of treatment, or if discontinues treatment early, last observation carried forward"
+        },
+        {
+          "measure": "Day-60 Follow-up",
+          "description": "Each of the same endpoints as above but evaluated 30 days after the end of treatment",
+          "timeFrame": "60 days after the start of treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. \\- Probable COVID-19 based on presence of at least 5 of the following symptoms of acute onset within the prior 4 days: fever, cough, sore throat, fatigue, episodic chest pain or shortness of breath with exercise, muscle or body aches, headache, loss of smell or taste, stuffy or runny nose, chills or shivering, feeling hot or feverish, nausea, diarrhea\n2. \\- Subjects must signify that they have contacted a doctor about their current symptoms.\n3. \\- Subject gives informed consent for study and is willing to take the treatments and complete the scheduled evaluations.\n4. \\- Subject has acquired a study partner who has agreed to complete the follow-up forms for the subject if the subject unable or has been hospitalized.\n\nExclusion Criteria:\n\n1. \\- Constant rather than episodic trouble breathing, Persistent pain or pressure in the chest, New confusion, Inability to wake or stay awake, Bluish lips or face, or any other severe symptom \\[symptoms CDC urges immediate medical care for\\].\n2. \\- Known sensitivity or intolerance to famotidine or another acid-blocking drug.\n3. \\- Lack of access to the internet at home.\n4. \\- Using tizanidine (Zanaflex® , a muscle relaxant), dasatinib (Sprycel®, a drug for leukemia), cefditoren (Pivoxil®, an antibiotic), or fosamprenavir or delavirdine (drugs for HIV) \\[Drug exclusions are per US label for Pepcid\\].\n5. \\- Significant heart or kidney disease in the last 3 months according to subject's primary doctor\n6. \\- Pregnant women\n7. \\- Taking any investigational medications to treat COVID-19, famotidine, anti-viral drugs or corticosteroids and not stopping them within 48 hours before starting study treatment.\n\nNOTE: patients are allowed to take over-the-counter agents for temporary relief of symptoms such as antipyretics and analgesics (aspirin, ibuprofen etc), cough remedies, anti-diarrheals, etc.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Robert E Pyke, MD, PhD",
+          "affiliation": "Pykonsult LLC",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Pykonsult headquarters",
+          "city": "New Fairfield",
+          "state": "Connecticut",
+          "zip": "06812",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.46648,
+            "lon": -73.48568
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015738",
+          "term": "Famotidine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013844",
+          "term": "Thiazoles"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

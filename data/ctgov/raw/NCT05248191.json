@@ -1,0 +1,215 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05248191",
+      "orgStudyIdInfo": {
+        "id": "GI-2022-30546"
+      },
+      "organization": {
+        "fullName": "University of Minnesota",
+        "class": "OTHER"
+      },
+      "briefTitle": "FMT for Postop Crohn's Disease",
+      "officialTitle": "Fecal Microbiota Transplant for Postoperative Crohn's Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-04-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-25",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-05-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-02-09",
+      "studyFirstSubmitQcDate": "2022-02-09",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Minnesota",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "People with Crohn's disease often need surgery. The gut bacteria of people with Crohn's is associated with Crohn's disease coming back after surgery. Fecal microbiota transplant (FMT) after surgery might be a way to prevent Crohn's disease from coming back after surgery.\n\nThis study aims to determine if fecal microbiota transplant (FMT) taken by capsules results in the same amount of good bacteria in the guts as FMT by colonoscopy in people with Crohn's disease who have had surgery.\n\nParticipants will be randomized to get FMT by capsules or colonoscopy. Colonoscopy with biopsies 8-weeks after the FMT will be used to assess the good bacteria in the gut."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Crohn Disease"
+      ],
+      "keywords": [
+        "Crohn's disease",
+        "Ileocecal resection",
+        "Fecal microbiota transplant",
+        "Intestinal microbiota transplant"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Single blinded randomized controlled trial",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Placebo capsules are indistinguishable from study FMT capsules.",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Capsule fecal microbiota material (cap-FMT)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive colonoscopy at day 0 and week 8 and receive cap-FMT orally for five days post-colonoscopy. Stool swabs and samples will be collected regularly.",
+          "interventionNames": [
+            "Biological: Capsule fecal microbiota material (cap-FMT)"
+          ]
+        },
+        {
+          "label": "Colonoscopic fecal microbiota material (colo-FMT) plus placebo",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will receive colonoscopy at day 0 and week 8 and receive a placebo orally for five days post-colonoscopy. During the first colonoscopy, colo-FMT will be administered. Stool swabs and samples will be collected regularly.",
+          "interventionNames": [
+            "Biological: Colonoscopic fecal microbiota material (colo-FMT)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Capsule fecal microbiota material (cap-FMT)",
+          "description": "Cap-FMT consists of Lyophilized FMT administered at 5 x 10\\^11 bacteria per capsule daily for five days, for a total dose of 2.5 x 10\\^12 bacteria.",
+          "armGroupLabels": [
+            "Capsule fecal microbiota material (cap-FMT)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Colonoscopic fecal microbiota material (colo-FMT)",
+          "description": "Colo-FMT consists of rehydrated Lyophilized FMT material administered as a single dose of 2.5 x 10\\^12 bacteria as liquid.",
+          "armGroupLabels": [
+            "Colonoscopic fecal microbiota material (colo-FMT) plus placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Ileal-associated microbiota engraftment",
+          "description": "Microbiota community of the ileum as sampled by ileal biopsies from colonoscopy. We will use SourceTracker, a Bayesian community-wide software, to assess composition and donor similarity.",
+          "timeFrame": "8 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Able and willing to sign informed consent form\n* Age 18 or older\n* English speaking\n* Established CD for at least 6-months based on typical clinical, endoscopic, and histopathic evidence.\n* Prior ileocecal resection for CD\n* Stable medications for 30 days\n* Women of reproductive age: Agree to remain abstinent or use effective birth control\n* Able and willing to comply with all study procedures\n\nExclusion Criteria:\n\n* Antibiotic therapy within 15 days\n* Probiotic therapy within 15 days\n* Adenomatous polyps that have not been removed\n* Anticipated antibiotic use over the study period\n* Subtotal or total colectomy\n* Current ostomy (ileostomy or colonoscopy)\n* Anticipated surgical procedure over study period\n* Pregnancy\n* Severe food allergy\n* Diagnosis of end stage liver disease or cirrhosis\n* Absolute neutrophil count \\< 500 cell / uL\n* Life expectancy \\< 6 months",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Byron Vaughn, MD, MS",
+          "affiliation": "University of Minnesota Department of Medicine / Gastroenterology, Hepatology, Nutrition",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Minnesota",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003424",
+          "term": "Crohn Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015212",
+          "term": "Inflammatory Bowel Diseases"
+        },
+        {
+          "id": "D005759",
+          "term": "Gastroenteritis"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

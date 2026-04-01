@@ -1,0 +1,1579 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04033640",
+      "orgStudyIdInfo": {
+        "id": "G6PD Brazil"
+      },
+      "organization": {
+        "fullName": "PATH",
+        "class": "OTHER"
+      },
+      "briefTitle": "Evaluation of a Diagnostic to Identify Glucose-6-phosphate Dehydrogenase (G6PD) Deficiency in Brazil",
+      "officialTitle": "Evaluation of a Diagnostic to Identify G6PD Deficiency in Brazil"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-06-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-07-17",
+      "studyFirstSubmitQcDate": "2019-07-24",
+      "studyFirstPostDateStruct": {
+        "date": "2019-07-26",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-10-13",
+      "resultsFirstSubmitQcDate": "2021-10-13",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-11-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "PATH",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Fundação de Medicina Tropical Dr. Heitor Vieira Dourado",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Th objectives of this study are:\n\n* To determine the performance of G6PD tests in detecting G6PD activity and hemoglobin (Hb) compared to a reference assay\n* To assess the comprehension of the G6PD test packaging and labelling among intended users\n* To assess the usability of G6PD test result outputs among intended users",
+      "detailedDescription": "This is a cross-sectional diagnostic accuracy study that includes both participants and health worker participants.\n\nThe participant population will be recruited at clinics and through a household survey using an enriched sample of a population with known G6PD status, established through previous epidemiological studies. Clinic staff will take capillary blood samples and conduct two point of care (POC) tests: 1) HemoCue® hemoglobin test, and 2) the investigational Standard Diagnostics (SD) Biosensor STANDARD POC test for glucose-6-phosphate dehydrogenase (G6PD) deficiency. Venous blood will be collected and transferred to a laboratory where reference assays will be performed on venous samples using the Pointe Scientific G6PD Analyzer and hemoglobin tests.\n\nThe health worker participants will include trained intended users of the G6PD tests. Trained health workers will be surveyed to assess product usability through a questionnaire to assess label and packing comprehension as well as results interpretation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "G6PD Deficiency"
+      ],
+      "keywords": [
+        "G6PD deficiency"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1754,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "G6PD Diagnostic Testing",
+          "type": "OTHER",
+          "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed the SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by a complete blood count (CBC) using an automated hematology analyzer (Manaus site only).",
+          "interventionNames": [
+            "Diagnostic Test: SD Biosensor STANDARD G6PD Test",
+            "Diagnostic Test: Pointe Scientific Test Kit",
+            "Diagnostic Test: HemoCue System",
+            "Diagnostic Test: Complete blood count (CBC)"
+          ]
+        },
+        {
+          "label": "Health Workers",
+          "type": "NO_INTERVENTION",
+          "description": "Participants were trained on use of the SD Biosensor STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "SD Biosensor STANDARD G6PD Test",
+          "description": "The SD Biosensor G6PD Analyzer is designed to measure the quantitative determination of total hemoglobin concentration and G6PD enzymatic activity in fresh human whole blood specimens based on reflectometry assays in a point-of-care (POC) setting. The test is intended to aid in the identification of people with G6PD deficiency.\n\nThe test is currently not licensed for use in Brazil and is considered an investigational product.",
+          "armGroupLabels": [
+            "G6PD Diagnostic Testing"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Pointe Scientific Test Kit",
+          "description": "The Pointe Scientific test kit will serve as the reference assay to assess G6PD activity. Its intended use is for the quantitative, kinetic determination of G6PD in blood at 340 nm.",
+          "armGroupLabels": [
+            "G6PD Diagnostic Testing"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "HemoCue System",
+          "description": "The HemoCue hemoglobin (Hb) 201+ system is designed for quantitative point-of-care whole blood hemoglobin determination in primary care using a specially designed analyzer, the HemoCue Hb 201+ Analyzer, and specially designed microcuvettes, the HemoCue Hb 201+Microcuvettes.",
+          "armGroupLabels": [
+            "G6PD Diagnostic Testing"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Complete blood count (CBC)",
+          "description": "In Manaus, hemoglobin concentration was determined by CBC using an automated hematology analyzer (Sysmex KX-21N).",
+          "armGroupLabels": [
+            "G6PD Diagnostic Testing"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Sensitivity of SD Biosensor STANDARD G6PD Test for Identifying G6PD Deficient Individuals",
+          "description": "For the purposes of this study, an individual was considered G6PD deficient if they tested positive in the Pointe Scientific assay. A true positive was defined as a participant with ≤ 30% of normal G6PD activity in circulating venous blood determined by the Pointe Scientific test.\n\nDiagnostic sensitivity of the SD Biosensor STANDARD G6PD test is defined as the percentage of participants who tested positive for G6PD deficiency on the reference test who were identified by the test assay as positive, calculated as:\n\nNumber of participants who were both test and true positive / (Number of participants who were test and true positive + Number of participants who were test negative but true positive \\[ie false negative\\]) \\* 100%.\n\nSensitivity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Sensitivity of SD Biosensor STANDARD G6PD Test for Identifying Women With Intermediate G6PD Activity",
+          "description": "To investigate the performance of the SD Biosensor STANDARD G6PD test to distinguish females with intermediate G6PD activity from females with normal activity, assay sensitivity was determined at a G6PD activity threshold of 70%. A true positive for intermediate G6PD activity in females was defined as G6PD activity between 30 and 70% of normal in circulating venous blood as determined by the Pointe Scientific test.\n\nSensitivity of the SD Biosensor STANDARD G6PD test is the percentage of women who tested positive for intermediate G6PD activity on the reference test who were identified by the test assay as positive, calculated as:\n\nNumber of women who were both test and true positive / (Number of women who were test and true positive + Number of women who were test negative but true positive \\[ie false negative\\]) \\* 100%.\n\nSensitivity of the SD Biosensor STANDARD G6PD test for identifying females with intermediate G6PD activity was calculated from both venous and capillary blood samples.",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Specificity of SD Biosensor STANDARD G6PD Test for Identifying G6PD Deficient Individuals",
+          "description": "For the purposes of this study, an individual was considered G6PD deficient if they tested positive by the Pointe Scientific assay. A true negative was defined as \\> 30% of normal G6PD activity in circulating venous blood as determined by the Pointe Scientific test.\n\nSpecificity is the percentage of participants who tested negative for G6PD deficiency on the reference test who were identified as negative using the test assay, calculated as:\n\nNumber of participants who were both test and true negative / (Number of participants who were test and true negative + Number of participants who were test positive but true negative \\[ie false positive\\]) \\* 100%.\n\nSpecificity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Specificity of SD Biosensor STANDARD G6PD Test for Identifying Women With Intermediate G6PD Activity",
+          "description": "To investigate the performance of the SD Biosensor STANDARD G6PD test to distinguish females with intermediate G6PD activity from females with normal activity, the specificity was determined at a G6PD activity threshold of 70%. A true negative for intermediate G6PD activity in females was defined as G6PD activity \\> 70% of normal in circulating venous blood as determined by the Pointe Scientific test.\n\nSpecificity is the percentage of participants who tested negative for G6PD deficiency on the reference test who were identified as negative using the test assay, calculated as: Number of participants who were both test and true negative / (Number of participants who were test and true negative + Number of participants who were test positive but true negative \\[ie false positive\\]) \\* 100%.\n\nSpecificity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "timeFrame": "All samples were collected on study day 1"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Accuracy Between the SD Biosensor STANDARD G6PD Test Assay and the Pointe Scientific Test Kit",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test assay and the Pointe Scientific G6PD reference assay was calculated as the percent agreement between both G6PD tests, ie, the percentage of participants with the same diagnosis according to both tests (either deficient, intermediate, or normal G6PD levels).\n\nAccuracy of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Accuracy Between the SD Biosensor STANDARD G6PD Test Measure of Hemoglobin and the Reference HemoCue Hemoglobin Test",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test measure of hemoglobin and the HemoCue hemoglobin reference assay was calculated as the percentage agreement between both tests, ie, the percentage of participants with the same diagnosis according to both tests (either non/mild anemia, moderate anemia or severe anemia).",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Accuracy Between the SD Biosensor STANDARD G6PD Test Measure of Hemoglobin and the Hemoglobin Measured in a Complete Blood Count",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test measure of hemoglobin and the hemoglobin result from the complete blood count (CBC) reference assay (using an automated hematology analyzer) was calculated as the percentage agreement between both tests, ie, the percentage of participants with the same diagnosis according to both tests (either non/mild anemia, moderate anemia or severe anemia). Complete blood counts were only conducted for participants enrolled at the site in Manaus.",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Median G6PD Values Measured by the SD Biosensor STANDARD G6PD Test for Venous and Capillary Blood Samples",
+          "timeFrame": "All samples were collected on study day 1"
+        },
+        {
+          "measure": "Number of Participants Who Met Acceptance Criteria for Label Comprehension",
+          "description": "After completing training, health worker participants were asked to complete a questionnaire to assess their comprehension of the test label. The questionnaire consisted of 13 multiple-choice questions with mutually exclusive options and a single correct answer focused on aspects of the product label including key warnings, limitations, and restrictions as well as the proper test procedure.\n\nAcceptance (success) criterion for label comprehension was defined as at least 85% correct responses (11 out of 13 possible points).",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Number of Participants Who Met Acceptance Criteria for Accurate Results Interpretation",
+          "description": "After completing training, health worker participants were asked to complete a questionnaire to assess their ability to interpret the test result outputs. The questionnaire consisted of seven short-answer questions (5 valid results, 2 invalid results) focused on the participant's ability to read the results screen, record the simulated G6PD and hemoglobin quantitative results, and classify the results as normal, intermediate, deficient, or invalid.\n\nFor each valid result, three points were possible: (one for G6PD result transcription, one for hemoglobin result transcription, and one for result interpretation) and for each invalid result, one point was possible, resulting in a total of 17 possible points.\n\nAcceptance (success) criterion for results interpretation was defined as at least 85% correct responses (15 out of 17 possible points).",
+          "timeFrame": "Day 1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "1. Participants with unknown G6PD status\n\n   Inclusion criteria:\n   * Febrile patients seeking care at the Manaus or Porto Velho clinics\n   * 2 years age or older\n   * Willing to provide informed consent\n\n   Exclusion criteria\n   * Younger than 2 years of age\n   * Participants who received a blood transfusion in the last 3 months, self report\n   * Unwilling to provide informed consent\n2. Participants with known G6PD status\n\n   Inclusion criteria:\n   * Included in previous G6PD surveys and provided consent to be contacted again\n   * 2 years of age or older\n   * Willing to provide informed consent or assent\n\n   Exclusion criteria:\n   * Younger than 2 years of age\n   * Participants who received a blood transfusion in the last 3 months, self report\n   * Unwilling to provide informed consent or assent or unavailable during study visit\n3. Health workers\n\nInclusion Criteria:\n\n* Provides malaria case management at study facility or study site\n* Considered an intended user of quantitative POC G6PD tests\n* Trained and proficient in the use of the POC G6PD test\n* Willing to provide informed consent\n\nExclusion Criteria:\n\n* Does not provide malaria case management at study facility or study site\n* Not considered an intended user of quantitative POC G6PD tests\n* Not trained or not proficient in the use of the POC G6PD test\n* Unwilling to provide informed consent",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "2 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Marcus Lacerda, MD, PhD",
+          "affiliation": "FMT/HVD",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Tropical Medicine Foundation Doctor Heitor Vieira Dourado",
+          "city": "Manaus",
+          "state": "Amazonas",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -3.10194,
+            "lon": -60.025
+          }
+        },
+        {
+          "facility": "Centro de Pesquisa em Medicina Tropical de Rondônia",
+          "city": "Porto Velho",
+          "state": "Rondônia",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -8.76194,
+            "lon": -63.90389
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34383774",
+          "type": "DERIVED",
+          "citation": "Zobrist S, Brito M, Garbin E, Monteiro WM, Clementino Freitas S, Macedo M, Soares Moura A, Advani N, Kahn M, Pal S, Gerth-Guyette E, Bansil P, Domingo GJ, Pereira D, Lacerda MV. Evaluation of a point-of-care diagnostic to identify glucose-6-phosphate dehydrogenase deficiency in Brazil. PLoS Negl Trop Dis. 2021 Aug 12;15(8):e0009649. doi: 10.1371/journal.pntd.0009649. eCollection 2021 Aug."
+        },
+        {
+          "pmid": "34238299",
+          "type": "DERIVED",
+          "citation": "Gerth-Guyette E, Adissu W, Brito M, Garbin E, Macedo M, Sharma A, Das S, Lacerda MVG, Pereira D, Talukdar A, Yilma D, Pal S, Zobrist S, Domingo GJ. Usability of a point-of-care diagnostic to identify glucose-6-phosphate dehydrogenase deficiency: a multi-country assessment of test label comprehension and results interpretation. Malar J. 2021 Jul 8;20(1):307. doi: 10.1186/s12936-021-03803-1."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "There is no plan to share any IPD with other researchers."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "This diagnostic accuracy study was conducted at 2 centers situated in the Brazilian Amazon and included both participants and health workers. Participants were recruited at clinics and through an enriched sample in Manaus and Porto Velho, Brazil. Health worker participants included both health care providers, such as community health workers/field agents, and laboratory technicians who perform malaria rapid diagnostic tests and other malaria testing near the point of care (POC).",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "G6PD Diagnostic Testing",
+          "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed the Standard Diagnostics (SD) Biosensor STANDARD glucose-6-phosphate dehydrogenase (G6PD) test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by a complete blood count (CBC) using an automated hematology analyzer (Manaus site only)."
+        },
+        {
+          "id": "FG001",
+          "title": "Health Workers",
+          "description": "Participants were trained on use of the STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1736"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "18"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1736"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "18"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Demographic information were not collected for the health worker participants in this study.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "G6PD Diagnostic Testing",
+          "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+        },
+        {
+          "id": "BG001",
+          "title": "Health Workers",
+          "description": "Participants were trained on use of the STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "1736"
+            },
+            {
+              "groupId": "BG001",
+              "value": "18"
+            },
+            {
+              "groupId": "BG002",
+              "value": "1754"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "populationDescription": "Demographic information were not collected for the health worker participants in this study.",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1736"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1736"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37.7",
+                      "spread": "13.9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "37.7",
+                      "spread": "13.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Customized",
+          "populationDescription": "Demographic information were not collected for the health worker participants in this study.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1736"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1736"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "2-11 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "24"
+                    }
+                  ]
+                },
+                {
+                  "title": "12-15 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "22"
+                    }
+                  ]
+                },
+                {
+                  "title": "16-64 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1632"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1632"
+                    }
+                  ]
+                },
+                {
+                  "title": "65+ years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "58"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "58"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "populationDescription": "Demographic information were not collected for the health worker participants in this study.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1736"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1736"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "948"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "948"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "788"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "788"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Brazil",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1736"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1754"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1736"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1754"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Sensitivity of SD Biosensor STANDARD G6PD Test for Identifying G6PD Deficient Individuals",
+          "description": "For the purposes of this study, an individual was considered G6PD deficient if they tested positive in the Pointe Scientific assay. A true positive was defined as a participant with ≤ 30% of normal G6PD activity in circulating venous blood determined by the Pointe Scientific test.\n\nDiagnostic sensitivity of the SD Biosensor STANDARD G6PD test is defined as the percentage of participants who tested positive for G6PD deficiency on the reference test who were identified by the test assay as positive, calculated as:\n\nNumber of participants who were both test and true positive / (Number of participants who were test and true positive + Number of participants who were test negative but true positive \\[ie false negative\\]) \\* 100%.\n\nSensitivity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "populationDescription": "Participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1693"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1662"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "100.0",
+                      "lowerLimit": "93.6",
+                      "upperLimit": "100.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1693"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "100.0",
+                      "lowerLimit": "93.8",
+                      "upperLimit": "100.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Sensitivity of SD Biosensor STANDARD G6PD Test for Identifying Women With Intermediate G6PD Activity",
+          "description": "To investigate the performance of the SD Biosensor STANDARD G6PD test to distinguish females with intermediate G6PD activity from females with normal activity, assay sensitivity was determined at a G6PD activity threshold of 70%. A true positive for intermediate G6PD activity in females was defined as G6PD activity between 30 and 70% of normal in circulating venous blood as determined by the Pointe Scientific test.\n\nSensitivity of the SD Biosensor STANDARD G6PD test is the percentage of women who tested positive for intermediate G6PD activity on the reference test who were identified by the test assay as positive, calculated as:\n\nNumber of women who were both test and true positive / (Number of women who were test and true positive + Number of women who were test negative but true positive \\[ie false negative\\]) \\* 100%.\n\nSensitivity of the SD Biosensor STANDARD G6PD test for identifying females with intermediate G6PD activity was calculated from both venous and capillary blood samples.",
+          "populationDescription": "Female participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "918"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "911"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96.9",
+                      "lowerLimit": "83.8",
+                      "upperLimit": "99.9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "918"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "94.3",
+                      "lowerLimit": "80.8",
+                      "upperLimit": "99.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Specificity of SD Biosensor STANDARD G6PD Test for Identifying G6PD Deficient Individuals",
+          "description": "For the purposes of this study, an individual was considered G6PD deficient if they tested positive by the Pointe Scientific assay. A true negative was defined as \\> 30% of normal G6PD activity in circulating venous blood as determined by the Pointe Scientific test.\n\nSpecificity is the percentage of participants who tested negative for G6PD deficiency on the reference test who were identified as negative using the test assay, calculated as:\n\nNumber of participants who were both test and true negative / (Number of participants who were test and true negative + Number of participants who were test positive but true negative \\[ie false positive\\]) \\* 100%.\n\nSpecificity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "populationDescription": "Participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1693"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1662"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98.6",
+                      "lowerLimit": "97.9",
+                      "upperLimit": "99.1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1693"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "97.8",
+                      "lowerLimit": "97.0",
+                      "upperLimit": "98.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Specificity of SD Biosensor STANDARD G6PD Test for Identifying Women With Intermediate G6PD Activity",
+          "description": "To investigate the performance of the SD Biosensor STANDARD G6PD test to distinguish females with intermediate G6PD activity from females with normal activity, the specificity was determined at a G6PD activity threshold of 70%. A true negative for intermediate G6PD activity in females was defined as G6PD activity \\> 70% of normal in circulating venous blood as determined by the Pointe Scientific test.\n\nSpecificity is the percentage of participants who tested negative for G6PD deficiency on the reference test who were identified as negative using the test assay, calculated as: Number of participants who were both test and true negative / (Number of participants who were test and true negative + Number of participants who were test positive but true negative \\[ie false positive\\]) \\* 100%.\n\nSpecificity of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "populationDescription": "Female participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "918"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "911"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96.5",
+                      "lowerLimit": "95.0",
+                      "upperLimit": "97.6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "918"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "92.3",
+                      "lowerLimit": "90.3",
+                      "upperLimit": "94.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Accuracy Between the SD Biosensor STANDARD G6PD Test Assay and the Pointe Scientific Test Kit",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test assay and the Pointe Scientific G6PD reference assay was calculated as the percent agreement between both G6PD tests, ie, the percentage of participants with the same diagnosis according to both tests (either deficient, intermediate, or normal G6PD levels).\n\nAccuracy of the SD Biosensor STANDARD G6PD test was calculated from both venous and capillary blood samples.",
+          "populationDescription": "Participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1693"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1662"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96.7",
+                      "lowerLimit": "95.7",
+                      "upperLimit": "97.5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1693"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "94.1",
+                      "lowerLimit": "92.9",
+                      "upperLimit": "95.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Accuracy Between the SD Biosensor STANDARD G6PD Test Measure of Hemoglobin and the Reference HemoCue Hemoglobin Test",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test measure of hemoglobin and the HemoCue hemoglobin reference assay was calculated as the percentage agreement between both tests, ie, the percentage of participants with the same diagnosis according to both tests (either non/mild anemia, moderate anemia or severe anemia).",
+          "populationDescription": "Participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1693"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1662"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "93.3",
+                      "lowerLimit": "92.0",
+                      "upperLimit": "94.5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1693"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "91.8",
+                      "lowerLimit": "90.4",
+                      "upperLimit": "93.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Accuracy Between the SD Biosensor STANDARD G6PD Test Measure of Hemoglobin and the Hemoglobin Measured in a Complete Blood Count",
+          "description": "Accuracy between the SD Biosensor STANDARD G6PD test measure of hemoglobin and the hemoglobin result from the complete blood count (CBC) reference assay (using an automated hematology analyzer) was calculated as the percentage agreement between both tests, ie, the percentage of participants with the same diagnosis according to both tests (either non/mild anemia, moderate anemia or severe anemia). Complete blood counts were only conducted for participants enrolled at the site in Manaus.",
+          "populationDescription": "Participants enrolled at the site in Manaus with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "900"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "850"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "93.1",
+                      "lowerLimit": "91.1",
+                      "upperLimit": "94.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "900"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "93.2",
+                      "lowerLimit": "91.4",
+                      "upperLimit": "94.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median G6PD Values Measured by the SD Biosensor STANDARD G6PD Test for Venous and Capillary Blood Samples",
+          "populationDescription": "Participants with available data",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "units / gram of hemoglobin",
+          "timeFrame": "All samples were collected on study day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "G6PD Diagnostic Testing",
+              "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "1735"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Venous blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1713"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8.0",
+                      "lowerLimit": "7.1",
+                      "upperLimit": "9.1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Capillary blood",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1735"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7.6",
+                      "lowerLimit": "6.6",
+                      "upperLimit": "8.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "groupDescription": "Comparison of SD Biosensor POC G6PD test results for capillary and venous samples",
+              "nonInferiorityType": "OTHER",
+              "pValue": "<0.001",
+              "statisticalMethod": "K-sample test",
+              "statisticalComment": "The p-value was calculated using a nonparametric k-sample test on the equality of medians."
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Who Met Acceptance Criteria for Label Comprehension",
+          "description": "After completing training, health worker participants were asked to complete a questionnaire to assess their comprehension of the test label. The questionnaire consisted of 13 multiple-choice questions with mutually exclusive options and a single correct answer focused on aspects of the product label including key warnings, limitations, and restrictions as well as the proper test procedure.\n\nAcceptance (success) criterion for label comprehension was defined as at least 85% correct responses (11 out of 13 possible points).",
+          "populationDescription": "Health worker participants",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Workers",
+              "description": "Participants were trained on use of the STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "18"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Who Met Acceptance Criteria for Accurate Results Interpretation",
+          "description": "After completing training, health worker participants were asked to complete a questionnaire to assess their ability to interpret the test result outputs. The questionnaire consisted of seven short-answer questions (5 valid results, 2 invalid results) focused on the participant's ability to read the results screen, record the simulated G6PD and hemoglobin quantitative results, and classify the results as normal, intermediate, deficient, or invalid.\n\nFor each valid result, three points were possible: (one for G6PD result transcription, one for hemoglobin result transcription, and one for result interpretation) and for each invalid result, one point was possible, resulting in a total of 17 possible points.\n\nAcceptance (success) criterion for results interpretation was defined as at least 85% correct responses (15 out of 17 possible points).",
+          "populationDescription": "Health worker participants",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Day 1",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Workers",
+              "description": "Participants were trained on use of the STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "18"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Approximately 30 minutes",
+      "description": "Health worker participants were not monitored for safety and no adverse event or mortality information were collected.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "G6PD Diagnostic Testing",
+          "description": "Participants provided whole blood samples as well as finger-stick capillary blood samples.\n\nAt the clinic site, study staff performed SD Biosensor STANDARD G6PD test and the POC HemoCue hemoglobin test on finger stick blood samples.\n\nAt the reference laboratories, G6PD activity was measured from whole blood samples using the SD Biosensor STANDARD G6PD test and the Pointe Scientific G6PD reference assay and hemoglobin was measured using the HemoCue hemoglobin test and by CBC.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 1736,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1736,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1736
+        },
+        {
+          "id": "EG001",
+          "title": "Health Workers",
+          "description": "Participants were trained on use of the STANDARD G6PD test by members of the study team with extensive experience with G6PD diagnostics and the STANDARD G6PD test. Health worker participants were surveyed to assess label and packing comprehension as well as results interpretation.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Pooja Bansil",
+        "organization": "PATH",
+        "email": "pbansil@path.org",
+        "phone": "206 302 4920"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2019-05-05",
+          "uploadDate": "2021-10-13T06:24",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 806972
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005955",
+          "term": "Glucosephosphate Dehydrogenase Deficiency"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000745",
+          "term": "Anemia, Hemolytic, Congenital"
+        },
+        {
+          "id": "D000743",
+          "term": "Anemia, Hemolytic"
+        },
+        {
+          "id": "D000740",
+          "term": "Anemia"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D002239",
+          "term": "Carbohydrate Metabolism, Inborn Errors"
+        },
+        {
+          "id": "D008661",
+          "term": "Metabolism, Inborn Errors"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001772",
+          "term": "Blood Cell Count"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002452",
+          "term": "Cell Count"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D006403",
+          "term": "Hematologic Tests"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D002468",
+          "term": "Cell Physiological Phenomena"
+        },
+        {
+          "id": "D001790",
+          "term": "Blood Physiological Phenomena"
+        },
+        {
+          "id": "D002943",
+          "term": "Circulatory and Respiratory Physiological Phenomena"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

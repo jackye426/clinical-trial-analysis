@@ -1,0 +1,652 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00588471",
+      "orgStudyIdInfo": {
+        "id": "2026-02"
+      },
+      "organization": {
+        "fullName": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "briefTitle": "Effect of Acute Statin Treatment in Patients Undergoing Percutaneous Coronary Intervention",
+      "officialTitle": "The Effect of Acute Statin Treatment on Inflammation and Peripheral Arterial Tone in Patients Undergoing Percutaneous Coronary Intervention."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2012-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was terminated because not enough subjects could be recruited.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2002-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2011-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2011-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2007-12-22",
+      "studyFirstSubmitQcDate": "2008-01-07",
+      "studyFirstPostDateStruct": {
+        "date": "2008-01-08",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-10-09",
+      "resultsFirstSubmitQcDate": "2012-10-09",
+      "resultsFirstPostDateStruct": {
+        "date": "2012-11-08",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-10-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2012-11-08",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Amir Lerman, M.D.",
+        "oldOrganization": "Mayo Clinic"
+      },
+      "leadSponsor": {
+        "name": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this study is to determine if one dose of simvastatin will decrease the inflammatory response to coronary intervention. Also to determine if one dose of simvastatin affects endothelial function (activity of the artery) as measured by noninvasive peripheral artery tonography.",
+      "detailedDescription": "The objective of this study is to determine if acute pretreatment with simvastatin, an HMG-CoA reductase inhibitor will reduce the post inflammatory response after percutaneous coronary interventions (PCI), and/or change endothelial function as assessed by peripheral arterial tomography (PAT). Percutaneous coronary intervention (PCI), commonly known as coronary angioplasty or simply angioplasty, is a non-surgical procedure used to treat the stenotic (narrowed) coronary arteries of the heart found in coronary heart disease.\n\nPatients will be pretreated with simvastatin 80 mg prior to undergoing PCI. Endothelial function will be assessed before and after treatment via PAT. Our working hypothesis is patients pretreated with simvastatin, will have 1) attenuated inflammatory response, as noted by decreased levels of serum high sensitivity CRP and IL-6 and 2) improved endothelial function as compared to patients not pretreated with statin therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coronary Artery Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Simvastatin",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention.",
+          "interventionNames": [
+            "Drug: Simvastatin"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Simvastatin",
+          "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention.",
+          "armGroupLabels": [
+            "Simvastatin"
+          ],
+          "otherNames": [
+            "Zocar"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in Serum High Sensitivity C-Reactive Protein (hsCRP)",
+          "description": "The hsCRP test evaluates vascular inflammation. People with higher hsCRP values have the highest risk of cardiovascular disease, and those with lower values have less of a risk. The American Heart Association and U.S. Centers for Disease Control and Prevention have defined risk groups as follows:\n\nLow risk: less than 1.0 mg/L Average risk: 1.0 to 3.0 mg/L High risk: above 3.0 mg/L",
+          "timeFrame": "baseline, within 24 hours post percutaneous coronary intervention"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in Endothelial Peripheral Arterial Tomography (EndoPAT) Score After PCI",
+          "description": "The EndoPAT is a noninvasive test that involves putting probes on the index fingers of both hands and evaluating the blood flow to one hand before and after inflating a blood pressure cuff on one arm, temporarily reducing blood flow to the fingers. The finger sensor on the affected arm will now show no blood flow, while the sensor on the opposite index finger will continue to display your normal blood flow level. After several minutes, the blood pressure cuff is released, allowing blood to flow back into the affected lower arm. If the finger sensor on the affected arm shows a rush of blood, the blood vessels are functioning normally. If the blood flow return is sluggish, however, the blood vessels are unhealthy.\n\nThe results are reported as the \"Endoscore\" (range 0-3); a score of 1.67 and lower indicates the need for immediate medical attention; a score between 1.68 and 2 indicates a need to reduce risk factors; a score above 2.1 indicates a healthy heart.",
+          "timeFrame": "baseline, within 24 hours post percutaneous coronary intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients undergoing PCI/angiography\n* No previously known side effects of statins\n* Patients who sign an informed consent\n* Age \\> 18 years old\n\nExclusion Criteria:\n\n* Patients with ST elevation myocardial infarction\n* Patients with cardiogenic shock\n* Patients with hypersensitivity to statins\n* Patients with unexplained muscle pain\n* Patients with acute liver disease\n* Patients receiving cyclosporine, antifungal azoles, macrolide antibiotics, niacin, fibrates\\> 1 quart grapefruit juice/day or nefazodone\n* Patients with creatinine \\> 2.0\n* Patients with known malignancy\n* Ejection Fraction \\< 25%\n* No coronary care unit patients\n* No outpatients",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Amir Lerman, MD",
+          "affiliation": "Mayo Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Mayo Clinic",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "66 subjects signed informed consent, but 9 subjects had to have the PCI procedure too quickly, and could not participate in the study.",
+      "recruitmentDetails": "Subjects were enrolled at the Mayo Clinic in Rochester, MN from 2002 until 2008.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Simvastatin",
+          "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "28"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "29"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "28"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "29"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Simvastatin",
+          "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "28"
+            },
+            {
+              "groupId": "BG001",
+              "value": "29"
+            },
+            {
+              "groupId": "BG002",
+              "value": "57"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "26"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "16"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "41"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "57"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in Serum High Sensitivity C-Reactive Protein (hsCRP)",
+          "description": "The hsCRP test evaluates vascular inflammation. People with higher hsCRP values have the highest risk of cardiovascular disease, and those with lower values have less of a risk. The American Heart Association and U.S. Centers for Disease Control and Prevention have defined risk groups as follows:\n\nLow risk: less than 1.0 mg/L Average risk: 1.0 to 3.0 mg/L High risk: above 3.0 mg/L",
+          "populationDescription": "The study was terminated early because not enough subjects could be recruited.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "baseline, within 24 hours post percutaneous coronary intervention",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Simvastatin",
+              "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change in Endothelial Peripheral Arterial Tomography (EndoPAT) Score After PCI",
+          "description": "The EndoPAT is a noninvasive test that involves putting probes on the index fingers of both hands and evaluating the blood flow to one hand before and after inflating a blood pressure cuff on one arm, temporarily reducing blood flow to the fingers. The finger sensor on the affected arm will now show no blood flow, while the sensor on the opposite index finger will continue to display your normal blood flow level. After several minutes, the blood pressure cuff is released, allowing blood to flow back into the affected lower arm. If the finger sensor on the affected arm shows a rush of blood, the blood vessels are functioning normally. If the blood flow return is sluggish, however, the blood vessels are unhealthy.\n\nThe results are reported as the \"Endoscore\" (range 0-3); a score of 1.67 and lower indicates the need for immediate medical attention; a score between 1.68 and 2 indicates a need to reduce risk factors; a score above 2.1 indicates a healthy heart.",
+          "populationDescription": "The study was terminated early because not enough subjects could be recruited.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "baseline, within 24 hours post percutaneous coronary intervention",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Simvastatin",
+              "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "All adverse events will be carefully monitored while the subject is on the study medicine, within 24 hours after the coronary procedure.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Simvastatin",
+          "description": "Subjects randomized to this arm will be pretreated with 80 mg (2 pills) simvastatin approximately one hour prior to percutaneous coronary intervention.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 28,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 28
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Subjects randomized to this arm will be pretreated with 2 placebo pills approximately one hour prior to percutaneous coronary intervention.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 29,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 29
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Subject could not tolerate the Blood Pressure Cuff",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 28
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 29
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "The study was terminated early because not enough subjects could be recruited."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Amir Lerman",
+        "organization": "Mayo Clinic",
+        "email": "lerman.amir@mayo.edu",
+        "phone": "507-255-7760"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019821",
+          "term": "Simvastatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008148",
+          "term": "Lovastatin"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

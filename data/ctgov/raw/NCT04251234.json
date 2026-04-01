@@ -1,0 +1,243 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04251234",
+      "orgStudyIdInfo": {
+        "id": "HUM00173528"
+      },
+      "organization": {
+        "fullName": "University of Michigan",
+        "class": "OTHER"
+      },
+      "briefTitle": "Light at Night Study",
+      "officialTitle": "Light at Night Study",
+      "acronym": "LAN"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "COVID shutdown",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-08-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-08-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-30",
+      "studyFirstSubmitQcDate": "2020-01-30",
+      "studyFirstPostDateStruct": {
+        "date": "2020-01-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-08-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-08-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Helen Burgess",
+        "investigatorTitle": "Professor of Psychiatry",
+        "investigatorAffiliation": "University of Michigan"
+      },
+      "leadSponsor": {
+        "name": "University of Michigan",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this mechanistic study is to examine light sensitivity (melatonin suppression) in people with bipolar depression I, and compare it to healthy controls. This is not a treatment study.",
+      "detailedDescription": "The bipolar disorder I and healthy control arms are recruited from the existing Heinz C. Prechter Bipolar Research Program at the University of Michigan."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bipolar Disorder",
+        "Light Sensitivity"
+      ],
+      "keywords": [
+        "Circadian",
+        "Light Intensity"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "There is no masking. The dim light (\\<1 lux) condition is first, followed by the room light (\\~30 lux) condition. Participants are aware of this condition order."
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Healthy controls",
+          "type": "EXPERIMENTAL",
+          "description": "* No co-morbid medical or psychiatry diagnoses\n* No family history of mental illness\n* No current medication use\n* Non-smoking",
+          "interventionNames": [
+            "Other: Light intensity, ~30 lux",
+            "Other: Baseline light intensity, <1 lux"
+          ]
+        },
+        {
+          "label": "Bipolar I disorder",
+          "type": "EXPERIMENTAL",
+          "description": "* Clinical diagnosis of Bipolar I disorder\n* Can be (not required, not exclusionary) taking lithium and/or sodium valproate and/or antidepressants\n* Can be (not required, not exclusionary) light smokers",
+          "interventionNames": [
+            "Other: Light intensity, ~30 lux",
+            "Other: Baseline light intensity, <1 lux"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Light intensity, ~30 lux",
+          "description": "\\~30 lux compared to very dim light baseline condition \\<1 lux",
+          "armGroupLabels": [
+            "Bipolar I disorder",
+            "Healthy controls"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Baseline light intensity, <1 lux",
+          "description": "Very dim light condition",
+          "armGroupLabels": [
+            "Bipolar I disorder",
+            "Healthy controls"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Melatonin levels",
+          "description": "Melatonin will be reported as an average percentage of suppression in the \\~30 lux condition as compared to \\<1 lux",
+          "timeFrame": "Up to approximately 6 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* BMI 18-30 kg/m2\n* Appropriate sleep schedules according to study staff. Sleep schedule is self-reported and confirmed through a sleep diary\n* Healthy eyes as ascertained by eye exam at University of Michigan Kellogg Eye Center\n* Willing and able to maintain stable sleep schedule during study.\n* Participants will be breathalyzed and undergo urine drugs screens at every lab visit\n* Acknowledge and understand that participants cannot drive themselves home after certain lab visits. Note that the research team will provide a travel stipend of $10 per visit to offset potential rideshare/taxi costs\n\nExclusion Criteria:\n\n* Color blindness",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "45 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Helen Burgess, PhD",
+          "affiliation": "University of Michigan",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Michigan",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "zip": "48105",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001714",
+          "term": "Bipolar Disorder"
+        },
+        {
+          "id": "D020795",
+          "term": "Photophobia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000068105",
+          "term": "Bipolar and Related Disorders"
+        },
+        {
+          "id": "D019964",
+          "term": "Mood Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D014786",
+          "term": "Vision Disorders"
+        },
+        {
+          "id": "D012678",
+          "term": "Sensation Disorders"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

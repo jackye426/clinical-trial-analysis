@@ -1,0 +1,96 @@
+{
+  "trial_id": "NCT00487747",
+  "title": "A Study of PEGASYS (Peginterferon Alfa-2a (40KD)) in Patients With Chronic Hepatitis B.",
+  "sponsor": "Hoffmann-La Roche",
+  "funding_type": "INDUSTRY",
+  "phase": "PHASE4",
+  "indication": "Hepatitis B, Chronic",
+  "year": 2006,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT00487747"
+  ],
+  "data_availability": {
+    "ctgov_has_results": true,
+    "ctgov_has_participant_flow": true,
+    "ai_enriched": true,
+    "ai_provider": "openai",
+    "ai_model": "gpt-4.1-nano",
+    "ai_evidence_notes": [
+      "participant_flow",
+      "enrollment_info",
+      "recruitmentDetails",
+      "dropWithdraws"
+    ]
+  },
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": null,
+    "enrolled": 18,
+    "completed": 7
+  },
+  "primary_failure_node": "enrolled_to_completed",
+  "primary_failure_reason": "Lost to Follow-up",
+  "failure_type": "unknown",
+  "predictable_upstream": null,
+  "intake_ownership": "unknown",
+  "recruitment_model": [
+    "community_outreach"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": null,
+    "requires_imaging_pre_enrollment": null,
+    "requires_run_in": null,
+    "requires_in_person_visit_pre_eligibility": null,
+    "requires_app_or_diary": null,
+    "requires_diagnosis_confirmation": null,
+    "requires_biomarker_or_central_testing": null
+  },
+  "burden_profile": {
+    "visit_burden": null,
+    "compliance_burden": null,
+    "tech_requirement": null,
+    "procedure_burden": null
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "adverse_event",
+      "count": 1,
+      "source_text": "Adverse Event"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lost_to_follow_up",
+      "count": 9,
+      "source_text": "Lost to Follow-up"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 1,
+      "source_text": "Lack of Efficacy"
+    }
+  ],
+  "value_opportunity": {
+    "category": "low_or_no_value",
+    "strength": "unknown"
+  },
+  "derived_metrics": {
+    "completion_rate": 0.3888888888888889,
+    "completion_over_interest": null,
+    "enrollment_over_interest": null,
+    "total_attrition_pct": 61.111111111111114,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "pre_enrollment_failure_flag": null,
+    "predictable_failure_flag": null
+  },
+  "ctgov_status": {
+    "overall_status": "COMPLETED",
+    "why_stopped": null,
+    "why_stopped_category": null
+  },
+  "normalized_at_utc": "2026-03-31T20:41:52+00:00"
+}

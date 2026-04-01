@@ -1,0 +1,551 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03218163",
+      "orgStudyIdInfo": {
+        "id": "J1747"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "IRB00125692",
+          "type": "OTHER",
+          "domain": "JHMIRB"
+        }
+      ],
+      "organization": {
+        "fullName": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+        "class": "OTHER"
+      },
+      "briefTitle": "MEDI-551 as Maintenance Therapy After Allogeneic Stem Cell Transplant in Multiple Myeloma",
+      "officialTitle": "A Phase II Study of MEDI-551 as Maintenance Therapy After Allogeneic Stem Cell Transplant in Patients With Newly Diagnosed Poor-risk or Relapsed Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "MEDI-551 removed from oncology by pharmaceutical company due to change in research target.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-09-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-04-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-04-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-07-12",
+      "studyFirstSubmitQcDate": "2017-07-12",
+      "studyFirstPostDateStruct": {
+        "date": "2017-07-14",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2018-04-27",
+      "resultsFirstSubmitQcDate": "2018-04-27",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-05-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-01-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-01-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Determine the progression free survival of high-risk or relapsed Multiple Myeloma (MM) patients undergoing non-myeloablative bone marrow allogeneic transplantation (NM-AlloSCT) followed by maintenance therapy with MEDI-551."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "keywords": [
+        "bone marrow",
+        "bone marrow transplant",
+        "allogeneic",
+        "Medi-551"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MEDI-551 Treatment Arm",
+          "type": "EXPERIMENTAL",
+          "description": "Medi-551 maintenance therapy will be initiated on Day 60, Day 90, or Day 120 of NM-AlloSCT based on the eligibility criteria for the initiation of maintenance therapy as described in Section 3.1. MEDI-551 will be administered on 28-day cycles at a dose of 4mg/kg, as an IV infusion over 60 ±15 minutes. Infusion sets must contain a 0.2 micron in-line filter. MEDI-551 will be administered on days 1, 8, 15, and 22 of cycle 1, then 4mg/kg IV on day1 of cycles 2 through 12. Treatment may be stopped earlier if there is unacceptable toxicity, development of Grade 3 or 4 graft-versus-host disease (GVHD), documentation of disease progression, or patient withdrawal for other reasons.",
+          "interventionNames": [
+            "Drug: MEDI-551 Maintenance"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MEDI-551 Maintenance",
+          "description": "Cycle 1 - Days 1, 8, 15, and 22: 4mg/kg IV Cycles 2-12 - Day 1: 4mg/kg IV",
+          "armGroupLabels": [
+            "MEDI-551 Treatment Arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression Free Survival",
+          "description": "The progression free survival (PFS) of high-risk or relapsed multiple myeloma (MM) patients undergoing non-myeloablative bone marrow allogeneic transplantation (NM-AlloSCT) followed by maintenance therapy with MEDI-551.",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Previous diagnosis of MM based on standard criteria as defined in Appendix A (Diagnostic Criteria for MM). Diagnostic studies need not be performed within 30 days of registration;\n2. Patients must meet one of the disease criteria outlined in either a, b, or c:\n\n   a. Patients with newly diagnosed high-risk MM achieving a partial response (PR) or better at the time of enrollment in response to systemic anti-myeloma therapy, which may include autologous hematopoietic stem cell transplant (HSCT).\n\n   High risk is defined by the presence of any one of the following:\n\n   i. High-risk chromosomal translocations by fluorescent in situ hybridization (FISH): t(4;14), t(14;16), t(14;20), del(17p), del(1p), amplification 1q ii. Myeloma Prognostic Risk Signature 70-Gene expression profiling (MyPRS GEP-70) high-risk signature either at diagnosis or at time of registration for the study iii. Lactate dehydrogenase (LDH) \\> 300 U/L at diagnosis iv. Plasma cell leukemia v. Relapse from prior therapy within 12 months\n\n   b. Patients with high-risk MM with at least 1 prior progression in PR or better in response to salvage systemic anti-myeloma therapy at the time of enrollment\n\n   c. Patients with standard risk MM with 1 prior progression within 18 months from an autologous HSCT and in very good partial remission (VGPR) or better in response to salvage systemic anti-myeloma therapy at the time of enrollment.\n3. Patients must have a suitable first-degree or second-degree related, Human leukocyte antigen (HLA)-haploidentical or HLA-matched stem cell donor. The donor and recipient must be identical at least one allele of each of the following genetic loci: HLA-A, HLA-B, HLA-Cw, major histocompatibility complex, class II, DR beta 1 (HLA-DRB1), and Major Histocompatibility Complex, Class II, DQ Beta 1 (HLA-DQB1). A minimum match of 5/10 is therefore required, and will be considered sufficient evidence that the donor and recipient share one HLA haplotype;\n4. No previous AlloSCT (syngeneic HSCT permissible);\n5. Any previous autologous HSCT must have occurred at least 3 months prior to start of conditioning;\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0-2;\n7. Life expectancy \\> 6 months;\n8. Adequate end organ function as measured by:\n\n   1. Left ventricular ejection fraction ≥ 35% or shortening fraction \\> 25%\n   2. Bilirubin ≤ 3.0 mg/dL (unless due to Gilbert's syndrome or hemolysis), and alanine aminotransferase (ALT) and aspartate transaminase (AST) \\< 5x upper limit of normal (ULN)\n   3. Forced expiratory volume at one second (FEV1) and forced vital capacity (FVC) \\> 40% of predicted\n9. Not pregnant or breast-feeding;\n10. No uncontrolled infection. Note: Infection is permitted if there is evidence of response to medication;\n11. The patient must be able to comprehend and have signed the informed consent.\n\nExclusion Criteria:\n\n1. Diagnosis of any of the following cancers:\n\n   1. POEMS syndrome (plasma cell dyscrasia with polyneuropathy, organomegaly, endocrinopathy, monoclonal protein (M-protein) and skin changes)\n   2. Non-secretory myeloma (no measurable protein on Serum Free Lite Assay)\n   3. HTLV1 / HTLV2 positive\n   4. Diagnosis of amyloidosis\n2. Failed to achieve at least a partial response (PR) to latest therapy;\n3. Known history of HIV infection;\n4. Systemic infection requiring treatment with antibiotics, antifungal, or antiviral agents within 7 days of registration;\n5. History of malignancy other than MM within 5 years of registration, except adequately treated basal or squamous cell skin cancer;\n6. History of serious allergy or reaction to any component of the MEDI-551 formulation that would prevent administration;\n7. Active hepatitis B as defined by seropositivity for hepatitis B surface antigen or patients with positive hepatitis B core antibody titers.\n8. Patients with hepatitis C antibody will be eligible provided that they do not have elevated liver transaminases or other evidence of active hepatitis.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Philip Imus, MD",
+          "affiliation": "The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21287",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "This study enrolled 1 participant, but the study was terminated before they could be assigned to the intervention, therefore, 0 participants started the study.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "MEDI-551 Treatment Arm",
+          "description": "MEDI-551 maintenance therapy will be initiated on Day 60, Day 90, or Day 120 of NM-AlloSCT based on the eligibility criteria for the initiation of maintenance therapy as described in Section 3.1. MEDI-551 will be administered on 28-day cycles at a dose of 4mg/kg, as an IV infusion over 60 ±15 minutes. Infusion sets must contain a 0.2 micron in-line filter. MEDI-551 will be administered on days 1, 8, 15, and 22 of cycle 1, then 4mg/kg IV on day1 of cycles 2 through 12. Treatment may be stopped earlier if there is unacceptable toxicity, development of Grade 3 or 4 graft-versus-host disease (GVHD), documentation of disease progression, or patient withdrawal for other reasons.\n\nMEDI-551 Maintenance: Cycle 1 - Days 1, 8, 15, and 22: 4mg/kg IV Cycles 2-12 - Day 1: 4mg/kg IV"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "1 participant was enrolled but did not receive study treatment, however, Baseline Characteristics data were collected from the participant after enrollment",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "MEDI-551 Treatment Arm",
+          "description": "Medi-551 maintenance therapy will be initiated on Day 60, Day 90, or Day 120 of NM-AlloSCT based on the eligibility criteria for the initiation of maintenance therapy as described in Section 3.1. MEDI-551 will be administered on 28-day cycles at a dose of 4mg/kg, as an IV infusion over 60 ±15 minutes. Infusion sets must contain a 0.2 micron in-line filter. MEDI-551 will be administered on days 1, 8, 15, and 22 of cycle 1, then 4mg/kg IV on day1 of cycles 2 through 12. Treatment may be stopped earlier if there is unacceptable toxicity, development of Grade 3 or 4 GVHD, documentation of disease progression, or patient withdrawal for other reasons.\n\nMEDI-551 Maintenance: Cycle 1 - Days 1, 8, 15, and 22: 4mg/kg IV Cycles 2-12 - Day 1: 4mg/kg IV"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Progression Free Survival",
+          "description": "The progression free survival (PFS) of high-risk or relapsed multiple myeloma (MM) patients undergoing non-myeloablative bone marrow allogeneic transplantation (NM-AlloSCT) followed by maintenance therapy with MEDI-551.",
+          "populationDescription": "The study was terminated before any participant could start the study and receive intervention. Therefore, no data could be collected.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "5 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "MEDI-551 Treatment Arm",
+              "description": "Medi-551 maintenance therapy will be initiated on Day 60, Day 90, or Day 120 of NM-AlloSCT based on the eligibility criteria for the initiation of maintenance therapy as described in Section 3.1. MEDI-551 will be administered on 28-day cycles at a dose of 4mg/kg, as an IV infusion over 60 ±15 minutes. Infusion sets must contain a 0.2 micron in-line filter. MEDI-551 will be administered on days 1, 8, 15, and 22 of cycle 1, then 4mg/kg IV on day1 of cycles 2 through 12. Treatment may be stopped earlier if there is unacceptable toxicity, development of Grade 3 or 4 GVHD, documentation of disease progression, or patient withdrawal for other reasons.\n\nMEDI-551 Maintenance: Cycle 1 - Days 1, 8, 15, and 22: 4mg/kg IV Cycles 2-12 - Day 1: 4mg/kg IV"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "For the duration of the study, about 7 months.",
+      "description": "One participant was enrolled but did not receive study treatment. The participant was monitored for adverse events since enrollment into study (signing informed consent).",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "MEDI-551 Treatment Arm",
+          "description": "Medi-551 maintenance therapy will be initiated on Day 60, Day 90, or Day 120 of NM-AlloSCT based on the eligibility criteria for the initiation of maintenance therapy as described in Section 3.1. MEDI-551 will be administered on 28-day cycles at a dose of 4mg/kg, as an IV infusion over 60 ±15 minutes. Infusion sets must contain a 0.2 micron in-line filter. MEDI-551 will be administered on days 1, 8, 15, and 22 of cycle 1, then 4mg/kg IV on day1 of cycles 2 through 12. Treatment may be stopped earlier if there is unacceptable toxicity, development of Grade 3 or 4 GVHD, documentation of disease progression, or patient withdrawal for other reasons.\n\nMEDI-551 Maintenance: Cycle 1 - Days 1, 8, 15, and 22: 4mg/kg IV Cycles 2-12 - Day 1: 4mg/kg IV",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 1,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Philip Imus",
+        "organization": "SKCCC",
+        "email": "pimus1@jhmi.edu",
+        "phone": "4109558873"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2017-11-10",
+          "uploadDate": "2018-04-27T10:56",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 1615417
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

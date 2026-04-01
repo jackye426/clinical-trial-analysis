@@ -1,0 +1,114 @@
+{
+  "trial_id": "NCT00101907",
+  "title": "Safety of AMG 706 Plus Panitumumab Plus Gemcitabine-Cisplatin in the Treatment of Patients With Advanced Cancer",
+  "sponsor": "Amgen",
+  "funding_type": "INDUSTRY",
+  "phase": "PHASE1",
+  "indication": "Lung Cancer",
+  "year": 2004,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT00101907"
+  ],
+  "data_availability": {
+    "ctgov_has_results": true,
+    "ctgov_has_participant_flow": true
+  },
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": null,
+    "enrolled": 41,
+    "completed": 31
+  },
+  "primary_failure_node": "unknown",
+  "primary_failure_reason": "Study terminated per recommendation of Data Review Team",
+  "failure_type": "medical_uncontrollable",
+  "predictable_upstream": true,
+  "intake_ownership": "unknown",
+  "recruitment_model": [
+    "unknown"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": true,
+    "requires_imaging_pre_enrollment": true,
+    "requires_run_in": false,
+    "requires_in_person_visit_pre_eligibility": true,
+    "requires_app_or_diary": false,
+    "requires_diagnosis_confirmation": false,
+    "requires_biomarker_or_central_testing": false,
+    "inclusion_criteria_count": 7,
+    "exclusion_criteria_count": 10,
+    "total_criteria_count": 17
+  },
+  "burden_profile": {
+    "visit_burden": null,
+    "compliance_burden": null,
+    "tech_requirement": null,
+    "procedure_burden": null
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "adverse_event",
+      "count": 1,
+      "source_text": "Adverse Event"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "disease_progression",
+      "count": 4,
+      "source_text": "Death"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 2,
+      "source_text": "Physician Decision"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "consent_refusal",
+      "count": 3,
+      "source_text": "Withdrawal by Subject"
+    }
+  ],
+  "value_opportunity": {
+    "category": "unknown",
+    "strength": "unknown"
+  },
+  "derived_metrics": {
+    "completion_rate": 0.7560975609756098,
+    "completion_over_interest": null,
+    "enrollment_over_interest": null,
+    "total_attrition_pct": 24.390243902439025,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "pre_enrollment_failure_flag": null,
+    "predictable_failure_flag": null
+  },
+  "ctgov_status": {
+    "overall_status": "TERMINATED",
+    "why_stopped": "Study terminated per recommendation of Data Review Team",
+    "why_stopped_category": "safety",
+    "why_stopped_confidence": "llm"
+  },
+  "normalized_at_utc": "2026-03-31T20:41:51+00:00",
+  "enrichment": {
+    "pathway_friction": {
+      "fields_updated": [
+        "requires_labs_pre_enrollment",
+        "requires_imaging_pre_enrollment",
+        "requires_run_in",
+        "requires_in_person_visit_pre_eligibility",
+        "requires_app_or_diary",
+        "requires_diagnosis_confirmation",
+        "requires_biomarker_or_central_testing",
+        "inclusion_criteria_count",
+        "exclusion_criteria_count",
+        "total_criteria_count"
+      ],
+      "enriched_at_utc": "2026-03-31T23:59:12+00:00"
+    }
+  }
+}

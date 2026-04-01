@@ -1,0 +1,236 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01499836",
+      "orgStudyIdInfo": {
+        "id": "20110920A"
+      },
+      "organization": {
+        "fullName": "Sun Yat-sen University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Quality Study of Anesthetic Technique on Breast Cancer Surgery",
+      "officialTitle": "Effect of Anesthetic Technique on Pain、 Recovery and Satisfaction in Women Undergoing Breast Surgery",
+      "acronym": "PQSAT"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-12-10",
+      "studyFirstSubmitQcDate": "2011-12-22",
+      "studyFirstPostDateStruct": {
+        "date": "2011-12-26",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-01-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-01-16",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Nai Liang Li",
+        "investigatorTitle": "M.D.",
+        "investigatorAffiliation": "Sun Yat-sen University"
+      },
+      "leadSponsor": {
+        "name": "Nai Liang Li",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Previous studies have shown that paravertebral block (PVB) has the potential to reduce pain and side effects after breast surgery when used in addition to general anesthesia or sedation.The investigators would like to further discern the impact of GA or PVB on the postoperative QoR, pain and satisfaction."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Postoperative Pain",
+        "Quality of Recovery",
+        "Satisfaction"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 101,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "general anesthesia and PVB",
+          "type": "EXPERIMENTAL",
+          "description": "general anesthetics consisting of propofol, cisatracurium and fentanyl for endotracheal intubation and deaflurane for maintenance will be given. After intubation, paravertebral injections will be performed under ultrasound guidance.",
+          "interventionNames": [
+            "Other: PVB"
+          ]
+        },
+        {
+          "label": "sedation and PVB",
+          "type": "EXPERIMENTAL",
+          "description": "After sedation with midazolam and fentanyl, the patients in sedation and PVB group will receive PVB. paravertebral injections will be performed under ultrasound guidance.Intraoperative sedation will be provided with propofol titrated to moderate sedation.",
+          "interventionNames": [
+            "Other: PVB"
+          ]
+        },
+        {
+          "label": "general anesthesia",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "general anesthetics consisting of propofol, cisatracurium and fentanyl for endotracheal intubation and deaflurane for maintenance will be given.",
+          "interventionNames": [
+            "Other: PVB"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "PVB",
+          "description": "paravertebral block",
+          "armGroupLabels": [
+            "general anesthesia",
+            "general anesthesia and PVB",
+            "sedation and PVB"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "quality of recovery",
+          "timeFrame": "postoperative 6 hour and postoperative day(POD)1"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "adverse events",
+          "timeFrame": "POD1"
+        },
+        {
+          "measure": "Number of patients with a technique failure of the PVB",
+          "timeFrame": "during operation"
+        },
+        {
+          "measure": "NRS pain score",
+          "timeFrame": "postoperative 1 hour, 6 hour, and POD1"
+        },
+        {
+          "measure": "Satisfaction",
+          "timeFrame": "POD1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient has a physical status between ASA I and III\n* Female\n* 18 - 70 years of age\n* Patients able to read a newspaper in Chinese.\n* Elective unilateral wide excision/simple mastectomy and SLNB/ALND\n* Patient has signed an informed consent\n* Without contraindication of GA or PVB\n* Body mass index (BMI) less than 24 kg/m2\n\nExclusion Criteria:\n\n* ASA \\> III\n* inability to provide informed consent\n* Bleeding disorders\n* Contraindications to nonsteroidal anti-inflammatory drugs (NSAIDs)\n* Allergy to amide-type local anesthetics or NSAIDs\n* Infection at the thoracic paravertebral injection site\n* Pregnancy or breast-feeding\n* Severe spine or chest wall deformity\n* body mass index equal to or more than 24 kg/m2\n* patients with major psychosis or drug and alcohol abuse\n* patients with a history of significant neurological, psychiatric, neuromuscular, cardiovascular, pulmonary, renal or hepatic disease\n* Patients with significant visual impairment or other physical disability that precludes complete cooperation",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Nai Liang Li",
+          "affiliation": "Koo Foundation Sun Yat-Sen Cancer Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Koo Foundation Sun Yat-Sen Cancer Center",
+          "city": "Taipei",
+          "state": "Taiwan",
+          "zip": "11259",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010149",
+          "term": "Pain, Postoperative"
+        },
+        {
+          "id": "D010549",
+          "term": "Personal Satisfaction"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011183",
+          "term": "Postoperative Complications"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,246 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05470647",
+      "orgStudyIdInfo": {
+        "id": "CM310_IIS_SAR05"
+      },
+      "organization": {
+        "fullName": "Beijing Tongren Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Study of CM310 in Patients With Uncontrolled Seasonal Allergic Rhinitis",
+      "officialTitle": "The Efficacy and Safety of CM310 Injection in Patients With Uncontrolled Seasonal Allergic Rhinitis Under Conventional Treatment: A Randomized, Double-Blind, Placebo-controlled Investigator Initiated Trial (IIT) Study",
+      "acronym": "MERAK"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-08-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-09-24",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-12-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-07-19",
+      "studyFirstSubmitQcDate": "2022-07-20",
+      "studyFirstPostDateStruct": {
+        "date": "2022-07-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Beijing Tongren Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Allergic rhinitis (AR) is a non-infectious chronic inflammatory disease of the nasal mucosa mainly mediated by immunoglobulin E after exposure to allergens in atopic individuals. The typical symptoms of AR are paroxysmal sneezing, watery rhinorrhea, itching, and nasal congestion, which may be accompanied by ocular symptoms, including eye itching, tearing, redness, and burning sensation, which are more common in patients with hay fever allergies. Bronchial asthma is associated with bronchial asthma in 40% of patients with AR, suggesting a comorbid feature of allergic disease.",
+      "detailedDescription": "AR is a common clinical chronic nasal disease, affecting 10% to 20% of the world's population, and has become a global health problem. AR not only seriously affects the quality of life of patients, resulting in patient fatigue, impaired learning, attention, and decision-making ability, but also causes a heavy social burden.\n\nAR has a variety of classification methods. According to the type of allergen, it can be divided into seasonal (SAR, common allergens are seasonal allergens such as pollen) and perennial (PAR, common allergens are indoor allergens such as dust mites or occupational allergies), which is a classification method often used in clinical studies. According to the course of the disease, it can be divided into intermittent (symptom onset \\< 4 days/week, or \\< 4 consecutive weeks) and persistent (symptom onset ≥ 4 days/week, and ≥ 4 consecutive weeks). According to the severity of the disease, it can be divided into minor AR (mild symptoms, with no significant impact on quality of life) and moderate-severe AR (more severe or severe symptoms, with significant impact on quality of life). The results of the cooperative survey showed that persistent moderate-to-severe disease was the most common in the overall population, accounting for 52.2%, indicating that the treatment and control of AR has become an urgent problem to be solved."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Allergic Rhinitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 93,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Interleukin-4 receptor responders 1",
+          "type": "EXPERIMENTAL",
+          "description": "Interleukin-4 receptor was injected subcutaneously, once every two weeks.",
+          "interventionNames": [
+            "Biological: Interleukin-4 receptor responders 1"
+          ]
+        },
+        {
+          "label": "Interleukin-4 receptor responders 2",
+          "type": "EXPERIMENTAL",
+          "description": "Interleukin-4 receptor was injected subcutaneously, once a week.",
+          "interventionNames": [
+            "Biological: Interleukin-4 receptor responders 2"
+          ]
+        },
+        {
+          "label": "Controls",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo was injected subcutaneously.",
+          "interventionNames": [
+            "Biological: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Interleukin-4 receptor responders 1",
+          "description": "Interleukin-4 receptor was injected subcutaneously.",
+          "armGroupLabels": [
+            "Interleukin-4 receptor responders 1"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Interleukin-4 receptor responders 2",
+          "description": "Interleukin-4 receptor was injected subcutaneously.",
+          "armGroupLabels": [
+            "Interleukin-4 receptor responders 2"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Placebo",
+          "description": "Placebo was injected subcutaneously.",
+          "armGroupLabels": [
+            "Controls"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Average change from baseline in daily retrospective total nasal symptom score (rTNSS) during treatment period.",
+          "description": "Average change from baseline in daily retrospective total nasal symptom score (rTNSS) during treatment period. The Total Nasal Symptom Score (TNSS) is the sum of the four symptom scores of runny nose, nasal congestion, nasal itching, and sneezing, with each symptom scoring from 0 to 3.",
+          "timeFrame": "up to week 2"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Voluntarily sign the informed consent form.\n\nExclusion Criteria:\n\n* Have any condition that are not suitable for participating in this study.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Luo zhang",
+          "affiliation": "Beijing Tongren Hospital",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Beijing Tongren Hospital, Capital Medical University",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "zip": "100000",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "38356731",
+          "type": "DERIVED",
+          "citation": "Zhang Y, Yan B, Zhu Z, Wang X, Song X, Zhu D, Ma T, Zhang Y, Meng C, Wang G, Wang C, Zhang L. Efficacy and safety of stapokibart (CM310) in uncontrolled seasonal allergic rhinitis (MERAK): an investigator-initiated, placebo-controlled, randomised, double-blind, phase 2 trial. EClinicalMedicine. 2024 Feb 6;69:102467. doi: 10.1016/j.eclinm.2024.102467. eCollection 2024 Mar."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D065631",
+          "term": "Rhinitis, Allergic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012220",
+          "term": "Rhinitis"
+        },
+        {
+          "id": "D009668",
+          "term": "Nose Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

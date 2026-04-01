@@ -1,0 +1,417 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05317078",
+      "orgStudyIdInfo": {
+        "id": "20210007"
+      },
+      "organization": {
+        "fullName": "Amgen",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Phase 1 Safety, Tolerability, and Pharmacokinetics Study of AMG 794 With Claudin 6-positive Non-small Cell Lung Cancer, Epithelial Ovarian Cancer, and Other Malignant Solid Tumor Indications",
+      "officialTitle": "Phase 1 First-In-Human Study to Explore the Safety, Tolerability, and Pharmacokinetics of AMG 794 in Participants With Claudin 6-positive Advanced/Metastatic Non-small Cell Lung Cancer, Epithelial Ovarian Cancer, and Other Malignant Solid Tumor Indications"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Sponsor strategic decision",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-02-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-19",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-30",
+      "studyFirstSubmitQcDate": "2022-03-30",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-10-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-10-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Amgen",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objectives of this study are to evaluate the safety and tolerability of AMG 794 in adult participants and to determine the optimal biological active dose (OBD), at or below the maximum tolerated dose (MTD) with MTD 1 as the maximum tolerated starting dose and MTD 2 as the maximum tolerated target dose."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-squamous Non-small Cell Lung Cancer",
+        "Epithelial Ovarian Cancer",
+        "Claudin 6-positive Advanced/Metastatic Malignant Solid Tumors"
+      ],
+      "keywords": [
+        "Malignant solid tumors",
+        "Claudin 6-positive",
+        "AMG 794",
+        "CLDN6"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1: AMG 794",
+          "type": "EXPERIMENTAL",
+          "description": "Participants were planned to receive the lowest dose (Dose A), as a short-term IV infusion on Cycle 1 Day 1, with an increased dose on Cycle 1 Day 3 (Dose C) and Cycle 1 Day 8 (Dose E). After reaching the highest planned dose for the cohort (Dose E), participants continued to receive short-term IV infusions on Cycle 1 Day 15, then QW thereafter in 28-day cycles. Due to early study termination, participants only received Dose A on Cycle 1 Day 1 and Dose C on Cycle 1 Day 3.",
+          "interventionNames": [
+            "Drug: AMG 794"
+          ]
+        },
+        {
+          "label": "Cohort 1a: AMG 794",
+          "type": "EXPERIMENTAL",
+          "description": "Participants were planned to receive the lowest dose (Dose A), as a short-term IV infusion on Cycle 1 Day 1, with an increased dose on Cycle 1 Day 8 (Dose B) and Cycle 1 Day 15 (Dose D). After reaching the highest planned dose for the cohort (Dose D), participants continued to receive short-term IV infusions QW thereafter in 28-day cycles.",
+          "interventionNames": [
+            "Drug: AMG 794"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AMG 794",
+          "description": "Short-term intravenous (IV) infusion.",
+          "armGroupLabels": [
+            "Cohort 1: AMG 794",
+            "Cohort 1a: AMG 794"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants Who Experience a Dose Limiting Toxicity (DLT)",
+          "timeFrame": "Day 1 to Day 28"
+        },
+        {
+          "measure": "Number of Participants Who Experience a Treatment-emergent Adverse Event (TEAE)",
+          "description": "Adverse events (AEs) are defined as any untoward medical occurrence in a clinical study participant irrespective of a causal relationship with the study treatment. TEAEs are any event that occurs after the participant has received study treatment. Any clinically significant changes in vital signs, electrocardiograms, and clinical laboratory tests that occur after study treatment administration will be recorded as TEAEs.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Number of Participants Who Experience a Treatment-related AE",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Minimum Efficacious Dose (MED)",
+          "description": "Defined as the first unconfirmed partial response (PR) or better.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Maximum Observed Serum Concentration (Cmax) of AMG 794",
+          "timeFrame": "Cycle 1 Day 1 to Cycle 6 Day 1 (28 day cycle length)"
+        },
+        {
+          "measure": "Minimum Observed Serum Concentration (Cmin) of AMG 794",
+          "timeFrame": "Cycle 1 Day 1 to Cycle 6 Day 1 (28 day cycle length)"
+        },
+        {
+          "measure": "Area Under the Concentration-time Curve (AUC) Over the Dosing Interval of AMG 794",
+          "timeFrame": "Cycle 1 Day 1 to Cycle 6 Day 1 (28 day cycle length)"
+        },
+        {
+          "measure": "Confirmed objective response (OR)",
+          "description": "Defined as best overall response \\[BOR\\] of complete response \\[CR\\] or PR based on Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1).",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Confirmed OR",
+          "description": "Defined as immune BOR (iBOR) of immune CR (iCR) or immune PR (iPR) based on Immune RECIST (iRECIST).",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Cancer Antigen (CA) 125 Response",
+          "description": "CA 125 response will be analyzed in the Ovarian Cancer Analysis Set, defined as all participants with a primary tumor type of ovarian cancer who are enrolled and receive at least 1 dose of AMG 794.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Duration of Response",
+          "description": "Defined as the time from the first documentation of OR until the first documentation of disease progression or death due to any cause, whichever occurs first.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Time to Progression",
+          "description": "Defined as the time from enrollment until the first documentation of radiological disease progression.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "Progression-free Survival (PFS)",
+          "description": "Defined as the time from enrollment until the first documentation of radiologic disease progression or death due to any cause, whichever occurs first.",
+          "timeFrame": "Day 1 to a maximum of 2 years"
+        },
+        {
+          "measure": "1-year Overall Survival (OS)",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "2-year OS",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPre-screening:\n\n* Age ≥ 18 years.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 -1.\n* Participants with histologically or cytologically documented malignant solid tumor diseases expressing claudin-6 (CLDN6) including but not limited to NSCLC, EOC, testicular germ cell cancer, uterine endometrial cancer, or triple negative breast cancer, and the cancer is at least either locally advanced or metastatic at pre-screening.\n* Participant has provided informed consent prior to initiation of any study specific activities/procedures.\n\nMain study:\n\n* Age ≥ 18 years.\n* Participant has provided informed consent prior to initiation of any study specific activities/procedures.\n* ECOG performance status of 0 to 1.\n* Participants with histologically or cytologically documented malignant solid tumor diseases expressing CLDN6 including but not limited to NSCLC, EOC, testicular germ cell cancer, uterine endometrial cancer, or triple negative breast cancer, that is metastatic or unresectable at screening time point. Participants should have exhausted available SOC systemic therapy or should not be candidates for such available therapy.\n* For participants enrolling in cohort 3 or higher dose cohort, available positive test result for CLDN6 expression resulting from testing of an available archival tissue sample in pre-screening or obtained from biopsy in a screening procedure. For participants enrolling in cohorts 1, 1a, or 2 during dose escalation, consent to provide archival or fresh tumor tissue slides for immunohistochemistry (IHC) assessment is sufficient and the enrolment is not dependent on availability of the CLDN6 expression test result.\n* For dose expansion cohorts: Participants with at least 1 measurable lesion ≥ 10mm which has not undergone biopsy within 3 months of screening scan. This lesion cannot be biopsied at any time during the study.\n* Life expectancy \\> 3 months.\n* Adequate organ functions.\n\nExclusion Criteria:\n\nMain study:\n\n* Positive test for human immunodeficiency virus, hepatitis B or hepatitis C.\n* History of other malignancy within the past 2 years.\n* Participant with symptoms and/or clinical signs and/or radiographic signs that indicate an acute and/or uncontrolled active systemic infection with 1 week prior to administration of a first dose of study treatment\n* Evidence of new or growing central nervous system metastases, leptomeningeal disease, or spinal cord compression. Participants with known brain metastases may be eligible if they completed radiotherapy, surgery or stereotactic surgery for the brain metastases and do not present with neurological symptoms and/or have stable disease assessed by imaging within 4 weeks of signing consent to this study and not requiring acute corticosteroid therapy or steroid taper.\n* Currently receiving treatment in another investigational device or drug study, or less than 4 weeks since ending treatment on another investigational device or drug study(ies). Other investigational procedures while participating in this study are excluded.\n* Anticancer therapies including radiotherapy, chemotherapy or molecularly targeted treatments or tyrosine kinase inhibitors within 2 weeks or 5 half-lives (whichever is longer) of administration of a first dose of study treatment; immunotherapies/monoclonal antibodies within 3 weeks of administration of a first dose of study treatment.\n* Has had a major surgery within 4 weeks of administration of a first dose of study treatment (excluded: biopsies and central venous catheter insertion).\n* Autoimmune disorders requiring chronic systemic steroid therapy or any other form of immunosuppressive therapy while on study, (e.g., ulcerative colitis, Crohn's disease). Recent or current use of inhaled steroids or physiological substitution in case of adrenal insufficiency is not exclusionary.\n* Female participants who are of childbearing potential unwilling to use protocol-specified method of contraception, who are breastfeeding and/or planning to become pregnant.\n* Male participants who have a female partner of childbearing potential who are unwilling to practice sexual abstinence or use protocol-specified contraception and/or who are unwilling to abstain from donating sperm.\n* Participant has known sensitivity to any of the products or components to be administered during dosing.\n* Participant likely to not be available to complete all protocol-required study visits or procedures, and/or to comply with all required study procedures (e.g., Clinical Outcome Assessments) to the best of the participant and investigator's knowledge.\n* History or evidence of any other clinically significant disorder, condition or disease (with the exception of those outlined above) that, in the opinion of the investigator or Amgen physician, if consulted, would pose a risk to participant safety or interfere with the study evaluation, procedures or completion.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "MD",
+          "affiliation": "Amgen",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "City of Hope National Medical Center",
+          "city": "Duarte",
+          "state": "California",
+          "zip": "91010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          }
+        },
+        {
+          "facility": "University of California Los Angeles",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90095-1678",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "University of California Irvine",
+          "city": "Orange",
+          "state": "California",
+          "zip": "92868",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          }
+        },
+        {
+          "facility": "Virginia Commonwealth University",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23219",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        },
+        {
+          "facility": "Southern Oncology Clinical Research Unit",
+          "city": "Bedford Park",
+          "state": "South Australia",
+          "zip": "5042",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -35.02204,
+            "lon": 138.56815
+          }
+        },
+        {
+          "facility": "Monash Medical Centre",
+          "city": "Clayton",
+          "state": "Victoria",
+          "zip": "3168",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.91667,
+            "lon": 145.11667
+          }
+        },
+        {
+          "facility": "Cabrini Hospital",
+          "city": "Malvern",
+          "state": "Victoria",
+          "zip": "3144",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.86259,
+            "lon": 145.02811
+          }
+        },
+        {
+          "facility": "Inselspital Bern",
+          "city": "Bern",
+          "zip": "3010",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 46.94809,
+            "lon": 7.44744
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "timeFrame": "Data sharing requests relating to this study will be considered beginning 18 months after the study has ended and either 1) the product and indication have been granted marketing authorization in both the US and Europe or 2 ) clinical development for the product and/or indication discontinues and the data will not be submitted to regulatory authorities. There is no end date for eligibility to submit a data sharing request for this study.",
+      "accessCriteria": "Qualified researchers may submit a request containing the research objectives, the Amgen product(s) and Amgen study/studies in scope, endpoints/outcomes of interest, statistical analysis plan, data requirements, publication plan, and qualifications of the researcher(s). In general, Amgen does not grant external requests for individual patient data for the purpose of re-evaluating safety and efficacy issues already addressed in the product labelling. Requests are reviewed by a committee of internal advisors. If not approved, a Data Sharing Independent Review Panel will arbitrate and make the final decision. Upon approval, information necessary to address the research question will be provided under the terms of a data sharing agreement. This may include anonymized individual patient data and/or available supporting documents, containing fragments of analysis code where provided in analysis specifications. Further details are available at the URL below.",
+      "url": "http://www.amgen.com/datasharing"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077216",
+          "term": "Carcinoma, Ovarian Epithelial"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

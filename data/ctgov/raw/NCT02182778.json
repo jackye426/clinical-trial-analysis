@@ -1,0 +1,327 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02182778",
+      "orgStudyIdInfo": {
+        "id": "KHBO1401"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "UMIN 000014371",
+          "type": "REGISTRY",
+          "domain": "UMIN"
+        }
+      ],
+      "organization": {
+        "fullName": "Kansai Hepatobiliary Oncology Group",
+        "class": "NETWORK"
+      },
+      "briefTitle": "GEM/Cisplatin/S-1 vs GEM/Cisplatin for Biliary Tract Cancer",
+      "officialTitle": "Randomized Phase III Trial Comparing Gemcitabine/Cisplatin/S-1 With Gemcitabine/Cisplatin for Unresectable Biliary Tract Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-07-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-02-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-04-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-06-28",
+      "studyFirstSubmitQcDate": "2014-07-07",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-08",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-02-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-02-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Kansai Hepatobiliary Oncology Group",
+        "class": "NETWORK"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "To validate the superiority of Gemcitabine/Cisplatin/S-1 over Gemcitabine/Cisplatin for unresectable biliary tract cancer.",
+      "detailedDescription": "Gemcitabine/cisplatin combination therapy (GC) has been the standard palliative chemotherapy for patients with advanced biliary tract cancer (BTC). Investigators have evaluated the efficacy and safety of gemcitabine/cisplatin/S-1 combination therapy (GCS) for patients with advanced BTC and observed the promising efficacy. In this randomized phase Ⅲ study, investigators aimed to compare GCS with GC in patients with advanced BTC."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Biliary Tract Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 246,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Gemcitabine/Cisplatin group",
+          "type": "EXPERIMENTAL",
+          "description": "Gemcitabine and cisplatin are infused on day1, 8. The cycle is repeated every 3 weeks.",
+          "interventionNames": [
+            "Drug: Gemcitabine/Cisplatin /S-1"
+          ]
+        },
+        {
+          "label": "Gemcitabine/Cisplatin /S-1 group",
+          "type": "EXPERIMENTAL",
+          "description": "S-1 is given daily for 7 consecutive days and gemcitabine and cisplatin are infused on day1. The cycle is repeated every 2 weeks.",
+          "interventionNames": [
+            "Drug: Gemcitabine/Cisplatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine/Cisplatin",
+          "description": "Gemcitabine and cisplatin are infused on day1, 8. The cycle is repeated every 3 weeks.",
+          "armGroupLabels": [
+            "Gemcitabine/Cisplatin /S-1 group"
+          ],
+          "otherNames": [
+            "Gemcitabine;gemzer, Cisplatin;Cispulan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine/Cisplatin /S-1",
+          "description": "S-1 is given daily for 7 consecutive days and gemcitabine and cisplatin are infused on day1. The cycle is repeated every 2 weeks.",
+          "armGroupLabels": [
+            "Gemcitabine/Cisplatin group"
+          ],
+          "otherNames": [
+            "Gemcitabine;gemzer, Cisplatin;Cispulan S-1;TS-1,"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall survival rate",
+          "description": "The primary endpoint is designated to evaluate overall survival rate at 12-month.",
+          "timeFrame": "Probability of 1-year survival (%)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "description": "The investigators will conduct CT test every 3 months in order to measure the tumor size of each patient and evaluate the best tumor response according to RECIST criteria.",
+          "timeFrame": "Every 3 months, up to 24 months"
+        },
+        {
+          "measure": "Progression free survival",
+          "description": "In oredr to research the progression survival, the investigators will check the presence of progression disease for each patient every three months.",
+          "timeFrame": "Every 3 months, up to 24 months"
+        },
+        {
+          "measure": "Number of Participants with Adverse Events as a Measure of Safety",
+          "description": "The investigators will examine the frequency and the degree of each side effect that will appear to the patient at each course of chemotherapy .",
+          "timeFrame": "24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with cytologically or histologically proved biliary tract cancer\n2. age \\>=20 years\n3. Performance Status (PS) 0-2\n4. No prior history of chemotherapy or radiotherapy.\n5. Adequate bone marrow function (neutrophil count \\>=1,500/mm3, and platelet count \\>=100,000/mm3), liver function (total bilirubin \\>=3 mg/dL and AST/ALT \\>=150 IU/L), and renal function (creatinine clearance \\>=45 mL/min)\n6. Adequate oral intake\n7. Provided written informed consent -\n\nExclusion Criteria:\n\n1. Patients with interstitial pneumonia or pulmonary fibrosis\n2. Patients with uncontrollable diabetes mellitus, liver disease, angina pectoris or a new onset of myocardial infarction within 3 months\n3. Patients with severe active infection\n4. Patients with moderate or marked pleural effusion or ascites necessitating drainage\n5. Patients with a history of severe drug allergy\n6. Patients with other serious comorbid disease\n7. Patients who are pregnant or lactating, or have an intention to get pregnant\n8. Patients with mental disease\n9. Patients who are judged inappropriate for the entry into the study by the principle doctor\n\n   \\-",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "20 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Masashi Kanai",
+          "affiliation": "Kyoto University",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Kyoto University Hospital",
+          "city": "Kyoto",
+          "zip": "606-8507",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.02107,
+            "lon": 135.75385
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "35900311",
+          "type": "DERIVED",
+          "citation": "Ioka T, Kanai M, Kobayashi S, Sakai D, Eguchi H, Baba H, Seo S, Taketomi A, Takayama T, Yamaue H, Takahashi M, Sho M, Kamei K, Fujimoto J, Toyoda M, Shimizu J, Goto T, Shindo Y, Yoshimura K, Hatano E, Nagano H; Kansai Hepatobiliary Oncology Group (KHBO). Randomized phase III study of gemcitabine, cisplatin plus S-1 versus gemcitabine, cisplatin for advanced biliary tract cancer (KHBO1401- MITSUBA). J Hepatobiliary Pancreat Sci. 2023 Jan;30(1):102-110. doi: 10.1002/jhbp.1219. Epub 2022 Aug 9."
+        },
+        {
+          "pmid": "25477010",
+          "type": "DERIVED",
+          "citation": "Kanai M, Hatano E, Kobayashi S, Fujiwara Y, Marubashi S, Miyamoto A, Shiomi H, Kubo S, Ikuta S, Yanagimoto H, Terajima H, Ikoma H, Sakai D, Kodama Y, Seo S, Morita S, Ajiki T, Nagano H, Ioka T. A multi-institution phase II study of gemcitabine/cisplatin/S-1 (GCS) combination chemotherapy for patients with advanced biliary tract cancer (KHBO 1002). Cancer Chemother Pharmacol. 2015 Feb;75(2):293-300. doi: 10.1007/s00280-014-2648-9. Epub 2014 Dec 5."
+        }
+      ]
+    }
+  },
+  "annotationSection": {
+    "annotationModule": {
+      "unpostedAnnotation": {
+        "unpostedResponsibleParty": "Kansai Hepatobiliary Oncology Group",
+        "unpostedEvents": [
+          {
+            "type": "RELEASE",
+            "date": "2022-08-16"
+          },
+          {
+            "type": "RESET",
+            "date": "2023-07-13"
+          }
+        ]
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2022-08-16",
+        "submissionInfos": [
+          {
+            "releaseDate": "2022-08-16",
+            "resetDate": "2023-07-13"
+          }
+        ]
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001661",
+          "term": "Biliary Tract Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001660",
+          "term": "Biliary Tract Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "C079198",
+          "term": "S 1 (combination)"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

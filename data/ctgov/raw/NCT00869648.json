@@ -1,0 +1,240 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00869648",
+      "orgStudyIdInfo": {
+        "id": "UN3371"
+      },
+      "organization": {
+        "fullName": "Medical University Innsbruck",
+        "class": "OTHER"
+      },
+      "briefTitle": "Head Positions to Open the Upper Airway",
+      "officialTitle": "Head Positions to Open the Upper Airway- a Pilot Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2009-04"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2009-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2009-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-03-25",
+      "studyFirstSubmitQcDate": "2009-03-25",
+      "studyFirstPostDateStruct": {
+        "date": "2009-03-26",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-03-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-03-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Peter Paal, PD MD MBA EDAIC EDIC",
+        "investigatorTitle": "PD MD MBA EDAIC EDIC",
+        "investigatorAffiliation": "Medical University Innsbruck"
+      },
+      "leadSponsor": {
+        "name": "Medical University Innsbruck",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Ventilation during basic life support improves survival in cardiac arrest patients significantly. Unfortunately, this is in contrast to the willingness of potential rescuers to perform mouth-to-mouth ventilation. For example, although healthcare professionals would perform mouth-to-mouth ventilation on a 4-year old drowned child in \\>90% of cases, this likelihood would decrease to \\~10% in the case of a young male unconscious patient in a San Francisco public bus. Possibly, lay rescuers would perform assisted ventilation more often if a simple ventilation device were available. However, both the willingness to perform assisted ventilation plus the ability to open and to maintain the airway patent are necessary to ensure efficient ventilation in an unconscious patient with an unprotected upper airway.\n\nSince retention of skills after basic life support classes are notoriously low, a resuscitation tool should incorporate self-explanatory features to improve applicability, and to provide built-in safety. Thus, an option could be to ensure an open airway by the use of a built-in indicator within a ventilating device to confirm correct head extension. One possible approach may be to determine head position angles that make an open airway likely, and integrate these angles into a scale on a ventilating device; however, safe head extension needs to be determined first to prevent harm.\n\nThe purpose of this study is to determine head position angles and ventilation parameters reflecting neutral position, maximal extension and a position deemed optimal by an anaesthesiologist in patients undergoing anaesthesia induction for elective surgery in a first step to design a ventilating device to optimise ventilation of an unprotected upper airway. The investigators will ventilate 30 patients with a pillow under the head simulating ventilation in the operating theater, and 30 patients without a pillow under the head simulating ventilation during cardiopulmonary resuscitation.\n\nDentures will not be removed during assessment. After anaesthesia induction the head will be consecutively flexed in the three positions and measurements performed. Afterwards, general anaesthesia and surgery will ensue. The health risk for this extra minutes of mask ventilation is minimal.\n\nThe null hypothesis is that there will be no differences in head position angles and ventilation parameters."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Apnea",
+        "Cardiopulmonary Resuscitation"
+      ],
+      "keywords": [
+        "Airway",
+        "Anaesthesia",
+        "Resuscitation",
+        "Ventilation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Neutralposition",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Head placed in neutral position",
+          "interventionNames": [
+            "Procedure: Neutral head position"
+          ]
+        },
+        {
+          "label": "Extension",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Head placed in extension",
+          "interventionNames": [
+            "Procedure: Extension"
+          ]
+        },
+        {
+          "label": "Anaesthesiologist's position",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Head placed in position deemed optimal by an anaesthesiologist",
+          "interventionNames": [
+            "Procedure: Anaesthesiologist's position"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Extension",
+          "description": "After anaesthesia induction the head is placed in extension",
+          "armGroupLabels": [
+            "Extension"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Neutral head position",
+          "description": "After anaesthesia induction the head is placed in neutral position",
+          "armGroupLabels": [
+            "Neutralposition"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Anaesthesiologist's position",
+          "description": "after anaesthesia induction the head is placed in a position deemed optimal by the anaesthesiologist",
+          "armGroupLabels": [
+            "Anaesthesiologist's position"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Head position angles",
+          "timeFrame": "Within 5 minutes after anaesthesia induction"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Tidal volume",
+          "timeFrame": "Within 5 minutes after anaesthesia induction"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* ASA I and II\n\nExclusion Criteria:\n\n* Cervical spine pathologies\n* Peripheral nerve deficiencies\n* Body mass index \\>40kg/m2\n* Obvious primary or secondary craniofacial abnormalities",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Peter Paal, MD, DESA",
+          "affiliation": "Medical University Innsbruck",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "22944550",
+          "type": "DERIVED",
+          "citation": "Mitterlechner T, Paal P, Kuehnelt-Leddhin L, Strasak AM, Putz G, Gravenstein N, von Goedecke A, Wenzel V. Head position angles to open the upper airway differ less with the head positioned on a support. Am J Emerg Med. 2013 Jan;31(1):80-5. doi: 10.1016/j.ajem.2012.06.007. Epub 2012 Sep 1."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001049",
+          "term": "Apnea"
+        },
+        {
+          "id": "D053120",
+          "term": "Respiratory Aspiration"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

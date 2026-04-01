@@ -1,0 +1,727 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00705107",
+      "orgStudyIdInfo": {
+        "id": "P04247"
+      },
+      "organization": {
+        "fullName": "Merck Sharp & Dohme LLC",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Adherence to Treatment With PegIntron Pen Plus Rebetol in Treatment-naïve Adult Patients With Hepatitis C in Romania (Study P04247)",
+      "officialTitle": "Evaluation of Adherence Rate in Patients Receiving PegIntron Pen / Rebetol for Hepatitis C"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-06",
+      "overallStatus": "TERMINATED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2004-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2007-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2007-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-06-23",
+      "studyFirstSubmitQcDate": "2008-06-23",
+      "studyFirstPostDateStruct": {
+        "date": "2008-06-25",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2009-02-11",
+      "resultsFirstSubmitQcDate": "2009-04-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2009-06-02",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-06-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-06-30",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Merck Sharp & Dohme LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Adherence to the prescribed treatment regimen with PegIntron and Rebetol affects the chance of achieving a sustained virologic response in patients with hepatitis C. The objective of this study is to evaluate the proportion of patients who complete treatment with PegIntron pen and Rebetol while participating in a patient assistance program. The patient assistance program can consist of prophylactic treatment (eg, with growth factors, psychiatric medications) or other interventions (eg, psychotherapy, patient support groups, visiting nurse, nurse telephone calls, educational literature)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hepatitis C, Chronic",
+        "Hepatitis C"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 267,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "All Treated Patients",
+          "description": "All patients participating in the study",
+          "interventionNames": [
+            "Biological: PegIntron pen (peginterferon alfa-2b; SCH 54031)",
+            "Drug: Rebetol (ribavirin; SCH 18908)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "PegIntron pen (peginterferon alfa-2b; SCH 54031)",
+          "description": "PegIntron administered in accordance with approved labeling.",
+          "armGroupLabels": [
+            "All Treated Patients"
+          ],
+          "otherNames": [
+            "SCH 54031"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rebetol (ribavirin; SCH 18908)",
+          "description": "Rebetol administered in accordance with approved labeling",
+          "armGroupLabels": [
+            "All Treated Patients"
+          ],
+          "otherNames": [
+            "SCH 18908"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Subjects Who Completed Treatment.",
+          "timeFrame": "Assessed at the end of the 48-week treatment."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Average Length of Treatment.",
+          "timeFrame": "Assessed at the end of treatment. The prescribed treatment duration was 48 weeks."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Treatment-naïve patients with hepatitis C\n* Patients treated with PegIntron pen and Rebetol\n* Patients receiving patient assistance program\n\nExclusion Criteria:\n\n* Not applicable",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Treatment-naïve adult patients with hepatitis C treated with PegIntron pen and Rebetol receiving a patient assistance program at approximately 40 sites in Romania. Patient assistance program can consist of prophylactic treatment (eg, with growth factors, psychiatric medications) or other interventions (eg, psychotherapy, patient support groups, visiting nurse, nurse telephone calls, educational literature).",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "All Treated Patients"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "267"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "218"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "49"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "All Treated Patients"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "267"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "51.35",
+                      "spread": "10.11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex/Gender, Customized",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Female",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "168"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Male",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "98"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Missing",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Romania",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "267"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Subjects Who Completed Treatment.",
+          "populationDescription": "All participants",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Assessed at the end of the 48-week treatment.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "All Treated Patients"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "267"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "218"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Average Length of Treatment.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "weeks",
+          "timeFrame": "Assessed at the end of treatment. The prescribed treatment duration was 48 weeks.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "All Treated Patients"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "267"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "43.60",
+                      "spread": "21.38"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "All Treated Patients",
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 267,
+          "otherNumAffected": 124,
+          "otherNumAtRisk": 267
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Death",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MeDDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 267
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 148,
+              "numAffected": 52,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Leukopenia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MeDDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 85,
+              "numAffected": 28,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Thrombocytopenia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 49,
+              "numAffected": 17,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Asthenia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 163,
+              "numAffected": 58,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Chills",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 22,
+              "numAffected": 15,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Influenza like illness",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 62,
+              "numAffected": 25,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 60,
+              "numAffected": 33,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Weight decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 86,
+              "numAffected": 51,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Decreased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MeDDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 68,
+              "numAffected": 29,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Myalgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 30,
+              "numAffected": 19,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 57,
+              "numAffected": 25,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Depression",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 44,
+              "numAffected": 18,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 48,
+              "numAffected": 20,
+              "numAtRisk": 267
+            }
+          ]
+        },
+        {
+          "term": "Alopecia",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 12.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 28,
+              "numAffected": 14,
+              "numAtRisk": 267
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Senior Vice President, Global Clinical Development",
+        "organization": "Merck Sharp & Dohme Corp.",
+        "email": "ClinicalTrialsDisclosure@merck.com"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019698",
+          "term": "Hepatitis C, Chronic"
+        },
+        {
+          "id": "D006526",
+          "term": "Hepatitis C"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000086982",
+          "term": "Blood-Borne Infections"
+        },
+        {
+          "id": "D003141",
+          "term": "Communicable Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D006525",
+          "term": "Hepatitis, Viral, Human"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018178",
+          "term": "Flaviviridae Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D006521",
+          "term": "Hepatitis, Chronic"
+        },
+        {
+          "id": "D006505",
+          "term": "Hepatitis"
+        },
+        {
+          "id": "D008107",
+          "term": "Liver Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C417083",
+          "term": "peginterferon alfa-2b"
+        },
+        {
+          "id": "D012254",
+          "term": "Ribavirin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012263",
+          "term": "Ribonucleosides"
+        },
+        {
+          "id": "D009705",
+          "term": "Nucleosides"
+        },
+        {
+          "id": "D009706",
+          "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

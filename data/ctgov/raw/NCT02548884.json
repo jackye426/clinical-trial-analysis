@@ -1,0 +1,185 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02548884",
+      "orgStudyIdInfo": {
+        "id": "Difficult cannulation"
+      },
+      "organization": {
+        "fullName": "Helsinki University Central Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Pancreatic Sphincterotomy Versus Double Wire Technique in Difficult Cannulation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-09-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-12-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-09-03",
+      "studyFirstSubmitQcDate": "2015-09-11",
+      "studyFirstPostDateStruct": {
+        "date": "2015-09-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-05-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-05-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Leena Kylanpaa",
+        "investigatorTitle": "M.D, Ph.D",
+        "investigatorAffiliation": "Helsinki University Central Hospital"
+      },
+      "leadSponsor": {
+        "name": "Helsinki University Central Hospital",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Turku University Hospital",
+          "class": "OTHER_GOV"
+        },
+        {
+          "name": "Oulu University Hospital",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to compare two different techniques (pancreatic sphincterotomy (PS) and double wire technique (DGW)) regarding the risk of post-ERCP pancreatitis (PEP) and the success of cannulation in difficult cannulation. For the study, the difficult cannulation is de-fined as situation when the common bile duct has not been cannulated in five minutes, after five attempts or after two pancreatic guide wire passages or when any of those limits is exceeded. The two techniques, the PS and the DGW, will be compared in random fashion. The primary end-point is the risk of PEP ."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endoscopic Retrograde Cholangiopancreatography"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1190,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Pancreatic sphincterotomy",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Pancreatic sphincterotomy technique used in difficult biliary cannulation",
+          "interventionNames": [
+            "Procedure: Biliary cannulation"
+          ]
+        },
+        {
+          "label": "Double guide wire",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Double guide wire technique used in difficult biliary cannulation",
+          "interventionNames": [
+            "Procedure: Biliary cannulation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Biliary cannulation",
+          "armGroupLabels": [
+            "Double guide wire",
+            "Pancreatic sphincterotomy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Post ERCP pancreatitis defined by ESGE guidelines published 2014",
+          "description": "Acute pancreatitis within 48 hours post ERCP. Post-ERCP pancreatitis (PEP) is defined as the presence of abdominal pain attributable to acute pancreatitis, together with a need for an unplanned hospitalization or an extension of a planned hospitalization by at least 2 days, and a serum /plasma amylase at least 3 times above the upper limit of normal at 24 hours after the procedure.",
+          "timeFrame": "48 hours"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Biliary cannulation success within 15 minutes after randomization",
+          "description": "After randomization, timing to get the wire in biliary duct. First assessed the number of procedures succeeded in 15 minutes.",
+          "timeFrame": "15 minutes"
+        },
+        {
+          "measure": "Biliary cannulation success, total number",
+          "description": "The total number of successful biliary cannulations after randomization",
+          "timeFrame": "2 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Naive papilla, ERCP indication common bile duct cannulation\n\nExclusion Criteria:\n\n* No consent to the study\n* Ongoing pancreatitis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Helsinki University Hospital",
+          "city": "Helsinki",
+          "country": "Finland",
+          "geoPoint": {
+            "lat": 60.16952,
+            "lon": 24.93545
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "24628493",
+          "type": "BACKGROUND",
+          "citation": "Halttunen J, Meisner S, Aabakken L, Arnelo U, Gronroos J, Hauge T, Kleveland PM, Nordblad Schmidt P, Saarela A, Swahn F, Toth E, Mustonen H, Lohr JM. Difficult cannulation as defined by a prospective study of the Scandinavian Association for Digestive Endoscopy (SADE) in 907 ERCPs. Scand J Gastroenterol. 2014 Jun;49(6):752-8. doi: 10.3109/00365521.2014.894120. Epub 2014 Mar 14."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

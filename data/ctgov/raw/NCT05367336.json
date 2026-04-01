@@ -1,0 +1,873 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05367336",
+      "orgStudyIdInfo": {
+        "id": "EGME#04-2021"
+      },
+      "organization": {
+        "fullName": "Corewell Health South",
+        "class": "OTHER"
+      },
+      "briefTitle": "Platelet Reactivity With Fentanyl, Morphine, or no Narcotic",
+      "officialTitle": "A Comparison of PLAtelet Response to Aspirin Between Emergency Department Patients With Chest Pain Receiving Fentanyl or Morphine (PLAAFM)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study was halted prematurely due to difficulties in recruiting a sufficient number of participants. Despite efforts to enroll eligible individuals, the recruitment goals were not met, making it infeasible to continue the study as planned.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-08-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-02-18",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-02-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-23",
+      "studyFirstSubmitQcDate": "2022-05-04",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-04-08",
+      "resultsFirstSubmitQcDate": "2025-04-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-04-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Corewell Health South",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal is to determine whether fentanyl and morphine have similar effects in reducing aspirin's effect upon platelets in emergency department patients with chest discomfort. Morphine has been shown to worsen outcomes in heart attack patients due to reduction of oral anti-platelet agent effectiveness and so many providers have switches to using fentanyl. However, it is largely unknown whether fentanyl has similar effects.",
+      "detailedDescription": "Patients presenting to the emergency department with chest discomfort who are being administered aspirin will be offered enrollment in this study. At the time of their zero and two hour troponin we will also draw platelet aggregration studies to determine the effects of aspirin upon platelets. Narcotic medicines slow the absorption of aspirin. Morphine has therefore been shown to decrease the effectiveness of aspirin. Many providers therefore use fentanyl instead, however little is known about the effects of fentanyl upon aspirin. We will therefore compare the platelet reactivity of patients receiving morphine, fentanyl, or no narcotics"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Fentanyl",
+        "Platelet Reactivity"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Control",
+          "type": "NO_INTERVENTION",
+          "description": "not receiving any narcotics"
+        },
+        {
+          "label": "Morphine",
+          "type": "EXPERIMENTAL",
+          "description": "the second group will be those receiving morphine",
+          "interventionNames": [
+            "Drug: Morphine"
+          ]
+        },
+        {
+          "label": "Fentanyl",
+          "type": "EXPERIMENTAL",
+          "description": "the 3rd group will be those receiving fentanyl",
+          "interventionNames": [
+            "Drug: Fentanyl"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Morphine",
+          "description": "second group will be receiving morphine",
+          "armGroupLabels": [
+            "Morphine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Fentanyl",
+          "description": "third group receiving fentanyl",
+          "armGroupLabels": [
+            "Fentanyl"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Baseline Arachidonic Acid Maximum Aggregation (%) Result",
+          "description": "Arachidonic Acid Maximum Aggregation is assessed using light transmission aggregometry (LTA). This method involves adding arachidonic acid to platelet-rich plasma (PRP) and measuring the change in light transmittance as platelets aggregate. The maximum aggregation percentage is recorded as the highest point of aggregation observed during the test. From a clinical perspective, normal aggregation is considered 70% or higher and values below 70% may indicate platelet dysfunction or the influence of antiplatelet medications such as aspirin. In this study, the control group is expected to show a significant decrease in Arachidonic Acid Maximum Aggregation (%) from the baseline to the 2-hour mark. However, this decrease is anticipated to be smaller in the groups receiving morphine and fentanyl.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "2 Hour Arachidonic Acid Maximum Aggregation (%) Result",
+          "description": "Arachidonic Acid Maximum Aggregation is assessed using light transmission aggregometry (LTA). This method involves adding arachidonic acid to platelet-rich plasma (PRP) and measuring the change in light transmittance as platelets aggregate. The maximum aggregation percentage is recorded as the highest point of aggregation observed during the test. From a clinical perspective, normal aggregation is considered 70% or higher and values below 70% may indicate platelet dysfunction or the influence of antiplatelet medications such as aspirin. In this study, the control group is expected to show a significant decrease in Arachidonic Acid Maximum Aggregation (%) from the baseline to the 2-hour mark. However, this decrease is anticipated to be smaller in the groups receiving morphine and fentanyl.",
+          "timeFrame": "2 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult Emergency Department patients undergoing 0 and 2 hour troponin testing\n* administered aspirin within 30 minutes of the initial blood draw.\n* patient presented via private vehicle\n* provide informed consent\n* over the age of 18\n\nExclusion Criteria:\n\n* Patients not expected to get a 2 hour troponin;\n* patients already on aspirin, clopidogrel, or stronger anti-coagulants;\n* patients who arrived via EMS (Emergency Medical Services) given it can be difficult to find the run reports to determine whether patient received fentanyl in the pre-hospital period;\n* pregnant patients;\n* patients on chronic narcotics;\n* patients already once enrolled in this study,\n* inability to provide consent in English",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Spectrum Health Lakeland",
+          "city": "Saint Joseph",
+          "state": "Michigan",
+          "zip": "49085",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.10976,
+            "lon": -86.48002
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "Individual Participant Data (IPD) will not be shared due to the early termination of the study and the limited number of participants enrolled. Sharing IPD from a small sample size could compromise participant confidentiality and privacy. Ensuring the protection of participants' personal data is a priority, and the small number of participants increases the risk of identifying individuals."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Control",
+          "description": "not receiving any narcotics"
+        },
+        {
+          "id": "FG001",
+          "title": "Morphine",
+          "description": "the second group will be those receiving morphine\n\nMorphine: second group will be receiving morphine"
+        },
+        {
+          "id": "FG002",
+          "title": "Fentanyl",
+          "description": "the 3rd group will be those receiving fentanyl\n\nFentanyl: third group receiving fentanyl"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "13"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "6"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "13"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "6"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Control",
+          "description": "not receiving any narcotics"
+        },
+        {
+          "id": "BG001",
+          "title": "Morphine",
+          "description": "the second group will be those receiving morphine\n\nMorphine: second group will be receiving morphine"
+        },
+        {
+          "id": "BG002",
+          "title": "Fentanyl",
+          "description": "the 3rd group will be those receiving fentanyl\n\nFentanyl: third group receiving fentanyl"
+        },
+        {
+          "id": "BG003",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "13"
+            },
+            {
+              "groupId": "BG001",
+              "value": "2"
+            },
+            {
+              "groupId": "BG002",
+              "value": "6"
+            },
+            {
+              "groupId": "BG003",
+              "value": "21"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "54.67",
+                      "spread": "16.62"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "51.00",
+                      "spread": "14.14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "56.17",
+                      "spread": "18.06"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "54.75",
+                      "spread": "16.08"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "11"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "17"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Baseline Arachidonic Acid Maximum Aggregation (%) Result",
+          "description": "Arachidonic Acid Maximum Aggregation is assessed using light transmission aggregometry (LTA). This method involves adding arachidonic acid to platelet-rich plasma (PRP) and measuring the change in light transmittance as platelets aggregate. The maximum aggregation percentage is recorded as the highest point of aggregation observed during the test. From a clinical perspective, normal aggregation is considered 70% or higher and values below 70% may indicate platelet dysfunction or the influence of antiplatelet medications such as aspirin. In this study, the control group is expected to show a significant decrease in Arachidonic Acid Maximum Aggregation (%) from the baseline to the 2-hour mark. However, this decrease is anticipated to be smaller in the groups receiving morphine and fentanyl.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Arachidonic Acid Percent",
+          "timeFrame": "Baseline",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Control",
+              "description": "not receiving any narcotics"
+            },
+            {
+              "id": "OG001",
+              "title": "Morphine",
+              "description": "the second group will be those receiving morphine\n\nMorphine: second group will be receiving morphine"
+            },
+            {
+              "id": "OG002",
+              "title": "Fentanyl",
+              "description": "the 3rd group will be those receiving fentanyl\n\nFentanyl: third group receiving fentanyl"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "13"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "6"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37.49",
+                      "spread": "35.14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "39.00",
+                      "spread": "54.66"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "54.00",
+                      "spread": "41.56"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "2 Hour Arachidonic Acid Maximum Aggregation (%) Result",
+          "description": "Arachidonic Acid Maximum Aggregation is assessed using light transmission aggregometry (LTA). This method involves adding arachidonic acid to platelet-rich plasma (PRP) and measuring the change in light transmittance as platelets aggregate. The maximum aggregation percentage is recorded as the highest point of aggregation observed during the test. From a clinical perspective, normal aggregation is considered 70% or higher and values below 70% may indicate platelet dysfunction or the influence of antiplatelet medications such as aspirin. In this study, the control group is expected to show a significant decrease in Arachidonic Acid Maximum Aggregation (%) from the baseline to the 2-hour mark. However, this decrease is anticipated to be smaller in the groups receiving morphine and fentanyl.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Arachidonic Acid Percent",
+          "timeFrame": "2 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Control",
+              "description": "not receiving any narcotics"
+            },
+            {
+              "id": "OG001",
+              "title": "Morphine",
+              "description": "the second group will be those receiving morphine\n\nMorphine: second group will be receiving morphine"
+            },
+            {
+              "id": "OG002",
+              "title": "Fentanyl",
+              "description": "the 3rd group will be those receiving fentanyl\n\nFentanyl: third group receiving fentanyl"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "13"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "6"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.69",
+                      "spread": "0.56"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.00",
+                      "spread": "1.20"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0.87",
+                      "spread": "1.63"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse event data were collected for up to 4 hours after arrival in the ED.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Control",
+          "description": "not receiving any narcotics",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 13,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 13,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 13
+        },
+        {
+          "id": "EG001",
+          "title": "Morphine",
+          "description": "the second group will be those receiving morphine\n\nMorphine: second group will be receiving morphine",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 2,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 2,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 2
+        },
+        {
+          "id": "EG002",
+          "title": "Fentanyl",
+          "description": "the 3rd group will be those receiving fentanyl\n\nFentanyl: third group receiving fentanyl",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 6,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 6,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 6
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Rachelle Pichot; Clinical Research Specialist",
+        "organization": "Corewell Health Lakeland",
+        "email": "rachelle.pichot@corewellhealth.org",
+        "phone": "240-389-7340"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2025-02-18",
+          "uploadDate": "2025-04-08T13:13",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 191551
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009020",
+          "term": "Morphine"
+        },
+        {
+          "id": "D005283",
+          "term": "Fentanyl"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009022",
+          "term": "Morphine Derivatives"
+        },
+        {
+          "id": "D009019",
+          "term": "Morphinans"
+        },
+        {
+          "id": "D053610",
+          "term": "Opiate Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D006572",
+          "term": "Heterocyclic Compounds, Bridged-Ring"
+        },
+        {
+          "id": "D006576",
+          "term": "Heterocyclic Compounds, 4 or More Rings"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D010616",
+          "term": "Phenanthrenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D010880",
+          "term": "Piperidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

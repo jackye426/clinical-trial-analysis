@@ -1,0 +1,324 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04398485",
+      "orgStudyIdInfo": {
+        "id": "ION251-CS1"
+      },
+      "organization": {
+        "fullName": "Ionis Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of ION251 Administered to Patients With Relapsed/Refractory Multiple Myeloma",
+      "officialTitle": "A Phase 1 Study of ION251 Administered by Intravenous Infusion to Patients With Relapsed/Refractory Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-09-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-09-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-05-11",
+      "studyFirstSubmitQcDate": "2020-05-18",
+      "studyFirstPostDateStruct": {
+        "date": "2020-05-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-10-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-10-31",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Ionis Pharmaceuticals, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine the maximum-tolerated dose (MTD) and recommended Phase 2 dose (RP2D) of ION251 in patients with relapsed/refractory multiple myeloma.",
+      "detailedDescription": "This is a two-part, multi-center first in human study of ION251 in up to 80 participants. Part 1 will use a 3+3 dose-escalation scheme in sequential cohorts to determine the MTD and RP2D during repeated 28-day treatment cycles. MTD will be determined by the number of participants with AEs meeting the dose-limiting toxicity (DLT) criteria during Cycle 1. The MTD determined in Part 1 will be used with other variables to inform a RP2D for participants proceeding to Part 2 for further assessments in the safety, tolerability and anti-myeloma activity."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Multiple Myeloma",
+        "Refractory Multiple Myeloma"
+      ],
+      "keywords": [
+        "multiple myeloma",
+        "Relapsed Multiple Myeloma",
+        "Refractory Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ION251",
+          "type": "EXPERIMENTAL",
+          "description": "In Part 1, the dose escalation phase, increased amounts of ION251 will be administered at multiple time points by intravenous (IV) infusion during 28-day cycles. In Part 2, the determined RP2D of ION251 will be administered at multiple time points by IV infusion.",
+          "interventionNames": [
+            "Drug: ION251"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ION251",
+          "description": "ION251 administered by IV infusion",
+          "armGroupLabels": [
+            "ION251"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Maximum-Tolerated Dose (MTD)",
+          "description": "MTD is defined as the maximum dose at which ≤ 1 of 3 evaluable participants experiences a dose-limiting toxicity (DLT) within Cycle 1 and there are 2 of 3 or 2 of 6 evaluable participants in the next higher-dose level experiencing a DLT within Cycle 1. If no dose in the dose-escalation has 2 of 3 or 2 of 6 evaluable participants experiencing a DLT, the highest dose level is considered the MTD",
+          "timeFrame": "Up to 28 days from the last dose of study drug in Cycle 1 (each cycle is 28 days)"
+        },
+        {
+          "measure": "Recommended Phase 2 Dose (PR2D)",
+          "description": "RP2D is chosen based on the dose response and exposure-response analyses of the pooled clinical PK, PD, safety results, and anti-myeloma activity from both Part 1 and Part 2",
+          "timeFrame": "Up to 28 days from the last dose of study drug"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Safety and Tolerability as Measured by the Incidence of TEAEs",
+          "timeFrame": "Up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "Incidence of Abnormal Laboratory Values and Vital Signs",
+          "timeFrame": "Up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "Cmax: Maximum Observed Concentration ION251",
+          "timeFrame": "From Baseline up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "AUC[0-t]: Area Under the Plasma Concentration-Time Curve from Hour zero to t of ION251",
+          "timeFrame": "From Baseline up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "t1/2: Distribution Half-life of ION251",
+          "timeFrame": "From Baseline up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "Trough Concentration of ION251",
+          "timeFrame": "From Baseline up to 28 days from the last dose of study drug"
+        },
+        {
+          "measure": "Urine 0-24 Hour (hr) Excretion of ION251",
+          "timeFrame": "Up to 12 months from the last dose of study drug"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged ≥ 18 years at the time of informed consent\n2. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n3. Measurable multiple myeloma (MM)\n4. In need of systemic treatment for MM and either is refractory to or has failed treatment with, is intolerant to or has refused, or is not otherwise a candidate in the opinion of the Investigator, for any of the currently available established therapies known to provide clinical benefit in relapsed/refractory MM. Refractory to treatment is defined as documented MM disease progression while on or within 60 days from the last dose (LD) of treatment\n\nExclusion Criteria:\n\n1. Screen laboratory results as follows, or any other clinically significant abnormalities in screen laboratory values that would render a participant unsuitable for inclusion\n\n   * Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) \\> 2 × upper limit of normal (ULN)\n   * Total bilirubin \\> 1.3 × ULN\n   * Absolute neutrophil count ≤ 1.0 1000/cubic millimeter (k/mm\\^3)\n   * Platelet count \\< 50 k/mm\\^3\n   * Hemoglobin \\< 8.0 g/dL\n   * Estimated glomerular filtration rate (eGFR) \\< 50 milliliters per minute (mL/min)/1.73 square meter (m\\^2)\n   * Urine albumin creatinine ratio \\> 100 mg/g\n2. History of or current plasma cell leukemia, POEMS (polyneuropathy, organomegaly, endocrinopathy, and skin changes) syndrome, solitary bone or extramedullary plasmacytoma as the only evidence for plasma cell dyscrasia, myelodysplastic syndrome or a myeloproliferative neoplasm\n3. Uncontrolled hypertension (systolic pressure ≥ 160 mm of mercury (mm Hg) and/or diastolic pressure ≥ 100 mm Hg)\n4. Presence of a bleeding disorder or an underlying disease state associated with active bleeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of California San Diego Moores Cancer Center",
+          "city": "La Jolla",
+          "state": "California",
+          "zip": "92093",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90048",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "UCLA Rrmc",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90095",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Barbara Ann Karmanos Cancer Institute",
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        },
+        {
+          "facility": "Washington University School of Medicine in Saint Louis",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63130",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "Levine Cancer Institute",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "zip": "28204",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22709,
+            "lon": -80.84313
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "33476575",
+          "type": "DERIVED",
+          "citation": "Mondala PK, Vora AA, Zhou T, Lazzari E, Ladel L, Luo X, Kim Y, Costello C, MacLeod AR, Jamieson CHM, Crews LA. Selective antisense oligonucleotide inhibition of human IRF4 prevents malignant myeloma regeneration via cell cycle disruption. Cell Stem Cell. 2021 Apr 1;28(4):623-636.e9. doi: 10.1016/j.stem.2020.12.017. Epub 2021 Jan 20."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

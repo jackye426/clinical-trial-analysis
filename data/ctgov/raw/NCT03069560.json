@@ -1,0 +1,206 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03069560",
+      "orgStudyIdInfo": {
+        "id": "C-SIAM (29.BRC.16.115)"
+      },
+      "organization": {
+        "fullName": "University Hospital, Brest",
+        "class": "OTHER"
+      },
+      "briefTitle": "Short Message System (SMS) for Caregivers of Suicidal Patients to Prevent Recidivism of Suicide Attempts",
+      "officialTitle": "Short Message System (SMS) for Caregivers of Suicidal Patients to Prevent Recidivism of Suicide Attempts",
+      "acronym": "C-SIAM"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-07-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-08-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-08-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-02-28",
+      "studyFirstSubmitQcDate": "2017-03-02",
+      "studyFirstPostDateStruct": {
+        "date": "2017-03-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Brest",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Assessment of the feasibility of a monitoring device by SMS in which messages are sent by the caregiver after a suicidal act."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prevention of the Suicide"
+      ],
+      "keywords": [
+        "suicide attempt",
+        "SMS monitoring",
+        "Phone",
+        "Prevention control",
+        "tertiary healthcare"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 15,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SMS",
+          "type": "EXPERIMENTAL",
+          "description": "The patients will receive from the caregiver a first SMS 48 hours after their discharge from the hospital then a total of 4 messages : 48 hours, S1, S2, and S4.",
+          "interventionNames": [
+            "Device: SMS"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "SMS",
+          "description": "SMS contact from the caregiver with patient after discharge in intervention group",
+          "armGroupLabels": [
+            "SMS"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Measurement of the feasibility of the device by the patient according to a validated questionnaire",
+          "description": "The primary endpoint is the measurement of the feasibility of the device by the patient based on a validated questionnaire. This evaluation will take place during the medical interview that will close the study participation.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The questionnaire measuring the feasibility for the caregiver of such a device",
+          "description": "A questionnaire will be provided to the caregiver to measure the feasibility of such a device",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Questionnaires on the acceptability of patients and caregivers in relation to the use of this type of monitoring device",
+          "description": "Acceptability questionnaires will be provided to patients and caregivers in relation to the use of this type of monitoring device",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Qualitative analysis of messages sent to patients during the study.",
+          "description": "A qualitative analysis of the messages addressed to the patients during the study will be carried out.",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, over 18 years of age and hospitalized;\n* Survivor of a suicide attempt;\n* Giving informed, dated and signed consent;\n* Can be reached by mobile phone. The study is proposed to all adult suicides and to the patient's designated caregiver, meeting the inclusion criteria.\n\nExclusion Criteria:\n\n* Patient whose clinical condition is incompatible with the formulation of his non-opposition.\n* The patient and his / her caregiver shall not be afforded a protective justice measure.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "CHU de Brest",
+          "city": "Brest",
+          "zip": "29609",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "30618917",
+          "type": "BACKGROUND",
+          "citation": "Le Moal V, Lemey C, Walter M, Berrouiguet S. Viewpoint: Toward Involvement of Caregivers in Suicide Prevention Strategies; Ethical Issues and Perspectives. Front Psychol. 2018 Dec 18;9:2457. doi: 10.3389/fpsyg.2018.02457. eCollection 2018. No abstract available."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013406",
+          "term": "Suicide, Attempted"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013405",
+          "term": "Suicide"
+        },
+        {
+          "id": "D016728",
+          "term": "Self-Injurious Behavior"
+        },
+        {
+          "id": "D001526",
+          "term": "Behavioral Symptoms"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

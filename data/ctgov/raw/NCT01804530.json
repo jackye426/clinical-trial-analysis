@@ -1,0 +1,282 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01804530",
+      "orgStudyIdInfo": {
+        "id": "PLX119-01"
+      },
+      "organization": {
+        "fullName": "Plexxikon",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase 1 Study of PLX7486 as Single Agent in Patients With Advanced Solid Tumors",
+      "officialTitle": "A Phase 1 Study to Assess Safety, Pharmacokinetics, and Pharmacodynamics of PLX7486 as a Single Agent in Patients With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Discontinued",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-01-24",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-01-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-03-01",
+      "studyFirstSubmitQcDate": "2013-03-02",
+      "studyFirstPostDateStruct": {
+        "date": "2013-03-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-08-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-08-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Plexxikon",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of this study is to determine the safety, pharmacokinetics, maximum tolerated dose/recommended Phase 2 dose, and efficacy of PLX7486.",
+      "detailedDescription": "Part 1. Open-label, sequential PLX7486 TsOH single-agent dose escalation in approximately 60 patients with solid tumors."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor",
+        "Tumors of Any Histology With Activating Trk (NTRK) Point or NTRK Fusion Mutations",
+        "Tenosynovial Giant Cell Tumor"
+      ],
+      "keywords": [
+        "solid tumors",
+        "activating NTRK point or fusion mutations",
+        "Tenosynovial giant cell tumor",
+        "TGCT"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "PLX7486-TsOH, Dose escalation and RP2D",
+          "type": "EXPERIMENTAL",
+          "description": "Part 1: Open-label, sequential PLX7486-TsOH single-agent dose escalation in approximately 60 patients with solid tumors.",
+          "interventionNames": [
+            "Drug: PLX7486 TsOH"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PLX7486 TsOH",
+          "description": "PLX7486 TsOH capsules, 50mg",
+          "armGroupLabels": [
+            "PLX7486-TsOH, Dose escalation and RP2D"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety of PLX7486 as single agent as measured by adverse events and serious adverse events.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Area under the plasma concentration-time curve [AUC0-t, AUC0-inf]",
+          "description": "Area under the plasma concentration-time curve \\[AUC0-t, AUC0-inf\\] will be used to assess the pharmacokinetic profile of PLX7486.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Peak concentration (Cmax)",
+          "description": "Peak concentration (Cmax) will be used to assess the pharmacokinetic profile of PLX7486.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Time to peak concentration (Tmax)",
+          "description": "Time to peak concentration (Tmax) will be used to assess the pharmacokinetic profile of PLX7486.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Half life (t1/2)",
+          "description": "Half life (t1/2) will be used to assess the pharmacokinetic profile of PLX7486.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Terminal elimination rate constant (Kel)",
+          "description": "Terminal elimination rate constant (Kel) will be used to assess the pharmacokinetic profile of PLX7486.",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Duration of response (DOR)",
+          "description": "Duration of response is defined as the number of days from the date of initial response (PR or better) to the date of first documented disease progression/relapse or death, whichever occurs first.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Progression-Free Survival (PFS)",
+          "description": "Progression-free survival (PFS) is defined as the number of days from start of therapy to the date of documented disease progression/relapse, whichever occurs first.",
+          "timeFrame": "6 month"
+        },
+        {
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "1year"
+        },
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* Male or female ≥18 years old\n* Patients with histologically confirmed solid tumors who:\n\n  o Part 1: have tumor progression following standard therapy, have treatment-refractory disease, or for whom there is no effective standard of therapy\n* Women of child-bearing potential must have a negative pregnancy test within 7 days of initiation of dosing and must agree to use an acceptable method of birth control. Women of non-childbearing potential may be included if they are either surgically sterile or have been postmenopausal for ≥1 year. Fertile men must also agree to use an acceptable method of birth control while on study drug and up to 3 months after the last dose of study drug.\n* All associated toxicity from previous or concurrent cancer therapy must be resolved (to ≤Grade 1 or Baseline) prior to study treatment administration\n* Patients with stable, treated brain metastases are eligible for this trial. However, patients must not have required steroid treatment for their brain metastases within 30 days of Screening.\n* Willing and able to provide written informed consent prior to any study related procedures and to comply with all study requirements\n* Karnofsky performance status ≥70%\n* Life expectancy ≥3 months\n* Adequate hematologic, hepatic, and renal function\n\nExclusion Criteria\n\n* Other than the primary malignancy, active cancer (either concurrent or within the last 3 years) that requires non-surgical therapy (e.g., chemotherapy or radiation therapy), with the exception of surgically treated basal or squamous cell carcinoma of the skin, melanoma in situ, or carcinoma in-situ of the cervix\n* Chemotherapy within 28 days prior to C1D1\n* Biological therapy within 5 half-lives prior to C1D1\n* Radiation therapy within 28 days or 5 half-lives prior to C1D1, whichever is longer\n* Investigational drug use within 28 days or 5 half-lives, whichever is longer, prior to C1D1\n* Part 1 only: (a) Patients with active or a history of glucose intolerance or diabetes mellitus and (b) Hemoglobin A1c ≥7%\n* ≥Grade 2 sensory neuropathy at baseline\n* Uncontrolled intercurrent illness (i.e., active infection) or concurrent condition that, in the opinion of the Investigator, would interfere with the study endpoints or the patient's ability to participate\n* Refractory nausea and vomiting, malabsorption, small bowel resection that, in the opinion of the Investigator, would preclude adequate absorption\n* Mean QTcF ≥450 msec (for males) or ≥470 msec (for females) at Screening\n* The presence of a medical or psychiatric condition that, in the opinion of the Principal Investigator, makes the patient inappropriate for inclusion in this study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Ronald Reagan UCLA Medical Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90095",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "John Hopkins Sidney Kimmel Comprehensive Cancer Center",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21231",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Massachusetts General Hospital Cancer Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Medical University of South Carolina",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "zip": "29425",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000070779",
+          "term": "Giant Cell Tumor of Tendon Sheath"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005870",
+          "term": "Giant Cell Tumors"
+        },
+        {
+          "id": "D009372",
+          "term": "Neoplasms, Connective Tissue"
+        },
+        {
+          "id": "D018204",
+          "term": "Neoplasms, Connective and Soft Tissue"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D013585",
+          "term": "Synovitis"
+        },
+        {
+          "id": "D007592",
+          "term": "Joint Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D052256",
+          "term": "Tendinopathy"
+        },
+        {
+          "id": "D009135",
+          "term": "Muscular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

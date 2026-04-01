@@ -1,0 +1,236 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04256876",
+      "orgStudyIdInfo": {
+        "id": "EC/2018/1267"
+      },
+      "organization": {
+        "fullName": "University Hospital, Ghent",
+        "class": "OTHER"
+      },
+      "briefTitle": "TTNS Versus Sham Therapy for Children With iOAB (TaPaS Part I)",
+      "officialTitle": "A Randomized-controlled Trial Comparing Transcutaneous Tibial Nerve Stimulation (TTNS) Versus Sham Therapy on Short Term Continence Outcomes in Children With the Idiopathic Overactive Bladder Syndrome: the TaPaS Trial Part I",
+      "acronym": "TaPaS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "due to the corona pandemic, live patient contact was no longer possible. As a result, the study had to be stopped early.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-11-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-07-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-07-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-15",
+      "studyFirstSubmitQcDate": "2020-02-04",
+      "studyFirstPostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-01-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-01-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Ghent",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Part I of the TaPaS trial forms part of a twofold clinical RCT:\n\nPart 1) A prospective RCT comparing the efficacy of transcutaneous tibial nerve stimulation (TTNS) with TTNS sham therapy for children with idiopathic overactive bladder on clinical and patient reported outcomes (PROMS).\n\nPart 2) A prospective RCT comparing TTNS versus Percutaneous tibial nerve stimulation (PTNS) on clinical outcomes and PROMS.",
+      "detailedDescription": "Non invasive neuromodulation therapy for children with the overactive bladder syndrome is a highly under investigated topic in medical literature.\n\nOnly 2 studies ( Patidar et al. and Boudaouid et al.) investigated the use of tibial nerve stimulation with adhesive electrodes.\n\n1\\) In the first trial the superiority of TTNS vs.Sham therapy for the therapeutic management of children with OAB naive to any pharmacological treatment will be examined.\n\nClinical outcomes will be assessed by the use of daytime and nighttime bladder diaries.\n\nAssessment of outcomes at baseline, after 6 weeks and 12 weeks of treatment, and investigation of mean time to partial or complete relapse following 6 weeks observation.\n\nAfter a wash-out period of 6 weeks, patients from the part I Sham group will be able to be included for TaPaS part II."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Overactive Bladder Syndrome"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Prospective randomized-controlled superiority trial:\n\nTTNS(Active treatment) vs. Sham TTNS (placebo)",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Participants are blinded for the given treatment ( Active TTNS vs. Sham TTNS) by the care provider ( Physiotherapist).\n\nThe outcomes assessor (the pediatric urologist) isn't aware of the treatment neither.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Active TTNS",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Children treated by transcutaneous tibial nerve stimulation. TENS device connected to adhesive electrodes. Stimulation settings: 200 µS, 20 Hz, 1-20 V ( depending of sensory response) Home-therapy: Daily stimulation during 60 minutes.",
+          "interventionNames": [
+            "Device: TTNS"
+          ]
+        },
+        {
+          "label": "TTNS sham intervention",
+          "type": "SHAM_COMPARATOR",
+          "description": "Children treated by TTNS with same positioning as the active TTNS treatment. Stimulation settings: 200 µS, 20 Hz, 0-1 V. Patients and parents will be told that electric currence is given, but that no sensation will be feld.\n\nHome therapy: Daily stimulation during 60 minutes.",
+          "interventionNames": [
+            "Device: TTNS Sham"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "TTNS",
+          "description": "See section 'arms' Stimulation settings: 200 µS, 20 Hz, 1-20 V ( depending of sensory response) Home-therapy: Daily stimulation during 60 minutes.",
+          "armGroupLabels": [
+            "Active TTNS"
+          ],
+          "otherNames": [
+            "Transcutaneous tibial nerve stimulation"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "TTNS Sham",
+          "description": "See section 'arms'",
+          "armGroupLabels": [
+            "TTNS sham intervention"
+          ],
+          "otherNames": [
+            "Sham therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Mean voided volume per void",
+          "description": "Difference in mean voided volume per void in percentage",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Maximum voided volume (ml)",
+          "description": "Maximal voided volume per void ( ml) .",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Number of urgency incontinence episodes / 24 h.",
+          "description": "Reduction in number of incontinence episodes per 24 hour",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Daytime voiding frequency",
+          "description": "Mean voiding frequency per day",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Satisfaction on urinary symptoms reported by parents",
+          "description": "Subjective satisfaction reported by the parents - on a 7 point likert scale- \"How satisfied of dissatisfied would you be if the bladder symptoms of your child would persist like this?",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Time to recurrence",
+          "description": "Time to complete or partial relapse to baseline symptoms after 12 weeks of treatment during the observational period of 6 weeks.",
+          "timeFrame": "At 12 weeks of treatment + at 6 weeks of observational period without treatment."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Children between 5 and 12 years old, clinically diagnosed with the idiopathic overactive bladder syndrome with urinary incontinence (daytime and/or nighttime)\n* Untreated, except from urotherapy.\n\nExclusion Criteria:\n\n* Enuresis nocturna due to nocturnal polyuria\n* Dysfunctional voiding\n* Neurogenic bladder\n* Psychiatric disorders, behavioural disturbances or mental disabilities\n* Treated before with pharmacotherapy or invasive therapies for OAB\n* Children with parents unable to record reliably micturition diaries.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "5 Years",
+      "maximumAge": "12 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Anne-Françoise Spinoit, Professor",
+          "affiliation": "University Hospital, Ghent",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University Hospital Ghent",
+          "city": "Ghent",
+          "state": "East-Flanders",
+          "zip": "9000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25979217",
+          "type": "BACKGROUND",
+          "citation": "Boudaoud N, Binet A, Line A, Chaouadi D, Jolly C, Fiquet CF, Ripert T, Merol ML. Management of refractory overactive bladder in children by transcutaneous posterior tibial nerve stimulation: A controlled study. J Pediatr Urol. 2015 Jun;11(3):138.e1-10. doi: 10.1016/j.jpurol.2014.09.013. Epub 2015 Mar 31."
+        },
+        {
+          "pmid": "26279104",
+          "type": "RESULT",
+          "citation": "Patidar N, Mittal V, Kumar M, Sureka SK, Arora S, Ansari MS. Transcutaneous posterior tibial nerve stimulation in pediatric overactive bladder: A preliminary report. J Pediatr Urol. 2015 Dec;11(6):351.e1-6. doi: 10.1016/j.jpurol.2015.04.040. Epub 2015 Jul 29."
+        },
+        {
+          "pmid": "33810804",
+          "type": "DERIVED",
+          "citation": "Ghijselings L, Renson C, Van de Walle J, Everaert K, Spinoit AF. Clinical efficacy of transcutaneous tibial nerve stimulation (TTNS) versus sham therapy (part I) and TTNS versus percutaneous tibial nerve stimulation (PTNS) (part II) on the short term in children with the idiopathic overactive bladder syndrome: protocol for part I of the twofold double-blinded randomized controlled TaPaS trial. Trials. 2021 Apr 2;22(1):247. doi: 10.1186/s13063-021-05117-8."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

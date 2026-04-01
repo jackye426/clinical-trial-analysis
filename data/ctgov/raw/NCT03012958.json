@@ -1,0 +1,243 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03012958",
+      "orgStudyIdInfo": {
+        "id": "HS-2851"
+      },
+      "organization": {
+        "fullName": "National Jewish Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "Utility of Lung Clearance Index Score as a Noninvasive Marker of Deployment Lung Disease",
+      "officialTitle": "Utility of Lung Clearance Index Score as a Noninvasive Marker of Deployment Lung Disease",
+      "acronym": "LCI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-07"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-01-03",
+      "studyFirstSubmitQcDate": "2017-01-04",
+      "studyFirstPostDateStruct": {
+        "date": "2017-01-06",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-01-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-01-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Cecile Rose Professor of Medicine",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "National Jewish Health"
+      },
+      "leadSponsor": {
+        "name": "National Jewish Health",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to learn more about new noninvasive ways of detecting lung disease in US Military personnel and people who worked as contractors during military operations in Iraq and Afghanistan. This study is looking at conducting a type of breathing test called the lung clearance index (LCI) test which is being investigated as a potential noninvasive way to detect the type of lung disease that may be seen in symptomatic deployers retuning from Iraq and Afghanistan.",
+      "detailedDescription": "The healthy control group will comprise volunteers who are at least 18 years of age, have no history of pre-existing lung disease, and report no respiratory illness in the four weeks preceding enrollment.\n\nThe symptomatic deployers who have undergone lung biopsy and meet the case definition for deployment-related lung disease. A case of deployment-related lung disease is defined as the presence of unexplained chest symptoms in a deployer who, on a surgical lung biopsy, is found to have bronchiolitis or granulomatous pneumonitis without other known cause."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bronchiolitis",
+        "Pneumonitis",
+        "Dyspnea"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "CROSS_SECTIONAL"
+      },
+      "enrollmentInfo": {
+        "count": 73,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Health control group",
+          "description": "Who are 18 years or older, have no history of pre-existing lung disease, and report no respiratory illness in the four weeks preceding enrollment.\n\nThis study consist of one visit: If the potential subject meets the Inclusion and exclusion then they will have the LCI testing.",
+          "interventionNames": [
+            "Other: Lung clearance index (LCI)"
+          ]
+        },
+        {
+          "label": "Deployment-related lung disease",
+          "description": "Defined as the presence of unexplained chest symptoms in a deployer who, on surgical lung biopsy is found to have bronchiolitis or granulomatous pneumonitis without other known causes.\n\nThis study consist of one visit: If the potential subject meets the Inclusion and exclusion then they will have the LCI testing.",
+          "interventionNames": [
+            "Other: Lung clearance index (LCI)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Lung clearance index (LCI)",
+          "description": "LCI is determined by the number of lung volume turnovers necessary to clear the lungs of an inert tracer gas such as nitrogen that is inhaled at the beginning of the test. The LCI is calculated by determining the cumulative expired volume (CEV) and then dividing the CEV by the functional residual capacity. Values of less than7.0 indicate normal values while an LCI greater than 7.0 is associated with heterogeneity in ventilation and distal airway abnormalities. The ability to detect peripheral airway disease may make LCI a better modality for detecting distal airways abnormalities seen on lung histopathology but often missed on traditional pulmonary function testing.",
+          "armGroupLabels": [
+            "Deployment-related lung disease",
+            "Health control group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "LCI parameters in symptomatic deployers compared to normal adults to determine whether LCI is an early marker of lung injury.",
+          "description": "Average of three acceptable trials",
+          "timeFrame": "Up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Correlation between LCI score and the clinical characteristics of the population of deployers.",
+          "description": "Comparison with pulmonary function testing and other clinical measures",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nFor the deployer group:\n\n* presence of respiratory symptoms (cough, chest tightness, wheezing, shortness of breath or decreased exercise tolerance) following deployment\n* history of deployment for Operation Iraqi Freedom, Operation Enduring Freedom or Operation New Dawn for greater than or equal to 6 weeks as either military personnel or a civilian contractor\n* prior VATS biopsy-proven histologic abnormalities of small airways disease.\n\nFor the control group:\n\n* no history of pre-existing lung disease\n* no respiratory illness in the four weeks preceding enrollment\n\nExclusion Criteria:\n\nFor the deployer group:\n\n* If on clinical evaluation they were found to have asthma, vocal cord dysfunction or other explanations for their respiratory symptoms and did not need to undergo surgical lung biopsy for diagnosis.\n* unable to provide informed consent\n* pregnant subjects\n\nFor the control group:\n\n* pre-existing lung disease\n* unable to provide informed consent\n* pregnant subjects",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Symptomatic military deployers with deployment-related lung disease seen at National Jewish Health and healthy controls subjects.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "National Jewish Health",
+          "city": "Denver",
+          "state": "Colorado",
+          "zip": "80206",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "28665837",
+          "type": "BACKGROUND",
+          "citation": "Krefft SD, Strand M, Smith J, Stroup C, Meehan R, Rose C. Utility of Lung Clearance Index Testing as a Noninvasive Marker of Deployment-related Lung Disease. J Occup Environ Med. 2017 Aug;59(8):707-711. doi: 10.1097/JOM.0000000000001058."
+        },
+        {
+          "pmid": "33365370",
+          "type": "BACKGROUND",
+          "citation": "Zell-Baran LM, Krefft SD, Moore CM, Wolff J, Meehan R, Rose CS. Multiple breath washout test data for healthy controls. Data Brief. 2020 Dec 10;34:106641. doi: 10.1016/j.dib.2020.106641. eCollection 2021 Feb."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001988",
+          "term": "Bronchiolitis"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D004417",
+          "term": "Dyspnea"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,1139 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02569437",
+      "orgStudyIdInfo": {
+        "id": "GCO 14-0462"
+      },
+      "organization": {
+        "fullName": "Icahn School of Medicine at Mount Sinai",
+        "class": "OTHER"
+      },
+      "briefTitle": "Doxycycline in Treating Patients With Chronic Rhinosinusitis With Nasal Polyps",
+      "officialTitle": "The Role of Doxycycline in Management of Moderate to Severe Chronic Rhinosinusitis With Nasal Polyps"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "A high percentage of patients were dropping out of the study and were not able to complete the protocol.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-10-05",
+      "studyFirstSubmitQcDate": "2015-10-05",
+      "studyFirstPostDateStruct": {
+        "date": "2015-10-06",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2017-10-31",
+      "resultsFirstSubmitQcDate": "2017-12-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-01-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-12-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-01-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Benjamin D Malkin",
+        "investigatorTitle": "Assistant Professor",
+        "investigatorAffiliation": "Icahn School of Medicine at Mount Sinai"
+      },
+      "leadSponsor": {
+        "name": "Icahn School of Medicine at Mount Sinai",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The Department of Otolaryngology at Mount Sinai is looking for adults with sinus disease with polyps, otherwise called chronic rhinosinusitis with nasal polyps (CRSwNP). Patients may be eligible to enroll in a study offering a cutting-edge therapy to help reduce symptoms and avoid surgery. The treatment combines an antibiotic (doxycycline) with oral steroids. Oral steroids are the mainstay of medical management for patients with CRSwNP. However, recent studies have shown that doxycycline helps improve symptoms as well by reducing inflammation and killing common bacteria that can cause symptoms. This study is the first to evaluate this combination regimen.",
+      "detailedDescription": "An eligible patient may be treated with either doxycycline and oral steroids OR placebo (sugar pill) and oral steroids for three weeks. Volunteers will participate in the study for to 12 weeks, and will have 4 research visits of 1 hour duration. At each study visit, the patient will under go an endoscopic evaluation and asked to complete a questionnaire describing symptoms. There is no additional cost to be enrolled in the study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Polyp of Nasal Sinus"
+      ],
+      "keywords": [
+        "doxycycline",
+        "oral methylprednisone",
+        "sinusitis with nasal polyps"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Doxycycline",
+          "type": "EXPERIMENTAL",
+          "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays",
+          "interventionNames": [
+            "Drug: Doxycycline",
+            "Drug: methylprednisolone",
+            "Drug: nasal saline spray",
+            "Drug: Flonase"
+          ]
+        },
+        {
+          "label": "Sugar pill",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays.",
+          "interventionNames": [
+            "Drug: methylprednisolone",
+            "Drug: Flonase",
+            "Drug: sugar pill"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Doxycycline",
+          "description": "Doxycycline (200 mg PO X 1 dose on Day 1, then 100 mg PO daily) for Day 2-20",
+          "armGroupLabels": [
+            "Doxycycline"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "methylprednisolone",
+          "description": "oral methylprednisolone: 32 mg x 5 days, 16 mg x 5 days, 8 mg x 10 days",
+          "armGroupLabels": [
+            "Doxycycline",
+            "Sugar pill"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "nasal saline spray",
+          "description": "nasal saline sprays: 2 sprays each nostril three times a day",
+          "armGroupLabels": [
+            "Doxycycline"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Flonase",
+          "description": "daily nasal steroid sprays (Flonase, 2 sprays each nostril daily).",
+          "armGroupLabels": [
+            "Doxycycline",
+            "Sugar pill"
+          ],
+          "otherNames": [
+            "nasal steroid spray"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "sugar pill",
+          "description": "placebo pill to match doxycycline",
+          "armGroupLabels": [
+            "Sugar pill"
+          ],
+          "otherNames": [
+            "placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Sino-nasal Outcome Test (SNOT 22)",
+          "description": "a validated 22 item quality of life questionnaire for patients with chronic rhinosinusitis. Range of 0 to 110, higher scores indicate worse outcome",
+          "timeFrame": "Baseline and 12 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Endoscopic Nasal Polyp Score",
+          "description": "0- Absence of nasal polyps\n\n1. Polyps confined to the middle meatus and not beyond the inferior border of the middle turbinate\n2. Polyps reaching below the lower border of the middle turbinate\n3. Large polyps extending to the lower border of the inferior turbinate or medial to the middle turbinate\n4. Large polyps extending to the lower border of the inferior turbinate or medial to the middle turbinate Nasal polyp scores. The score is determined for each nostril, and the two scores added for a total nasal polyp score. Range of 0 to 8, graded on a size system from 0 to 4 and summed from the right and left nostrils.",
+          "timeFrame": "Baseline and 12 weeks"
+        },
+        {
+          "measure": "Middle Meatus Culture",
+          "description": "Culture swab for the presence or absence of microbial growth",
+          "timeFrame": "Baseline and 12 weeks"
+        },
+        {
+          "measure": "Subjective Symptom Composite Scoring",
+          "description": "A subjective symptom score will be extracted from the patient's score (on a scale of 0-5, where 0 defines no problems with the given symptom and 5 defines maximal problems ) on the SNOT-22 for each fo the following symptoms: \"blockage/congestion,\" \"runny nose,\" \"post-nasal discharge,\" \"facial pain/pressure,\" and \"sense of taste/smell.\" Range of 0 to 25, with higher score reflecting worse symptoms.",
+          "timeFrame": "Baseline and 12 weeks"
+        },
+        {
+          "measure": "Visual Analog Scale",
+          "description": "The visual analog scale for overall symptoms will be used to define disease severity. Range of 0 to 10. As per the European Position Paper 2012, mild, moderate, and severe disease will be defined as 0 to and including 3, \\> 3 to and including 7, and \\> 7 to and including 10, respectively.",
+          "timeFrame": "Baseline and 12 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Nasal polyps on nasal endoscopy.\n* The patient has moderate to severe disease, defined by moderate to severe subjective symptoms (a score greater than 3 on a 10-cm VAS).\n* The patient is at least 18 years old.\n* The patient is able to understand and give informed consent.\n* The patient has clinically diagnosed chronic rhinosinusitis with nasal polyps according to the AAO-HNS diagnostic criteria: At least 2 of the following symptoms/signs:\n\n  * Mucopurulent drainage (anterior, posterior, or both)\n  * Nasal obstruction (congestion)\n  * Facial pain-pressure-fullness\n  * Decreased sense of smell\n  * and symptoms lasting 12 weeks or longer.\n\nExclusion Criteria:\n\n* The patient has a history of treatment with oral corticosteroids in the past 4 weeks. ,\n* The patient has cystic fibrosis.\n* The patient has primary ciliary dyskinesia.\n* The patient has diabetes.\n* The patient has had sinus surgery in the past 3 months.\n* The patient has an allergy to doxycycline or related tetracyclines or glucocorticoids.\n* The patient is a minor.\n* The patient is a prisoner.\n* The patient has a psychiatric illness or developmental delay, which would interfere with understanding of the study and provision of informed consent.\n* The patient is a breastfeeding mother. The effects of the drugs used in this study (doxycycline) on breast milk are unknown and thus, these patients will be excluded from the study\n* The patient has a history of HIV or other known cause of immunosuppression, or is actively taking immunosuppressive medications due to organ transplantation, rheumatoid disease, or other medical conditions.\n* The patient is on penicillin; antacids containing aluminum, calcium, magnesium, or iron; bismuth subsalicylate; barbiturates; carbamazepine; and phenytoin; as well as tetracycline and Penthane.\n* Pregnancy. Doxycycline, a tetracycline, is a known teratogen. For this reason women of child-bearing potential are suggested to take a form of contraception for the duration that they are taking doxycycline., Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately.\n\nPregnancy Testing. Women of childbearing potential are required to have a negative serum pregnancy test (with a sensitivity of at least 25 mIU/mL) prior to the first dose of drug. No further pregnancy tests are required since after this visit the patient will no longer be taking tetracycline after 3 weeks.\n\nWomen of childbearing potential are defined as follows:\n\n* Patients with regular menses\n* Patients with amenorrhea, irregular cycles, or using a contraceptive method that precludes withdrawal bleeding\n* Women who have had a tubal ligation\n\nWomen are considered not to be of childbearing potential for the following reasons:\n\n* The patient has undergone hysterectomy and/or bilateral oophorectomy.\n* The patient is post-menopausal defined by amenorrhea for at least 1 year in a woman \\> 45 years old.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Benjamin D Malkin, MD",
+          "affiliation": "Icahns School of Medicine at Mount Sinai",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Satish Govindaraj, MD",
+          "affiliation": "Icahn School of Medicine at Mount Sinai",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Icahn School of Medicine at Mount Sinai",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10029",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Subjects were recruited from September 2014 to April 2016 at the Mount Sinai Department of Otolaryngology-Head \\& Neck Surgery rhinology practice.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Doxycycline",
+          "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays\n\nDoxycycline: Doxycycline (200 mg PO X 1 dose on Day 1, then 100 mg PO daily) for Day 2-20\n\nmethylprednisolone: oral methylprednisolone: 32 mg x 5 days, 16 mg x 5 days, 8 mg x 10 days\n\nnasal saline spray: nasal saline sprays: 2 sprays each nostril three times a day\n\nFlonase: daily nasal steroid sprays (Flonase, 2 sprays each nostril daily)."
+        },
+        {
+          "id": "FG001",
+          "title": "Sugar Pill",
+          "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays.\n\nmethylprednisolone: oral methylprednisolone: 32 mg x 5 days, 16 mg x 5 days, 8 mg x 10 days\n\nFlonase: daily nasal steroid sprays (Flonase, 2 sprays each nostril daily).\n\nsugar pill: placebo pill to match doxycycline"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "25"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "14"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "14"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Doxycycline",
+          "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+        },
+        {
+          "id": "BG001",
+          "title": "Sugar Pill",
+          "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            },
+            {
+              "groupId": "BG001",
+              "value": "25"
+            },
+            {
+              "groupId": "BG002",
+              "value": "49"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "51.5",
+                      "spread": "13.8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "44.1",
+                      "spread": "12.2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "47.7",
+                      "spread": "13.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "23"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "26"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of Participants with Prior Endoscopic Sinus Surgery (ESS)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "26"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Sino-nasal Outcome Test (SNOT 22)",
+          "description": "a validated 22 item quality of life questionnaire for patients with chronic rhinosinusitis. Range of 0 to 110, higher scores indicate worse outcome",
+          "populationDescription": "An additional 7 patients in the treatment group and 10 patients in the placebo group completed SNOT-22 scores via phone calls, even after study withdrawal.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Baseline and 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Doxycycline",
+              "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "25"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "55.2",
+                      "spread": "24.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "54.4",
+                      "spread": "20.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "12 weeks",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "43.7",
+                      "spread": "6.2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "49.8",
+                      "spread": "5.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Endoscopic Nasal Polyp Score",
+          "description": "0- Absence of nasal polyps\n\n1. Polyps confined to the middle meatus and not beyond the inferior border of the middle turbinate\n2. Polyps reaching below the lower border of the middle turbinate\n3. Large polyps extending to the lower border of the inferior turbinate or medial to the middle turbinate\n4. Large polyps extending to the lower border of the inferior turbinate or medial to the middle turbinate Nasal polyp scores. The score is determined for each nostril, and the two scores added for a total nasal polyp score. Range of 0 to 8, graded on a size system from 0 to 4 and summed from the right and left nostrils.",
+          "populationDescription": "There were 12 subject withdrawals in the treatment group and 14 in the placebo group.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Baseline and 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Doxycycline",
+              "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "25"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6.0",
+                      "spread": "1.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6.5",
+                      "spread": "1.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "12 weeks",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.3",
+                      "spread": "0.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.9",
+                      "spread": "0.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Middle Meatus Culture",
+          "description": "Culture swab for the presence or absence of microbial growth",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Baseline and 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Doxycycline",
+              "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "25"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Culture growth at initial visit and 12 week visit",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Culture growth initial visit, none at 12 weeks",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "No growth initial visit, but growth at 12 weeks",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Subjective Symptom Composite Scoring",
+          "description": "A subjective symptom score will be extracted from the patient's score (on a scale of 0-5, where 0 defines no problems with the given symptom and 5 defines maximal problems ) on the SNOT-22 for each fo the following symptoms: \"blockage/congestion,\" \"runny nose,\" \"post-nasal discharge,\" \"facial pain/pressure,\" and \"sense of taste/smell.\" Range of 0 to 25, with higher score reflecting worse symptoms.",
+          "populationDescription": "There were 12 subject withdrawals in the treatment group and 14 in the placebo group.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Baseline and 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Doxycycline",
+              "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "25"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16.3",
+                      "spread": "5.2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "17.1",
+                      "spread": "4.4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "12 weeks",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.9",
+                      "spread": "1.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "13.6",
+                      "spread": "1.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Visual Analog Scale",
+          "description": "The visual analog scale for overall symptoms will be used to define disease severity. Range of 0 to 10. As per the European Position Paper 2012, mild, moderate, and severe disease will be defined as 0 to and including 3, \\> 3 to and including 7, and \\> 7 to and including 10, respectively.",
+          "populationDescription": "There were 12 subject withdrawals in the treatment group and 14 in the placebo group.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Baseline and 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Doxycycline",
+              "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays"
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "25"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8.4",
+                      "spread": "1.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8.1",
+                      "spread": "1.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "12 weeks",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.2",
+                      "spread": "0.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.5",
+                      "spread": "0.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Doxycycline",
+          "description": "Doxycycline plus oral methylprednisolone and nasal saline sprays",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Sugar Pill",
+          "description": "placebo pill plus oral methylprednisolone for three weeks. After this, maintenance therapy which includes nasal saline sprays and daily nasal steroid sprays.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 25,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 25,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 25
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Power not adequate and study is at risk for a Type II error - study was ended prior to complete sample size accrual. Study recruited high percentage of severe disease patients, thus did not accurately represent moderate disease patients."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Benjamin Malkin",
+        "organization": "Icahn School of Medicine at Mount Sinai",
+        "email": "Benjamin.D.Malkin@kp.org"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004318",
+          "term": "Doxycycline"
+        },
+        {
+          "id": "D008775",
+          "term": "Methylprednisolone"
+        },
+        {
+          "id": "D000068298",
+          "term": "Fluticasone"
+        },
+        {
+          "id": "D000073893",
+          "term": "Sugars"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013754",
+          "term": "Tetracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D011239",
+          "term": "Prednisolone"
+        },
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D000730",
+          "term": "Androstadienes"
+        },
+        {
+          "id": "D000736",
+          "term": "Androstenes"
+        },
+        {
+          "id": "D000731",
+          "term": "Androstanes"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

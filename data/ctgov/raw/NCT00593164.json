@@ -1,0 +1,313 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00593164",
+      "orgStudyIdInfo": {
+        "id": "LRS-01-07-02"
+      },
+      "organization": {
+        "fullName": "Life Recovery Systems",
+        "class": "OTHER"
+      },
+      "briefTitle": "Clinical Study of the LRS ThermoSuit™ System in Post Arrest Patients With Intravenous Infusion of Magnesium Sulfate",
+      "officialTitle": "Clinical Study of the LRS ThermoSuit™ System in Post Arrest Patients With Intravenous Infusion of Magnesium Sulfate"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-08",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Funding for study is currently unavailable.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-09",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2018-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-12-28",
+      "studyFirstSubmitQcDate": "2008-01-11",
+      "studyFirstPostDateStruct": {
+        "date": "2008-01-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-08-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-08-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Life Recovery Systems",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Medical University of Vienna",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will involve the use of therapeutic hypothermia. This prospective cohort pilot study will evaluate the clinical performance of a new device, the ThermoSuit™ System, to achieve therapeutic hypothermia in comatose patients following resuscitation from cardiac arrest, and the impact of the vasodilator, magnesium sulfate, on cooling performance and hemodynamics in these patients. The study hypothesis is that magnesium sulfate will significantly increase the rate of cooling.",
+      "detailedDescription": "This study will involve the use of therapeutic hypothermia, an accepted medical treatment recommended for comatose post resuscitation patients by the International Liaison Committee on Resuscitation (ILCOR), the American Heart Association (AHA), and the European Resuscitation Council. This prospective cohort pilot study will evaluate the clinical performance of a new device, the ThermoSuit™ System, to achieve therapeutic hypothermia in comatose patients following resuscitation from cardiac arrest, and the impact of the vasodilator, magnesium sulfate, on cooling performance and hemodynamics in these patients. 14 patients will be prospectively randomized to receive either magnesium sulfate or normal saline (placebo) in this study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Death, Sudden, Cardiac",
+        "Coma"
+      ],
+      "keywords": [
+        "Hypothermia, Induced",
+        "Death, Sudden, Cardiac",
+        "Resuscitation",
+        "Coma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "Comatose post-resuscitation patients cooled with ThermoSuit and treated with intravenous magnesium sulfate (30 mg per kg IV over 15 min).",
+          "interventionNames": [
+            "Device: Cooling with ThermoSuit with Magnesium Sulfate Infusion"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Comatose post-resuscitation patients cooled with ThermoSuit and treated with intravenous normal saline.",
+          "interventionNames": [
+            "Device: Cooling with ThermoSuit with Normal Saline Infusion"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Cooling with ThermoSuit with Magnesium Sulfate Infusion",
+          "description": "Cooling with LRS ThermoSuit within 15 minutes of intravenous Magnesium Sulfate infusion (30 mg/kg, added to 100 ml normal NaCl solution, given over 15 min).",
+          "armGroupLabels": [
+            "1"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Cooling with ThermoSuit with Normal Saline Infusion",
+          "description": "Cooling with LRS ThermoSuit within 15 minutes of normal saline infusion (100 ml of normal NaCl solution, given over 15 min).",
+          "armGroupLabels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cooling rate from start of cooling until a temperature of 34°C is reached",
+          "timeFrame": "Approximately 10 to 60 minutes after start of cooling"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time from collapse to a core temperature < 34.0°C",
+          "timeFrame": "Approximately 30 to 180 minutes"
+        },
+        {
+          "measure": "Percentage of time of the maintenance phase where the patient core temperature is between 32.0 and 34.0°C.",
+          "timeFrame": "Approximately 12 hours after initial cooling"
+        },
+        {
+          "measure": "Incidence of shivering during cooling and maintenance of hypothermia",
+          "timeFrame": "Approximately 12 hours after cooling"
+        },
+        {
+          "measure": "Duration of maintenance of hypothermia without supplemental cooling",
+          "timeFrame": "Approximately 12 hours after cooling"
+        },
+        {
+          "measure": "Total number of days in ICU",
+          "timeFrame": "Generally less than 30 days"
+        },
+        {
+          "measure": "Neurologic and physical status",
+          "timeFrame": "At discharge, 30 +/- 7 days, and 6 months +/- 15 days after initial treatment"
+        },
+        {
+          "measure": "Adverse events, serious adverse events, device-related adverse events",
+          "timeFrame": "From enrollment through 6-month follow-up"
+        },
+        {
+          "measure": "Blood pressure and ECGs",
+          "timeFrame": "Through hospital stay"
+        },
+        {
+          "measure": "Serum chemistry parameters (standard chemistry panel)",
+          "timeFrame": "Through hospital stay"
+        },
+        {
+          "measure": "Hematology parameters",
+          "timeFrame": "Through hospital stay"
+        },
+        {
+          "measure": "Survival",
+          "timeFrame": "To 24 hours, hospital discharge, and 30 days"
+        },
+        {
+          "measure": "Rate of infection (respiratory, skin, and invasive access sites) and rate of sepsis",
+          "timeFrame": "During hospital stay"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Cardiac arrest prior to or during hospital admission, with restoration/return of spontaneous circulation (ROSC).\n* Estimated or known age \\> 18 years.\n* Intubation, ventilation and placement of esophageal temperature probe.\n* Persistent neurologic dysfunction i.e. comatose upon enrollment \\[GCS ≤ 8\\].\n\nExclusion Criteria:\n\n* Height greater than 188 cm.\n* Elbow-to-elbow width greater than 60 cm (as measured above the supine patient).\n* Core temperature less than 35°C after ROSC (as measured in the esophagus).\n* Comatose state before the cardiac arrest due to the administration of drugs that depress the central nervous system.\n* Known pregnancy.\n* Known terminal illness that preceded the arrest.\n* Known enrollment in another study of a device, drug, or biologic.\n* Major trauma or other co-morbidity requiring urgent surgery.\n* \\> 4 hours since return of spontaneous circulation.\n* Severe coagulopathy (with active bleeding).\n* Hemodynamic instability despite vasopressors (SBP \\< 90 mmHg or MAP \\< 60 mmHg for \\> 30 minutes after ROSC and before enrollment).\n* Bradycardia (HR\\<60/min)\n* Allergy against MgSO4\n* AV-block\n* Myasthenia gravis\n* Known terminal renal insufficiency (creatinine-clearance \\< 20ml/min)\n* Severe myocardial dysfunction (EF\\<25%)\n* Chronic digitalis therapy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michael Holzer, M.D.",
+          "affiliation": "Department of Emergency Medicine, Medical University of Vienna",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Department of Emergency Medicine, Medical University of Vienna",
+          "city": "Vienna",
+          "zip": "A-1090",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016757",
+          "term": "Death, Sudden, Cardiac"
+        },
+        {
+          "id": "D003128",
+          "term": "Coma"
+        },
+        {
+          "id": "D007035",
+          "term": "Hypothermia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006323",
+          "term": "Heart Arrest"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D003645",
+          "term": "Death, Sudden"
+        },
+        {
+          "id": "D003643",
+          "term": "Death"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D014474",
+          "term": "Unconsciousness"
+        },
+        {
+          "id": "D003244",
+          "term": "Consciousness Disorders"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D001832",
+          "term": "Body Temperature Changes"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

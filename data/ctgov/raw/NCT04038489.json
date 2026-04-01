@@ -1,0 +1,395 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04038489",
+      "orgStudyIdInfo": {
+        "id": "21822"
+      },
+      "organization": {
+        "fullName": "University of Virginia",
+        "class": "OTHER"
+      },
+      "briefTitle": "COX Inhibition and Biomarkers During Neoadjuvant Chemoendocrine Therapy for ER+, HER2- Stage I-III Breast Cancer",
+      "officialTitle": "COX Inhibition and Biomarkers of Response During Neoadjuvant Chemoendocrine Therapy for Estrogen Receptor Positive, Human Epidermal Growth Factor Receptor 2 Negative Stage I-III Breast Cancer",
+      "acronym": "Breast 51"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-11",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Lack of accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-10-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-04-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2023-04-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-07-10",
+      "studyFirstSubmitQcDate": "2019-07-29",
+      "studyFirstPostDateStruct": {
+        "date": "2019-07-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-11-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Patrick Dillon, MD",
+        "investigatorTitle": "Associate Professor",
+        "investigatorAffiliation": "University of Virginia"
+      },
+      "leadSponsor": {
+        "name": "University of Virginia",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is designed to assess the safety and clinical activity of tamoxifen and the COX inhibitor, aspirin, given in combination with standard AC-T chemotherapy (doxorubicin, cyclophosphamide, and paclitaxel) for the treatment of high-risk estrogen receptor (ER)+, human epidermal growth factor receptor 2 (HER2)- breast cancer. If successful, the study could improve long-term outcomes for a subpopulation of women with aggressive stage I-III ER+/HER2- breast cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Cancer",
+        "Estrogen Receptor-positive Breast Cancer"
+      ],
+      "keywords": [
+        "ER+/HER2- Breast Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "All participants will receive aspirin and tamoxifen with standard AC-T chemotherapy",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Tamoxifen and Aspirin with AC-T Chemotherapy",
+          "type": "EXPERIMENTAL",
+          "description": "AC-T chemotherapy includes 4 cycles of doxorubicin and cyclophosphamide given every 2 or 3 weeks followed by either 12 weekly cycles of lower dose paclitaxel or 4 cycles of higher dose paclitaxel every 2 or 3 weeks. During this time, all participants would receive daily aspirin and daily tamoxifen. After the AC-T chemotherapy, participants will undergo standard of care surgery to remove any remaining tumor.",
+          "interventionNames": [
+            "Drug: Aspirin",
+            "Drug: Tamoxifen Pill",
+            "Drug: Doxorubicin",
+            "Drug: Cyclophosphamide",
+            "Drug: Paclitaxel"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aspirin",
+          "description": "325 mg aspirin daily during AC-T chemotherapy",
+          "armGroupLabels": [
+            "Tamoxifen and Aspirin with AC-T Chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Tamoxifen Pill",
+          "description": "Tamoxifen (either 20 mg daily or 10 mg twice a day) during AC-T chemotherapy",
+          "armGroupLabels": [
+            "Tamoxifen and Aspirin with AC-T Chemotherapy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Doxorubicin",
+          "description": "Doxorubicin (60 mg/m2) Given by IV with cyclophosphamide",
+          "armGroupLabels": [
+            "Tamoxifen and Aspirin with AC-T Chemotherapy"
+          ],
+          "otherNames": [
+            "Adriamycin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "Cyclophosphamide (600 mg/m2) Given by IV with doxorubicin",
+          "armGroupLabels": [
+            "Tamoxifen and Aspirin with AC-T Chemotherapy"
+          ],
+          "otherNames": [
+            "Cytoxan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Paclitaxel",
+          "description": "Paclitaxel 80 mg/m2 or 175 mg/m2 based on provider preference. Given by IV after completion of doxorubicin/cyclophosphamide therapy",
+          "armGroupLabels": [
+            "Tamoxifen and Aspirin with AC-T Chemotherapy"
+          ],
+          "otherNames": [
+            "Taxol"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pathologic complete response (pCR) rate",
+          "description": "Rate of participants that no longer have any tumor identified at the time of surgery after chemotherapy",
+          "timeFrame": "At the time of surgery, following completion of AC-T chemotherapy, usually about 7.5 months"
+        },
+        {
+          "measure": "Adverse events (AEs)",
+          "description": "Frequency of adverse events occurring during and shortly after the study intervention",
+          "timeFrame": "From time of informed consent through 30 days after completion of study intervention (for AEs) or 90 days after completion of study intervention (for Serious AEs)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Provision of signed and dated informed consent form\n2. Stated willingness to comply with all study procedures and availability for the duration of the study\n3. Male or female, aged 18 or older\n4. Newly diagnosed with ER+/HER2- stage I-III breast cancer according to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines and the 8th edition of the American Joint Committee on Cancer (AJCC); ER positive is defined as ≥ 1% positive nuclear staining\n5. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-2\n6. Life expectancy ≥ 6 months\n7. Women of childbearing potential and men must agree to use adequate contraception (see section 5.4) prior to study entry and for at least 3 months following the last dose of tamoxifen\n8. If genomic profiling has been performed (OncotypeDx, Mammaprint or other), then the score must be in a medium- or high-risk range.\n9. Adequate Organ Function as described below. There are no requirements regarding recent transfusions Absolute Neutrophil Count ≥1000/mm3 Platelets ≥100,000/mm3 Hemoglobin ≥9 g/dL Serum Creatinine or Glomerular Filtration Rate (GFR) ≤ 1.5 x upper limit of normal (ULN) Bilirubin ≤ 1.5 x ULN (except in patients with Gilbert's disease, where bilirubin to 4x ULN or direct bilirubin ≤ ULN is allowed) Aspartate aminotransferase (AST) and Alanine aminotransferase (ALT) ≤ 2.5 x ULN Alkaline phosphatase ≤ 2.5 x ULN\n10. Ability to take oral medication\n\nExclusion Criteria:\n\n1. Receipt of any systemic treatment for the current diagnosis of breast cancer (breast biopsy, excisional biopsy, or other local therapy is acceptable as long as residual disease is present and is appropriate for systemic chemotherapy and additional curative intent resection)\n2. Current use of anticoagulant (e.g. warfarin (Coumadin), heparin, direct oral anticoagulants (DOAC)) within 72 hours of registration\n3. Pregnancy or lactation\n4. Currently in prison\n5. Requirement for supplemental oxygen therapy\n6. Current active cancer other than breast cancer\n7. History of severe bleeding that, in the treating investigator's opinion, would put the patient at increased risk with daily 325 mg aspirin use\n8. Known allergic reactions to aspirin, tamoxifen, doxorubicin, cyclophosphamide, or paclitaxel\n9. Participants classified according to the New York Heart Association classification as having Class II - IV heart disease (section 12.2)\n10. History of thrombosis or cerebrovascular accident",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Patrick Dillon, MD",
+          "affiliation": "University of Virginia",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Virginia",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "zip": "22908",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.02931,
+            "lon": -78.47668
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001241",
+          "term": "Aspirin"
+        },
+        {
+          "id": "D013629",
+          "term": "Tamoxifen"
+        },
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        },
+        {
+          "id": "D003520",
+          "term": "Cyclophosphamide"
+        },
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012459",
+          "term": "Salicylates"
+        },
+        {
+          "id": "D062385",
+          "term": "Hydroxybenzoates"
+        },
+        {
+          "id": "D010636",
+          "term": "Phenols"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D013267",
+          "term": "Stilbenes"
+        },
+        {
+          "id": "D001597",
+          "term": "Benzylidene Compounds"
+        },
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D010752",
+          "term": "Phosphoramide Mustards"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D063088",
+          "term": "Phosphoramides"
+        },
+        {
+          "id": "D009943",
+          "term": "Organophosphorus Compounds"
+        },
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,500 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03472807",
+      "orgStudyIdInfo": {
+        "id": "2017-A01833-50"
+      },
+      "organization": {
+        "fullName": "University Hospital, Angers",
+        "class": "OTHER_GOV"
+      },
+      "briefTitle": "EXOme Rare Cancers in Children (EXOCARE)",
+      "officialTitle": "An Investigation of Susceptibility Genes for Rare Cancers in Children by Exome Sequencing",
+      "acronym": "EXOCARE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Inclusions stopped due to lack of inclusions",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-11-13",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-02-22",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-02-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-01-29",
+      "studyFirstSubmitQcDate": "2018-03-13",
+      "studyFirstPostDateStruct": {
+        "date": "2018-03-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Angers",
+        "class": "OTHER_GOV"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Other than high-dose radiation and previous chemotherapy, few strong risk factors have been identified as causes of childhood cancer. Geneticists estimate that 5 to 10% of all cancers diagnosed during the paediatric period occur in children born with a genetic mutation, increasing their lifetime risk of neoplasia. Such genetic risk is higher in children with congenital anomalies and specific genetic syndromes. Some germline genetic alterations are well known (e.g. P53 protein (P53), Neurofibromatosis type 1(NF1)), however many children with none of these mutations have clinical presentations that strongly suggest the involvement of a genetic predisposition. Comprehensive genetic testing for all such patients is an important factor for improving disease surveillance. Such opportunities are now available thanks to whole exome sequencing (WES). In oncology, an important clinical application of WES will be to routinely identify mutations associated with inherited cancer predispositions and to guide cancer risk-management decisions.\n\nOur project is a national translational multicenter genetics study aimed at identifying genes involved in paediatric cancer predisposition by WES in a very select population of children with both developmental delay and cancer. Our project relies on the TED register (Tumeur Et Développement), an initiative by the French organisation SFCE (Société Française de lutte contre les Cancers et les leucémies de l'Enfant et de l'Adolescent) involving 30 child cancer units in France. This database includes the information of more than 500 paediatric cancer patients with congenital abnormalities. The investigators plan to sequence the germline and tumour exome of 100 patients with developmental delay in a trio-design consisting of 300 people and 100 tumours.\n\nThe investigators believe that the ExoCaRe project will provide answers to the genetic origins of certain particular childhood cancers. The ExoCaRe project relies on a genetic study to identify genetic risk factors for rare forms of childhood cancer and aims to establish more personalised treatment. It is aimed at improving genetic counselling for families and will be fully integrated in the genetic counselling process. The information provided by our study will be used to improve the management approach to an initial cancer by clarifying the risks of other cancers in related families. The investigators hope to identify new germline genes predisposing to cancer that will be of interest in understanding tumour biology.",
+      "detailedDescription": "-Primary objective : Our aim is to identify new mutations and genes involved in paediatric cancer predisposition associating developmental delay by WES of a sub-cohort of patients included in the TED database.\n\n-Secondary objectives :\n\n1. Describe inherited predisposition to cancer.\n2. Improve genetic counselling processes.\n3. Initiate clinical exome sequencing in childhood cancer treatment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Predisposition, Genetic",
+        "Cancer Childhood",
+        "Development Delay"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "FACTORIAL",
+        "interventionModelDescription": "prospective multicenter study, not therapeutic,",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 169,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cancer patient",
+          "type": "OTHER",
+          "description": "* Collection of blood sample or saliva\n* Collection of a tumor sample taken before the participation of the patient in study\n* Collection of blood sample if tumor sample is not available",
+          "interventionNames": [
+            "Other: Collection of blood sample or saliva",
+            "Other: Collection of a tumor sample taken before the participation of the patient in study",
+            "Other: Collection of blood sample if tumor sample is not available"
+          ]
+        },
+        {
+          "label": "Parent of cancer patient",
+          "type": "OTHER",
+          "description": "-Collection of blood sample or saliva",
+          "interventionNames": [
+            "Other: Collection of blood sample or saliva"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Collection of blood sample or saliva",
+          "description": "at Inclusion",
+          "armGroupLabels": [
+            "Cancer patient",
+            "Parent of cancer patient"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Collection of a tumor sample taken before the participation of the patient in study",
+          "description": "at Inclusion",
+          "armGroupLabels": [
+            "Cancer patient"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Collection of blood sample if tumor sample is not available",
+          "description": "at Inclusion",
+          "armGroupLabels": [
+            "Cancer patient"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number and type of germline and somatic genetic variants of pathological significance and associated with the disease.",
+          "description": "WES and RNA sequence data will be used to identify and characterise germline and somatic genetic variants of pathological significance and associated with the disease.\n\nDescriptive statistics, such as counts and proportions of variants of pathological significance risk will be computed within each patient and family.",
+          "timeFrame": "At inclusion"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Related to secondary objectives (1) : Identification of biological pathways involved in childhood cancer predisposition.",
+          "description": "The deleterious mutations that the investigators will identify in genes related to childhood cancer predisposition will help to have a comprehensive framework of biological pathways involved in childhood cancer predisposition.",
+          "timeFrame": "At inclusion"
+        },
+        {
+          "measure": "Related to secondary objectives (2) : Overall success rate.",
+          "description": "Success is defined by the combined successes of quality interpretable genomic data are generated from sequencing tumor and germline tissues, and communicating genomic test results to the primary oncologist and the patient and his/her parents.",
+          "timeFrame": "At inclusion"
+        },
+        {
+          "measure": "Related to secondary objectives (3) : Number of clinical criteria justifying a WES.",
+          "description": "Descriptive statistics, such as counts and proportions of success by clinical presentation of the disease, by cancer types, by features of developmental delay, and, by class of age.",
+          "timeFrame": "At inclusion"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* For \"Patient cancer\" :\n\n  * Child having developed a cancer combined with a delay of development and\\\\or an intellectual deficiency before the age of 18 years and followed for a cancer of the child in one of hospital center of the Société Française de lutte contre les Cancers et les leucémies de l'Enfant et de l'adolescent (SFCE)\n  * At least a parent still alive and available to make genetic analyses\n* For \"Parent of cancer patient\" :\n\n  * Parent whose child meets the criteria of inclusion of \"Cancer patient\"\n\nExclusion Criteria:\n\n* For \"Cancer patient\" :\n\n  * Genetic predisposition already identified at the child\n  * Absence of histological confirmation\n  * Child died without DNA of the available germinal lineage\n* For \"Parent of cancer patient\" :\n\n  * Parent whose child doesn't meets the criteria of inclusion of \"Cancer patient\"",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Isabelle PELLIER, Pr",
+          "affiliation": "UH Angers",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University Hospital of Amiens",
+          "city": "Amiens",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          }
+        },
+        {
+          "facility": "University Hospital of Angers",
+          "city": "Angers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "Cancer Center Bergonie Institut",
+          "city": "Bordeaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "University Hospital of Bordeaux",
+          "city": "Bordeaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "University Hospital of Brest",
+          "city": "Brest",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "University Hospital of Clermont Ferrand",
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "University Hospital of Dijon",
+          "city": "Dijon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          }
+        },
+        {
+          "facility": "University Hospital of Grenoble",
+          "city": "Grenoble",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "University Hospital of Lille",
+          "city": "Lille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "University Hospital of Limoges",
+          "city": "Limoges",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          }
+        },
+        {
+          "facility": "Institut of Haematology and Paediatric Oncology of Lyon",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "University Hospital of Marseille",
+          "city": "Marseille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "University Hospital of Montpellier",
+          "city": "Montpellier",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "facility": "University Hospital of Nancy",
+          "city": "Nancy",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.68439,
+            "lon": 6.18496
+          }
+        },
+        {
+          "facility": "University Hospital of Nantes",
+          "city": "Nantes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "University Hospital of Nice",
+          "city": "Nice",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "Institut Curie",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "University Hospital of Kremlin Bicetre",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "University Hospital of Necker",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "University Hospital of Trousseau",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "University Hospital of Rennes",
+          "city": "Rennes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "University Hospital of Rouen",
+          "city": "Rouen",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "University Hospital of Saint Etienne",
+          "city": "Saint-Etienne",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          }
+        },
+        {
+          "facility": "University Hospital of Strasbourg",
+          "city": "Strasbourg",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "University Hospital of Tours",
+          "city": "Tours",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "city": "Villejuif",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        },
+        {
+          "facility": "University Hospital of Saint Denis de La Reunion",
+          "city": "Saint-Denis",
+          "country": "Reunion",
+          "geoPoint": {
+            "lat": -20.88231,
+            "lon": 55.4504
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020022",
+          "term": "Genetic Predisposition to Disease"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D007859",
+          "term": "Learning Disabilities"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004198",
+          "term": "Disease Susceptibility"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D003147",
+          "term": "Communication Disorders"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D065886",
+          "term": "Neurodevelopmental Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

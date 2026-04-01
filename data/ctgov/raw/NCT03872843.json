@@ -1,0 +1,954 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03872843",
+      "orgStudyIdInfo": {
+        "id": "IRB00056720"
+      },
+      "organization": {
+        "fullName": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      },
+      "briefTitle": "Opioid Free Management After Ureteroscopy",
+      "officialTitle": "A Prospective Double Blind Randomized Control Trial Comparing Opioid to Non-Opioid Protocol in Managing Postoperative Pain After Ureteroscopy With Stent Placement"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-09-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-02-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-02-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-11",
+      "studyFirstSubmitQcDate": "2019-03-11",
+      "studyFirstPostDateStruct": {
+        "date": "2019-03-13",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-02-15",
+      "resultsFirstSubmitQcDate": "2021-03-10",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-03-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-03-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-03-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Wake Forest University Health Sciences",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this research study is to compare how well two medications work to control post-operative pain.",
+      "detailedDescription": "This will be a randomized double blinded control trial with subjects randomized to either opioid group (Norco 5-325 milligram) or a non-opioid group (Ibuprofen 400 milligram). Subjects with a renal stones who are consented for a ureteroscopy will be eligible for the study. Subjects eligible for the study will have a discussion with the study team member about treatment options. Subjects can either elect not to be in the study and actively choose which treatment is preferable, or the subject can choose to enter the study and be randomized to one of these treatment arms. The ureteroscopy will be performed using standard of care instruments and techniques. No changes to operative technique will be performed for subjects in the study vs regular patients undergoing the same procedure. Post operatively; investigators plan to discharge all subjects home from the recovery unit. All subjects will be seen one week after surgery for follow up, questioner filling and stent removal."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Kidney Stone"
+      ],
+      "keywords": [
+        "Ureteroscopy",
+        "Opioid",
+        "Non-Opioid",
+        "Stent Placement",
+        "Nephrolithiasis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Double-blinded",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Opioid Group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.",
+          "interventionNames": [
+            "Drug: Norco 5milligram-325milligram Tablet"
+          ]
+        },
+        {
+          "label": "Non-Opioid Group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.",
+          "interventionNames": [
+            "Drug: Ibuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Norco 5milligram-325milligram Tablet",
+          "description": "Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later.",
+          "armGroupLabels": [
+            "Opioid Group"
+          ],
+          "otherNames": [
+            "Opioid"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ibuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED",
+          "description": "Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later.",
+          "armGroupLabels": [
+            "Non-Opioid Group"
+          ],
+          "otherNames": [
+            "Non-Opioid"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Amount of Pain Medication Used",
+          "description": "Number of tablets taken after surgery",
+          "timeFrame": "between baseline through day 7"
+        },
+        {
+          "measure": "Number of Subjects Who Need Additional Pain Medication and/or Refill",
+          "description": "Number of Subjects Who Need Additional Pain medication and/or Refill",
+          "timeFrame": "baseline through day 7"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Urinary Index",
+          "description": "Ureteral stent symptom questionnaire Urinary Symptom score ranges from 11 to 56 with a higher score denoting a worse outcome.",
+          "timeFrame": "day 7"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Ureteroscopy performed for renal stones\n* Age over 18 years\n* Two kidneys\n\nExclusion Criteria:\n\n* Solitary Kidney\n* Poor kidney function (GFR\\<30)\n* Allergy to either Ibuprofen or Norco\n* Pelvic Kidney",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jorge Gutierrez-Aceves, MD",
+          "affiliation": "Wake Forest University Health Sciences",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "731804",
+          "type": "BACKGROUND",
+          "citation": "Finney RP. Experience with new double J ureteral catheter stent. J Urol. 1978 Dec;120(6):678-81. doi: 10.1016/s0022-5347(17)57326-7."
+        },
+        {
+          "pmid": "27238615",
+          "type": "BACKGROUND",
+          "citation": "Assimos D, Krambeck A, Miller NL, Monga M, Murad MH, Nelson CP, Pace KT, Pais VM Jr, Pearle MS, Preminger GM, Razvi H, Shah O, Matlaga BR. Surgical Management of Stones: American Urological Association/Endourological Society Guideline, PART II. J Urol. 2016 Oct;196(4):1161-9. doi: 10.1016/j.juro.2016.05.091. Epub 2016 May 27."
+        },
+        {
+          "pmid": "11927301",
+          "type": "BACKGROUND",
+          "citation": "Joshi HB, Okeke A, Newns N, Keeley FX Jr, Timoney AG. Characterization of urinary symptoms in patients with ureteral stents. Urology. 2002 Apr;59(4):511-6. doi: 10.1016/s0090-4295(01)01644-2."
+        },
+        {
+          "pmid": "1895452",
+          "type": "BACKGROUND",
+          "citation": "Mosli HA, Farsi HM, al-Zimaity MF, Saleh TR, al-Zamzami MM. Vesicoureteral reflux in patients with double pigtail stents. J Urol. 1991 Oct;146(4):966-9. doi: 10.1016/s0022-5347(17)37976-4."
+        },
+        {
+          "pmid": "17941789",
+          "type": "BACKGROUND",
+          "citation": "Chew BH, Knudsen BE, Nott L, Pautler SE, Razvi H, Amann J, Denstedt JD. Pilot study of ureteral movement in stented patients: first step in understanding dynamic ureteral anatomy to improve stent comfort. J Endourol. 2007 Sep;21(9):1069-75. doi: 10.1089/end.2006.0252."
+        },
+        {
+          "pmid": "17705753",
+          "type": "BACKGROUND",
+          "citation": "Al-Kandari AM, Al-Shaiji TF, Shaaban H, Ibrahim HM, Elshebiny YH, Shokeir AA. Effects of proximal and distal ends of double-J ureteral stent position on postprocedural symptoms and quality of life: a randomized clinical trial. J Endourol. 2007 Jul;21(7):698-702. doi: 10.1089/end.2007.9949."
+        },
+        {
+          "pmid": "12576846",
+          "type": "BACKGROUND",
+          "citation": "Joshi HB, Newns N, Stainthorpe A, MacDonagh RP, Keeley FX Jr, Timoney AG. Ureteral stent symptom questionnaire: development and validation of a multidimensional quality of life measure. J Urol. 2003 Mar;169(3):1060-4. doi: 10.1097/01.ju.0000049198.53424.1d."
+        },
+        {
+          "pmid": "29896932",
+          "type": "BACKGROUND",
+          "citation": "Theisen K, Jacobs B, Macleod L, Davies B. The United States opioid epidemic: a review of the surgeon's contribution to it and health policy initiatives. BJU Int. 2018 Nov;122(5):754-759. doi: 10.1111/bju.14446. Epub 2018 Jul 26."
+        },
+        {
+          "pmid": "30039709",
+          "type": "BACKGROUND",
+          "citation": "Large T, Heiman J, Ross A, Anderson B, Krambeck A. Initial Experience with Narcotic-Free Ureteroscopy: A Feasibility Analysis. J Endourol. 2018 Oct;32(10):907-911. doi: 10.1089/end.2018.0459. Epub 2018 Sep 12."
+        },
+        {
+          "pmid": "30244594",
+          "type": "BACKGROUND",
+          "citation": "Sobel DW, Cisu T, Barclay T, Pham A, Callas P, Sternberg K. A Retrospective Review Demonstrating the Feasibility of Discharging Patients Without Opioids After Ureteroscopy and Ureteral Stent Placement. J Endourol. 2018 Nov;32(11):1044-1049. doi: 10.1089/end.2018.0539. Epub 2018 Oct 23."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "We will not share."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later."
+        },
+        {
+          "id": "FG001",
+          "title": "Non-Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "7"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "12 patients were lost to follow up and as such were not included in the analysis",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later."
+        },
+        {
+          "id": "BG001",
+          "title": "Non-Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "7"
+            },
+            {
+              "groupId": "BG001",
+              "value": "3"
+            },
+            {
+              "groupId": "BG002",
+              "value": "10"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57",
+                      "lowerLimit": "28",
+                      "upperLimit": "76"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "53",
+                      "lowerLimit": "39",
+                      "upperLimit": "71"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "56",
+                      "lowerLimit": "28",
+                      "upperLimit": "76"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Amount of Pain Medication Used",
+          "description": "Number of tablets taken after surgery",
+          "populationDescription": "12 subjects out of total 22 enrolled were lost to follow up",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "tablets",
+          "timeFrame": "between baseline through day 7",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later."
+            },
+            {
+              "id": "OG001",
+              "title": "Non-Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "7"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7.3",
+                      "lowerLimit": "3",
+                      "upperLimit": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6.67",
+                      "lowerLimit": "0",
+                      "upperLimit": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Number of Subjects Who Need Additional Pain Medication and/or Refill",
+          "description": "Number of Subjects Who Need Additional Pain medication and/or Refill",
+          "populationDescription": "12 subjects out of total 22 enrolled were lost to follow up",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "baseline through day 7",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later."
+            },
+            {
+              "id": "OG001",
+              "title": "Non-Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "7"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Urinary Index",
+          "description": "Ureteral stent symptom questionnaire Urinary Symptom score ranges from 11 to 56 with a higher score denoting a worse outcome.",
+          "populationDescription": "12 subjects out of total 22 enrolled were lost to follow up",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "day 7",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later."
+            },
+            {
+              "id": "OG001",
+              "title": "Non-Opioid Group",
+              "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "7"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29.2",
+                      "lowerLimit": "20",
+                      "upperLimit": "42"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "22.3",
+                      "lowerLimit": "16",
+                      "upperLimit": "27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "baseline through month 6",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Norco 5milligram-325milligram Tablet for postoperative pain after ureteroscopy with stent placement.\n\nNorco 5milligram-325milligram Tablet: Designated coated 7 days supply of pain medication (Norco 5 milligram-325milligram Tablet) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times per day until the stent will be removed in clinic a week later.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 7,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 7,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 7
+        },
+        {
+          "id": "EG001",
+          "title": "Non-Opioid Group",
+          "description": "This group includes subjects with renal stones who are consented for a ureteroscopy. They will be randomized to Ibuprofen 400 milligram for postoperative pain after ureteroscopy with stent placement.\n\nIbuprofen 400 MILLIGRAM in 1 TABLET ORAL TABLET, FILM COATED: Designated coated 7 days supply of pain medication (Ibuprofen 400 milligram) will be sent home with discharged subjects. Pain medication is administered/scheduled 4 times a day as needed until the stent will be removed in clinic a week later.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 3,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 3
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Jorge Gutierrez",
+        "organization": "Wake Forest",
+        "email": "jgutierrez@wakehealth.edu",
+        "phone": "336-716-2011"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2020-04-29",
+          "uploadDate": "2020-10-27T14:50",
+          "filename": "ICF_000.pdf",
+          "size": 175027
+        },
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2019-09-09",
+          "uploadDate": "2021-02-15T12:16",
+          "filename": "Prot_SAP_001.pdf",
+          "size": 219279
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2021-03-10",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007669",
+          "term": "Kidney Calculi"
+        },
+        {
+          "id": "D053040",
+          "term": "Nephrolithiasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052878",
+          "term": "Urolithiasis"
+        },
+        {
+          "id": "D014545",
+          "term": "Urinary Calculi"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D002137",
+          "term": "Calculi"
+        },
+        {
+          "id": "D020763",
+          "term": "Pathological Conditions, Anatomical"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000701",
+          "term": "Analgesics, Opioid"
+        },
+        {
+          "id": "D018712",
+          "term": "Analgesics, Non-Narcotic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009294",
+          "term": "Narcotics"
+        },
+        {
+          "id": "D002492",
+          "term": "Central Nervous System Depressants"
+        },
+        {
+          "id": "D045505",
+          "term": "Physiological Effects of Drugs"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D000700",
+          "term": "Analgesics"
+        },
+        {
+          "id": "D018689",
+          "term": "Sensory System Agents"
+        },
+        {
+          "id": "D018373",
+          "term": "Peripheral Nervous System Agents"
+        },
+        {
+          "id": "D002491",
+          "term": "Central Nervous System Agents"
+        },
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

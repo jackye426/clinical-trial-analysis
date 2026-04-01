@@ -1,0 +1,745 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00176501",
+      "orgStudyIdInfo": {
+        "id": "CDR0000540187"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "P30CA072720",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA072720"
+        },
+        {
+          "id": "CINJ #080410",
+          "type": "OTHER",
+          "domain": "CINJ"
+        }
+      ],
+      "organization": {
+        "fullName": "Rutgers, The State University of New Jersey",
+        "class": "OTHER"
+      },
+      "briefTitle": "Irradiated Donor Lymphocytes in Treating Patients With Metastatic Kidney Cancer",
+      "officialTitle": "Immunotherapy for Patients With Renal Cell Carcinoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2004-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2005-09-12",
+      "studyFirstSubmitQcDate": "2005-09-12",
+      "studyFirstPostDateStruct": {
+        "date": "2005-09-15",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2013-11-18",
+      "resultsFirstSubmitQcDate": "2013-11-18",
+      "resultsFirstPostDateStruct": {
+        "date": "2014-01-06",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-11-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-01-06",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Rutgers, The State University of New Jersey",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: When irradiated donor lymphocytes are infused into the patient they may help the patient's immune system kill tumor cells.\n\nPURPOSE: This phase II trial is studying the side effects and how well giving irradiated donor lymphocytes works in treating patients with metastatic kidney cancer.",
+      "detailedDescription": "OBJECTIVES:\n\n* Determine the response rate in patients with metastatic renal cell carcinoma treated with HLA-partially matched related donor lymphocytes.\n* Determine the rate and kinetics of clinical/radiological response in patients treated with this regimen.\n* Determine the toxicity of this regimen in these patients.\n* Determine the rates of graft-vs-host disease in patients treated with this regimen.\n\nOUTLINE: Patients receive irradiated donor lymphocytes IV over 1 hour on day 0. Treatment repeats every 8-16 weeks for up to 6 donor lymphocyte infusions in the absence of disease progression or unacceptable toxicity.\n\nBlood is collected periodically for research studies, including immunophenotypic analysis of cells and assay for cytotoxic T-lymphocytes and natural killer-cell activity against target cells.\n\nAfter completion of study treatment, patients are followed for 60 days.\n\nPROJECTED ACCRUAL: A total of 35 patients will be accrued for this study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Kidney Cancer"
+      ],
+      "keywords": [
+        "recurrent renal cell cancer",
+        "clear cell renal cell carcinoma",
+        "stage IV renal cell cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Irradiated allogeneic lymphocytes",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Biological: therapeutic allogeneic lymphocytes"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "therapeutic allogeneic lymphocytes",
+          "description": "If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s).",
+          "armGroupLabels": [
+            "Irradiated allogeneic lymphocytes"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response Rate",
+          "description": "With regard to responses, this trial will use a two-stage Simon's design optimized to minimize the expected number of patients accrued into the study. The maximum sample size will be 35 subjects. 18 subjects will be accrued during stage 1. If there are 2 or fewer responses during this stage, the trial will be stopped early. If there are 3 or more responses during this stage, an additional 19 patients will be accrued for stage 2. If 6 or fewer responses (out of 35) are observed by the end of the trial, then no further investigation of this therapy is warranted.",
+          "timeFrame": "5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Rate and Kinetics of Clinical/Radiological Response",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Rate of Graft-vs-host Disease",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Diagnosis of clear cell renal cell carcinoma\n\n  * Metastatic disease\n* Measurable disease\n* Previously treated with high-dose aldesleukin OR not eligible for or refused such therapy\n* No brain metastases by MRI or CT scan\n* HLA-partially matched (e.g., ≥ 2/6 HLA A, B, Dr match) related donor available\n\n  * Patients who have no partially matched immediate family member available are eligible if they have a fully HLA-matched donor\n\nPATIENT CHARACTERISTICS:\n\n* ECOG performance status 0-1\n* Bilirubin ≤ 2 times upper limit of normal\n* Creatinine clearance ≥ 40 mL/min\n* AST ≤ 3 times ULN\n* Cardiac ejection fraction ≥ 45%\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception\n\nPRIOR CONCURRENT THERAPY:\n\n* See Disease Characteristics",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Roger Strair, MD, PhD",
+          "affiliation": "Rutgers Cancer Institute of New Jersey",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Cancer Institute of New Jersey at UMDNJ - Robert Wood Johnson Medical School",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "zip": "08903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.48622,
+            "lon": -74.45182
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Three subjects were enrolled from March 2005 through February 2006 at Rutgers Cancer Institute of New Jersey, a comprehensive cancer center.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Irradiated Allogeneic Lymphocytes",
+          "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s)."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Irradiated Allogeneic Lymphocytes",
+          "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s)."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "3"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55.3",
+                      "spread": "7.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Response Rate",
+          "description": "With regard to responses, this trial will use a two-stage Simon's design optimized to minimize the expected number of patients accrued into the study. The maximum sample size will be 35 subjects. 18 subjects will be accrued during stage 1. If there are 2 or fewer responses during this stage, the trial will be stopped early. If there are 3 or more responses during this stage, an additional 19 patients will be accrued for stage 2. If 6 or fewer responses (out of 35) are observed by the end of the trial, then no further investigation of this therapy is warranted.",
+          "populationDescription": "The study was closed early due to slow accrual and insufficient data were collected to analyse this outcome measure.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "5 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Irradiated Allogeneic Lymphocytes",
+              "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Rate and Kinetics of Clinical/Radiological Response",
+          "populationDescription": "The study was closed early due to slow accrual and insufficient data were collected to analyse this outcome measure.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "5 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Irradiated Allogeneic Lymphocytes",
+              "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Rate of Graft-vs-host Disease",
+          "populationDescription": "The study was closed early due to slow accrual and insufficient data were collected to analyse this outcome measure.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "5 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Irradiated Allogeneic Lymphocytes",
+              "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "5 years",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Irradiated Allogeneic Lymphocytes",
+          "description": "therapeutic allogeneic lymphocytes : If a partially HLA-matched donor is identified and other eligibility criteria are met, the patient will receive irradiated lymphocyte infusion(s).",
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 3
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Positive lymphocyte culture",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Fatigue (asthenia, lethargy, malaise)",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Fever (in the absence of neutropenia, where neutropenia is defined as ANC <1.0 x 10e9/L)",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 2,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Alkaline phosphatase",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "ALT, SGPT (serum glutamic pyruvic transaminase)",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "AST, SGOT (serum glutamic oxaloacetic transaminase)",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Pain - Back",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Pain - Kidney",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (3.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Roger Strair, MD, PhD",
+        "organization": "Rutgers Cancer Institute of New Jersey",
+        "email": "strairrk@cinj.rutgers.edu; rizzoji@cinj.rutgers.edu; zelinsta@cinj.rutgers.edu",
+        "phone": "732-235-8675"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007680",
+          "term": "Kidney Neoplasms"
+        },
+        {
+          "id": "D002292",
+          "term": "Carcinoma, Renal Cell"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

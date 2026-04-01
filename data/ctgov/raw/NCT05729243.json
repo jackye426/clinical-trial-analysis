@@ -1,0 +1,312 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05729243",
+      "orgStudyIdInfo": {
+        "id": "054-2022"
+      },
+      "organization": {
+        "fullName": "Centre for Addiction and Mental Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cytisine for Smoking Cessation",
+      "officialTitle": "Cytisine: Testing Its Potential as a Therapeutic Strategy for Smoking Cessation Among People With Concurrent Alcohol Use Disorder"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-02-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-12-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-12-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-01-24",
+      "studyFirstSubmitQcDate": "2023-02-06",
+      "studyFirstPostDateStruct": {
+        "date": "2023-02-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Bernard Le Foll",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Centre for Addiction and Mental Health"
+      },
+      "leadSponsor": {
+        "name": "Centre for Addiction and Mental Health",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to evaluate the safety and effectiveness of cytisine as a smoking cessation treatment in individuals with concurrent alcohol use disorder."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Tobacco Use Disorder",
+        "Alcohol Use Disorder",
+        "Smoking Cessation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cytisine",
+          "type": "EXPERIMENTAL",
+          "description": "Cytisine will be given as 1.5 mg tablet formulations for 25 days.\n\nThe following treatment schedule will be followed:\n\n* Days 1 to 3: 1.5 mg taken every 2 hours (6 pills (9 mg)/day)\n* Days 4 to 12: 1.5 mg taken every 2.5 hours (5 pills (7.5 mg)/day)\n* Days 13 to 16: 1.5 mg taken every 3 hours (4 pills (6 mg)/day)\n* Days 17 to 20: Taper down to 1 tablet every 5 hours (3 pills (4.5 mg)/day)\n* Days 21 to 25: Taper down to 1-2 tablets daily (1.5-3 mg/day)",
+          "interventionNames": [
+            "Drug: Cytisine"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo will be given following the same schedule as the Cytisine Arm.",
+          "interventionNames": [
+            "Other: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cytisine",
+          "description": "Cytisine is a nicotinic acetylcholine receptor partial agonist and is a natural health product approved by Health Canada. Cytisine has been used for a long time in Europe for smoking cessation.",
+          "armGroupLabels": [
+            "Cytisine"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "A placebo identical in appearance to cytisine will be used",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Frequency and type of adverse events",
+          "description": "To assess the tolerability of cytisine",
+          "timeFrame": "Total duration of trial (24 weeks)"
+        },
+        {
+          "measure": "Rate of retention in the trial: number of sessions completed for each participant and number ofparticipants who withdraw",
+          "description": "To assess the tolerability of cytisine",
+          "timeFrame": "Total duration of trial (24 weeks)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Point-prevalence abstinence",
+          "description": "Complete abstinence (\"not even a puff\") during a designated time period (7 days) prior to assessment. This will be measured at each assessment point (e.g., 2 and 4wk).",
+          "timeFrame": "Week 2 and week 4"
+        },
+        {
+          "measure": "Repeated point-prevalence abstinence",
+          "description": "Point-prevalence abstinence at each consecutive assessment point.",
+          "timeFrame": "Throughout study completion, up to 24 weeks."
+        },
+        {
+          "measure": "Prolonged abstinence",
+          "description": "Complete abstinence (\"not even a puff\") after an initial grace period; also known as sustained abstinence.",
+          "timeFrame": "This period will end at the end of treatment (day 25) or at final follow-up."
+        },
+        {
+          "measure": "Prolonged abstinence with lapses",
+          "description": "Prolonged abstinence after a grace period, but some smoking is allowed (e.g., no more than 5 cigarettes; fewer than seven consecutive days of smoking).",
+          "timeFrame": "This period will end at the end of treatment (day 25) or at final follow-up."
+        },
+        {
+          "measure": "Continuous Abstinence",
+          "description": "Complete abstinence (\"not even a puff\") beginning on the TQD (i.e., with no grace period) and lasting until the assessment from target quit date (week 2) to end of treatment (day 25) and at final follow up.",
+          "timeFrame": "Throughout study completion, up to 24 weeks."
+        },
+        {
+          "measure": "Physical dependence to Nicotine in Participants",
+          "description": "The Fagerstrom Test for Nicotine Dependence (FTND) will be used to assess physical dependence in participants.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Nicotine Withdrawal Symptoms in Participants",
+          "description": "The Minnesota Nicotine Withdrawal Scale (MNWS) will be used to assess nicotine withdrawal symptoms.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Nicotine Craving in Participants",
+          "description": "Tiffany Questionnaire of Smoking Urges (QSU) will be used to assess nicotine craving.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on anxiety.",
+          "description": "Anxiety will be measured through the General Anxiety Disorder-7 (GAD-7) questionnaire.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on mood.",
+          "description": "Mood will be measured by the Patient Health Questionnaire-9 (PHQ-9).",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on Quality of Life.",
+          "description": "Quality of Life will be measured through the WHO Disability Assessment Schedule (WHODAS).",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on drinking by collecting the number of drinking days in participants.",
+          "description": "Number of drinking days and drinks per day/drinking day will be collected.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on drinking by measuring the proportion of heavy drinking days in participants.",
+          "description": "Percent of heavy drinking days (5+/4+ males/females)/very heavy drinking days (10+/8+ males/females) per week and per month will be collected.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        },
+        {
+          "measure": "Tertiary Endpoints to evaluate the impact of cytisine vs. placebo on drinking by measuring the proportion of participants without heavy drinking days.",
+          "description": "Percent of subjects who are abstinent, percent of subjects with no heavy drinking days and percent of days abstinent will be collected.",
+          "timeFrame": "Throughout study duration (24 weeks)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Aged 18-65 years;\n* Have TUD assessed by structured clinical interview for DSM-5;\n* Have past year AUD (active) assessed by structured clinical interview for DSM-5;\n* Report daily cigarette consumption in past month and expired carbon monoxide (CO) measurement ≥10ppm at screening;\n* Have Fagerstrom Test of Nicotine Dependence (FTND55) score ≥4;\n* Have motivation to quit within 30 days i.e. Contemplation Ladder56 score ≥7;\n* Be willing and able to comply with all study procedural and assessment demands;\n* Be able to provide voluntary written informed consent.\n\nExclusion Criteria:\n\n* Report prolonged smoking abstinence in the past month preceding screening;\n* Be using other smoking cessation aids\n* Enrolled in another smoking cessation program\n* Be pregnant, breastfeeding, or intending to become pregnant or breastfeed;\n* Exhibit suicidal thoughts or behavior in the past month;\n* Enrolled in another study which would interfere with study procedures or represent a potential risk to the participant\n* Have a serious unstable psychiatric or medical condition preventing participation in the trial. This includes some forms of schizophrenia, ischemic heart disease, heart failure, arterial hypertension (systolic BP above 150; diastolic BP above 100), cerebrovascular diseases, occlusion of blood vessels, kidney and/or liver disease, hyperthyroidism, ulcer, diabetes, Chromaffin tumours of the adrenal medulla, and gastroesophageal reflux disease (GERD)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bernard Le Foll",
+          "affiliation": "The Centre for Addiction and Mental Health",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Center for Addiction and Mental Health",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5S 2S1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D014029",
+          "term": "Tobacco Use Disorder"
+        },
+        {
+          "id": "D000437",
+          "term": "Alcoholism"
+        },
+        {
+          "id": "D016540",
+          "term": "Smoking Cessation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019966",
+          "term": "Substance-Related Disorders"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D019973",
+          "term": "Alcohol-Related Disorders"
+        },
+        {
+          "id": "D015438",
+          "term": "Health Behavior"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C004712",
+          "term": "cytisine"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

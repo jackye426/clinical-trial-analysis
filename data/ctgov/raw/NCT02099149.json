@@ -1,0 +1,180 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02099149",
+      "orgStudyIdInfo": {
+        "id": "V98_28OB"
+      },
+      "organization": {
+        "fullName": "Novartis",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Antibody Levels Associated With Reduced Risk of Invasive Group B Streptococcus Disease in Infants Aged Less Than 90 Days",
+      "officialTitle": "Establishing a Sero-correlate of Protection Against Invasive Group B Streptococcus Disease in Newborns and Young Infants Aged Less Than 90 Days."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-07",
+      "overallStatus": "WITHDRAWN",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2015-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-03-25",
+      "studyFirstSubmitQcDate": "2014-03-27",
+      "studyFirstPostDateStruct": {
+        "date": "2014-03-28",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-07-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-07-24",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novartis",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Novartis Vaccines",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Compare anticapsular antibody levels against Group B Streptococcus at delivery in mothers and their infants who develop disease versus those who do not. Use this comparison to establish antibody levels associated with reductions in risk of GBS disease in infants aged less than 90 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Invasive Group B Streptococcus Disease"
+      ],
+      "keywords": [
+        "Group B Streptococcus",
+        "early onset disease",
+        "late onset disease",
+        "anticapsular antibodies",
+        "serotype specific"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Controls",
+          "description": "Infants born to GBS colonized mother who do not develop GBS disease"
+        },
+        {
+          "label": "Cases",
+          "description": "Infants with culture confirmed GBS disease"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Early onset Group B Streptococcus Disease due to serotypes Ia or III",
+          "description": "Risk of early onset Group B Streptococcus disease (due to serotypes Ia or III) with respect to maternal or newborn anticapsular antibody levels at delivery",
+          "timeFrame": "0-6 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Late onset Group B Streptococcus Disease due to serotype III",
+          "description": "Risk of late onset Group B Streptococcus disease (due to serotypes III) with respect to maternal or newborn anticapsular antibody levels at delivery",
+          "timeFrame": "7-90 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pregnant women attending participating community/hospital antenatal clinics and/or delivering at participating delivery centers.\n* Subjects aged ≥18 years.\n* Able to understand and comply with planned study procedures.\n* Provides written informed consent.\n\nExclusion Criteria:\n\n* Refuses to consent to study participation.",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Pregnant women aged 18 years or older attending for antenatal care or delivery at 3 academic hospital centers in the Johannesburg area and the antenatal clinics serving those hospital centers.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Novartis Vaccines",
+          "affiliation": "Novartis Vaccines",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Respiratory and Meningeal Pathogen Research Unit",
+          "city": "Soweto",
+          "state": "Gauteng",
+          "zip": "2013",
+          "country": "South Africa",
+          "geoPoint": {
+            "lat": -26.26781,
+            "lon": 27.85849
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000067562",
+          "term": "Late Onset Disorders"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

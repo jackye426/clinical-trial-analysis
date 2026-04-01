@@ -1,0 +1,197 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00855478",
+      "orgStudyIdInfo": {
+        "id": "05-FR-002"
+      },
+      "organization": {
+        "fullName": "Cordis US Corp.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "French Post-Marketing Surveillance Survey",
+      "officialTitle": "French Post-Marketing Surveillance Survey",
+      "acronym": "FR E-REGISTRY"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2010-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Early termination of patient enrollment based on business decision",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2006-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-03-03",
+      "studyFirstSubmitQcDate": "2009-03-03",
+      "studyFirstPostDateStruct": {
+        "date": "2009-03-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2010-11-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2010-11-29",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Dr. Hans Peter Stoll, MD",
+        "oldOrganization": "Cordis"
+      },
+      "leadSponsor": {
+        "name": "Cordis US Corp.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "To assess the safety and effecacy of the Cypher stent ™ \\& Cypher Select ™ in the normal use of medical practices, within the labeled indications.",
+      "detailedDescription": "Multi-center, retrospective and prospective French register. This register does not impose any constraint on the evaluated population, the procedure, or the required examinations. The local practice routines should be applied."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coronary Artery Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 4080,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "Cypher drug-eluting stent",
+          "interventionNames": [
+            "Device: Cypher stent ™ or Cypher Select ™"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Cypher stent ™ or Cypher Select ™",
+          "description": "Cypher drug-eluting stent",
+          "armGroupLabels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "There is no pre-specified endpoint.",
+          "timeFrame": "12 Months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with symptomatic ischemic heart disease due to de novo lesions (lesions \\<30 mm vessel reference diameter of 2.25 mm to 5 mm), assessed visually, native coronary arteries.\n\nExclusion Criteria:\n\n* Patients suffering from coronary heart disease.\n* Patients for whom treatment antiplatelet and / or anticoagulant is against the state;\n* Patients with injuries incompatible with the full inflation of a balloon angioplasty;\n* Transplant patients ;\n* Patients with known allergy to Sirolimus, the stainless steel 316L, to polymethacrylates or copolymers polyolefins;",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    }
+  },
+  "annotationSection": {
+    "annotationModule": {
+      "unpostedAnnotation": {
+        "unpostedResponsibleParty": "Cordis US Corp.",
+        "unpostedEvents": [
+          {
+            "type": "RELEASE",
+            "date": "2012-02-09"
+          },
+          {
+            "type": "RESET",
+            "date": "2012-03-20"
+          }
+        ]
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2012-02-09",
+        "submissionInfos": [
+          {
+            "releaseDate": "2012-02-09",
+            "resetDate": "2012-03-20"
+          }
+        ]
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

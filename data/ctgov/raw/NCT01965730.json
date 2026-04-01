@@ -1,0 +1,229 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01965730",
+      "orgStudyIdInfo": {
+        "id": "816724"
+      },
+      "organization": {
+        "fullName": "University of Pennsylvania",
+        "class": "OTHER"
+      },
+      "briefTitle": "Dosing of Amicar and Measure of Fibrinolysis by TEG During Cardiac Surgery",
+      "officialTitle": "The Effect of Standard vs Aggressive Dosing Regimens for Epsilon-aminocaproic Acid on a Quantifiable Parameter of Fibrinolysis as Measured by Thromboelastography",
+      "acronym": "EACA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "the study was suspended due to shortage of the study drug (amicar).",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-10-16",
+      "studyFirstSubmitQcDate": "2013-10-17",
+      "studyFirstPostDateStruct": {
+        "date": "2013-10-18",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-04-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-05-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Pennsylvania",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study hopes to determine the optimal antifibrinolytic dosing to decrease bleeding and blood transfusion after cardiac surgery without increasing adverse events"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Aortic Disease"
+      ],
+      "keywords": [
+        "dilated ascending aorta"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "FACTORIAL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "epsilon-aminocaproic acid (EACA)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "75mg/kg loading dose with infusion 15mg/kg/hr",
+          "interventionNames": [
+            "Drug: epsilon-aminocaproic acid (EACA)"
+          ]
+        },
+        {
+          "label": "EACA",
+          "type": "EXPERIMENTAL",
+          "description": "125mg/kg loading dose of EACA followed by an infusion of EACA at 25mg/kg/hr for length of cardiac surgery.",
+          "interventionNames": [
+            "Drug: epsilon-aminocaproic acid (EACA)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "epsilon-aminocaproic acid (EACA)",
+          "armGroupLabels": [
+            "EACA",
+            "epsilon-aminocaproic acid (EACA)"
+          ],
+          "otherNames": [
+            "Amicar"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "degree of fibrinolysis as measured by thromboelastography",
+          "description": "The primary objective of the study will be to determine if a change in EACA dosing for cardiac surgery cases involving circulatory arrest actually leads to a quantifiable change in the degree of fibrinolysis as measured by TEG.",
+          "timeFrame": "Length of cardiac surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Ability to sign informed consent\n* Elective cardiac surgery patients undergoing primary surgery involving circulatory arrest\n\nExclusion Criteria:\n\n* Inability to sign informed consent\n* Baseline hypercoagulable condition as defined in medical record\n* Coronary disease with untreated lesions or recent coronary stent placement\n* Severe renal dysfunction (ESRD) as documented in medical record",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Prakash A Patel, MD",
+          "affiliation": "University of Pennsylvania",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001018",
+          "term": "Aortic Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015119",
+          "term": "Aminocaproic Acid"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000614",
+          "term": "Aminocaproates"
+        },
+        {
+          "id": "D002208",
+          "term": "Caproates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,268 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04640155",
+      "orgStudyIdInfo": {
+        "id": "STU00213194"
+      },
+      "organization": {
+        "fullName": "Northwestern University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Treating Chronic Pouchitis With a Low FODMAP Diet",
+      "officialTitle": "Treating Chronic Pouchitis With a Low FODMAP Diet"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-02",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "This study has been stopped due to difficulty with enrollment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-10-27",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-10-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-11-17",
+      "studyFirstSubmitQcDate": "2020-11-17",
+      "studyFirstPostDateStruct": {
+        "date": "2020-11-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-02-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-02-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Stephen Hanauer",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Northwestern University"
+      },
+      "leadSponsor": {
+        "name": "Northwestern University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "We aim to determine whether low FODMAP diet in patients with chronic pouchitis will improve symptoms and pouch inflammation.",
+      "detailedDescription": "Following recruitment for entry into the study, subjects be asked to complete symptom surveys and provide a fecal sample for calprotectin measurement. Shortly after their screening visit, patients will be randomized 1:1 to either the low FODMAP diet (experimental) or regular diet (control) group. Patients in the experimental group will schedule a telephone visit with a registered dietician. During this approximately hour-long session, patients in the low FODMAP cohort will be counseled regarding FODMAP containing foods. They will be asked to adhere to this diet over the next 6 weeks. At the end of the 6 week period, subjects will complete a 3-day food diary. Those in the regular diet group will be contacted by the dietician and given an educational handout at the beginning of the study period regarding best dietary practices. At the end of the 6 week study period, both groups will again be asked to complete another set of symptom surveys and provide a fecal sample for calprotectin measurement."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pouchitis"
+      ],
+      "keywords": [
+        "Low FODMAP Diet",
+        "Pouchitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Regular Diet",
+          "type": "OTHER",
+          "interventionNames": [
+            "Behavioral: Regular Diet"
+          ]
+        },
+        {
+          "label": "Low FODMAP",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Behavioral: Low FODMAP Diet"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Low FODMAP Diet",
+          "description": "Patients in the low FODMAP group will schedule a telephone visit with a registered dietician. During this approximately hour-long session, patients in the low FODMAP cohort will be counselled regarding FODMAP containing foods and how to effectively remove them while maintaining a nutrition-rich diet.",
+          "armGroupLabels": [
+            "Low FODMAP"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Regular Diet",
+          "description": "Patients in the regular diet group will receive an educational handout discussing low fiber diet, which is standard of care for those with pouchitis symptoms.",
+          "armGroupLabels": [
+            "Regular Diet"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Mean Difference in Fecal Calprotectin",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Mean Difference in Composite Symptom Scores",
+          "description": "Composite symptom score will include both clinical portion of Pouchitis Disease Activity Index as well as Oresland score, with possible scores ranging from 0-21 (higher number indicates higher symptom burden)",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Mean Difference in Cleveland Global Quality of Life Score",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "Rate of Normalization of Fecal Calprotectin",
+          "timeFrame": "6 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* Patients aged 18-65 with a diagnosis of ulcerative colitis that have undergone ileal pouch-anal anastomosis following proctocolectomy for medication-refractory disease\n* Either ≥4 episodes of pouchitis per year (antibiotic-dependent) OR persistent symptoms despite 4 weeks of antibiotic therapy (antibiotic-resistant)\n\nExclusion Criteria\n\n* Diagnosis of indeterminate colitis or Crohn's disease\n* Celiac disease\n* Current use of low FODMAP diet\n* Known dietary allergies\n* Current use of antibiotics for reasons other than treatment of pouchitis\n* Clostridium difficile infection\n* Complication following ileal pouch-anal anastomosis requiring reoperation",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Stephen B Hanauer, MD",
+          "affiliation": "Northwestern University Feinberg School of Medicine",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Northwestern Medicine Digestive Health Center",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60611",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019449",
+          "term": "Pouchitis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007079",
+          "term": "Ileitis"
+        },
+        {
+          "id": "D004751",
+          "term": "Enteritis"
+        },
+        {
+          "id": "D005759",
+          "term": "Gastroenteritis"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D007077",
+          "term": "Ileal Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000092622",
+          "term": "FODMAP Diet"
+        },
+        {
+          "id": "D004032",
+          "term": "Diet"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000092724",
+          "term": "Elimination Diets"
+        },
+        {
+          "id": "D009747",
+          "term": "Nutritional Physiological Phenomena"
+        },
+        {
+          "id": "D000066888",
+          "term": "Diet, Food, and Nutrition"
+        },
+        {
+          "id": "D010829",
+          "term": "Physiological Phenomena"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

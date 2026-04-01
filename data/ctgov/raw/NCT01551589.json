@@ -1,0 +1,388 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01551589",
+      "orgStudyIdInfo": {
+        "id": "CSWOG0001"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "BT-IST-SCCHN-037",
+          "type": "OTHER",
+          "domain": "BT-IST-SCCHN-037"
+        }
+      ],
+      "organization": {
+        "fullName": "The Second People's Hospital of Sichuan",
+        "class": "OTHER"
+      },
+      "briefTitle": "Involved Field Irradiation (IFI) Versus Elective Nodal Irradiation (ENI) for Esophageal Cancer",
+      "officialTitle": "Multicenter Prospective Randomized Phase III Trial Comparing Elective to Prophylactic Regional Lymph Node Irradiation for Thoracic Esophageal Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-03-04",
+      "studyFirstSubmitQcDate": "2012-03-08",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-13",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-07-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-07-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Chengya Chou",
+        "investigatorTitle": "Chairman of Radiotherapy department",
+        "investigatorAffiliation": "The Second People's Hospital of Sichuan"
+      },
+      "leadSponsor": {
+        "name": "Chengya Chou",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study examines contrast advantages and disadvantages of elective or prophylactic nodal irradiation in the treatment of esophageal cancer with three-dimensional conformed radiotherapy.",
+      "detailedDescription": "Esophageal lymph node drainage area is rich, according to different sites, easy to metastasis to different regions. For patient underwent concurrent chemoradiotherapy, how reasonable design the clinical target volume of lymph node drainage area has always been controversial, one is to irradiate positive lymph nodes only, the other is to irradiate the easier involved lymph node area according to different sites, in order to contrast advantages and disadvantages of the two kind of target area design，so the study was designed."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Esophageal Squamous Cell Carcinoma"
+      ],
+      "keywords": [
+        "Esophageal squamous cell carcinoma",
+        "Concurrent chemoradiotherapy",
+        "Clinical target volume",
+        "Safety",
+        "Prognosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 220,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Involved Field Irradiation(IFI)",
+          "type": "EXPERIMENTAL",
+          "description": "Involved Field Irradiation(IFI):The clinical target volume of regional lymph node (CTVn) of IFI included the nodal region(s) in which the involved lymph node(s) was/were located.chemothrapy:docetaxel and cisplatin.",
+          "interventionNames": [
+            "Radiation: Involved Field Irradiation(IFI)",
+            "Drug: docetaxel and cisplatin"
+          ]
+        },
+        {
+          "label": "Elective Nodal Irradiation (ENI)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Elective Nodal Irradiation (ENI):The CTVn of ENI included the involved lymph node regions and clinically uninvolved lymph nodal stations according to the location of primary tumor. Lymph node station numbers 1/2/4/5/7, 2/4/5/7 and 4/5/7/16/17 were included for upper, middle and lower thoracic ESCC in the ENI arm respectively.chemothrapy:docetaxel and cisplatin.",
+          "interventionNames": [
+            "Drug: docetaxel and cisplatin",
+            "Radiation: Elective Nodal Irradiation (ENI)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "RADIATION",
+          "name": "Involved Field Irradiation(IFI)",
+          "description": "Involved Field Irradiation(IFI):only irradiate positive lymph node by CT or PET-CT Radiation: IMRT IMRT is administered with chemotherapy from week 1 to week 8PTV-GTV（primary tumor）：66-70Gy/33\\~35F，once a day, 5 times per week PTV-CTV（Clinical target,primary tumor extended 3cm in Axial）：50-56Gy/33\\~35f，once a day, 5 times per week PTV-GTVnd（positive node）：66-70Gy/33\\~35F，once a day, 5 times per week.",
+          "armGroupLabels": [
+            "Involved Field Irradiation(IFI)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "docetaxel and cisplatin",
+          "description": "Drug: docetaxel and cisplatin.Consists of docetaxel 60-80mg/m2 day 1 and cisplatin 25mg/m2 days 1 to 3, repeat every 3 weeks, for 2 cycles.",
+          "armGroupLabels": [
+            "Elective Nodal Irradiation (ENI)",
+            "Involved Field Irradiation(IFI)"
+          ],
+          "otherNames": [
+            "chemothrrapy"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Elective Nodal Irradiation (ENI)",
+          "description": "The CTVn of ENI included the involved lymph node regions and clinically uninvolved lymph nodal stations according to the location of primary tumor. Lymph node station numbers 1/2/4/5/7, 2/4/5/7 and 4/5/7/16/17were included for upper, middle and lower thoracic ESCC in the ENI arm respectively.",
+          "armGroupLabels": [
+            "Elective Nodal Irradiation (ENI)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "radiation pneumonitis and radiation esophagitis",
+          "description": "radiation pneumonitis and radiation esophagitis,",
+          "timeFrame": "Acute and late toxicities of lung and esophagus were evaluated according to RTOG criteria with CT scans every 3 months for 1 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "3-year Overall survival(OS)",
+          "description": "3-year Overall survival(OS)",
+          "timeFrame": "CT scans performed every 6 months for 3 years"
+        },
+        {
+          "measure": "3-year Disease-free survival",
+          "description": "3-year Disease-free survival",
+          "timeFrame": "CT scans every 6 months for 3 years"
+        },
+        {
+          "measure": "Quality of life(QoL)",
+          "description": "Quality of life(QoL)",
+          "timeFrame": "Evaluation of quality of life every week for 3 months"
+        },
+        {
+          "measure": "Local control rate/ Inside irrational field recurrence rate",
+          "description": "Evaluation after treatment 3 months and two years in the tumor local control and key observation radiation fields inside and outside the tumor recurrence and lymph node metastatic rate. To guide the rational clinical target volume of lymph node of esophageal cancer underwnet concurrent chemoradiotherapy and to Prolong the survival time, improve the quality of life of the patients.",
+          "timeFrame": "2 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 and ≤ 80\n2. ECOG performance status 0-2\n3. Weight is not less than 90% of it before treatment\n4. Histologically proven primary thoracic esophageal squamous cell carcinoma previously untreated stage I-III\n5. Chest and abdominal contrast enhanced CT within 2 weeks prior to registration(PET/CT scan is selective)\n6. WBC ≥ 4.0X109/L ,Absolute neutrophil count (ANC) ≥ 2.0X109/L\n7. Platelets ≥ 100X109/L\n8. Hemoglobin ≥ 90g/L(without blood transfusion)\n9. AST (SGOT)/ALT (SGPT) ≤ 2.5 x upper limit of normal, Bilirubin ≤ 1.5 x upper limit of normal\n10. Creatinine ≤ 1.5 x upper limit of normal\n11. Sign study-specific informed consent prior to study entry -\n\nExclusion Criteria:\n\n1. Multiple primary esophageal tumors\n2. Prior invasive malignancy (except non-melanomatous skin cancer) unless disease free for a minimum of 2 years (For example, carcinoma in situ of the breast, oral cavity, or cervix are all permissible).\n3. Severe, active comorbidity, defined as follows:\n\n   * Unstable angina and/or congestive heart failure requiring hospitalization within the last 3 months\n   * Transmural myocardial infarction within the last 6 months\n   * Acute bacterial or fungal infection requiring intravenous antibiotics at the time of registration\n   * Chronic obstructive pulmonary disease exacerbation or other respiratory illness requiring hospitalization or precluding study therapy at the time of registration\n   * Acquired immune deficiency syndrome (AIDS) based upon current CDC definition; note, however, that HIV testing is not required for entry into this protocol. The need to exclude patients with AIDS from this protocol is necessary because the treatments involved in this protocol may be significantly immunosuppressive.\n4. Pregnancy or women of childbearing potential and men who are sexually active and not willing/able to use medically acceptable forms of contraception.\n5. Prior systemic chemotherapy, prior radiation therapy or prior target drug therapy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "JINYI LANG, M.D.",
+          "affiliation": "The Second People's Hospital of Sichuan",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Guangxi Tumor Hospital",
+          "city": "Nanning",
+          "state": "Guangxi",
+          "zip": "530021",
+          "country": "China",
+          "geoPoint": {
+            "lat": 22.81667,
+            "lon": 108.31667
+          }
+        },
+        {
+          "facility": "GuiZhou Cancer Hospital",
+          "city": "Guiyang",
+          "state": "Guizhou",
+          "zip": "550000",
+          "country": "China",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          }
+        },
+        {
+          "facility": "The Second People's Hospital of Sichuan",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "zip": "610000",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          }
+        },
+        {
+          "facility": "Yunnan Tumor Hospital, The Third Affiliated Hospital of KUNMING Medical University",
+          "city": "Kunming",
+          "state": "Yunnan",
+          "zip": "652100",
+          "country": "China",
+          "geoPoint": {
+            "lat": 25.03889,
+            "lon": 102.71833
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077277",
+          "term": "Esophageal Squamous Cell Carcinoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        },
+        {
+          "id": "D004938",
+          "term": "Esophageal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D004935",
+          "term": "Esophageal Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077143",
+          "term": "Docetaxel"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

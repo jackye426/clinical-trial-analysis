@@ -1,0 +1,223 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01817153",
+      "orgStudyIdInfo": {
+        "id": "CHRO-2012-04"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2012-004736-39",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Centre Hospitalier Régional d'Orléans",
+        "class": "OTHER"
+      },
+      "briefTitle": "Effect of Hydrocortison on Post-ischemic Flow-mediated Dilation and on Thenar Oxygen Saturation in Human Septic Shock.",
+      "officialTitle": "Effect of Intravenous Hydrocortison on Post-ischemic Brachial Artery Dilation and on Thenar Oxygen Saturation in Adult Septic Shock. A Human Placebo-controlled Randomized Study.",
+      "acronym": "HyStOON"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-02",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "not enough recruitment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-11-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-11-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-11-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-03-20",
+      "studyFirstSubmitQcDate": "2013-03-20",
+      "studyFirstPostDateStruct": {
+        "date": "2013-03-22",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2020-02-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Thierry BOULAIN",
+        "investigatorTitle": "M.D.",
+        "investigatorAffiliation": "Centre Hospitalier Régional d'Orléans"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Régional d'Orléans",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The main objectives of the study are 1)to examine the immediate (2 hours) and delayed (8 hours) effects of intravenous hydrocortison on macro and microvascular post-ischemic vasoreactivity, in septic shock adult patients; 2) to examine possible correlations between post-ischemic flow-mediated dilation (FMD) of the brachial artery (assessed by ultrasound imaging) and post-ischemic recovery slope of the thenar oxygen saturation (StO2) (assessed by near-infrared spectroscopy).",
+      "detailedDescription": "Two primary end points, considered as reflecting vasoreactivity will be assessed :\n\n1. Flow-mediated dilation (FMD) of the brachial artery, measured by ultrasound imaging, expressed in mm or in percentage, will be calculated from artery diameters measured before and after a vascular occlusion test (cuff around arm or forearm).\n2. recovery slope of thenar oxygen saturation (StO2), assessed by near infrared spectroscopy (NIRS), expressed in %/second, will be recorded after the vascular occlusion test.\n\nThe two primary end points (FMD and recovery slope of StO2)will be assessed at the following timepoints :\n\n* baseline (before first injection of placebo or hydrocortison)\n* 2 hours after first injection of placebo or hydrocortison\n* 2 hours after second injection of placebo or hydrocortison (i.e. 8 hours after first injection)\n* 4 to 6 hours after third injection\n* 4 to 6 hours after fourth injection (optional)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Septic Shock",
+        "Adult"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "10 mL normal saline iv at H0 and H6 (2 first injections blinded), followed by hydrocortison (open label) 50 mg iv at H8, H14 and H20",
+          "interventionNames": [
+            "Drug: placebo followed by hydrocortisone hemisuccinate"
+          ]
+        },
+        {
+          "label": "hydrocortison",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "50 mg hydrocortison iv at H0 and H6 (2 first injections blinded), followed by hydrocortison (open label) 50 mg iv at H12, H18 and H24",
+          "interventionNames": [
+            "Drug: hydrocortison hemisuccinate"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "hydrocortison hemisuccinate",
+          "armGroupLabels": [
+            "hydrocortison"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo followed by hydrocortisone hemisuccinate",
+          "armGroupLabels": [
+            "placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Vasoreactivity",
+          "timeFrame": "every 6 hours over the first 24 hours of intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* age over 18 yrs\n* consent obtained\n* septic shock (according to international definition)\n* patient sedated and submitted to invasive mechanical ventilation\n* no need for surgery expected within 24 hours after enrollment\n* patient has received at least one dose of large spectrum antibiotics\n* superior vena cava catheter in place\n* patient carrying a thermodilution device for cardiac output measurement\n* stable mean arterial pressure within 65-5 mmHg limits for at least 2 hours;\n\nExclusion Criteria:\n\n* pregnancy\n* age below 18 years\n* patient treated with iv continuous epinephrine\n* chronic occlusive arteriopathy of the upper limbs\n* regular or recent treatment with glibenclamide or glipizide\n* regular or recent treatment with steroids\n* known surrenal insufficiency",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Thierry Boulain, MD",
+          "affiliation": "Centre Hospitalier Régional d'Orléans, France",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Centre Hospitalier Régional d'Orléans",
+          "city": "Orléans",
+          "zip": "45000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.90248,
+            "lon": 1.90407
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012772",
+          "term": "Shock, Septic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018805",
+          "term": "Sepsis"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D018746",
+          "term": "Systemic Inflammatory Response Syndrome"
+        },
+        {
+          "id": "D007249",
+          "term": "Inflammation"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012769",
+          "term": "Shock"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

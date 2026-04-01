@@ -1,0 +1,234 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05403528",
+      "orgStudyIdInfo": {
+        "id": "AS-18-155"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "R15HD101841",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/R15HD101841"
+        }
+      ],
+      "organization": {
+        "fullName": "Oklahoma State University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Technology/Digital Media Use and Children's Word Learning Development",
+      "officialTitle": "Technological Timescales: Identifying the Impact of Digital Media on the Mechanisms of Word Learning"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-10",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "original clinical trials form had error, but cannot be deleted at this stage",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-04-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2024-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-05-23",
+      "studyFirstSubmitQcDate": "2022-05-31",
+      "studyFirstPostDateStruct": {
+        "date": "2022-06-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-11-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Sarah Kucker",
+        "investigatorTitle": "Assistant Professor",
+        "investigatorAffiliation": "Oklahoma State University"
+      },
+      "leadSponsor": {
+        "name": "Oklahoma State University",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this work is to address increasing concerns about young children's digital media exposure and language outcomes by testing how the times course of word learning unfolds in digital environments and the cascading impact of digital media on vocabulary outcomes. The findings will have important implications for understanding when and where optimal word learning from media can occur.",
+      "detailedDescription": "The goal of the current proposal is to identify how digital media alters the mechanisms of word learning and subsequently impacts the lexical foundation on which a child's vocabulary is built. Specifically, the proposal aims to identify the impact of digital media on 1) the processes underlying real-time word learning, and 2) the processes of language generalization and vocabulary growth. Specific Aim 1 will use a novel word learning task to test children's ability to map and retain new words within and between digital media (2D images on a tablet) and real world objects (3D objects). Specific Aim 2 will probe children's novel label generalization abilities within and between 2D and 3D modalities using a novel noun generalization task. Further, individual differences in a child's prior technology experience will be measured and used to predict overall vocabulary as well as performance within and between each task."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Participants will be randomly assigned to one of for conditions.",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "3D-3D",
+          "type": "NO_INTERVENTION",
+          "description": "All items presented in 3D form"
+        },
+        {
+          "label": "3D-2D",
+          "type": "EXPERIMENTAL",
+          "description": "Initial items in 3D, retention and generalization in 2D",
+          "interventionNames": [
+            "Behavioral: Modality - 3D-2D"
+          ]
+        },
+        {
+          "label": "2D-3D",
+          "type": "EXPERIMENTAL",
+          "description": "Initial items in 2D, retention and generalization in 3D",
+          "interventionNames": [
+            "Behavioral: Modality - 2D-3D"
+          ]
+        },
+        {
+          "label": "2D-2D",
+          "type": "EXPERIMENTAL",
+          "description": "All items in 2D",
+          "interventionNames": [
+            "Behavioral: Modality - 2D-2D"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Modality - 3D-2D",
+          "description": "Modality in which items will be presented (via tablet/digital media or as real object). 3D items initially and retention/generalization as 2D",
+          "armGroupLabels": [
+            "3D-2D"
+          ],
+          "otherNames": [
+            "digital media modality"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Modality - 2D-3D",
+          "description": "Modality in which items will be presented (via tablet/digital media or as real object). 2D items initially and retention/generalization as 3D",
+          "armGroupLabels": [
+            "2D-3D"
+          ],
+          "otherNames": [
+            "digital media modality"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Modality - 2D-2D",
+          "description": "Modality in which items will be presented (via tablet/digital media or as real object). 2D items initially and retention/generalization as 2D",
+          "armGroupLabels": [
+            "2D-2D"
+          ],
+          "otherNames": [
+            "digital media modality"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Accuracy on selecting the target item on referent selection",
+          "description": "Children's choices on each trial of the task will be measured. Correct responses are those to the target (prompted) item - for referent selection, this is the item asked for in the prompt (e.g. shoe, dog)",
+          "timeFrame": "1 minute"
+        },
+        {
+          "measure": "Accuracy on selecting the target item on retention",
+          "description": "Children's choices on each trial of the task will be measured. Correct responses are those to the target (prompted) item - for retention, this is the item asked for in the prompt.",
+          "timeFrame": "5 minutes"
+        },
+        {
+          "measure": "Accuracy on selecting the target item on novel noun generalization task",
+          "description": "Children's choices on each trial of the task will be measured. Correct responses are those to the target (prompted) item - for generalization this will be considered as the shape-matching item (and not choosing a color or material match)",
+          "timeFrame": "1 minute"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* between 17-30 months old\n\nExclusion Criteria:\n\n* diagnosed developmental delay or disorder\n* exposure to more than 25% of another language",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "17 Months",
+      "maximumAge": "30 Months",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Oklahoma State University",
+          "city": "Stillwater",
+          "state": "Oklahoma",
+          "zip": "74078",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.11561,
+            "lon": -97.05837
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Studies proposed will be registered under the Open Science Framework (OSF) and resulting findings shared with the academic community through open science initiatives, including OSF and the sharing of videos (when permission is granted) on Databrary.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ANALYTIC_CODE"
+      ],
+      "timeFrame": "After completion of the project and for the duration allowed by the IRB.",
+      "accessCriteria": "Databrary authorized user"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

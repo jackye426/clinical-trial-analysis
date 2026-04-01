@@ -1,0 +1,764 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02345330",
+      "orgStudyIdInfo": {
+        "id": "OMS-I130"
+      },
+      "organization": {
+        "fullName": "OncoSec Medical Incorporated",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Trial of pIL-12 Electroporation in Squamous Cell Carcinoma of the Head and Neck (IL12HNSCC)",
+      "officialTitle": "A Multicenter Phase II Trial of Intratumoral pIL-12 Electroporation in Treatment-Refractory Metastatic and Unresectable SCC of the Head and Neck"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to company resource constraints",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-05-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-11-14",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-11-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-01-19",
+      "studyFirstSubmitQcDate": "2015-01-23",
+      "studyFirstPostDateStruct": {
+        "date": "2015-01-26",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2017-11-27",
+      "resultsFirstSubmitQcDate": "2017-12-31",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-01-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-05-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-05-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "OncoSec Medical Incorporated",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will assess the safety and effectiveness of ImmunoPulse IL-12® in treatment-refractory metastatic and unresectable squamous cell carcinoma of the head and neck (HNSCC). ImmunPulseIL12® is the combination of intrtumoral interleukin-12 gene (also known as tavokinogene telseplasmid \\[tavo\\]) and in vivo electroporation-mediated plasmid deoxyribonucleic acid \\[DNA\\] vaccine therapy (tavo-EP) administered using the OncoSec Medical System (OMS). Intratumoral tavo is a gene therapy approach to directly induce a pro-inflammatory response within a tumor to initiate and/or enhance anti-tumor immunity."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Head and Neck Squamous Cell Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Tavokinogene Telseplasmid (tavo) Electroporation (EP)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles.",
+          "interventionNames": [
+            "Biological: Tavokinogene Telseplasmid (tavo)",
+            "Device: OncoSec Medical System (OMS)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Tavokinogene Telseplasmid (tavo)",
+          "description": "Patients received intratumoral injection(s) of tavo.",
+          "armGroupLabels": [
+            "Tavokinogene Telseplasmid (tavo) Electroporation (EP)"
+          ],
+          "otherNames": [
+            "pIL-12",
+            "IL-12 gene",
+            "plasmid DNA encoding human interleukin-12",
+            "plasmid IL-12",
+            "interleukin-12 gene"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "OncoSec Medical System (OMS)",
+          "description": "Electroporation via OMS was performed immediately following intratumoral injection of tavo. A sterile applicator containing 6 stainless steel electrodes arranged in a circle were placed around the tumor. The applicator was connected to the OMS power supply and six pulses were administered to each tumor lesion at the approximate point of tavo injection.",
+          "armGroupLabels": [
+            "Tavokinogene Telseplasmid (tavo) Electroporation (EP)"
+          ],
+          "otherNames": [
+            "MedPulser"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Best Overall Response Rate (BORR) by RECIST v1.1",
+          "description": "BORR is defined as the percentage of participants with evaluable lesions that achieved a complete response (CR) or partial response (PR) as assessed by the investigator using Response Evaluation Criteria In Solid Tumors (RECIST) version 1.1. CR: Disappearance of all target lesions, non-target lesions, no new lesions, and normalization of tumor marker level. PR: At least a 30% decrease in the sum of diameters of target lesions, no progression in non-target lesion, and no new lesions.",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "description": "An AE was any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product, medical treatment or procedure and which did not necessarily have to have had a causal relationship with this treatment. An adverse event could have, therefore, been any unfavorable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a medicinal product, medical treatment or procedure whether or not considered related to the medicinal product. An SAE was defined an any untoward medical occurrence that at any dosage resulted in one or more of the following: death, A life-threatening adverse event (real risk of dying), inpatient hospitalization or prolongation of existing hospitalization, persistent or significant disability/incapacity, congenital anomaly, required intervention to prevent permanent impairment of damage.",
+          "timeFrame": "From first study treatment to 30 days after the last study treatment (up to 14.5 months)"
+        },
+        {
+          "measure": "Best Overall Response Rate (BORR) by Immune-related Response Criteria (irRC)",
+          "description": "BORR is defined as the percentage of participants with evaluable lesions that achieved a complete response (CR) or partial response (PR) as assessed by the investigator using irRC criteria. CR: complete disappearance of all lesions (whether measurable or not) and the absence of new lesions for at least 4 weeks duration, confirmed by additional scan and visit 4 to 6 weeks after first documentation of CR. PR: ≥50% decrease in the product of the diameters from baseline.",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)"
+        },
+        {
+          "measure": "Regression Rate of Treated and Untreated Lesions",
+          "description": "The treated (injected, electroporated) lesion regression rate is defined as the percentage of patients who had at least one treated lesion that decreased in longest dimension by ≥ 30%. The untreated (non-injected, non-electroporated) lesion regression rate is defined as the percentage of patients who had at least one untreated lesion that decreased in longest dimension by ≥ 30%.",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)"
+        },
+        {
+          "measure": "Median Progression Free Survival (PFS)",
+          "description": "Progression free survival (PFS) time is defined as the duration between the date of treatment initiation (Study Day 1) to the first date of either disease progression at either local or any distant sites, or death from any cause. Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1), as a 20% increase in the sum of the longest diameter of target lesions, or a measurable increase in a non-target lesion, or the appearance of new lesions. Patients were censored at their date of last assessment, if they were alive and without evidence of disease progression.",
+          "timeFrame": "From start of study treatment weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)"
+        },
+        {
+          "measure": "Median Time to Progression (TTP)",
+          "description": "TTP is defined as the number of days between the treatment initiation date (Study Day 1) and the earliest date of documented disease progression as defined by RECIST 1.1 or death that is not associated with prior disease progression. Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1), as a 20% increase in the sum of the longest diameter of target lesions, or a measurable increase in a non-target lesion, or the appearance of new lesions.",
+          "timeFrame": "From start of study treatment weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)"
+        },
+        {
+          "measure": "Median Overall Survival (OS)",
+          "description": "Overall survival is defined as the time in days from the date of first study drug administration to the date of death.",
+          "timeFrame": "From the start of study treatment until death"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histological or cytological diagnosis of squamous cell carcinoma (SCC) of head and neck with American Joint Committee on Cancer (AJCC) Stage III, IVA or IVB and not amenable to surgical resection or locoregional radiation therapy with curative intent.\n2. Patients must have measurable disease as defined by Response Evaluation Criteria in Solid Tumors (RECIST v1.1).\n3. Patients must have at least one tumor accessible for intratumoral injection and EP on investigator's assessment.\n4. Patients must have at least one additional lesion (measurable by RECIST v1.1 or non-target) identified as a control untreated lesion to be left untreated and followed for response.\n5. Patients may have had prior chemotherapy or immunotherapy or radiation therapy. Any drug-related adverse events (AEs) identified during prior therapy must have been well-controlled (typically resolution to ≤ Grade 2), or resolved upon investigator review prior to initiation of the study therapy.\n6. Patients must have platinum-refractory disease defined as disease progression within 12 months platinum-based chemoradiation with curative intent or any disease progression on platinum-based chemotherapy in the absence of radiation.\n7. Age ≥ 18 years old.\n8. Patients must have agreed to a new biopsy of tumor (deemed accessible and safe for biopsy by the investigator's assessment) and allowing acquired tissue to be used for biomarker analysis. If the biopsied lesions were previously irradiated, they must demonstrate either radiographic or pathological evidence of recurrent or residual disease.\n9. No systemic antineoplastic therapy may have been received between the time of biopsy and the first administration of study treatment.\n10. Eastern Cooperative Oncology Group (ECOG) performance status 0-2.\n11. Life expectancy of at least 3 months.\n12. Adequate organ function.\n13. Female patient of childbearing potential has a negative pregnancy test within 14 days prior to the start of study drug.\n14. Women of child-bearing potential and men must agree to use adequate contraception.\n15. Able to give informed consent.\n\nExclusion Criteria:\n\n1. Prior therapy with IL-12 or prior gene therapy.\n2. Concurrent ongoing administration of systemic therapy (e.g. chemotherapy), or radiation therapy.\n3. Evidence of significant active infection (e.g., pneumonia, cellulitis, wound abscess, etc.) at time of study entry.\n4. Pregnant or breast-feeding women are excluded.\n5. Patients with electronic pacemakers or defibrillators are excluded.\n6. Significant disease or uncontrolled disease, i.e. cardiovascular renal, hepatic, endocrine, metabolic, neurologic; or other significant disease that would limit the patients ability to participate in the study as determined by the investigator or medical monitor.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UCSF Helen Diller Family Comprehensive Cancer Center",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "University of Chicago Medical Center",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60637",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Participants took part in the study at 2 investigative sites in the United States from 21 May 2015 to 14 November 2016.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+          "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Progressive Disease",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "All enrolled participants.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+          "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "4"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "52.8",
+                      "spread": "4.50"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Best Overall Response Rate (BORR) by RECIST v1.1",
+          "description": "BORR is defined as the percentage of participants with evaluable lesions that achieved a complete response (CR) or partial response (PR) as assessed by the investigator using Response Evaluation Criteria In Solid Tumors (RECIST) version 1.1. CR: Disappearance of all target lesions, non-target lesions, no new lesions, and normalization of tumor marker level. PR: At least a 30% decrease in the sum of diameters of target lesions, no progression in non-target lesion, and no new lesions.",
+          "populationDescription": "Due to early termination of the study BORR by RECIST v1.1 data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+          "description": "An AE was any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product, medical treatment or procedure and which did not necessarily have to have had a causal relationship with this treatment. An adverse event could have, therefore, been any unfavorable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a medicinal product, medical treatment or procedure whether or not considered related to the medicinal product. An SAE was defined an any untoward medical occurrence that at any dosage resulted in one or more of the following: death, A life-threatening adverse event (real risk of dying), inpatient hospitalization or prolongation of existing hospitalization, persistent or significant disability/incapacity, congenital anomaly, required intervention to prevent permanent impairment of damage.",
+          "populationDescription": "All enrolled participants.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From first study treatment to 30 days after the last study treatment (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "AEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Best Overall Response Rate (BORR) by Immune-related Response Criteria (irRC)",
+          "description": "BORR is defined as the percentage of participants with evaluable lesions that achieved a complete response (CR) or partial response (PR) as assessed by the investigator using irRC criteria. CR: complete disappearance of all lesions (whether measurable or not) and the absence of new lesions for at least 4 weeks duration, confirmed by additional scan and visit 4 to 6 weeks after first documentation of CR. PR: ≥50% decrease in the product of the diameters from baseline.",
+          "populationDescription": "Due to early termination of the study BORR by irRC data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Regression Rate of Treated and Untreated Lesions",
+          "description": "The treated (injected, electroporated) lesion regression rate is defined as the percentage of patients who had at least one treated lesion that decreased in longest dimension by ≥ 30%. The untreated (non-injected, non-electroporated) lesion regression rate is defined as the percentage of patients who had at least one untreated lesion that decreased in longest dimension by ≥ 30%.",
+          "populationDescription": "Due to early termination of the study regression rate data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Every 6 weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Progression Free Survival (PFS)",
+          "description": "Progression free survival (PFS) time is defined as the duration between the date of treatment initiation (Study Day 1) to the first date of either disease progression at either local or any distant sites, or death from any cause. Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1), as a 20% increase in the sum of the longest diameter of target lesions, or a measurable increase in a non-target lesion, or the appearance of new lesions. Patients were censored at their date of last assessment, if they were alive and without evidence of disease progression.",
+          "populationDescription": "Due to early termination of the study PFS data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From start of study treatment weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Time to Progression (TTP)",
+          "description": "TTP is defined as the number of days between the treatment initiation date (Study Day 1) and the earliest date of documented disease progression as defined by RECIST 1.1 or death that is not associated with prior disease progression. Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1), as a 20% increase in the sum of the longest diameter of target lesions, or a measurable increase in a non-target lesion, or the appearance of new lesions.",
+          "populationDescription": "Due to early termination of the study TTP data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From start of study treatment weeks until disease progression, death, withdrawal of consent or study termination (up to 14.5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Overall Survival (OS)",
+          "description": "Overall survival is defined as the time in days from the date of first study drug administration to the date of death.",
+          "populationDescription": "Due to early termination of the study overall survival data was not collected and reported.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From the start of study treatment until death",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+              "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "From first study treatment to 30 days after the last study treatment (up to 14.5 months)",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Tavokinogene Telseplasmid (Tavo) Electroporation (EP)",
+          "description": "Participants received tavo intratumorally followed immediately by electroporation (EP) on Days 1, 8, and 15 in a 6-week cycle for up to 9 cycles.",
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 4,
+          "otherNumAffected": 4,
+          "otherNumAtRisk": 4
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Tumour haemorrhage",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Injection site bruising",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Injection site haemorrhage",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Cellulitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Procedural pain",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Paraesthesia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        },
+        {
+          "term": "Skin lesion",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (19.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 4
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "LTE60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Sharron E Gargosky, Chief Clinical Regulatory Officer",
+        "organization": "OncoSec Medical Incorporated",
+        "email": "ClinicalTrialsInfo@OncoSec.com",
+        "phone": "+1 858-255-4729"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

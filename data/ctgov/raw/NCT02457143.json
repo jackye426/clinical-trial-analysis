@@ -1,0 +1,208 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02457143",
+      "orgStudyIdInfo": {
+        "id": "15-145"
+      },
+      "organization": {
+        "fullName": "Unity Health Toronto",
+        "class": "OTHER"
+      },
+      "briefTitle": "Comparing Methods of Recall for Cancer Screening in Primary Care: a Pragmatic Clinical Trial",
+      "officialTitle": "Comparing Methods of Recall for Cancer Screening in Primary Care: a Pragmatic Randomized Clinical Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-07"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-05-27",
+      "studyFirstSubmitQcDate": "2015-05-28",
+      "studyFirstPostDateStruct": {
+        "date": "2015-05-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-10-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-10-17",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Unity Health Toronto",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized trial aims to understand how effective a reminder letter is compared to a reminder phone call in improving breast, cervical and colorectal cancer screening rates and reducing screening disparities."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Early Detection of Cancer",
+        "Cancer",
+        "Socioeconomic Status"
+      ],
+      "keywords": [
+        "recall",
+        "income-related disparities",
+        "cancer screening"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SCREENING",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 5270,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Letter",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will receive a reminder letter signed by their family physician which indicates which cancer screening tests they are overdue for and encourages them to book an appointment for screening.",
+          "interventionNames": [
+            "Behavioral: Letter"
+          ]
+        },
+        {
+          "label": "Phone call",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will receive a phone call from a member of the practice staff. The call will inform them about which cancer screening tests they are overdue for and will encourage them to book an appointment for screening.",
+          "interventionNames": [
+            "Behavioral: Phone call"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Letter",
+          "armGroupLabels": [
+            "Letter"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Phone call",
+          "armGroupLabels": [
+            "Phone call"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The proportion of patients in each arm who go on to receive at least one screening test for which they are due",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "The proportion of patients in each arm who are due for breast, cervical and colorectal cancer screening who go on to receive those respective screening tests (female patients may be represented in the outcome calculation of more than one cancer screening",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The trial will include patients who are rostered to the family practice as of March 31, 2015, are eligible and overdue for cervical, breast and/or colorectal cancer screening and are verified by their primary care physician as needing recall.\n\nExclusion Criteria:\n\n* Patients will be excluded if their primary care physician noted they should not be recalled for screening or if the patient does not have both an address and a phone number on file.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "maximumAge": "74 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Aisha Lofters, MD PhD CCFP",
+          "affiliation": "Unity Health Toronto",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Tara Kiran, MD MSc CCFP",
+          "affiliation": "Unity Health Toronto",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "St. Michael's Hospital Academic Family Health Team",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5B1W8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D065822",
+          "term": "College Fraternities and Sororities"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009938",
+          "term": "Organizations"
+        },
+        {
+          "id": "D004472",
+          "term": "Health Care Economics and Organizations"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

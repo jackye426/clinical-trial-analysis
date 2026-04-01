@@ -1,0 +1,345 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04604678",
+      "orgStudyIdInfo": {
+        "id": "ALRx003"
+      },
+      "organization": {
+        "fullName": "AgelessRx",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Pilot Study Into the Use of Metformin and LDN for Patients With COVID-19",
+      "officialTitle": "Pilot Study Into the Use of Metformin and Low Dose Naltrexone (LDN) for Patients With Coronavirus Disease 2019 (COVID-19) - Assessment of Short and Long Term Effects"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-10",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Unable to recruit participants due to restrictive inclusion/exclusion criteria. Will update protocol with IRB \\& begin anew after approval.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-02",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2021-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-10-26",
+      "studyFirstSubmitQcDate": "2020-10-26",
+      "studyFirstPostDateStruct": {
+        "date": "2020-10-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-10-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-10-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "AgelessRx",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Study into the effects of daily use of metformin and low-dose naltrexone (LDN) for 4 weeks to reduce symptoms, disease severity, and recovery time from COVID-19.",
+      "detailedDescription": "The researchers will treat 40 patients with metformin (1500 mg/day) and LDN (4.5 mg/day) for 4 weeks to reduce symptoms, disease severity, and recovery time from COVID-19. These 40 patients will be compared with 40 control patients who will receive regular care. All patients will be asked to complete surveys at baseline and after 1, 2, and 4 weeks after initiation of treatment. The difference with baseline at each time point will be assessed. The surveys will assess COVID-19 symptoms severity."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Covid19"
+      ],
+      "keywords": [
+        "metformin",
+        "LDN",
+        "low dose naltrexone",
+        "COVID-19"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment with Metformin and LDN",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will be treated with 1500 mg/day of metformin and 4.5 mg/day of LDN for a total of 4 weeks.",
+          "interventionNames": [
+            "Drug: Metformin",
+            "Drug: Naltrexone"
+          ]
+        },
+        {
+          "label": "Regular health care comparison group",
+          "type": "NO_INTERVENTION",
+          "description": "Patients will receive regular health care and will serve as a control group."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Metformin",
+          "description": "Metformin at 1500 mg/day",
+          "armGroupLabels": [
+            "Treatment with Metformin and LDN"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Naltrexone",
+          "description": "Naltrexone at 4.5 mg/day (LDN)",
+          "armGroupLabels": [
+            "Treatment with Metformin and LDN"
+          ],
+          "otherNames": [
+            "LDN"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Reduction of COVID-19 symptoms after 1 week of treatment with metformin and LDN",
+          "description": "Reduction in COVID-19 symptoms as measured with the COVID-19 Symptoms Severity Scale. The scale has a minimum score of 0 and a maximum of 24, with values ranging from 4-11 are considered 'mild symptoms', scores ranging 12-19 are considered 'moderate', and scores 20-24 are considered 'severe'.",
+          "timeFrame": "1 week"
+        },
+        {
+          "measure": "Reduction of COVID-19 symptoms after 2 weeks of treatment with metformin and LDN",
+          "description": "Reduction in COVID-19 symptoms as measured with the COVID-19 Symptoms Severity Scale. The scale has a minimum score of 0 and a maximum of 24, with values ranging from 4-11 are considered 'mild symptoms', scores ranging 12-19 are considered 'moderate', and scores 20-24 are considered 'severe'.",
+          "timeFrame": "2 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Reduction in recovery time from COVID-19",
+          "description": "Reduction in the number of days with symptoms due to COVID-19 upon treatment with metformin and LDN, compared to placebo group",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Reduction in hospitalizations",
+          "description": "Reduction in the number of patients being hospitalized due to COVID-19 upon treatment with metformin and LDN, compared to placebo group",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Reduction in requirement of additional treatment due to COVID-19",
+          "description": "Reduction in the number of patients requiring additional treatment for COVID-19 upon treatment with metformin and LDN, compared to placebo group",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Reduction in mortality",
+          "description": "Reduction in the number of mortality cases due to COVID-19 upon treatment with metformin and LDN, compared to placebo group",
+          "timeFrame": "4 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 30-70\n* Any sex\n* Any ethnicity\n* Adequate cognitive function to be able to give informed consent\n* Technologically competent to complete web forms and perform video calls with the PI\n* Positive PCR (polymerase chain reaction) test result for SARS-CoV-2 (severe acute respiratory syndrome coronavirus 2) within the last 10 days\n* At least two COVID-19 symptoms as assessed by laboratory or patient self-reporting started within the last 3 days\n* Willing to fill out regular questionnaires\n* Willing to take metformin and LDN\n\nExclusion Criteria:\n\n* Clinically significant hepatic, renal, or cardiac impairment (as determined by previous clinical judgement)\n* Hypoglycemia\n* Currently on drugs for COVID-19\n* Hospitalization for COVID-19\n* (Suspected) pregnancy or breastfeeding\n* Active cancer\n* Uncontrolled mental health issues\n* On any medication with major interactions with metformin or LDN\n* Taking opioid analgesics, or being treated for opioid addiction/recovery\n* Opioid dependence or withdrawal syndrome\n* Known sensitivity to metformin or naltrexone\n* Current users of metformin or naltrexone",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "30 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sajad Zalzala, MD",
+          "affiliation": "AgelessRx",
+          "role": "STUDY_DIRECTOR"
+        },
+        {
+          "name": "Sajad Zalzala, MD",
+          "affiliation": "AgelessRx",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "AgelessRx",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "zip": "48104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008687",
+          "term": "Metformin"
+        },
+        {
+          "id": "D009271",
+          "term": "Naltrexone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001645",
+          "term": "Biguanides"
+        },
+        {
+          "id": "D006146",
+          "term": "Guanidines"
+        },
+        {
+          "id": "D000578",
+          "term": "Amidines"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D009270",
+          "term": "Naloxone"
+        },
+        {
+          "id": "D009019",
+          "term": "Morphinans"
+        },
+        {
+          "id": "D053610",
+          "term": "Opiate Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D006572",
+          "term": "Heterocyclic Compounds, Bridged-Ring"
+        },
+        {
+          "id": "D006576",
+          "term": "Heterocyclic Compounds, 4 or More Rings"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D010616",
+          "term": "Phenanthrenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

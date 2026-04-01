@@ -1,0 +1,275 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03506958",
+      "orgStudyIdInfo": {
+        "id": "20170277"
+      },
+      "organization": {
+        "fullName": "University Medical Center Groningen",
+        "class": "OTHER"
+      },
+      "briefTitle": "Patient Satisfaction in Treatment of Non-complex Fractures and Dislocations in Hospitals vs General Practitioners",
+      "officialTitle": "Patient Satisfaction in Treatment of Non-complex Fractures and Dislocations in Hospitals Versus in General Practitioners in the Netherlands: Prospective Cohort Study Protocol"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-09-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-10-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-10-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-04-07",
+      "studyFirstSubmitQcDate": "2018-04-13",
+      "studyFirstPostDateStruct": {
+        "date": "2018-04-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-05-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-05-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "dr. T. Verbeek",
+        "investigatorTitle": "Post-doc researcher",
+        "investigatorAffiliation": "University Medical Center Groningen"
+      },
+      "leadSponsor": {
+        "name": "University Medical Center Groningen",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Antonius Hospital Sneek",
+          "class": "UNKNOWN"
+        },
+        {
+          "name": "Innovatiefonds De Friesland Zorgverzekeraar (DFZ)",
+          "class": "UNKNOWN"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Treatment of fractures and dislocations are generally organized in the hospital setting. However, equal care for patients with non-complex fractures or dislocations may be provided in general practices. While substitution of trauma care from the secondary to the primary care setting is stimulated by the government and insurers, it is unknown what the patient satisfaction level is and which determinants affect this patient satisfaction. Therefore, the primary objective of this study is to determine the effect of treatment in a general practice on patient satisfaction compared to treatment in a hospital. The secondary objectives include assessments in quality of life, patient-reported outcomes and cost-effectiveness. Besides, results will be discussed using a small focus group consisting of patients (n=15 per group) and healthcare providers."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Fractures, Bone",
+        "Dislocations"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 117,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "General Practice",
+          "description": "Hundred patients with an X-ray confirmed diagnosis of a non-complex fracture or dislocation and planned to be treated in the general practice Zorgplein Lemmer.",
+          "interventionNames": [
+            "Procedure: Standard trauma care"
+          ]
+        },
+        {
+          "label": "Hospital",
+          "description": "Hundred patients with an X-ray confirmed diagnosis of a non-complex fracture or dislocation and planned to be treated in the Antonius Hospital Sneek.",
+          "interventionNames": [
+            "Procedure: Standard trauma care"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Standard trauma care",
+          "description": "In both groups, all procedures and management will be done according to the hospital's standard of care.",
+          "armGroupLabels": [
+            "General Practice",
+            "Hospital"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Patient satisfaction",
+          "description": "Patient satisfaction measured using the Patient Satisfaction Questionnaire Short Form (PSQ-18)",
+          "timeFrame": "12 weeks after treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Patient satisfaction",
+          "description": "Patient satisfaction measured using the Patient Satisfaction Questionnaire Short Form (PSQ-18)",
+          "timeFrame": "1 week and 6 weeks after treatment"
+        },
+        {
+          "measure": "Complications of treatment",
+          "description": "Assessment of treatment complications",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "Pain score",
+          "description": "Assessment of pain score using a visual-analogue scale (VAS)",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "Physical functioning",
+          "description": "Physical functioning according to the 12-item World Health Organisation (WHO) Disability Assessment Schedule II",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "Limitations in functions of upper extremities (if applicable)",
+          "description": "Limitations in functions of upper extremities according to the Disabilities of the Arm, Shoulder and Hand (DASH) questionnaire",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "General health status",
+          "description": "General health status according to the General Health Questionnaire (GHQ)",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "Quality of life",
+          "description": "Quality of life using the EuroQol (EQ5D) questionnaire",
+          "timeFrame": "12 weeks after treatment"
+        },
+        {
+          "measure": "Time consumption",
+          "description": "Time consumption (waiting time, treatment time, travelling time)",
+          "timeFrame": "1 week, 6 weeks, and 12 weeks after treatment"
+        },
+        {
+          "measure": "Costs",
+          "description": "Costs of treatment",
+          "timeFrame": "12 weeks after treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* X-ray confirmed diagnosis of a non-complex fracture or dislocation, which can be treated in the primary care setting according to the treatment protocol.\n* Ability of the patient or assigned representative to understand the content of the patient information/informed consent form.\n* Signed and dated written informed consent. Parents of patients of age 12-17 must provide a signed and dated written informed consent as well.\n\nExclusion Criteria:\n\n* Patients of age 11 years and younger.\n* Patients presenting outside ordinary business hours.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Two hundred patients with an X-ray confirmed diagnosis of a non-complex fracture or dislocation and planned to be treated in either the general practice Zorgplein Lemmer or Antonius Hospital Sneek will be recruited, 100 per center.",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "General Practice Zorgplein Lemmer",
+          "city": "Lemmer",
+          "state": "Provincie Friesland",
+          "zip": "8531EB",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.84618,
+            "lon": 5.70912
+          }
+        },
+        {
+          "facility": "Antonius Hospital Sneek",
+          "city": "Sneek",
+          "state": "Provincie Friesland",
+          "zip": "8601 ZK",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 53.03297,
+            "lon": 5.6589
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "30782924",
+          "type": "DERIVED",
+          "citation": "Verbeek T, Arentsen H, Breet EJ, Kuipers MM, Lubbert PHW, Burger H. Patient satisfaction in treatment of non-complex fractures and dislocations in general practice in the Netherlands: prospective cohort study protocol. BMJ Open. 2019 Feb 19;9(2):e025046. doi: 10.1136/bmjopen-2018-025046."
+        }
+      ]
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2017-05-05",
+          "uploadDate": "2018-04-13T06:24",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 177028
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D050723",
+          "term": "Fractures, Bone"
+        },
+        {
+          "id": "D004204",
+          "term": "Joint Dislocations"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        },
+        {
+          "id": "D007592",
+          "term": "Joint Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,830 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05343585",
+      "orgStudyIdInfo": {
+        "id": "PBRC 2022-011"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "T32DK064584",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/T32DK064584"
+        }
+      ],
+      "organization": {
+        "fullName": "Pennington Biomedical Research Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Validity of an AI-based Program to Identify Foods and Estimate Food Portion Size",
+      "officialTitle": "Testing the Validity of an Artificial Intelligence-based Program to Identify Foods and Estimate Food Portion Size Among Adults, a Pilot Study",
+      "acronym": "PortionSizeAI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-04-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-06-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-04-12",
+      "studyFirstSubmitQcDate": "2022-04-18",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-25",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-08-24",
+      "resultsFirstSubmitQcDate": "2023-11-14",
+      "resultsFirstPostDateStruct": {
+        "date": "2023-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-11-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-11-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Chloe",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Pennington Biomedical Research Center"
+      },
+      "leadSponsor": {
+        "name": "Pennington Biomedical Research Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to test the accuracy of the Nutrition Artificial Intelligence in the Openfit app during meals in a controlled laboratory setting",
+      "detailedDescription": "For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods plated in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Nutrition Assessment"
+      ],
+      "keywords": [
+        "Nutrition Assessment"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Experimental",
+          "type": "EXPERIMENTAL",
+          "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app",
+          "interventionNames": [
+            "Device: PortionSize AI"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "PortionSize AI",
+          "description": "For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided in the laboratory. Meals will be simulated, and participants will not consume the foods provided.",
+          "armGroupLabels": [
+            "Experimental"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Identification of Food Plated Using the Openfit Mobile App",
+          "description": "Agreement surrounding identification of food and beverages provided compared with known identification, at the item level, and across all items where identification is determined by: 1) Nutrition AI without correction (automated), 2) Nutrition AI with user correction (semi-automated)\n\nFor a food identified through the Nutrition AI to be considered an exact food match, the name of the food identified must match or be a close match to the food served. For example, a fruit cocktail identified as a fruit salad is an acceptable match. Proportions will be used to assess whether the percentage of food items plated that were correctly identified by Nutrition AI is different to the percentage of foods correctly identified by a criterion method (human rater). Descriptive data will also be used to describe the frequency at which food plated was correctly identified for all food items across all participants. In total there was 255 food items tested across all participants.",
+          "timeFrame": "One study visit of ~2 hours"
+        },
+        {
+          "measure": "Portion Size Estimation (kcal) of Food Plated Using the Openfit Mobile App",
+          "description": "Error between mean estimates of food plated (kcal) and known food plated (kcal), determined by: 1) Nutrition AI without user correction (automated), 2) Nutrition AI with user correction (semi-automated)\n\nMean error and Bland-Altman analysis will be performed to determine errors in estimation of food plated from the Nutrition AI compared to estimations from the criterion measure (weighed food).",
+          "timeFrame": "One study visit of ~2 hours"
+        },
+        {
+          "measure": "User Satisfaction of the Openfit Mobile App for Recording Food Plated",
+          "description": "After completing assessment of food plated, participants will complete a user satisfaction survey (USS). The USS was adapted from a previous version used to assess the usability of a mobile application for dietary assessment. The USS includes five quantitative questions and three open response questions. The quantitative questions will each be scored using a 6-point Likert scale, with 1 being the lowest and worst score, and 6 being the highest and best score.\n\nData for each of the five quantitative responses in the USS will be averaged across participants and presented separately as mean (SD). Open responses will be evaluated using qualitative methods to identify common themes.",
+          "timeFrame": "One study visit of ~2 hours"
+        },
+        {
+          "measure": "Usability of the Openfit Mobile App for Recording Food Plated",
+          "description": "Participants will complete the Computer Usability Satisfaction Questionnaire (CSUQ). The CSUQ is frequently used to assess the usability of mobile applications. The CSUQ consists of 19 questions, each scored using a 7-point Likert scale (with 1 being the lowest and best score and 7 being the highest and worst score) and participants will rate satisfaction, usefulness, information quality, and interface quality of the Openfit app. The average of these 19 questions (1 being the best average score and 7 being the worst average score) provides an overall usability score.",
+          "timeFrame": "One study visit of ~2 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female\n* Aged 18-62 years\n* Self-reported body mass index (BMI) 18.5-50 kg/m2\n\nExclusion Criteria:\n\n* Any condition or circumstance that could impede study completion\n* Unfamiliar with or not able to use an iPhone",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "62 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Chloe P Lozano, PhD",
+          "affiliation": "Pennington Biomedical Research Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Pennington Biomedical Research Center",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "zip": "70808",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.44332,
+            "lon": -91.18747
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "38026571",
+          "type": "DERIVED",
+          "citation": "Lozano CP, Canty EN, Saha S, Broyles ST, Beyl RA, Apolzan JW, Martin CK. Validity of an Artificial Intelligence-Based Application to Identify Foods and Estimate Energy Intake Among Adults: A Pilot Study. Curr Dev Nutr. 2023 Sep 29;7(11):102009. doi: 10.1016/j.cdnut.2023.102009. eCollection 2023 Nov."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "Any identifiers might be removed from the participants identifiable information and after such removal, the information could be used for future research studies or given to another investigator for future research without additional informed consent from the subject or legally authorized representative."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Experimental",
+          "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Experimental",
+          "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "35.0",
+                      "spread": "9.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "17"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "17"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Education",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Some College or Bachelor's Degree",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "Postgraduate degree",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Employment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Full time",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "22"
+                    }
+                  ]
+                },
+                {
+                  "title": "Part time",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Body Mass Index",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m^2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24.6",
+                      "spread": "4.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Identification of Food Plated Using the Openfit Mobile App",
+          "description": "Agreement surrounding identification of food and beverages provided compared with known identification, at the item level, and across all items where identification is determined by: 1) Nutrition AI without correction (automated), 2) Nutrition AI with user correction (semi-automated)\n\nFor a food identified through the Nutrition AI to be considered an exact food match, the name of the food identified must match or be a close match to the food served. For example, a fruit cocktail identified as a fruit salad is an acceptable match. Proportions will be used to assess whether the percentage of food items plated that were correctly identified by Nutrition AI is different to the percentage of foods correctly identified by a criterion method (human rater). Descriptive data will also be used to describe the frequency at which food plated was correctly identified for all food items across all participants. In total there was 255 food items tested across all participants.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_UNITS",
+          "unitOfMeasure": "Food items",
+          "timeFrame": "One study visit of ~2 hours",
+          "typeUnitsAnalyzed": "Food items",
+          "denomUnitsSelected": "Food items",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental",
+              "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            },
+            {
+              "units": "Food items",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "255"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Food items that were automatically identified as an exact match across all participants.",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "118"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Food items that were semi-automatically identified as an exact match across all participants.",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "221"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Portion Size Estimation (kcal) of Food Plated Using the Openfit Mobile App",
+          "description": "Error between mean estimates of food plated (kcal) and known food plated (kcal), determined by: 1) Nutrition AI without user correction (automated), 2) Nutrition AI with user correction (semi-automated)\n\nMean error and Bland-Altman analysis will be performed to determine errors in estimation of food plated from the Nutrition AI compared to estimations from the criterion measure (weighed food).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "kcal",
+          "timeFrame": "One study visit of ~2 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental",
+              "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Energy of weighed meals.",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "577",
+                      "spread": "150"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Energy of automated estimates",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "826",
+                      "spread": "490"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Energy of semi-automated estimates",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "769",
+                      "spread": "445"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "User Satisfaction of the Openfit Mobile App for Recording Food Plated",
+          "description": "After completing assessment of food plated, participants will complete a user satisfaction survey (USS). The USS was adapted from a previous version used to assess the usability of a mobile application for dietary assessment. The USS includes five quantitative questions and three open response questions. The quantitative questions will each be scored using a 6-point Likert scale, with 1 being the lowest and worst score, and 6 being the highest and best score.\n\nData for each of the five quantitative responses in the USS will be averaged across participants and presented separately as mean (SD). Open responses will be evaluated using qualitative methods to identify common themes.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "One study visit of ~2 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental",
+              "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "How satisfied are you with the app for identifying the food provided?",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.1",
+                      "spread": "1.3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How satisfied are you with the app for estimating the amount of food provided?",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.0",
+                      "spread": "1.5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How easy was it to use the app to identify the food provided?",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.2",
+                      "spread": "1.4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How easy was it to use the app for estimating the amount of food provided?",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.0",
+                      "spread": "1.6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How much did the training help prepare you for using the app?",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.5",
+                      "spread": "0.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Usability of the Openfit Mobile App for Recording Food Plated",
+          "description": "Participants will complete the Computer Usability Satisfaction Questionnaire (CSUQ). The CSUQ is frequently used to assess the usability of mobile applications. The CSUQ consists of 19 questions, each scored using a 7-point Likert scale (with 1 being the lowest and best score and 7 being the highest and worst score) and participants will rate satisfaction, usefulness, information quality, and interface quality of the Openfit app. The average of these 19 questions (1 being the best average score and 7 being the worst average score) provides an overall usability score.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "One study visit of ~2 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental",
+              "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.4",
+                      "spread": "0.22"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Over 1 study visit of approximately 2 hours.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Experimental",
+          "description": "* Training and use of Openfit\n* Using the app to estimate food intake from simulated meals in a laboratory at PBRC or LSU (participants will not eat food during the meals)\n* Rating the usability and satisfaction of the app\n\nPortionSize AI: For this pilot study, using a convenience sample, the investigators will recruit up to 25 adults to use the Nutrition AI technology in Openfit to identify and estimate portion size of foods provided and simulated plate waste, and food intake in a laboratory setting at Pennington Biomedical Research Center (PBRC) and/or Louisiana State University (LSU). Laboratory members within the Ingestive Behavioral Laboratory will also test the ability of Nutrition AI to identify foods and to quantify foods provided, plate waste and food intake, in the laboratory. Meals will be simulated, and participants will not consume the foods provided.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Chloe Panizza Lozano",
+        "organization": "Pennington Biomedical Research Center",
+        "email": "cpanizza@hawaii.edu",
+        "phone": "(225) 763-2500"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2022-04-08",
+          "uploadDate": "2023-08-24T00:17",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 188250
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": true
+}

@@ -1,0 +1,257 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04506918",
+      "orgStudyIdInfo": {
+        "id": "00007318 - abc"
+      },
+      "organization": {
+        "fullName": "Johns Hopkins Bloomberg School of Public Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "Comparison of SMS and IVR Surveys in Tanzania",
+      "officialTitle": "Comparison of Short Message Service (SMS) and Interactive Voice Response (IVR) Mobile Phone Surveys for Non-communicable Disease Risk Factor Surveillance in Tanzania"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-04-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-04-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-08-07",
+      "studyFirstSubmitQcDate": "2020-08-07",
+      "studyFirstPostDateStruct": {
+        "date": "2020-08-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-04-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-04-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Johns Hopkins Bloomberg School of Public Health",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Ifakara Health Institute",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study focuses on mechanisms to adapt the performance of interactive voice response (IVR) and short message service (SMS) surveys conducted in low-and middle-income (LMIC) setting (Tanzania) and evaluates how the two survey modalities (IVR and SMS) affect survey metrics, including response, completion and attrition rates.",
+      "detailedDescription": "Using random digit dialing (RDD) sampling technique, participants will be randomized to one of two arms : 1) IVR or 2) SMS. Participants in the first study arm will receive an IVR survey. Participants in the second study arm will receive a SMS survey. The IVR and SMS questionnaires contain a set of demographic questions and one non-communicable disease (NCD) module (alcohol, or tobacco, or diet, or physical activity, or blood pressure and diabetes). We will examine contact, response, refusal and cooperation rates and demographic representativeness by each study arm."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Surveys and Questionnaires",
+        "Noncommunicable Diseases"
+      ],
+      "keywords": [
+        "mobile phone surveys",
+        "interactive voice response",
+        "short message service"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Participants will be randomized to one of two arms : 1) IVR or 2) SMS. Participants in the first study arm will receive an IVR survey. Participants in the second study arm will receive a SMS survey.",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 6483,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "IVR survey",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive an IVR survey",
+          "interventionNames": [
+            "Other: IVR survey"
+          ]
+        },
+        {
+          "label": "SMS survey",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive an SMS survey",
+          "interventionNames": [
+            "Other: SMS survey"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "IVR survey",
+          "description": "Participants will receive an IVR survey",
+          "armGroupLabels": [
+            "IVR survey"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "SMS survey",
+          "description": "Participants will receive a SMS survey",
+          "armGroupLabels": [
+            "SMS survey"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cooperation Rate #1",
+          "description": "As defined by American Association for Public Opinion Research, cooperation rate is defined as I/(I+P+R) where I is the number of participants with complete interviews, P is the number of participants with partial interviews, and R is the number of participants with refusals and breakoffs.",
+          "timeFrame": "Through study completion, an average of one month"
+        },
+        {
+          "measure": "Response Rate #4",
+          "description": "As defined by American Association for Public Opinion Research, response rate is defined as (I+P)/(I+P+R+eU) where I is the number of participants with complete interviews, P is the number of participants with partial interviews, R is the number of participants with refusals and breakoffs, and eU is the estimated eligible proportion of unknowns",
+          "timeFrame": "Through study completion, an average of one month"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Refusal Rate #2",
+          "description": "As defined by American Association for Public Opinion Research, refusal rate is defined as (R)/(I+P+R+eU) where R is the number of participants with refusals and breakoffs, I is the number of participants with complete interviews, P is the number of participants with partial interviews, and eU is the estimated eligible proportion of unknowns",
+          "timeFrame": "Through study completion, an average of one month"
+        },
+        {
+          "measure": "Contact Rate #2",
+          "description": "As defined by American Association for Public Opinion Research, contact rate is defined as (I+P+R)/(I+P+R+eU) where I is the number of participants with complete interviews, P is the number of participants with partial interviews, R is the number of participants with refusals and breakoffs, and eU is the estimated eligible proportion of unknowns",
+          "timeFrame": "Through study completion, an average of one month"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Access to a mobile phone\n* Greater or equal to 18 years of age\n* Conversant in the Swahili language\n\nExclusion Criteria:\n\n* Less than 18 years of age",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Dustin Gibson, PhD",
+          "affiliation": "Johns Hopkins University Bloomberg School of Public Health",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Honorati Masanja, PhD",
+          "affiliation": "Ifakara Health Institute",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Ifakara Health Institute",
+          "city": "Dar es Salaam",
+          "country": "Tanzania",
+          "geoPoint": {
+            "lat": -6.82349,
+            "lon": 39.26951
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "28476729",
+          "type": "BACKGROUND",
+          "citation": "Gibson DG, Pariyo GW, Wosu AC, Greenleaf AR, Ali J, Ahmed S, Labrique AB, Islam K, Masanja H, Rutebemberwa E, Hyder AA. Evaluation of Mechanisms to Improve Performance of Mobile Phone Surveys in Low- and Middle-Income Countries: Research Protocol. JMIR Res Protoc. 2017 May 5;6(5):e81. doi: 10.2196/resprot.7534."
+        },
+        {
+          "pmid": "28476725",
+          "type": "BACKGROUND",
+          "citation": "Gibson DG, Pereira A, Farrenkopf BA, Labrique AB, Pariyo GW, Hyder AA. Mobile Phone Surveys for Collecting Population-Level Estimates in Low- and Middle-Income Countries: A Literature Review. J Med Internet Res. 2017 May 5;19(5):e139. doi: 10.2196/jmir.7428."
+        },
+        {
+          "pmid": "28476724",
+          "type": "BACKGROUND",
+          "citation": "Gibson DG, Farrenkopf BA, Pereira A, Labrique AB, Pariyo GW. The Development of an Interactive Voice Response Survey for Noncommunicable Disease Risk Factor Estimation: Technical Assessment and Cognitive Testing. J Med Internet Res. 2017 May 5;19(5):e112. doi: 10.2196/jmir.7340."
+        },
+        {
+          "pmid": "28476722",
+          "type": "BACKGROUND",
+          "citation": "Hyder AA, Wosu AC, Gibson DG, Labrique AB, Ali J, Pariyo GW. Noncommunicable Disease Risk Factors and Mobile Phones: A Proposed Research Agenda. J Med Internet Res. 2017 May 5;19(5):e133. doi: 10.2196/jmir.7246."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000073296",
+          "term": "Noncommunicable Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

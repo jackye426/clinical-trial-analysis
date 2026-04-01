@@ -1,0 +1,213 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04345536",
+      "orgStudyIdInfo": {
+        "id": "CovidRegOUH"
+      },
+      "organization": {
+        "fullName": "Oslo University Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Prospective Quality Register of Patients With Confirmed Covid-19 at Oslo University Hospital",
+      "officialTitle": "Prospective Quality Register of Patients With Confirmed Covid-19 at Oslo University Hospital",
+      "acronym": "CovidRegOUH"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-03-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-01-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-11-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-04-05",
+      "studyFirstSubmitQcDate": "2020-04-12",
+      "studyFirstPostDateStruct": {
+        "date": "2020-04-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-11-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-11-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Aleksander Rygh Holten",
+        "investigatorTitle": "MD",
+        "investigatorAffiliation": "Oslo University Hospital"
+      },
+      "leadSponsor": {
+        "name": "Oslo University Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Covid-19 is a recently emerging infectious disease with a very large impact on health care world-wide. The disease is still poorly described. It is an urgent need for better clinical characteristics. A prospective, quality register is therefore established for increasing the knowledge about the disease, the covid patients and the prognosis.",
+      "detailedDescription": "All patient hospitalized at Oslo University Hospital, Ullevål, is prospectively registered in the approved quality register. Background, clinical and paraclinical data is harvested and registered, as well as treatment and mortality."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "COVID-19"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "1 Year",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 2519,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patients hospitalized with confirmed Covid-19",
+          "description": "All patients hospitalized with confirmed Covid-19"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Mortality",
+          "description": "Mortality in hospitalized covid patients",
+          "timeFrame": "3 month"
+        },
+        {
+          "measure": "Severe disease",
+          "description": "Number of patients with severe disease",
+          "timeFrame": "2 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed covid-19\n* hospitalized\n\nExclusion Criteria:\n\n* None",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Hospitalized patients in a secondary and tertiary care University Hospital.",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Kristian Tonby, MD",
+          "affiliation": "Oslo University Hospital",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Oslo University Hospital",
+          "city": "Oslo",
+          "zip": "0424",
+          "country": "Norway",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "33403367",
+          "type": "DERIVED",
+          "citation": "Holten AR, Nore KG, Tveiten CEVWK, Olasveengen TM, Tonby K. Predicting severe COVID-19 in the Emergency Department. Resusc Plus. 2020 Dec;4:100042. doi: 10.1016/j.resplu.2020.100042. Epub 2020 Oct 21."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,234 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05188664",
+      "orgStudyIdInfo": {
+        "id": "LM302-01-201"
+      },
+      "organization": {
+        "fullName": "LaNova Medicines Limited",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of LaNova Medicines(LM)-302 in Combination With Toripalimab in Patients With Advanced Solid Tumors",
+      "officialTitle": "A Phase I/II, Open-Label, Multiple Centre Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Immunogenicity and Preliminary Efficacy of LM- 302 in Combination With Toripalimab in Patients With Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-05-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-11-14",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-11-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-12-08",
+      "studyFirstSubmitQcDate": "2021-12-27",
+      "studyFirstPostDateStruct": {
+        "date": "2022-01-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "LaNova Australia Pty Limited",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "A Phase I/II, Open-Label, Multiple Centre Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Immunogenicity and Preliminary Efficacy of LM- 302 in Combination with Toripalimab in Patients with Advanced Solid Tumors",
+      "detailedDescription": "This is a study of LM-302 in combination with toripalimab in patients with advanced solid tumors .The study includes phase I (dose escalation) and phase II (dose expansion). All participants enrolled in the study will be administered every 3 weeks (1 cycle=21 days) with a dose of LM-302 intravenous infusion followed by toripalimab intravenous infusion on day 1 until meet the criteria of treatment discontinuation or withdraw, whichever occurs earlier."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "This study includes two stages, Phase I (Dose escalation) which includes LM-302 monotherapy dose escalation (part Ia) and LM-302 in combination with Toripalimab therapy dose escalation (part Ib) and Phase II (Dose expansion).",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "LM-302 monotherapy dose escalation",
+          "type": "EXPERIMENTAL",
+          "description": "LM-302 monotherapy dose escalation (part Ia). Accelerated titration combined with traditional 3+3 design will be used for monotherapy dose escalation (part Ia).",
+          "interventionNames": [
+            "Drug: LM-302"
+          ]
+        },
+        {
+          "label": "LM-302 in combination therapy dose escalation",
+          "type": "EXPERIMENTAL",
+          "description": "LM-302 in combination therapy dose escalation (part Ib).Accelerated titration combined with traditional 3+3 design will be used for LM-302 in combination with fixed dose Toripalimab dose escalation (part Ib).",
+          "interventionNames": [
+            "Drug: LM-302",
+            "Drug: Toripalimab"
+          ]
+        },
+        {
+          "label": "LM-302 Dose Expansion",
+          "type": "EXPERIMENTAL",
+          "description": "SMC will select appropriate dose(s) and/or tumor types for dose expansion study.",
+          "interventionNames": [
+            "Drug: LM-302",
+            "Drug: Toripalimab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "LM-302",
+          "description": "LM-302 is given by intravenous (IV) infusion on day 1 every 3 weeks。",
+          "armGroupLabels": [
+            "LM-302 Dose Expansion",
+            "LM-302 in combination therapy dose escalation",
+            "LM-302 monotherapy dose escalation"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Toripalimab",
+          "description": "Toripalimab with a fixed dose is given by intravenous (IV) infusion on day 1 every 3 weeks.",
+          "armGroupLabels": [
+            "LM-302 Dose Expansion",
+            "LM-302 in combination therapy dose escalation"
+          ],
+          "otherNames": [
+            "Tuoyi"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "DLT",
+          "description": "To assess the safety and tolerability for LM-302 in combination with toripalimab in subjects with advanced solid tumors.",
+          "timeFrame": "Cycle 1 of each cohort. Duration of one cycle is 21 days"
+        },
+        {
+          "measure": "RP2D",
+          "description": "Obtain the recommended phase 2 dose (RP2D) for LM-302 in combination with toripalimab in subjects with advanced solid tumors.",
+          "timeFrame": "Up to 6 months"
+        },
+        {
+          "measure": "OBD",
+          "description": "Obtain the optimal biologic dose (OBD) for LM-302 in combination with toripalimab in subjects with advanced solid tumors.",
+          "timeFrame": "Up to 6 months"
+        },
+        {
+          "measure": "MTD",
+          "description": "Obtain the Maximum Tolerated Dose (MTD) for LM-302 in combination with toripalimab in subjects with advanced solid tumors.",
+          "timeFrame": "Up to 21 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subjects who are fully informed of the purpose, nature, method and possible adverse reactions of the study, and are willing to participate in the study and sign the informed consent form (ICF) prior to any procedure.\n2. Aged ≥18 years old when sign the ICF, male or female.\n3. Eastern Cooperative Oncology Group (ECOG) performance status of 0-1, and no deterioration within 2 weeks prior to the first dose.\n4. Life expectancy ≥ 3 months.\n5. Subjects must have histological or cytological confirmation of recurrent or refractory advanced solid tumors, and have progressed on standard therapy, or are intolerable for available standard therapy, or there is no available standard therapy.\n6. CLDN18.2 test should be performed for the enrolled subjects if the archived tumor tissue samples are available.\n7. At least one measurable lesion for phase II dose expansion, according to RECIST v1.1 as assessed by the investigator.\n8. Subjects must show appropriate organ and marrow function in laboratory examinations within 7 days prior to the first dose:\n\n   1. Bone marrow reserve: Platelet count (PLT) ≥ 90 × 109/L; Absolute neutrophil count (ANC) ≥ 1.5 × 109/L; Haemoglobin ≥ 9 g/dL, without receiving EPO, G-CSF, or GM-CSF within 14 days and blood transfusion including red blood cell and platelet transfusion in at least 7 days prior to first dose.\n   2. Coagulation function: INR ≤ 1.5; APTT ≤ 1.5 × ULN.\n   3. Liver function: Total bilirubin ≤ 1.5 × ULN (Subjects with Gilbert's Syndrome are allowed if total bilirubin ≤ 3 × ULN); AST and ALT ≤ 2.5 × ULN without liver metastases (≤ 5 × ULN if liver metastases are present); Albumin ≥ 2.5 g/dL.\n   4. Kidney function: Serum creatinine ≤ 1.5 × ULN, or creatinine clearance ≥ 50 mL/min.\n   5. Cardiac function: Left ventricular ejection fraction (LVEF) ≥ 50%; QT interval (QTcF) ≤ 480 ms.\n9. Subjects who are able to communicate well with investigators and understand and adhere to the requirements of this study.\n\nExclusion Criteria:\n\n1. Participate in any other clinical trial within 28 days prior to 1st dosing of investigational medicinal product (IMP).\n2. Subjects with anti-tumor treatment within 21 days prior to 1st dosing of IMP, including radiotherapy, chemotherapy, biotherapy, endocrine therapy and immunotherapy, etc. the following treatments have different time limits:\n\n   1. Local small-scale palliative radiotherapy (bone metastasis radiotherapy to control pain) within 14 days prior to 1st dosing.\n   2. Oral anti-tumor therapy, including fluorouracil antitumor drugs and small molecular targeted drugs, etc. within 14 days or 5 half-lives of the drug (whichever is longer) prior to 1st dosing.\n   3. Traditional herbal medicine with anti-tumor indication within 14 days prior to 1st dosing.\n   4. Nitrosourea or Mitomycin C within 42 days prior to 1st dosing.\n3. Subjects who experienced grade 3 or higher hypersensitivity to the treatment that contains monoclonal antibody, e.g., monoclonal antibody therapy, ADC etc.\n4. Subjects who were intolerable to the treatment with MMAE based ADCs or anti-CLDN18.2 antibodies, but they can be enrolled if they were tolerable to the treatments and have experienced a 28-day's washout period prior to 1st dosing of IMP.\n5. Subjects who were intolerable to the immunotherapy targeting PD-1 receptor, or its ligand PD-L1.\n6. Any adverse event from prior anti-tumor therapy has not yet recovered to ≤ grade 1 of CTCAE v5.0.\n7. Administrate strong inhibitors/strong inducers of CYP3A4 within 14 days prior to 1st dosing of IMP.\n8. Subjects who take systemic corticosteroids (\\> 10 mg daily prednisone equivalents) or other systemic immunosuppressive medications.\n9. Pre-existing peripheral sensory or motor neuropathy ≥ Grade 2.\n10. Subjects with uncontrolled pain. Subjects requiring analgesic treatment must be on a stable regimen before participating in the study.\n11. Subjects with known central nervous system (CNS) or meningeal metastasis.\n12. Subjects who have uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.\n13. Subjects with known active keratitis or corneal ulcerations.\n14. Use of any live attenuated vaccines within 28 days prior to 1st dosing of IMP.\n15. Subjects with the history of idiopathic pulmonary fibrosis, organizing pneumonia.\n16. Subjects with the known history of autoimmune disease.\n17. Subjects who are taking therapeutic doses of anticoagulants.\n18. Subjects with gastric outlet obstruction, persistent recurrent vomiting or uncontrolled/severe gastrointestinal hemorrhage, or ulcer within 28 days prior to 1st dosing of IMP.\n19. Subjects who received major surgery or interventional treatment within 28 days prior to 1st dosing of IMP.\n20. Subjects who have other active malignancies which are likely to require the treatment.\n21. Subjects who have severe cardiovascular disease.\n22. Subjects who have uncontrolled or severe illness, including but not limited to ongoing or active infection (e.g., active COVID-19/SARS-CoV-2 infection, etc.) requiring therapeutic antibiotics and/or other administration, while SARS-CoV-2 testing is not mandatory for study entry, and the testing should follow local clinical practice guidelines/standards.\n23. Subjects who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation, or allogeneic bone marrow transplantation, or autologous hematopoietic stem cell transplantation.\n24. HIV infection, active HBV and HCV infection.\n25. Child-bearing potential female who have positive results in pregnancy test or are lactating.\n26. Subjects who have psychiatric illness or disorders that may preclude study compliance; Subject who is judged as not eligible to participate in this study by the investigator.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Vinod Ganju",
+          "affiliation": "Peninsula & South Eastern Haematology and Oncology Group",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Ben Markman",
+          "affiliation": "The Alfred",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sophia Frentzas",
+          "affiliation": "Monash Medical Centre Clayton",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sara Wahlroos",
+          "affiliation": "Chris O'Brien Lifehouse",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Jessica Smith",
+          "affiliation": "Macquarie University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "The Alfred",
+          "city": "Melbourne",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

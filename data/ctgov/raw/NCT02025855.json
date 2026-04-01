@@ -1,0 +1,1143 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02025855",
+      "orgStudyIdInfo": {
+        "id": "Smoot_8503"
+      },
+      "organization": {
+        "fullName": "Henry Ford Health System",
+        "class": "OTHER"
+      },
+      "briefTitle": "Adjunct Methadone to Decrease the Duration of Mechanical Ventilation in the Medical Intensive Care Unit",
+      "officialTitle": "Adjunct Methadone to Decrease the Duration of Mechanical Ventilation in the Medical Intensive Care Unit"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "PI no longer practicing at study institution.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-12-30",
+      "studyFirstSubmitQcDate": "2013-12-30",
+      "studyFirstPostDateStruct": {
+        "date": "2014-01-01",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2024-02-05",
+      "resultsFirstSubmitQcDate": "2025-12-02",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-12-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Henry Ford Health System",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine if administering methadone to mechanically ventilated patients in the medical intensive care unit (ICU) requiring continuous infusions of sedatives and analgesics will decrease the time of mechanical ventilation, when initiated within 48 hours of their admission. Patients meeting enrollment criteria will be randomly assigned to receive methadone or placebo in addition to standard care. Methadone is a long acting pain medication that is approved by the Food and Drug Administration (FDA) to manage withdrawal from opioids and moderate to severe pain. Both of these indications are a frequent concern for critically ill patients that require mechanical ventilation. These patients often require intravenous (IV) opioids to manage the pain they experience due to their illness, procedures, and mechanical ventilation. During this time patients can develop physical dependence, which leads to withdrawal symptoms when the opioids are stopped or the dose is reduced. These symptoms can include agitation, pain, diarrhea and several others. Currently this is managed by a slow reduction in the dose of the IV opioid, but this can lead to prolonged time on mechanical ventilation, which has been associated with increased morbidity. Administering oral methadone to patients experiencing withdrawal symptoms has been shown to reduce and even eliminate these symptoms in the outpatient setting. This should also benefit patients in the ICU experiencing withdrawal from intravenous opioids required during their stay. It may allow for the other opioids to be discontinued more quickly, allowing for a shorter duration of mechanical ventilation.\n\nThe level of pain and sedation will be assessed between groups randomized to either methadone or placebo in addition to current intravenous sedative and analgesic agents. The duration of mechanical ventilation will be assessed between both groups. Opioid withdrawal symptoms may manifest or be mistaken for delirium symptoms. ICU delirium is often managed with antipsychotic medications. To assess if methadone can reduce the need for antipsychotic medication, all administered antipsychotic doses will be recorded and total consumption will be compared between the two groups. Methadone has been associated with abnormal heart rhythms in rare instances. To ensure patient safety, data from the heart monitor will be collected and compared between the two groups to assess for QT interval prolongation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Opioid Use, Unspecified With Withdrawal",
+        "Opioid-Induced Disorders",
+        "Delirium"
+      ],
+      "keywords": [
+        "Iatrogenic opioid abstinence syndrome",
+        "Methadone",
+        "Mechanical ventilation",
+        "ICU delirium",
+        "Continuous sedation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Methadone",
+          "type": "EXPERIMENTAL",
+          "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.",
+          "interventionNames": [
+            "Drug: Methadone"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Methadone",
+          "armGroupLabels": [
+            "Methadone"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time to Extubation",
+          "description": "The time to extubation will be calculated and compared for both groups.",
+          "timeFrame": "Up to 14 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Cumulative Opioid Consumption",
+          "description": "Cumulative doses of opioids will be collected and converted to morphine equivalents for analysis.",
+          "timeFrame": "Up to 14 days"
+        },
+        {
+          "measure": "Level of Sedation",
+          "description": "Levels of pain and sedation will be assessed per institutional policy, which utilizes the Motor Agitation Assessment Scale (MAAS). Average daily scores will be collected and compared for each group. The MAAS is scored from 0 (patient unresponsive) to 6 (dangerously agitated, uncooperative patient).",
+          "timeFrame": "Up to 14 days"
+        },
+        {
+          "measure": "Corrected QT Interval",
+          "description": "QTc intervals will be calculated and documented at baseline and every 24 hours after to ensure it does not become prolonged. These values will be compared between groups by taking the median of the baseline and daily values.",
+          "timeFrame": "Up to 14 days"
+        },
+        {
+          "measure": "Cumulative Antipsychotic Use",
+          "description": "The number of doses of antipsychotic medications will be collected and compared as a surrogate marker for presumed delirium.",
+          "timeFrame": "Up to 14 days"
+        },
+        {
+          "measure": "Cumulative Benzodiazepine Consumption",
+          "description": "Doses of all benzodiazepines will be collected and compared between groups to determine if methadone reduces consumption.",
+          "timeFrame": "Up to 14 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Mechanically ventilated patients with opioid consumption greater than or equal to 1,200 mcg of fentanyl or equivalent consumption of another opioid per day during the first 48 hours of intubation.\n\nExclusion Criteria:\n\n* Allergy to methadone\n* Admitted for head injury\n* Admitted for seizure\n* Seizure during admission, prior to enrollment\n* Subjects at high risk for developing a prolonged corrected QT (QTc) interval\n* Gastric residual volume ≥200 mL\n* Suspected obstruction or ileus\n* Nausea and vomiting\n* Recent abdominal surgery\n* Active upper or lower gastrointestinal bleeding\n* Active order for no medications by mouth or Total parenteral nutrition (TPN)\n* Pregnancy\n* Subjects receiving neuromuscular blocker infusions\n* Subjects taking antipsychotics at baseline",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Thomas L Smoot, PharmD",
+          "affiliation": "Henry Ford Health System",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Henry Ford Hospital",
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "9726743",
+          "type": "BACKGROUND",
+          "citation": "Kollef MH, Levy NT, Ahrens TS, Schaiff R, Prentice D, Sherman G. The use of continuous i.v. sedation is associated with prolongation of mechanical ventilation. Chest. 1998 Aug;114(2):541-8. doi: 10.1378/chest.114.2.541."
+        },
+        {
+          "pmid": "22420584",
+          "type": "BACKGROUND",
+          "citation": "Wanzuita R, Poli-de-Figueiredo LF, Pfuetzenreiter F, Cavalcanti AB, Westphal GA. Replacement of fentanyl infusion by enteral methadone decreases the weaning time from mechanical ventilation: a randomized controlled trial. Crit Care. 2012 Dec 12;16(2):R49. doi: 10.1186/cc11250."
+        },
+        {
+          "pmid": "11765307",
+          "type": "BACKGROUND",
+          "citation": "Lugo RA, MacLaren R, Cash J, Pribble CG, Vernon DD. Enteral methadone to expedite fentanyl discontinuation and prevent opioid abstinence syndrome in the PICU. Pharmacotherapy. 2001 Dec;21(12):1566-73. doi: 10.1592/phco.21.20.1566.34471."
+        },
+        {
+          "pmid": "15781034",
+          "type": "BACKGROUND",
+          "citation": "Martell BA, Arnsten JH, Krantz MJ, Gourevitch MN. Impact of methadone treatment on cardiac repolarization and conduction in opioid users. Am J Cardiol. 2005 Apr 1;95(7):915-8. doi: 10.1016/j.amjcard.2004.11.055."
+        },
+        {
+          "pmid": "1977561",
+          "type": "BACKGROUND",
+          "citation": "Tobias JD, Schleien CL, Haun SE. Methadone as treatment for iatrogenic narcotic dependency in pediatric intensive care unit patients. Crit Care Med. 1990 Nov;18(11):1292-3. doi: 10.1097/00003246-199011000-00024. No abstract available."
+        },
+        {
+          "pmid": "22392424",
+          "type": "BACKGROUND",
+          "citation": "Johnson PN, Boyles KA, Miller JL. Selection of the initial methadone regimen for the management of iatrogenic opioid abstinence syndrome in critically ill children. Pharmacotherapy. 2012 Feb;32(2):148-57. doi: 10.1002/PHAR.1001. Epub 2012 Jan 24."
+        },
+        {
+          "pmid": "21076361",
+          "type": "BACKGROUND",
+          "citation": "Bowens CD, Thompson JA, Thompson MT, Breitzka RL, Thompson DG, Sheeran PW. A trial of methadone tapering schedules in pediatric intensive care unit patients exposed to prolonged sedative infusions. Pediatr Crit Care Med. 2011 Sep;12(5):504-11. doi: 10.1097/PCC.0b013e3181fe38f5."
+        },
+        {
+          "pmid": "3612531",
+          "type": "BACKGROUND",
+          "citation": "Hovav E, Weinstock M. Temporal factors influencing the development of acute tolerance to opiates. J Pharmacol Exp Ther. 1987 Jul;242(1):251-6."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Methadone",
+          "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Methadone",
+          "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "4"
+            },
+            {
+              "groupId": "BG001",
+              "value": "5"
+            },
+            {
+              "groupId": "BG002",
+              "value": "9"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "60",
+                      "spread": "14.9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "37",
+                      "spread": "17.2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "47",
+                      "spread": "19.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Time to Extubation",
+          "description": "The time to extubation will be calculated and compared for both groups.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10",
+                      "lowerLimit": "6.75",
+                      "upperLimit": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4",
+                      "lowerLimit": "4",
+                      "upperLimit": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Cumulative Opioid Consumption",
+          "description": "Cumulative doses of opioids will be collected and converted to morphine equivalents for analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "mg morphine equivalents",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "473.5",
+                      "lowerLimit": "400",
+                      "upperLimit": "943"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "561",
+                      "lowerLimit": "514",
+                      "upperLimit": "2372"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Level of Sedation",
+          "description": "Levels of pain and sedation will be assessed per institutional policy, which utilizes the Motor Agitation Assessment Scale (MAAS). Average daily scores will be collected and compared for each group. The MAAS is scored from 0 (patient unresponsive) to 6 (dangerously agitated, uncooperative patient).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3",
+                      "lowerLimit": "3",
+                      "upperLimit": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3",
+                      "lowerLimit": "3",
+                      "upperLimit": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Corrected QT Interval",
+          "description": "QTc intervals will be calculated and documented at baseline and every 24 hours after to ensure it does not become prolonged. These values will be compared between groups by taking the median of the baseline and daily values.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "ms",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "437",
+                      "lowerLimit": "430",
+                      "upperLimit": "439"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "457",
+                      "lowerLimit": "450",
+                      "upperLimit": "465"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Cumulative Antipsychotic Use",
+          "description": "The number of doses of antipsychotic medications will be collected and compared as a surrogate marker for presumed delirium.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "doses",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0",
+                      "lowerLimit": "0",
+                      "upperLimit": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Cumulative Benzodiazepine Consumption",
+          "description": "Doses of all benzodiazepines will be collected and compared between groups to determine if methadone reduces consumption.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "mg midazolam",
+          "timeFrame": "Up to 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Methadone",
+              "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "4"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "260",
+                      "lowerLimit": "119",
+                      "upperLimit": "408"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "445",
+                      "lowerLimit": "252.9",
+                      "upperLimit": "580"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "14 days",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Methadone",
+          "description": "Methadone will be administered at a dose calculated from the subjects total daily opioid requirements, with a maximum methadone dose of 60 mg per day. The methadone will be administered every 8 hours as 5 mg capsules that will be given via an enteral feeding tube.\n\nMethadone",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 4,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 4,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 4
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "This will be a capsule containing only lactose and will be given every 8 hours via an enteral feeding tube. The number of placebo capsules will be calculated based on the subjects opioid requirements. This will ensure the same number of capsules will be given despite which arm the patient is enrolled in.\n\nPlacebo",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 5,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 5,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 5
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Thomas Smoot",
+        "organization": "Frederick Health",
+        "email": "tlsmoot@frederick.health",
+        "phone": "2405663250"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "noSap": true,
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol: Methadone Protocol",
+          "date": "2014-11-13",
+          "uploadDate": "2025-12-02T16:22",
+          "filename": "Prot_000.pdf",
+          "size": 163795
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form: Methadone Informed Consent Form",
+          "date": "2014-11-13",
+          "uploadDate": "2025-12-02T17:44",
+          "filename": "ICF_001.pdf",
+          "size": 266536
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003693",
+          "term": "Delirium"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003221",
+          "term": "Confusion"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D019965",
+          "term": "Neurocognitive Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008691",
+          "term": "Methadone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007659",
+          "term": "Ketones"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

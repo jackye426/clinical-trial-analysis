@@ -1,0 +1,348 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03499574",
+      "orgStudyIdInfo": {
+        "id": "17028"
+      },
+      "organization": {
+        "fullName": "University of Nottingham",
+        "class": "OTHER"
+      },
+      "briefTitle": "Feasibility Study of Biofeedback in Dysphagia Therapy Post Stroke",
+      "officialTitle": "A Randomised Controlled Feasibility Trial of Dysphagia Therapy Using Biofeedback in Patients With Acute Stroke"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-01-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-03-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-05-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-11-29",
+      "studyFirstSubmitQcDate": "2018-04-13",
+      "studyFirstPostDateStruct": {
+        "date": "2018-04-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-10-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-10-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Nottingham",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Institute for Health Research, United Kingdom",
+          "class": "OTHER_GOV"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will investigate the feasibility of delivering swallowing therapy using surface electromyography as a means of biofeedback to patients with dysphagia in the acute stroke setting. It will investigate trends in efficacy by comparing biofeedback therapy to usual care. The results will inform future dosing and efficacy studies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stroke, Acute",
+        "Dysphagia, Oropharyngeal"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Randomised Controlled Trial",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Biofeedback group",
+          "type": "EXPERIMENTAL",
+          "description": "Dysphagia therapy using surface EMG as biofeedback - 10 x 45 minute sessions of swallow strength and skill training using surface electromyography as biofeedback tool. This group will also receive usual care provided by Speech and Language Therapists, which may involve assessment, review, therapy, patient/family education.",
+          "interventionNames": [
+            "Behavioral: Dysphagia therapy using surface EMG as biofeedback",
+            "Behavioral: Usual Care"
+          ]
+        },
+        {
+          "label": "Control group",
+          "type": "OTHER",
+          "description": "This group will receive usual care provided by Speech and Language Therapists, which may involve assessment, review, therapy, patient/family education",
+          "interventionNames": [
+            "Behavioral: Usual Care"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Dysphagia therapy using surface EMG as biofeedback",
+          "description": "10 x 45 minute sessions over 14 days",
+          "armGroupLabels": [
+            "Biofeedback group"
+          ],
+          "otherNames": [
+            "Biofeedback"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Usual Care",
+          "description": "Usual care may include the following Speech and Language Therapy interventions; assessment, review, therapy, patient/family education etc.. Dose will vary.",
+          "armGroupLabels": [
+            "Biofeedback group",
+            "Control group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants recruited",
+          "description": "Count of number of participants can be recruited",
+          "timeFrame": "2 weeks"
+        },
+        {
+          "measure": "Number of participants completing the treatment",
+          "description": "Count of number of participants completing the treatment",
+          "timeFrame": "2 weeks"
+        },
+        {
+          "measure": "Average number of sessions completed",
+          "description": "Average number of sessions completed across participants.",
+          "timeFrame": "2 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in Swallow function - severity",
+          "description": "Using Dysphagia Severity Rating Scale - scale of 0-16. 0 is normal, 16 is the most severe.",
+          "timeFrame": "Pre and post 3 week intervention intervention and at 90 days"
+        },
+        {
+          "measure": "Change in Swallow function - intake",
+          "description": "Functional Oral Intake Scale - 7 point scale from 1-7. Higher number indicated increased amount and normality of oral intake.",
+          "timeFrame": "Pre and post 3 week intervention intervention and at 90 days"
+        },
+        {
+          "measure": "Change in Swallow physiology - PAS",
+          "description": "Videofluoroscopy assessment to measure swallow safety with regards to penetration/aspiration using the Penetration Aspiration Scale (PAS). 8 point scale. The higher the number the increase in penetration/aspiration.",
+          "timeFrame": "Pre and post 2 week intervention"
+        },
+        {
+          "measure": "Change in swallow physiology - timing",
+          "description": "Videofluoroscopy assessment to measure timing of swallow physiology",
+          "timeFrame": "Pre and post 2 week intervention"
+        },
+        {
+          "measure": "Quality of life",
+          "description": "Dysphagia Handicap Index",
+          "timeFrame": "Pre and post 2 week intervention and at 90 days"
+        },
+        {
+          "measure": "Change in Clinical outcomes - disability",
+          "description": "Disability - using the Modified Rankin scale. Scale from 0-6 with higher numbers signifying increased disability",
+          "timeFrame": "Pre and post 2 week intervention and at 90 days."
+        },
+        {
+          "measure": "Change in Clinical outcomes - stroke severity",
+          "description": "Stroke severity - NIHSS. Scale from 0-42. Increased number means increase in stroke severity.",
+          "timeFrame": "Pre and post 2 week intervention"
+        },
+        {
+          "measure": "Change in Clinical outcomes - tube status",
+          "description": "Feeding tube status",
+          "timeFrame": "Pre and post 2 week intervention and at 90 days."
+        },
+        {
+          "measure": "Change in Clinical outcomes - mortality",
+          "description": "Mortality",
+          "timeFrame": "Pre and post 2 week intervention and at 90 days."
+        },
+        {
+          "measure": "Change in Clinical outcomes - pneumonia",
+          "description": "Presence of pneumonia",
+          "timeFrame": "Pre and post 2 week intervention and at 90 days."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* New diagnosis stroke, new dysphagia, medically stable, adequate trunk strength for videofluoroscopy.\n\nExclusion Criteria:\n\n* Severe cognitive impairment, previous dysphagia, previous neurological condition, severe visual impairment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Timothy England, PhD",
+          "affiliation": "University of Nottingham",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Royal Derby Hospital",
+          "city": "Derby",
+          "state": "Derbyshire",
+          "zip": "DE22 3NE",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.92277,
+            "lon": -1.47663
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D003680",
+          "term": "Deglutition Disorders"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D004935",
+          "term": "Esophageal Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010608",
+          "term": "Pharyngeal Diseases"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001676",
+          "term": "Biofeedback, Psychology"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D026441",
+          "term": "Mind-Body Therapies"
+        },
+        {
+          "id": "D000529",
+          "term": "Complementary Therapies"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D001521",
+          "term": "Behavior Therapy"
+        },
+        {
+          "id": "D011613",
+          "term": "Psychotherapy"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        },
+        {
+          "id": "D030141",
+          "term": "Feedback, Psychological"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

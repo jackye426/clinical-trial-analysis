@@ -1,0 +1,557 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04117958",
+      "orgStudyIdInfo": {
+        "id": "20180290"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2019-002708-42",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Amgen",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of AMG 199 in Subjects With MUC17-Positive Solid Tumors Including Gastric, Gastroesophageal Junction, Colorectal, and Pancreatic Cancers",
+      "officialTitle": "A Global Phase 1 Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Efficacy of the Half-life Extended Bispecific T-cell Engager AMG 199 in Subjects With MUC17-Positive Solid Tumors Including Gastric, Gastroesophageal Junction, Colorectal, and Pancreatic Cancers"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Business decision",
+      "startDateStruct": {
+        "date": "2020-01-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-06-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-06-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-10-04",
+      "studyFirstSubmitQcDate": "2019-10-04",
+      "studyFirstPostDateStruct": {
+        "date": "2019-10-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-10-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-10-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Amgen",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+      "detailedDescription": "AMG 199 is a novel half-life extended (HLE) bispecific T cell engager (BiTE®) molecule designed to direct T cells towards MUC17-expressing cells. This is a first-in-human study in adult subjects with MUC17-positive solid tumors including gastric cancer, gastroesophageal junction (GEJ), colorectal, and pancreatic cancers, collectively referred to as \"solid tumors\" in this clinical investigation to assess AMG 199 safety, tolerability, pharmacokinetics (PK), and anti-tumor activity, with additional exploratory objectives to assess pharmacodynamics (PD), correlative biomarker analysis, and immunogenicity.\n\nThe primary end point is to evaluate the safety and tolerability of AMG 199 in adult subjects, and determine the MTD and RP2D. The secondary end point is characterize the PK and anti-tumor activity of AMG 199."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "MUC17-positive Solid Tumors"
+      ],
+      "keywords": [
+        "Gastric Cancer",
+        "Gastroesophageal Junction Cancer",
+        "Colorectal Cancer",
+        "Pancreatic Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 58,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose-exploration phase",
+          "type": "EXPERIMENTAL",
+          "description": "The dose-exploration phase of the study will estimate the MTD (Maximum Tolerated Dose) of AMG 199 using a Bayesian logistic regression model (BLRM). A RP2D (Recommended Phase 2 Dose) may be identified based on emerging safety, efficacy, and PD (Pharmacodynamics) data prior to reaching an MTD. Alternative dosing schedule(s) may be explored based on emerging PK (Pharmacokinetics) and safety data.",
+          "interventionNames": [
+            "Drug: AMG 199"
+          ]
+        },
+        {
+          "label": "Dose-expansion phase",
+          "type": "EXPERIMENTAL",
+          "description": "The dose-expansion phase will be conducted to confirm safety, PK, and PD at the MTD or RP2D and to obtain further safety and efficacy data and enable correlative biomarker analysis.",
+          "interventionNames": [
+            "Drug: AMG 199"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AMG 199",
+          "description": "AMG 199 is a BiTE® molecule designed to direct T cells towards MUC17-expressing cells.",
+          "armGroupLabels": [
+            "Dose-expansion phase",
+            "Dose-exploration phase"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of Dose-limiting toxicities (DLT)",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Incidence of Treatment-emergent adverse events (TEAEs)",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Incidence of Treatment-related adverse events (TRAEs)",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Number of subjects with changes in vital signs",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Number of subjects with changes in clinical laboratory tests",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Number of subjects with changes in electrocardiogram (ECG)",
+          "description": "To evaluate the safety and tolerability of AMG 199 in adult subjects and to determine the maximum tolerated dose (MTD) and/or recommended phase 2 dose (RP2D).",
+          "timeFrame": "3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Maximum serum concentration (Cmax) of AMG 199",
+          "description": "To characterize the PK (Pharmacokinetics) of AMG 199.",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Minimum serum concentration (Cmin) of AMG 199",
+          "description": "To characterize the PK (Pharmacokinetics) of AMG 199.",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Area under the concentration-time curve (AUC) of AMG 199",
+          "description": "To characterize the PK (Pharmacokinetics) of AMG 199.",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Accumulation following multiple dosing of AMG 199",
+          "description": "To characterize the PK (Pharmacokinetics) of AMG 199.",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Half-life (t1/2) of AMG 199",
+          "description": "To characterize the PK (Pharmacokinetics) of AMG 199.",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Objective response (OR) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 and iRECIST.",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Duration of response (DOR).",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Time to progression (TTP)",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Progression-free survival (PFS), 6-month PFS",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Progression-free survival (PFS), 1-year PFS",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Overall survival (OS), 1-year OS.",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Overall survival (OS), 2-year OS",
+          "description": "To evaluate preliminary anti-tumor activity of AMG 199",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nKey Inclusion Criteria:\n\n• Subjects with histologically or cytologically confirmed metastatic or locally advanced unresectable gastric adenocarcinoma or gastroesophageal junction (GEJ) adenocarcinoma positive for MUC17. Subjects should have been refractory to or have relapsed after two or more prior lines of standard systemic therapy that included a platinum, a fluoropyrimidine, nivolumab (in combination with a platinum and a fluoropyrimidine), either a taxane or irinotecan, and an approved vascular endothelial growth factor receptor (VEGFR) antibody/tyrosine kinase inhibitor (TKI).\n\nOR\n\n• Subjects with histologically or cytologically confirmed metastatic or locally advanced unresectable colorectal cancer positive for MUC17. Subjects should have been refractory to or have relapsed after at least two and up to five prior lines of standard systemic therapy. Therapy should have included an approved vascular endothelial growth factor (VEGF) antibody (if clinically appropriate) and epidermal growth factor receptor (EGFR) antibody (if kirsten rat sarcoma \\[KRAS\\]/ neuroblastoma RAS viral oncogene homolog \\[NRAS\\]/ v-Raf murine sarcoma viral oncogene homolog B1 \\[BRAF\\] wild type tumor).\n\nOR\n\n* Subjects with histologically or cytologically confirmed unresectable or metastatic pancreatic ductal adenocarcinoma positive for MUC17. Subjects should have been refractory to or have relapsed after at least one and up to three prior lines of standard systemic therapy.\n* Gastric adenocarcinoma and GEJ adenocarcinoma: Subjects eligible for human epidermal growth factor receptor 2 (HER2) directed therapy, prior systemic therapy should have an approved HER2 targeting antibody approved for treatment of gastric cancer. For subjects with microsatellite instability high (MSI H) or mismatch repair deficient (dMMR) tumors a prior line of treatment should have included an approved programmed cell death protein-1 (PD-1) blocking antibody.\n\nOR\n\n* Colorectal cancer: For subjects with MSI H or dMMR tumors a prior line of treatment should have included an approved PD-1-blocking antibody. For subjects with BRAF V600E mutation positive tumors a prior line of treatment should have included a BRAF inhibitor.\n* Subjects may also be included if the aforementioned therapeutic options were medically not appropriate for them. In these cases, the reason(s) why required prior therapies for solid tumors were medically not appropriate should be documented in the subject's electronic case report form (eCRF). Subjects may also be included if the aforementioned therapeutic options have not been available or accessible for them.\n* For dose expansion only: Subjects with at least one measurable lesion ≥ 10mm which has not undergone biopsy within 3 months of screening scan. This lesion cannot be biopsied at any time during the study.\n\nExclusion Criteria:\n\nKey Exclusion Criteria:\n\n* Any anticancer therapy or immunotherapy within 4 weeks of start of first dose.\n* Central nervous system (CNS) metastases, leptomeningeal, or spinal cord compression.\n* Autoimmune disorders requiring chronic systemic steroid therapy or any other form of immunosuppressive therapy. Subjects may be included if the treatment is discontinued more than 3 months prior to the first dose of AMG 199, there is a low likelihood of relapse from the autoimmune disorder, AND there is agreement between the investigator and the Amgen Medical Monitor.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "MD",
+          "affiliation": "Amgen",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "City of Hope National Medical Center",
+          "city": "Duarte",
+          "state": "California",
+          "zip": "91010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          }
+        },
+        {
+          "facility": "University of California at Irvine Medical Center",
+          "city": "Orange",
+          "state": "California",
+          "zip": "92868",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          }
+        },
+        {
+          "facility": "Wake Forest University Health Sciences",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "Landeskrankenhaus Salzburg",
+          "city": "Salzburg",
+          "zip": "5020",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 47.79941,
+            "lon": 13.04399
+          }
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "city": "Villejuif",
+          "zip": "94805",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        },
+        {
+          "facility": "Universitaetsklinikum Hamburg Eppendorf Onkologisches Zentrum",
+          "city": "Hamburg",
+          "zip": "20246",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          }
+        },
+        {
+          "facility": "Universitaetsklinikum Leipzig",
+          "city": "Leipzig",
+          "zip": "04103",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.33962,
+            "lon": 12.37129
+          }
+        },
+        {
+          "facility": "Klinikum der Universitaet Muenchen Campus Grosshadern",
+          "city": "München",
+          "zip": "81377",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Klinikum rechts der Isar",
+          "city": "München",
+          "zip": "81675",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Aichi Cancer Center",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "zip": "464-8681",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.18147,
+            "lon": 136.90641
+          }
+        },
+        {
+          "facility": "National Cancer Center Hospital East",
+          "city": "Kashiwa-shi",
+          "state": "Chiba",
+          "zip": "277-8577",
+          "country": "Japan"
+        },
+        {
+          "facility": "National Cancer Center Hospital",
+          "city": "Chuo-ku",
+          "state": "Tokyo",
+          "zip": "104-0045",
+          "country": "Japan"
+        },
+        {
+          "facility": "Amsterdam UMC - location VUmc",
+          "city": "Amsterdam",
+          "zip": "1081 HV",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "facility": "Leids Universitair Medisch Centrum",
+          "city": "Leiden",
+          "zip": "2333 ZA",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.15833,
+            "lon": 4.49306
+          }
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "city": "Seoul",
+          "zip": "03080",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Severance Hospital Yonsei University Health System",
+          "city": "Seoul",
+          "zip": "03722",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Asan Medical Center",
+          "city": "Seoul",
+          "zip": "138-736",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Hospital Universitari Vall d Hebron",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "city": "Valencia",
+          "state": "Valencia",
+          "zip": "46010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "city": "Taipei",
+          "zip": "10002",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        },
+        {
+          "facility": "Taipei Veterans General Hospital",
+          "city": "Taipei",
+          "zip": "11217",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "timeFrame": "Data sharing requests relating to this study will be considered beginning 18 months after the study has ended and either 1) the product and indication have been granted marketing authorization in both the US and Europe or 2) clinical development for the product and/or indication discontinues and the data will not be submitted to regulatory authorities. There is no end date for eligibility to submit a data sharing request for this study.",
+      "accessCriteria": "Qualified researchers may submit a request containing the research objectives, the Amgen product(s) and Amgen study/studies in scope, endpoints/outcomes of interest, statistical analysis plan, data requirements, publication plan, and qualifications of the researcher(s). In general, Amgen does not grant external requests for individual patient data for the purpose of re-evaluating safety and efficacy issues already addressed in the product labelling. Requests are reviewed by a committee of internal advisors. If not approved, a Data Sharing Independent Review Panel will arbitrate and make the final decision. Upon approval, information necessary to address the research question will be provided under the terms of a data sharing agreement. This may include anonymized individual patient data and/or available supporting documents, containing fragments of analysis code where provided in analysis specifications. Further details are available at the URL below.",
+      "url": "http://www.amgen.com/datasharing"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013274",
+          "term": "Stomach Neoplasms"
+        },
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D013272",
+          "term": "Stomach Diseases"
+        },
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

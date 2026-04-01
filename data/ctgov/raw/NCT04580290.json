@@ -1,0 +1,897 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04580290",
+      "orgStudyIdInfo": {
+        "id": "CRE 027"
+      },
+      "organization": {
+        "fullName": "Xiros Ltd",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Jewel ACL Post Market Clinical Follow Up Study",
+      "officialTitle": "The JewelACL Post Market Clinical Follow Up Study - Multicentre Study of at Least 5 Years Follow up, Looking at Clinical Outcomes in Patients Treated With the JewelACL for Anterior Cruciate Ligament (ACL) Reconstruction"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-04-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-04-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-10-05",
+      "studyFirstSubmitQcDate": "2020-10-05",
+      "studyFirstPostDateStruct": {
+        "date": "2020-10-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-08-31",
+      "resultsFirstSubmitQcDate": "2021-10-04",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-11-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-10-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Xiros Ltd",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of the study is to assess re-rupture rates and patient outcomes from subjects with at least 5 year follow up, treated with the JewelACL device for ACL reconstruction. The impact of fixation type and autograft augmentation will also be assessed. All adverse events related to the JewelACL device will be recorded. This study is Sponsored by Xiros."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anterior Cruciate Ligament Injuries"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "JewelACL + Autograft (Hybrid)",
+          "description": "JewelACL + Autograft (Hybrid)",
+          "interventionNames": [
+            "Device: JewelACL"
+          ]
+        },
+        {
+          "label": "JewelACL only",
+          "description": "JewelACL only",
+          "interventionNames": [
+            "Device: JewelACL"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "JewelACL",
+          "description": "The JewelACL is a polyester scaffold for anterior cruciate ligament (ACL) reconstruction",
+          "armGroupLabels": [
+            "JewelACL + Autograft (Hybrid)",
+            "JewelACL only"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Occurrence of Re-ruptures",
+          "description": "Number of participants with re-rupture that were implanted with the jewelACL device for ACL reconstruction",
+          "timeFrame": "Five Year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age more than 18 years\n* Patients previously implanted with the JewelACL for Anterior Cruciate Ligament (ACL) reconstruction (Primary JewelACL cases only, no revision cases)\n\nExclusion Criteria:\n\n* Age less than 18 years\n* Any implantations for non-indicated conditions, as stated in the Instructions For Use Instructions for use (IFU)\n* Revision cases",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Consecutive patients who have had the JewelACL device used to reconstruct the ACL, between the period of 01 October 2010 to 31 December 2014.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Med-Polonia",
+          "city": "Poznan",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "JewelACL Only",
+          "description": "Patients who received JewelACL only"
+        },
+        {
+          "id": "FG001",
+          "title": "JewelACL + Autograft (Hybrid)",
+          "description": "Patients who received a JewelACL and autograft"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "88"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "32"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "88"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "32"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Jewel ACL Only",
+          "description": "Subjects who received only the JewelACL"
+        },
+        {
+          "id": "BG001",
+          "title": "JewelACL + Autograft (Hybrid)",
+          "description": "Subjects who received the JewelACL + Autograft (hybrid)"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "88"
+            },
+            {
+              "groupId": "BG001",
+              "value": "32"
+            },
+            {
+              "groupId": "BG002",
+              "value": "120"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "32.3",
+                      "spread": "10.1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32.2",
+                      "spread": "11.4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32.3",
+                      "spread": "10.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "22"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "98"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sports participation-yes",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "66"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "90"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cause of ACL failure",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Sports Injury",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "72"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "95"
+                    }
+                  ]
+                },
+                {
+                  "title": "Traffic Accident",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Other Accident",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not available",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Femoral Fixation",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Endobutton TightRope Arthrex",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Linvatec XO",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Medgal Screw",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "86"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "115"
+                    }
+                  ]
+                },
+                {
+                  "title": "S+N EndoButton",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tibial Fixation Medgal screw",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "88"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Occurrence of Re-ruptures",
+          "description": "Number of participants with re-rupture that were implanted with the jewelACL device for ACL reconstruction",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Five Year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "JewelACL Only",
+              "description": "Patients who received JewelACL only"
+            },
+            {
+              "id": "OG001",
+              "title": "JewelACL + Autograft (Hybrid)",
+              "description": "Patients who received a JewelACL and autograft"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "88"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "32"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "From time of surgery to the minimum follow up period (5 years post surgery)",
+      "description": "AE: Any untoward medical occurrence, unintended disease or injury or any untoward clinical signs, in subjects, users or other persons, in the context of a clinical investigation, whether or not related to the investigational device.\n\nSAE: Any AE that led to: death,serious deterioration in the health of the subject, permanent impairment to a body structure or a body function,chronic disease,foetal distress, foetal death or a congenital physical or mental impairment or birth defect",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "JewelACL Only",
+          "description": "Patients who received JewelACL only",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 88,
+          "seriousNumAffected": 5,
+          "seriousNumAtRisk": 88,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 88
+        },
+        {
+          "id": "EG001",
+          "title": "JewelACL + Autograft (Hybrid)",
+          "description": "Patients who received a JewelACL and autograft",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 32,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 32,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 32
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Rupture",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Re-Rupture of the ACL",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 88
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 32
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Infection",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Decreased ROM identified. Later knee pain, tests results showed infection",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 88
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 32
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Reruptures can be sustained during sports trauma and cannot necessarily be attributed to device insufficiency."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Tracey Oxley",
+        "organization": "Xiros Ltd",
+        "email": "Tracey.Oxley@xiros.co.uk",
+        "phone": "07810337555"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2020-04-14",
+          "uploadDate": "2021-08-31T09:13",
+          "filename": "Prot_000.pdf",
+          "size": 1905431
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2021-01-28",
+          "uploadDate": "2021-08-31T09:08",
+          "filename": "SAP_001.pdf",
+          "size": 290134
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000070598",
+          "term": "Anterior Cruciate Ligament Injuries"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007718",
+          "term": "Knee Injuries"
+        },
+        {
+          "id": "D007869",
+          "term": "Leg Injuries"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

@@ -1,0 +1,425 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02454855",
+      "orgStudyIdInfo": {
+        "id": "PHRC-K13-170"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2014-003505-14",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Centre Jean Perrin",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact of a Melatonin Supplementation on the Quality of Life in Elderly Metastatic Cancer Patients",
+      "officialTitle": "Impact of a Melatonin Supplementation on the Quality of Life in Elderly Metastatic Cancer Patients (> = 70 Years) - PHRC-K13-170",
+      "acronym": "MEQAPAG"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The study stopped for futility after the DSMB.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-05-12",
+      "studyFirstSubmitQcDate": "2015-05-22",
+      "studyFirstPostDateStruct": {
+        "date": "2015-05-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2022-06-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-06-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Jean Perrin",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Melatonin may represent an effective complementary treatment to standard anticancer treatments in order to reduce asthenia, depression, sleep disturbances, cognitive impairment and performance status as part of quality of life. Moreover, melatonin has been evaluated in several clinical trials in cancer patients with no side effects. It could be particularly of interest in elderly cancer patients as they exhibit a significant deficiency of melatonin production .\n\nThe investigators propose to perform a prospective and randomized study to study the effect of a melatonin supplementation on the quality of life of elderly advanced/metastatic cancer patients (age ≥ 70) treated for a locally advanced or metastatic cancer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cancer"
+      ],
+      "keywords": [
+        "quality of life",
+        "melatonin",
+        "Elderly patient"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 123,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group \"Melatonin\"",
+          "type": "EXPERIMENTAL",
+          "description": "standard anticancer treatment + 3-month of melatonin supplementation",
+          "interventionNames": [
+            "Drug: melatonin"
+          ]
+        },
+        {
+          "label": "Group \"Placebo\"",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "standard anticancer treatment + placebo (3 months)",
+          "interventionNames": [
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "melatonin",
+          "description": "Oral supplementation with melatonin (tablets) will be administered for 3 months once daily , 1-2 hours before bedtime. It will start on the day of the first administration of the new line of anticancer treatment (or no later on the day of the second administration of the new line of anticancer treatment).\n\nMelatonin supplementation is achieved by the administration of (Circadin) at a dose of 2 mg / day according to its MA form of prolonged-release tablet of 2 mg.",
+          "armGroupLabels": [
+            "Group \"Melatonin\""
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "Oral supplementation with placebo (tablets) will be administered for 3 months once daily , 1-2 hours before bedtime. It will start on the day of the first administration of the new line anticancer treatment (or no later on the day of the second administration of the new line of anticancer treatment).",
+          "armGroupLabels": [
+            "Group \"Placebo\""
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "comparison of average individual variation of overall score of QLQ-C30 of the 2 groups \"Melatonin\" and control (placebo)",
+          "description": "The quality of life will be assessed using the QLQ-C30 questionnaire. the change in absolute value (inclusion versus after 3 months of supplementation) of overall score of QLQ-C30.",
+          "timeFrame": "3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Sub-scores of QLQ-C30 questionnaire especially dimensions \"symptoms\" and \"functional\"",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "longitudinal evolution of QLQ-C30 scores",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Evolution of scores of QLQ-ELD14",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "sleep quality: Questionnaire Leeds",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Fatigue: visual analog scale (VAS)",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Pain: VAS",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Depression: Questionnaire GDS (Geriatric Depression Scale)",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Tolerance: assessed and graded according to the NCI-CTC (National Cancer Institute Common Toxicity Criteria) version 4.0",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "one year Overall survival rate",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "one year recurrence-free survival rate",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Cognitive function: MMS (mini-mental score) or Folstein test",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Evaluation of autonomy: ADL-IADL questionnaires",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Compliance to treatment",
+          "description": "counting of remaining tablets during the 3 months of supplementation",
+          "timeFrame": "3 months"
+        },
+        {
+          "measure": "evaluation of the appetite with an EVA",
+          "description": "Evaluation of the effect of melatonin on anorexia will be achieved through the evaluation of the appetite with an EVA 10 points.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "evaluation of Dietary intake with dietary questionnaires",
+          "description": "Dietary intake may be assessed using dietary questionnaires taken on the last 3 days, only for patients at risk of malnutrition or poor nutritional status, detected during the geriatric assessment (according to the MNA questionnaire assessing status nutritional)",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Secretion of melatonin: urinary concentration of 6-sulfatoxy-melatonin (urine night 12h), with normalization on creatinuria",
+          "timeFrame": "3 months"
+        },
+        {
+          "measure": "Circadian rhythms of activity / rest: survey using actimeters worn for 48 hours",
+          "description": "Evaluation for only 80 patients",
+          "timeFrame": "baseline and after 3 months of treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age \\> = 70 years.\n* Performance status \\< = 2 (WHO criteria)\n* Life expectancy \\> 3months\n* A patient with solid tumor locally advanced or metastatic\n* Indication of systemic anticancer treatment : oral or IV chemotherapy, endocrine therapy, target therapy or immunotherapy\n* MMS-orientation ≥ 7 (geriatric Mini Mental State face-to-face questionnaire)\n* Able to swallow and retain oral treatment\n* Patient who signed the participation consent before entering the trial\n* Patient able to read, write and understand French.\n* Affiliation to the french social security scheme (or beneficiary of such a scheme) under the terms of the law of 9 August 2004.\n\nExclusion Criteria:\n\n* Haematological cancers\n* Renal failure or hepatic failure\n* Auto-immune disease\n* Diagnosed neurodegenerative diseases\n* Unability to fill out questionnaires\n* melatonin treatment ongoing or completed for less than 3 months\n* Treatment with an investigational drug, participation to another therapeutic clinical trial within \\<30 days\n* Hypersensitivity to melatonin or any of the excipients\n* Current Treatment with fluvoxamine, 5- or 8-methoxypsoralen, cimetidine, estrogen\n* A history of known or suspected excessive alcohol use.\n* Patient refusing to participate and / or unable to give informed consent\n* Patient unable to complete the questionnaires even with the help of a relative or a nurse\n* Patient does not have the capacity to comply with the study requirements\n* Patient deprived of liberty by a court or administrative.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "70 Years",
+      "stdAges": [
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Xavier DURANDO, Pr",
+          "affiliation": "Centre Jean Perrin",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Institut de Cancérologie de l'ouest - Site Paul Papin",
+          "city": "Angers",
+          "zip": "49000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "CHU Besançon",
+          "city": "Besançon",
+          "zip": "25000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          }
+        },
+        {
+          "facility": "CHU Clermont-Ferrand",
+          "city": "Clermont-Ferrand",
+          "zip": "63003",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "Centre Jean Perrin",
+          "city": "Clermont-Ferrand",
+          "zip": "63011",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "Centre Léon-Bérard",
+          "city": "Lyon",
+          "zip": "69008",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Centre Hospitalier Lyon Sud",
+          "city": "Lyon",
+          "zip": "69495",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Centre Antoine Lacassagne",
+          "city": "Nice",
+          "zip": "06100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "Institut Jean Godinot",
+          "city": "Reims",
+          "zip": "51056",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "Institut de Cancérologie de l'ouest - Site René Gauducheau",
+          "city": "Saint-Herblain",
+          "zip": "44805",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          }
+        },
+        {
+          "facility": "Institut de Cancérologie de la Loire Lucien Neuwirth",
+          "city": "Saint-Priest-en-Jarez",
+          "zip": "42271",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.4739,
+            "lon": 4.37678
+          }
+        },
+        {
+          "facility": "Institut de cancérologie de Lorraine",
+          "city": "Vandœuvre-lès-Nancy",
+          "zip": "54519",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.66115,
+            "lon": 6.17114
+          }
+        },
+        {
+          "facility": "Hôpital Paul-Brousse",
+          "city": "Villejuif",
+          "zip": "94800",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "41421991",
+          "type": "DERIVED",
+          "citation": "Ginzac A, Bourbouloux E, Rivoirard R, Jouannaud C, Hager MO, Dubois S, Kwiatkowski F, Molnar I, Thivat E, Durando X. Melatonin supplementation for quality of life in older patients with advanced cancer: a randomized controlled trial. BMC Geriatr. 2025 Dec 20;26(1):105. doi: 10.1186/s12877-025-06899-1."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008550",
+          "term": "Melatonin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014363",
+          "term": "Tryptamines"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

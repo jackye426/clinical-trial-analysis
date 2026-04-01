@@ -1,0 +1,81 @@
+{
+  "trial_id": "NCT03301415",
+  "title": "Asymptomatic Congenital CMV Treatment",
+  "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+  "funding_type": "NIH",
+  "phase": "PHASE2",
+  "indication": "Congenital Cytomegalovirus Infection",
+  "year": 2019,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT03301415"
+  ],
+  "data_availability": {
+    "ctgov_has_results": true,
+    "ctgov_has_participant_flow": true
+  },
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": null,
+    "enrolled": 7,
+    "completed": 3
+  },
+  "primary_failure_node": "unknown",
+  "primary_failure_reason": "Safety signal",
+  "failure_type": "administrative",
+  "predictable_upstream": true,
+  "intake_ownership": "unknown",
+  "recruitment_model": [
+    "unknown"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": null,
+    "requires_imaging_pre_enrollment": null,
+    "requires_run_in": null,
+    "requires_in_person_visit_pre_eligibility": null,
+    "requires_app_or_diary": null,
+    "requires_diagnosis_confirmation": null,
+    "requires_biomarker_or_central_testing": null
+  },
+  "burden_profile": {
+    "visit_burden": null,
+    "compliance_burden": null,
+    "tech_requirement": null,
+    "procedure_burden": null
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lost_to_follow_up",
+      "count": 2,
+      "source_text": "Lost to Follow-up"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "other",
+      "count": 2,
+      "source_text": "Unable to comply with visit schedule"
+    }
+  ],
+  "value_opportunity": {
+    "category": "unknown",
+    "strength": "unknown"
+  },
+  "derived_metrics": {
+    "completion_rate": 0.42857142857142855,
+    "completion_over_interest": null,
+    "enrollment_over_interest": null,
+    "total_attrition_pct": 57.14285714285714,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "pre_enrollment_failure_flag": null,
+    "predictable_failure_flag": null
+  },
+  "ctgov_status": {
+    "overall_status": "TERMINATED",
+    "why_stopped": "Safety signal",
+    "why_stopped_category": "safety"
+  },
+  "normalized_at_utc": "2026-03-31T20:41:55+00:00"
+}

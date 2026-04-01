@@ -1,0 +1,217 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00786357",
+      "orgStudyIdInfo": {
+        "id": "SETS-exp"
+      },
+      "organization": {
+        "fullName": "University of California, San Francisco",
+        "class": "OTHER"
+      },
+      "briefTitle": "Sleep Enhancement Training Study for Experienced Shiftworkers",
+      "officialTitle": "Sleep Enhancement Training Study for Experienced Shiftworkers",
+      "acronym": "SETS-exp"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2010-06",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-11-04",
+      "studyFirstSubmitQcDate": "2008-11-04",
+      "studyFirstPostDateStruct": {
+        "date": "2008-11-06",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2010-06-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2010-06-23",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Christopher Alsten, PhD, Executive Vice President",
+        "oldOrganization": "Inner Health, Inc"
+      },
+      "leadSponsor": {
+        "name": "University of California, San Francisco",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine if a modified version of the Sleep Enhancement Fatigue Reduction Training (SEFRT) system can improve sleep and health-related symptoms and quality of life in experienced shift-working nurses."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Shift-Work Sleep Disorder"
+      ],
+      "keywords": [
+        "shift-work",
+        "sleep",
+        "nurse",
+        "relaxation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Intervention",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Behavioral: NIOSH shiftwork booklet",
+            "Behavioral: Sleep Enhancement Training System"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "NIOSH shiftwork booklet",
+          "description": "weekly readings about coping with shiftwork",
+          "armGroupLabels": [
+            "Intervention"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Sleep Enhancement Training System",
+          "description": "4 week program of readings and relaxation programs",
+          "armGroupLabels": [
+            "Intervention"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "actigraphy measures of sleep",
+          "timeFrame": "3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "subjective measures of sleep and well-being",
+          "timeFrame": "3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* English-speaking nurses\n* scheduled to work at least 2 consecutive night shifts per week during the next 3 months\n* ≥40 years of age\n* experiencing disturbed sleep related to night-shift\n\nExclusion Criteria:\n\n* current diagnosis of sleep disorder or affective illness",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "40 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Christopher R. Alsten, PhD",
+          "affiliation": "Inner Health, Inc.",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of California, San Francisco",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94143",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020178",
+          "term": "Sleep Disorders, Circadian Rhythm"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D021081",
+          "term": "Chronobiology Disorders"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D020920",
+          "term": "Dyssomnias"
+        },
+        {
+          "id": "D012893",
+          "term": "Sleep Wake Disorders"
+        },
+        {
+          "id": "D009784",
+          "term": "Occupational Diseases"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

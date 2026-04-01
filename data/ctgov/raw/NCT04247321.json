@@ -1,0 +1,254 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04247321",
+      "orgStudyIdInfo": {
+        "id": "19-008406"
+      },
+      "organization": {
+        "fullName": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "briefTitle": "Non-invasive Near-infrared Spectroscopy (NIRS) Versus Invasive Licox Intracranial Pressure",
+      "officialTitle": "Non-invasive Near-infrared Spectroscopy (NIRS) Versus Invasive Licox Intracranial Pressure Monitoring in Neurocritical Care"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-09",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "• Withdrawn: Study halted prematurely, prior to enrollment of first participant",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-06-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2023-06-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-01-28",
+      "studyFirstSubmitQcDate": "2020-01-28",
+      "studyFirstPostDateStruct": {
+        "date": "2020-01-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-09-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-10-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Alejandro Rabinstein",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Mayo Clinic"
+      },
+      "leadSponsor": {
+        "name": "Mayo Clinic",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are trying to assess how accurately and safely NIRS non-invasive monitoring can detect changes in intracranial pressure to determine if this noninvasive device can be used instead of invasive monitoring with Licox in the future."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Brain Injuries"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DEVICE_FEASIBILITY",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Subjects with acute brain injury",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects requiring placement of a Licox Brain Tissue Oxygen device for their clinical care will also have Near-infrared spectroscopy (NIRS) monitoring system placed",
+          "interventionNames": [
+            "Device: Licox® Brain Tissue Oxygen Monitoring System",
+            "Device: Near-infrared spectroscopy (NIRS)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Licox® Brain Tissue Oxygen Monitoring System",
+          "description": "Invasive brain tissue oxygenation monitoring",
+          "armGroupLabels": [
+            "Subjects with acute brain injury"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Near-infrared spectroscopy (NIRS)",
+          "description": "Non-invasive approach to monitoring brain tissue oxygenation which uses two wavelengths of near infrared light and takes measurements of the ratio of oxyhemoglobin to total hemoglobin",
+          "armGroupLabels": [
+            "Subjects with acute brain injury"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Correlation between changes in Licox and NIRS oxygenation measurements",
+          "description": "Licox measures oxygenation in terms of partial pressure (PtO2) and NIRS measures it in terms of saturation (rSO2). The changes in PtO2 versus the changes in rSO2 will be compared for equivalence.",
+          "timeFrame": "3 to 5 days of the monitoring duration"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Correlation between changes in pressure reactivity index and Licox versus NIRS",
+          "description": "The pressure reactivity index (PRx) is derived using ICM+ software; the PRx is a correlation coefficient ranging from -1 to +1; PRx \\> 0 indicates poor autoregulation. We will investigate if PRx correlates with changes in rSO2 as measured by NIRS (if changes in autoregulation correspond with changes in oxygenation).",
+          "timeFrame": "3 to 5 days of the monitoring duration"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion:\n\n* Subjects with acute brain injury who are age ≥ 18\n* Glasgow coma scale score (GCS) ≤ 8\n* Neuroimaging concerning for ICP crises, or have active ICP treatment\n* Have Licox Brain Tissue Oxygen monitor placed as standard of care treatment\n\nExclusion:\n\n* CNS infection\n* Bleeding diathesis or thrombocytopenia \\< 50,000 platelets\n* Subjects with subdural hematomas who have had surgical decompression and bone flap removal",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Alejandro A Rabinstein",
+          "affiliation": "Mayo Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Mayo Clinic in Rochester",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Mayo Clinic Clinical Trials",
+          "url": "https://www.mayo.edu/research/clinical-trials"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001930",
+          "term": "Brain Injuries"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D006259",
+          "term": "Craniocerebral Trauma"
+        },
+        {
+          "id": "D020196",
+          "term": "Trauma, Nervous System"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019265",
+          "term": "Spectroscopy, Near-Infrared"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,204 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03368833",
+      "orgStudyIdInfo": {
+        "id": "IRB17-00861"
+      },
+      "organization": {
+        "fullName": "Nationwide Children's Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Caudal Blockade and Electrocardiographic Changes",
+      "officialTitle": "Caudal Blockade and Electrocardiographic Changes"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-02",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Caudal blockade no longer being used in the ORs at this hospital.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-12-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-09-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-09-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-09-28",
+      "studyFirstSubmitQcDate": "2017-12-08",
+      "studyFirstPostDateStruct": {
+        "date": "2017-12-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-02-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-02-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Senthil G. Krishna",
+        "investigatorTitle": "Attending Anesthesiologist",
+        "investigatorAffiliation": "Nationwide Children's Hospital"
+      },
+      "leadSponsor": {
+        "name": "Senthil G. Krishna",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Caudal epidural blockade is frequently used as an adjunct to general anesthesia in children for perioperative analgesia. Intravascular injection of local anesthetic is a known complication that can adversely affect the neurological and cardiovascular systems. This study will look at the delayed effects of a caudal epidural block on the electrical activity of the patient's myocardium by trying to characterize the incidence of ECG changes within 60 minutes after the caudal dose is given."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Regional Anesthesia Morbidity"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Caudal block",
+          "description": "Patients that receive regional anesthesia in the form of a caudal block prior to surgery as part of their standard of care.",
+          "interventionNames": [
+            "Diagnostic Test: Electrocardiogram"
+          ]
+        },
+        {
+          "label": "Control",
+          "description": "Patients who do not receive a caudal block.",
+          "interventionNames": [
+            "Diagnostic Test: Electrocardiogram"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Electrocardiogram",
+          "description": "12-lead ECG will be obtained after induction and at 5, 10, 20, 30, and 60 minutes after the caudal epidural block.",
+          "armGroupLabels": [
+            "Caudal block",
+            "Control"
+          ],
+          "otherNames": [
+            "ECG",
+            "EKG"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in T wave amplitude",
+          "description": "Change in T wave amplitude on the ECG tracings",
+          "timeFrame": "Baseline to 60 mins. post caudal"
+        },
+        {
+          "measure": "Change in T wave width",
+          "description": "Change in T wave width on the ECG tracings",
+          "timeFrame": "Baseline to 60 mins. post caudal"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* ASA grade 1 or 2\n* Receiving general anesthesia with a caudal block\n\nExclusion Criteria:\n\n* Preexisting cardiac comorbidities",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "maximumAge": "18 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ],
+      "studyPopulation": "Pediatric patients having general surgery at Nationwide Children's Hospital.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Senthil Krishna, MD",
+          "affiliation": "Nationwide Children's Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Nationwide Children's Hospital",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43205",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004562",
+          "term": "Electrocardiography"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006334",
+          "term": "Heart Function Tests"
+        },
+        {
+          "id": "D003935",
+          "term": "Diagnostic Techniques, Cardiovascular"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D004568",
+          "term": "Electrodiagnosis"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

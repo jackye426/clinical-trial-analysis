@@ -1,0 +1,3448 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03218917",
+      "orgStudyIdInfo": {
+        "id": "INS1007-201"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2017-002533-32",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Insmed Incorporated",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Assessment of INS1007 in Participants With Non-Cystic Fibrosis Bronchiectasis",
+      "officialTitle": "Randomized, Double-Blind, Placebo-Controlled, Parallel-Group, Multi-Center Study to Assess the Efficacy, Safety & Tolerability, and PK of INS1007 Administered Once Daily for 24 Weeks in Subjects With Non-CF Bronchiectasis - The Willow Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-10-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-12-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-12-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-07-11",
+      "studyFirstSubmitQcDate": "2017-07-12",
+      "studyFirstPostDateStruct": {
+        "date": "2017-07-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2022-12-09",
+      "resultsFirstSubmitQcDate": "2023-01-16",
+      "resultsFirstPostDateStruct": {
+        "date": "2023-02-08",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2020-12-11",
+      "dispFirstSubmitQcDate": "2023-01-16",
+      "dispFirstPostDateStruct": {
+        "date": "2023-02-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-03-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-03-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Insmed Incorporated",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to evaluate if INS1007 can reduce pulmonary exacerbations over a 24-week treatment period in participants with non-cystic fibrosis bronchiectasis.",
+      "detailedDescription": "Phase 2 randomized, double-blind, placebo-controlled, parallel-group, multicenter, multi-national study to assess the efficacy, safety and tolerability, and pharmacokinetics (PK) of INS1007 administered once daily for 24 weeks in participants with non-cystic fibrosis bronchiectasis (NCFBE)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Cystic Fibrosis Bronchiectasis"
+      ],
+      "keywords": [
+        "P aeruginosa",
+        "bronchiectasis",
+        "active neutrophil elastase"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 256,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Brensocatib 10 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received brensocatib 10 mg once daily (QD) before breakfast, for 24 weeks.",
+          "interventionNames": [
+            "Drug: Brensocatib 10 mg"
+          ]
+        },
+        {
+          "label": "Brensocatib 25 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks.",
+          "interventionNames": [
+            "Drug: Brensocatib 25 mg"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants received the matching placebo QD before breakfast, for 24 weeks.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Brensocatib 10 mg",
+          "description": "Administered once per day for 24 weeks",
+          "armGroupLabels": [
+            "Brensocatib 10 mg"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Brensocatib 25 mg",
+          "description": "Administered once per day for 24 weeks",
+          "armGroupLabels": [
+            "Brensocatib 25 mg"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Administered once per day for 24 weeks",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time to the First Pulmonary Exacerbation Over 24-Week Treatment Period",
+          "description": "Time to first pulmonary exacerbation was calculated as the number of days from the date of randomization to the date of first documentation of an exacerbation. Pulmonary exacerbation was defined as having 3 or more of the following symptoms for at least 48 hours resulting in a physician's decision to prescribe antibiotics: 1. Increased cough 2. Increased sputum volume or change in sputum consistency 3. Increased sputum purulence 4. Increased breathlessness and/or decreased exercise tolerance 5. Fatigue and/or malaise 6. Hemoptysis A minimum of 4 weeks must have occurred between one exacerbation onset and the next. Any exacerbation that occurred less than 4 weeks from the prior exacerbation was not considered a new exacerbation. The analysis was performed using the stratified log rank test and using Kaplan Meier (KM) curves.",
+          "timeFrame": "Baseline (Day 1) to Week 24"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change From Baseline in Quality of Life Questionnaire - Bronchiectasis (QOL-B) Respiratory Symptoms Domain Score Over 24 Week Treatment Period",
+          "description": "The QOL-B is a validated, self-administered patient reported outcome (PRO) that assesses symptoms, functioning, and health-related (HR) QOL for participants with non-cystic fibrosis bronchiectasis (NCFBE). The QOL-B contains 37 items in 8 domains (Respiratory Symptoms, Physical Functioning, Role Functioning, Emotional Functioning, Social Functioning, Vitality, Health Perceptions and Treatment Burden). Each of the 37 items is scored from 1 to 4, and each of the 8 domains scale scores is standardized on a 0-100 point scale, with higher scores representing fewer symptoms or better functioning and HR QoL. A positive change from Baseline indicates improvement in symptoms. For this outcome measure, change in the respiratory symptoms domain score from Baseline was reported. The analysis was based on mixed model for repeated measures (MMRM) approach.",
+          "timeFrame": "Baseline (Day 1) to Week 24"
+        },
+        {
+          "measure": "Change From Screening in Post-Bronchodilator Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1) Over 24-Week Treatment Period",
+          "description": "FEV1 was used to assess lung function and is the maximum amount of air that can be forced out in one second after taking a deep breath. The percent predicted FEV1 was calculated by converting the spirometer reading to a percentage of what would be predicted as normal FEV1 based on a several personal factors (e.g. sex, age, etc.). Change from screening in percent predicted FEV1 to Week 24 was calculated as: percent predicted FEV1 value at Week 24 and percent predicted FEV1 value at screening. A positive percent change from screening indicates an improvement in lung function. The analysis was done using analysis of covariance (ANCOVA) with Pa colonization status and maintenance macrolide antibiotic use at Baseline as covariates.",
+          "timeFrame": "Screening (Days -42 to -1) to Week 24"
+        },
+        {
+          "measure": "Change From Baseline in Concentration of Active Neutrophil Elastase (NE) in Sputum",
+          "description": "The concentration of active NE in sputum, was measured by the difference between the pre-treatment concentration and on-treatment concentration. In bronchiectasis, activation of neutrophils in the airway leads to release of NE which leads to damaged airway walls, mucus hypersecretion, exacerbated inflammation, which in turn affects neutrophil and macrophage functions, increasing the risk of infection. Negative change from Baseline indicates improvement.",
+          "timeFrame": "Baseline (Day 1) to Week 24"
+        },
+        {
+          "measure": "Number of Participants Who Experienced a Pulmonary Exacerbation",
+          "description": "Pulmonary exacerbation was defined as having 3 or more of the following symptoms for at least 48 hours resulting in a physician's decision to prescribe antibiotics. 1. Increased cough 2. Increased sputum volume or change in sputum consistency 3. Increased sputum purulence 4. Increased breathlessness and/or decreased exercise tolerance 5. Fatigue and/or malaise 6. Hemoptysis A minimum of 4 weeks must have occurred between one exacerbation onset and the next. Any exacerbation that occurred less than 4 weeks from the prior exacerbation was not considered a new exacerbation.",
+          "timeFrame": "Baseline (Day 1) to Week 24"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Clinical history consistent with NCFBE (cough, chronic sputum production and/or recurrent respiratory infections)\n2. Are current sputum producers with a history of chronic expectoration and able to provide a sputum sample during Screening\n3. Have at least 2 documented pulmonary exacerbations in the past 12 months before Screening\n\nExclusion Criteria:\n\n1. Have a primary diagnosis of chronic obstructive pulmonary disease (COPD) or asthma\n2. Have bronchiectasis due to cystic fibrosis (CF), hypogammaglobulinemia, common variable immunodeficiency, or alpha1-antitrypsin deficiency\n3. Are current smokers\n4. Are currently being treated for a nontuberculous mycobacterial lung infection, allergic bronchopulmonary aspergillosis, or tuberculosis\n5. Have any acute infections, (including respiratory infections)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Carlos Fernandez, MD",
+          "affiliation": "Insmed Incorporated",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35233",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "Phoenix Medical Group",
+          "city": "Peoria",
+          "state": "Arizona",
+          "zip": "85381",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.5806,
+            "lon": -112.23738
+          }
+        },
+        {
+          "facility": "NewportNativeMD",
+          "city": "Newport Beach",
+          "state": "California",
+          "zip": "92663",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.61891,
+            "lon": -117.92895
+          }
+        },
+        {
+          "facility": "Palmtree Clinical Research",
+          "city": "Palm Springs",
+          "state": "California",
+          "zip": "92262-4871",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.8303,
+            "lon": -116.54529
+          }
+        },
+        {
+          "facility": "UC Davis Medical Center",
+          "city": "Sacramento",
+          "state": "California",
+          "zip": "95817",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          }
+        },
+        {
+          "facility": "Stanford University Medical Center",
+          "city": "Stanford",
+          "state": "California",
+          "zip": "94305-5236",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.42411,
+            "lon": -122.16608
+          }
+        },
+        {
+          "facility": "National Jewish Heath",
+          "city": "Denver",
+          "state": "Colorado",
+          "zip": "80206",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          }
+        },
+        {
+          "facility": "UConn Health Center",
+          "city": "Farmington",
+          "state": "Connecticut",
+          "zip": "06030-1321",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.71982,
+            "lon": -72.83204
+          }
+        },
+        {
+          "facility": "MedStar Georgetown University Hospital",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "zip": "20007",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "Clinical Research Specialists, LLC",
+          "city": "Celebration",
+          "state": "Florida",
+          "zip": "34747",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.32529,
+            "lon": -81.53313
+          }
+        },
+        {
+          "facility": "St. Francis Medical Institute",
+          "city": "Clearwater",
+          "state": "Florida",
+          "zip": "33765",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.96585,
+            "lon": -82.8001
+          }
+        },
+        {
+          "facility": "University of Florida",
+          "city": "Gainesville",
+          "state": "Florida",
+          "zip": "32610",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          }
+        },
+        {
+          "facility": "University of Miami Miller School of Medicine",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33136",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "San Marcus Research Clinic, Inc.",
+          "city": "Miami Lakes",
+          "state": "Florida",
+          "zip": "33014",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.90871,
+            "lon": -80.30866
+          }
+        },
+        {
+          "facility": "Sarasota Memorial Hospital Clinical Research Center",
+          "city": "Sarasota",
+          "state": "Florida",
+          "zip": "34239",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.33643,
+            "lon": -82.53065
+          }
+        },
+        {
+          "facility": "The Emory Clinic, Pulmonology",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30342-2147",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "University of Chicago",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60637",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Iowa",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52242",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "facility": "LSU Health Sciences Center",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "zip": "70112",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          }
+        },
+        {
+          "facility": "Johns Hopkins University, Division of Pulmonary and Critical Care Medicine",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21205",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Pulmonary and Critical Care Associates of Baltimore",
+          "city": "Towson",
+          "state": "Maryland",
+          "zip": "21286",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.4015,
+            "lon": -76.60191
+          }
+        },
+        {
+          "facility": "Mid Atlantic Pulmonary & Research Center",
+          "city": "Westminster",
+          "state": "Maryland",
+          "zip": "21157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.57538,
+            "lon": -76.99581
+          }
+        },
+        {
+          "facility": "Michigan Medicine",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "zip": "48109",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        },
+        {
+          "facility": "NYU Pulmonary & Critical Care Associates",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Columbia University Medical Center/ New York Presbyterian Hospital",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10032",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "The University of North Carolina at Chapel Hill",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "zip": "27599",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          }
+        },
+        {
+          "facility": "Novant Health Pulmonary Medicine South",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "zip": "28215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22709,
+            "lon": -80.84313
+          }
+        },
+        {
+          "facility": "Southeastern Research Center",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Oregon Health & Science University",
+          "city": "Portland",
+          "state": "Oregon",
+          "zip": "97239",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          }
+        },
+        {
+          "facility": "University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Temple University Hospital",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19140",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "SMS Clinical Research, LLC",
+          "city": "Mesquite",
+          "state": "Texas",
+          "zip": "75149",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.7668,
+            "lon": -96.59916
+          }
+        },
+        {
+          "facility": "The University of Texas Health Science at Tyler",
+          "city": "Tyler",
+          "state": "Texas",
+          "zip": "75708",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.35126,
+            "lon": -95.30106
+          }
+        },
+        {
+          "facility": "MultiCare Institute for Research & Innovation",
+          "city": "Tacoma",
+          "state": "Washington",
+          "zip": "98405",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          }
+        },
+        {
+          "facility": "Concord Repatriation General Hospital",
+          "city": "Concord",
+          "state": "New South Wales",
+          "zip": "2139",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.84722,
+            "lon": 151.10381
+          }
+        },
+        {
+          "facility": "Mater Misericordia Medical Centre",
+          "city": "Brisbane",
+          "state": "Queensland",
+          "zip": "4101",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.46794,
+            "lon": 153.02809
+          }
+        },
+        {
+          "facility": "Gallipoli Medical Research Foundation",
+          "city": "Brisbane",
+          "state": "Queensland",
+          "zip": "4120",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.46794,
+            "lon": 153.02809
+          }
+        },
+        {
+          "facility": "Metro North Hospital and Health Service (The Prince Charles Hospital)",
+          "city": "Chermside",
+          "state": "Queensland",
+          "zip": "4032",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.38472,
+            "lon": 153.03062
+          }
+        },
+        {
+          "facility": "Respiratory Clinical Trials Unit, Royal Adelaide Hospital",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "zip": "5000",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -34.92866,
+            "lon": 138.59863
+          }
+        },
+        {
+          "facility": "Respiratory Clinical Trials PTY LTD",
+          "city": "Kent Town",
+          "state": "South Australia",
+          "zip": "5067",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -34.92155,
+            "lon": 138.62009
+          }
+        },
+        {
+          "facility": "Box Hill Hospital, Eastern Clinical Research Unit",
+          "city": "Box Hill",
+          "state": "Victoria",
+          "zip": "3128",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.81887,
+            "lon": 145.12545
+          }
+        },
+        {
+          "facility": "Alfred Hospital",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "zip": "3004",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          }
+        },
+        {
+          "facility": "Institute for Respiratory Health",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "zip": "6009",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -31.98184,
+            "lon": 115.8073
+          }
+        },
+        {
+          "facility": "UZ Leuven",
+          "city": "Leuven",
+          "state": "Vlaams Brabant",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Medical Center ReSpiro Ltd (Kiselov)",
+          "city": "Razgrad",
+          "state": "Momina",
+          "zip": "7200",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.53331,
+            "lon": 26.51849
+          }
+        },
+        {
+          "facility": "Medical Center UNIMED",
+          "city": "Plovdiv",
+          "zip": "4000",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          }
+        },
+        {
+          "facility": "MHAT \"Dr IvanSeliminski\"-Sliven",
+          "city": "Sliven",
+          "zip": "8800",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.68607,
+            "lon": 26.32558
+          }
+        },
+        {
+          "facility": "Cardioart Medical Center",
+          "city": "Stara Zagora",
+          "zip": "6000",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.43205,
+            "lon": 25.64262
+          }
+        },
+        {
+          "facility": "Hvidovre Hospital",
+          "city": "Hvidovre",
+          "state": "Capital Region",
+          "zip": "2650",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.64297,
+            "lon": 12.47708
+          }
+        },
+        {
+          "facility": "Aarhus University Hospital",
+          "city": "Aarhus",
+          "zip": "8000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 56.15674,
+            "lon": 10.21076
+          }
+        },
+        {
+          "facility": "Sjællands Universitetshospital, Roskilde",
+          "city": "Roskilde",
+          "zip": "4000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.64152,
+            "lon": 12.08035
+          }
+        },
+        {
+          "facility": "Krankenhaus Donaustauf",
+          "city": "Donaustauf",
+          "state": "Bavaria",
+          "zip": "93093",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.03258,
+            "lon": 12.20459
+          }
+        },
+        {
+          "facility": "Klinikum der Universität München Medizinische Klinik V Pneumologie / Mukoviszidose-Zentrum für Erwachsene",
+          "city": "Munich",
+          "state": "Bavaria",
+          "zip": "80336",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.13743,
+            "lon": 11.57549
+          }
+        },
+        {
+          "facility": "Klinikum Nuernberg",
+          "city": "Nuremberg",
+          "state": "Bavaria",
+          "zip": "90419",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.45421,
+            "lon": 11.07752
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Frankfurt",
+          "city": "Frankfurt am Main",
+          "state": "Hesse",
+          "zip": "60590",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.11552,
+            "lon": 8.68417
+          }
+        },
+        {
+          "facility": "IKF Pneumologie Frankfurt",
+          "city": "Frankfurt am Main",
+          "state": "Hesse",
+          "zip": "60596",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.11552,
+            "lon": 8.68417
+          }
+        },
+        {
+          "facility": "Ruhrlandklinik Essen, University Essen",
+          "city": "Essen",
+          "state": "North Rhine-Westphalia",
+          "zip": "45239",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Forschungszentrum Borstel",
+          "city": "Borstel",
+          "state": "Schleswig-Holstein",
+          "zip": "23845",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.81586,
+            "lon": 10.20407
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Jena",
+          "city": "Jena",
+          "state": "Thuringia",
+          "zip": "7747",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.92878,
+            "lon": 11.5899
+          }
+        },
+        {
+          "facility": "Research Center for Medical Studies (RCMS)",
+          "city": "Berlin",
+          "zip": "10717",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "facility": "Städt. Klinikum München GmbH, Bogenhausen",
+          "city": "München",
+          "zip": "81925",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "University of Milan, IRCCS Fondazione Ca' Granda Ospedale Maggiore Policlinico",
+          "city": "Milan",
+          "state": "Lombardy",
+          "zip": "20122",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          }
+        },
+        {
+          "facility": "Ospedale San Gerardo",
+          "city": "Monza",
+          "state": "Monza E Brianza",
+          "zip": "20900",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.58005,
+            "lon": 9.27246
+          }
+        },
+        {
+          "facility": "University Hospital of Pisa",
+          "city": "Pisa",
+          "state": "Via Paradisa 2",
+          "zip": "56124",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.70853,
+            "lon": 10.4036
+          }
+        },
+        {
+          "facility": "Fondazione IRCCS Policlinico San Matteo",
+          "city": "Pavia",
+          "zip": "27100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.19205,
+            "lon": 9.15917
+          }
+        },
+        {
+          "facility": "ICS Maugeri spa SB, IRCSS Telese",
+          "city": "Telese Terme",
+          "zip": "82037",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.21752,
+            "lon": 14.52681
+          }
+        },
+        {
+          "facility": "Noordwest Ziekenhuis Group",
+          "city": "Alkmaar",
+          "zip": "1815JD",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.63167,
+            "lon": 4.74861
+          }
+        },
+        {
+          "facility": "Amphia Longresearch Astma/COPD Uni 52/5e etage",
+          "city": "Breda",
+          "zip": "4818CK",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 51.58656,
+            "lon": 4.77596
+          }
+        },
+        {
+          "facility": "RadboudUMC, location Dekkerswald",
+          "city": "Nijmegen",
+          "zip": "6525GA",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 51.8425,
+            "lon": 5.85278
+          }
+        },
+        {
+          "facility": "Zuyderland MC",
+          "city": "Sittard",
+          "zip": "6162BG",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 50.99833,
+            "lon": 5.86944
+          }
+        },
+        {
+          "facility": "P3 Research",
+          "city": "Tauranga",
+          "state": "BOP",
+          "zip": "3110",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -37.68611,
+            "lon": 176.16667
+          }
+        },
+        {
+          "facility": "P3 Research (Hawke's Bay)",
+          "city": "Hastings",
+          "state": "Hawkes Bay",
+          "zip": "4130",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -39.6381,
+            "lon": 176.84918
+          }
+        },
+        {
+          "facility": "Southern District health Board/Dunedin Hospital",
+          "city": "Dunedin",
+          "state": "Otago",
+          "zip": "9016",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -45.87416,
+            "lon": 170.50361
+          }
+        },
+        {
+          "facility": "Waikato District Health Board",
+          "city": "Hamilton",
+          "state": "Waikato Region",
+          "zip": "3204",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -37.78333,
+            "lon": 175.28333
+          }
+        },
+        {
+          "facility": "Auckland District Health Board, Greenlane clinical Centre",
+          "city": "Auckland",
+          "zip": "1051",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -36.84853,
+            "lon": 174.76349
+          }
+        },
+        {
+          "facility": "Centrum Badan Klinicznych, Piotr Napora Lekarze i Spolka Partnerska, Osrodek Badan Wczesnej Fazy",
+          "city": "Wroclaw",
+          "state": "Lower Silesian Voivodeship",
+          "zip": "51-162",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          }
+        },
+        {
+          "facility": "Grażyna Jasieniak Pinis Niepubliczny Zakład Opieki Zdrowotnej Atopia",
+          "city": "Krakow",
+          "zip": "31-159",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          }
+        },
+        {
+          "facility": "NZOZ Krak-Medyk Sp. z o.o",
+          "city": "Krakow",
+          "zip": "31-455",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          }
+        },
+        {
+          "facility": "Medical University of Lodz Poland",
+          "city": "Lodz",
+          "zip": "90-153",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          }
+        },
+        {
+          "facility": "Gabinet Lekarski Pediatryczno-Alergologiczny Zenon Bukowczan",
+          "city": "Sucha Beskidzka",
+          "zip": "34-200",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 49.74188,
+            "lon": 19.59429
+          }
+        },
+        {
+          "facility": "Singapore General Hospital",
+          "city": "Singapore",
+          "zip": "169856",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Changi General Hospital",
+          "city": "Singapore",
+          "zip": "529889",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Inha University Hospital",
+          "city": "Incheon",
+          "state": "Jung-gu",
+          "zip": "22332",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.45646,
+            "lon": 126.70515
+          }
+        },
+        {
+          "facility": "Gachon University Gil Medical Center",
+          "city": "Incheon",
+          "state": "Namdong-gu",
+          "zip": "21565",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.45646,
+            "lon": 126.70515
+          }
+        },
+        {
+          "facility": "Chonnam National University Hospital",
+          "city": "Gwangju",
+          "zip": "61469",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 35.15472,
+            "lon": 126.91556
+          }
+        },
+        {
+          "facility": "The Catholic University of Korea Incheon St. Mary's Hospital",
+          "city": "Incheon",
+          "zip": "21431",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.45646,
+            "lon": 126.70515
+          }
+        },
+        {
+          "facility": "The Catholic University of Korea, St. Paul's Hospital",
+          "city": "Seoul",
+          "zip": "02559",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "city": "Seoul",
+          "zip": "03080",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Konkuk University Medical Center",
+          "city": "Seoul",
+          "zip": "05030",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Asan Medical Center",
+          "city": "Seoul",
+          "zip": "05505",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+          "city": "Seoul",
+          "zip": "06591",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Hospital Clinic de Barcelona",
+          "city": "Barcelona",
+          "zip": "08036",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "city": "Barcelona",
+          "zip": "08041",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital Universitari de Bellvitge",
+          "city": "Barcelona",
+          "zip": "08907",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital Universitari de Girona Dr. Josep Trueta",
+          "city": "Girona",
+          "zip": "17007",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.98311,
+            "lon": 2.82493
+          }
+        },
+        {
+          "facility": "Hospital Universiatrio y politecnico La Fe",
+          "city": "Valencia",
+          "zip": "46026",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "NHS Tayside",
+          "city": "Dundee",
+          "state": "Angus",
+          "zip": "DD1 9SY",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 56.46913,
+            "lon": -2.97489
+          }
+        },
+        {
+          "facility": "Papworth Hospital NHS Foundation Trust",
+          "city": "Cambridge",
+          "state": "Cambridgeshire",
+          "zip": "CB23 3RE",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.2,
+            "lon": 0.11667
+          }
+        },
+        {
+          "facility": "Blackpool Teaching Hospitals NHS Foundation Trust",
+          "city": "Blackpool",
+          "state": "Lancashire",
+          "zip": "FY38NR",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.81667,
+            "lon": -3.05
+          }
+        },
+        {
+          "facility": "Liverpool Heart and Chest Hospital NHS Foundation Trust",
+          "city": "Liverpool",
+          "state": "Merseyside",
+          "zip": "L14 3PE",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.41058,
+            "lon": -2.97794
+          }
+        },
+        {
+          "facility": "NHS Lothian",
+          "city": "Edinburgh",
+          "state": "Scotland",
+          "zip": "EH16 4SA",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 55.95206,
+            "lon": -3.19648
+          }
+        },
+        {
+          "facility": "Ashford and St Peter's Hospitals NHS Foundation Trust",
+          "city": "Chertsey",
+          "state": "Surrey",
+          "zip": "KT16 0PZ",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.38812,
+            "lon": -0.50782
+          }
+        },
+        {
+          "facility": "The Royal Wolverhampton NHS Trust",
+          "city": "Wolverhampton",
+          "state": "West Midlands",
+          "zip": "WV10 0QP",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.58547,
+            "lon": -2.12296
+          }
+        },
+        {
+          "facility": "Royal Brompton & Harefield NHS Foundation Trust",
+          "city": "London",
+          "zip": "SW3 6HP",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Pennine Acute Hospitals NHS Trust",
+          "city": "Manchester",
+          "zip": "M8 5RB",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        },
+        {
+          "facility": "University Hospital Southampton NHS Foundation Trust",
+          "city": "Southampton",
+          "zip": "SO16 6YD",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 50.90395,
+            "lon": -1.40428
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "39938076",
+          "type": "DERIVED",
+          "citation": "Johnson ED, Long MB, Perea L, Shih VH, Fernandez C, Teper A, Cipolla D, McIntosh E, Galloway R, Eke Z, Shuttleworth M, Hull R, Spinou A, De Soyza A, Ringshausen FC, Goeminne P, Lorent N, Haworth C, Loebinger MR, Blasi F, Shteinberg M, Aliberti S, Polverino E, Sibila O, Shoemark A, Mange K, Huang JTJ, Stobo J, Chalmers JD. Broad Immunomodulatory Effects of the Dipeptidyl Peptidase-1 Inhibitor Brensocatib in Bronchiectasis: Data from the Phase 2, Double-Blind, Placebo-controlled WILLOW Trial. Am J Respir Crit Care Med. 2025 May;211(5):770-778. doi: 10.1164/rccm.202408-1545OC."
+        },
+        {
+          "pmid": "37538173",
+          "type": "DERIVED",
+          "citation": "Basso J, Chen KJ, Zhou Y, Mark L, LaSala D, Dorfman A, Atalla M, Chun D, Viramontes V, Chang C, Leifer F, McDonald PP, Cipolla DC. The pharmacokinetic profile of brensocatib and its effect on pharmacodynamic biomarkers including NE, PR3, and CatG in various rodent species. Front Pharmacol. 2023 Jul 19;14:1208780. doi: 10.3389/fphar.2023.1208780. eCollection 2023."
+        },
+        {
+          "pmid": "37198686",
+          "type": "DERIVED",
+          "citation": "Cipolla D, Zhang J, Korkmaz B, Chalmers JD, Basso J, Lasala D, Fernandez C, Teper A, Mange KC, Perkins WR, Sullivan EJ. Dipeptidyl peptidase-1 inhibition with brensocatib reduces the activity of all major neutrophil serine proteases in patients with bronchiectasis: results from the WILLOW trial. Respir Res. 2023 May 17;24(1):133. doi: 10.1186/s12931-023-02444-z."
+        },
+        {
+          "pmid": "32897034",
+          "type": "DERIVED",
+          "citation": "Chalmers JD, Haworth CS, Metersky ML, Loebinger MR, Blasi F, Sibila O, O'Donnell AE, Sullivan EJ, Mange KC, Fernandez C, Zou J, Daley CL; WILLOW Investigators. Phase 2 Trial of the DPP-1 Inhibitor Brensocatib in Bronchiectasis. N Engl J Med. 2020 Nov 26;383(22):2127-2137. doi: 10.1056/NEJMoa2021713. Epub 2020 Sep 7."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "416 participants were screened with 160 participants resulting in a screen failure. A total of 256 participants were randomized.",
+      "recruitmentDetails": "Participants took part in the trial at 116 sites in 14 countries from 31 October 2017 to 12 December 2019.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Brensocatib 10 mg",
+          "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+        },
+        {
+          "id": "FG001",
+          "title": "Brensocatib 25 mg",
+          "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+        },
+        {
+          "id": "FG002",
+          "title": "Placebo",
+          "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "comment": "Intent-to-treat (ITT) population included all the participants who were randomized.",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "82"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "87"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "87"
+                }
+              ]
+            },
+            {
+              "type": "Received Study Treatment (Safety Population)",
+              "comment": "Safety population included all participants who received at least 1 dose of the study drug.",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "81"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "2 participants, each randomized to placebo and Brensocatib 10 mg, received Brensocatib 25 mg. Both participants were included as randomized in the ITT population and in the INS1007 25 mg group in the Safety population.",
+                  "numSubjects": "89"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "85"
+                }
+              ]
+            },
+            {
+              "type": "Participants Did Not Receive Drug",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Pharmacodynamic (PD) Population",
+              "comment": "PD population included participants who received at least 1 dose of the study drugs, have at least 1 pre-dose and 1 post-dose measurement for neutrophil elastase (NE), or proteinase 3, or cathepsin G, or other biomarkers, and have no major protocol deviations that considered to impact on the analysis of the PD data.",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "80"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "89"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "84"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "76"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "75"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "74"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "13"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Subject withdrew consent",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Reason Missing",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Non-Compliance with Study Drug",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "ITT population included all the participants who were randomized.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Brensocatib 10 mg",
+          "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+        },
+        {
+          "id": "BG001",
+          "title": "Brensocatib 25 mg",
+          "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+        },
+        {
+          "id": "BG002",
+          "title": "Placebo",
+          "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+        },
+        {
+          "id": "BG003",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "82"
+            },
+            {
+              "groupId": "BG001",
+              "value": "87"
+            },
+            {
+              "groupId": "BG002",
+              "value": "87"
+            },
+            {
+              "groupId": "BG003",
+              "value": "256"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "64.6",
+                      "spread": "12.42"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63.7",
+                      "spread": "12.67"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "64.0",
+                      "spread": "11.86"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "64.1",
+                      "spread": "12.27"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "62"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "55"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "174"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "82"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "6"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "80"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "83"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "87"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "250"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Race",
+              "categories": [
+                {
+                  "title": "Caucasian (White)",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "76"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "78"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "225"
+                    }
+                  ]
+                },
+                {
+                  "title": "African American/Black of African origin",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "23"
+                    }
+                  ]
+                },
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Other",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Time to the First Pulmonary Exacerbation Over 24-Week Treatment Period",
+          "description": "Time to first pulmonary exacerbation was calculated as the number of days from the date of randomization to the date of first documentation of an exacerbation. Pulmonary exacerbation was defined as having 3 or more of the following symptoms for at least 48 hours resulting in a physician's decision to prescribe antibiotics: 1. Increased cough 2. Increased sputum volume or change in sputum consistency 3. Increased sputum purulence 4. Increased breathlessness and/or decreased exercise tolerance 5. Fatigue and/or malaise 6. Hemoptysis A minimum of 4 weeks must have occurred between one exacerbation onset and the next. Any exacerbation that occurred less than 4 weeks from the prior exacerbation was not considered a new exacerbation. The analysis was performed using the stratified log rank test and using Kaplan Meier (KM) curves.",
+          "populationDescription": "ITT population included all participants who were randomized. Overall number of participants analyzed are number of participants with at least one exacerbation over 24-week treatment period.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "90% Confidence Interval",
+          "unitOfMeasure": "days",
+          "timeFrame": "Baseline (Day 1) to Week 24",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Brensocatib 10 mg",
+              "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Brensocatib 25 mg",
+              "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG002",
+              "title": "Placebo",
+              "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "26"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "29"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "42"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "NA",
+                      "lowerLimit": "NA",
+                      "upperLimit": "NA",
+                      "comment": "The median, upper and lower limit of confidence interval (CI) was not estimated due to insufficient number of participants with exacerbations in Brensocatib 10 mg group."
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "NA",
+                      "lowerLimit": "NA",
+                      "upperLimit": "NA",
+                      "comment": "The median, upper and lower limit of CI was not estimated due to insufficient number of participants with exacerbations in Brensocatib 25 mg group."
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "189.0",
+                      "lowerLimit": "141.0",
+                      "upperLimit": "NA",
+                      "comment": "The upper limit of CI was not estimated due to insufficient number of participants with exacerbations in placebo."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "= 0.014",
+              "pValueComment": "P-value is one-sided for superiority.",
+              "statisticalMethod": "Stratified Log-rank test",
+              "statisticalComment": "Stratified by Pseudomonas aeruginosa (Pa) colonization status and maintenance antibiotic use at Baseline."
+            },
+            {
+              "groupIds": [
+                "OG001",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "= 0.022",
+              "pValueComment": "P-value is one-sided for superiority.",
+              "statisticalMethod": "Stratified Log-rank test",
+              "statisticalComment": "Stratified by colonization status and maintenance antibiotic use at Baseline."
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline in Quality of Life Questionnaire - Bronchiectasis (QOL-B) Respiratory Symptoms Domain Score Over 24 Week Treatment Period",
+          "description": "The QOL-B is a validated, self-administered patient reported outcome (PRO) that assesses symptoms, functioning, and health-related (HR) QOL for participants with non-cystic fibrosis bronchiectasis (NCFBE). The QOL-B contains 37 items in 8 domains (Respiratory Symptoms, Physical Functioning, Role Functioning, Emotional Functioning, Social Functioning, Vitality, Health Perceptions and Treatment Burden). Each of the 37 items is scored from 1 to 4, and each of the 8 domains scale scores is standardized on a 0-100 point scale, with higher scores representing fewer symptoms or better functioning and HR QoL. A positive change from Baseline indicates improvement in symptoms. For this outcome measure, change in the respiratory symptoms domain score from Baseline was reported. The analysis was based on mixed model for repeated measures (MMRM) approach.",
+          "populationDescription": "ITT population included all participants who were randomized. Overall number of participants analyzed are the number of participants with data available for analyses at the latest assessment visit over the 24-week treatment period.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline (Day 1) to Week 24",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Brensocatib 10 mg",
+              "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Brensocatib 25 mg",
+              "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG002",
+              "title": "Placebo",
+              "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "75"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "77"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "72"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.8",
+                      "spread": "0.78"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5.9",
+                      "spread": "0.76"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5.7",
+                      "spread": "0.77"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Screening in Post-Bronchodilator Percent Predicted Forced Expiratory Volume in 1 Second (ppFEV1) Over 24-Week Treatment Period",
+          "description": "FEV1 was used to assess lung function and is the maximum amount of air that can be forced out in one second after taking a deep breath. The percent predicted FEV1 was calculated by converting the spirometer reading to a percentage of what would be predicted as normal FEV1 based on a several personal factors (e.g. sex, age, etc.). Change from screening in percent predicted FEV1 to Week 24 was calculated as: percent predicted FEV1 value at Week 24 and percent predicted FEV1 value at screening. A positive percent change from screening indicates an improvement in lung function. The analysis was done using analysis of covariance (ANCOVA) with Pa colonization status and maintenance macrolide antibiotic use at Baseline as covariates.",
+          "populationDescription": "ITT population included all participants who were randomized. Overall number of participants analyzed are the number of participants with data available for analyses over the 24-week treatment period.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "percent predicted FEV1",
+          "timeFrame": "Screening (Days -42 to -1) to Week 24",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Brensocatib 10 mg",
+              "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Brensocatib 25 mg",
+              "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG002",
+              "title": "Placebo",
+              "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "77"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "77"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "73"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "0.88"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.3",
+                      "spread": "0.85"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-1.8",
+                      "spread": "0.87"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline in Concentration of Active Neutrophil Elastase (NE) in Sputum",
+          "description": "The concentration of active NE in sputum, was measured by the difference between the pre-treatment concentration and on-treatment concentration. In bronchiectasis, activation of neutrophils in the airway leads to release of NE which leads to damaged airway walls, mucus hypersecretion, exacerbated inflammation, which in turn affects neutrophil and macrophage functions, increasing the risk of infection. Negative change from Baseline indicates improvement.",
+          "populationDescription": "Pharmacodynamic population included participants who received at least 1 dose of the study drugs, have at least 1 pre-dose and 1 post-dose measurement for NE, or proteinase 3, or cathepsin G, or other biomarkers, and have no major protocol deviations that considered to impact on the analysis of the PD data.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "microgram/ milliliter (µg/mL)",
+          "timeFrame": "Baseline (Day 1) to Week 24",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Brensocatib 10 mg",
+              "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Brensocatib 25 mg",
+              "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG002",
+              "title": "Placebo",
+              "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "80"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "89"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "84"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.928",
+                      "spread": "0.351"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.117",
+                      "spread": "0.322"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-1.409",
+                      "spread": "0.313"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Who Experienced a Pulmonary Exacerbation",
+          "description": "Pulmonary exacerbation was defined as having 3 or more of the following symptoms for at least 48 hours resulting in a physician's decision to prescribe antibiotics. 1. Increased cough 2. Increased sputum volume or change in sputum consistency 3. Increased sputum purulence 4. Increased breathlessness and/or decreased exercise tolerance 5. Fatigue and/or malaise 6. Hemoptysis A minimum of 4 weeks must have occurred between one exacerbation onset and the next. Any exacerbation that occurred less than 4 weeks from the prior exacerbation was not considered a new exacerbation.",
+          "populationDescription": "ITT population included all participants who were randomized.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Baseline (Day 1) to Week 24",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Brensocatib 10 mg",
+              "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Brensocatib 25 mg",
+              "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks"
+            },
+            {
+              "id": "OG002",
+              "title": "Placebo",
+              "description": "Participants received the matching placebo QD before breakfast, for 24 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "82"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "87"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "87"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "42"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Baseline to Week 28 (End of study visit)",
+      "description": "Safety population included all participants who received at least one dose of study treatment.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Brensocatib 10 mg",
+          "description": "Participants received brensocatib 10 mg QD before breakfast, for 24 weeks.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 81,
+          "seriousNumAffected": 11,
+          "seriousNumAtRisk": 81,
+          "otherNumAffected": 47,
+          "otherNumAtRisk": 81
+        },
+        {
+          "id": "EG001",
+          "title": "Brensocatib 25 mg",
+          "description": "Participants received brensocatib 25 mg QD before breakfast, for 24 weeks.",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 89,
+          "seriousNumAffected": 10,
+          "seriousNumAtRisk": 89,
+          "otherNumAffected": 43,
+          "otherNumAtRisk": 89
+        },
+        {
+          "id": "EG002",
+          "title": "Placebo",
+          "description": "Participants received the matching placebo QD before breakfast, for 24 weeks.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 85,
+          "seriousNumAffected": 19,
+          "seriousNumAtRisk": 85,
+          "otherNumAffected": 33,
+          "otherNumAtRisk": 85
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Infective exacerbation of bronchiectasis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 9,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 3,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Bronchitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Aspergilloma",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Subcutaneous abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Influenza",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia bacterial",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Epistaxis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Respiratory failure",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Haemoptysis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Lung infiltration",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Haemorrhoids",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Intestinal obstruction",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Colitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Gastritis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Carotid artery occlusion",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Carotid artery stenosis",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Transient ischaemic attack",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Lymphocytosis",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Ventricular extrasystoles",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Biliary colic",
+          "organSystem": "Hepatobiliary disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Overdose",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Malnutrition",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Foot deformity",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Alcohol abuse",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Nephrolithiasis",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 9,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Periodontal disease",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 5,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 7,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 6,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 4,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Sinusitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 6,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Arthralgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 8,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 12,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 3,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 15,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 12,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 10,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Sputum increased",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 9,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 9,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 6,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 8,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Haemoptysis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 85
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 81
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 89
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 5,
+              "numAtRisk": 85
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "LTE60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Insmed Medical Information",
+        "organization": "Insmed Incorporated",
+        "email": "medicalinformation@Insmed.com",
+        "phone": "1-844-446-7633"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2018-10-04",
+          "uploadDate": "2022-12-09T01:06",
+          "filename": "Prot_000.pdf",
+          "size": 23560286
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2020-01-10",
+          "uploadDate": "2022-12-09T01:07",
+          "filename": "SAP_001.pdf",
+          "size": 9818962
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Sweden"
+      ],
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2022-12-27",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001987",
+          "term": "Bronchiectasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000619932",
+          "term": "brensocatib"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

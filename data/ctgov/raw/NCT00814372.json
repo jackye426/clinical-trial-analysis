@@ -1,0 +1,675 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00814372",
+      "orgStudyIdInfo": {
+        "id": "M102-20814"
+      },
+      "organization": {
+        "fullName": "Gilead Sciences",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Evaluate Safety and Effectiveness of MBX-102 in Type 2 Diabetes Patients With Poor Glycemic Control on Metformin",
+      "officialTitle": "A Phase 2 Multicenter, Randomized, Double-Blind, Placebo- and Active Comparator-Controlled Study to Evaluate the Safety and Efficacy of MBX-102/JNJ-39659100 in Patients With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Metformin Monotherapy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "MBX-102 did not meet the target efficacy profile of HbA1c change.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-12"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-02",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-12-22",
+      "studyFirstSubmitQcDate": "2008-12-23",
+      "studyFirstPostDateStruct": {
+        "date": "2008-12-24",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2015-02-16",
+      "dispFirstSubmitQcDate": "2015-03-09",
+      "dispFirstPostDateStruct": {
+        "date": "2015-03-30",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-03-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-04-17",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Gilead Sciences",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To define the relative efficacy, safety and tolerability profiles of oral daily MBX-102 at daily doses of 400 and 600 mg vs. placebo and Actos® 30 mg (up-titrated to 45 mg after 8 weeks) when administered for up to 24 weeks in patients inadequately controlled with a stable dose of metformin (≥ 1500 mg/day).",
+      "detailedDescription": "Approximately 240 patients will be randomized in this study, 60 to each of two MBX-102 treatment groups (400 and 600 mg daily), 60 to placebo, and 60 to the Actos® group. Patients in the Actos® group will receive Actos® 30 mg/daily for the first eight weeks of the treatment phase and Actos® 45 mg/daily for the last 16 weeks of the treatment phase. Patients in the MBX-102 400 mg group and MBX-102 600 mg group will continue MBX-102 400 mg and 600 mg, respectively for the full 24 weeks. All study medication will be over-encapsulated; thus, each patient will take two blinded capsules each day containing either placebo, MBX-102 or Actos®. This sample size provides the minimum number expected to ensure a power of at least 90% in detecting a difference of 0.64% in HbA1c between the placebo and experimental treatment, using a two-tailed, two-sample t-test with type 1 error of 0.05, when the pooled standard deviation is ≤ 1.0%, and the discontinuation rate is ≤ 12.5%."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Type 2 Diabetes Mellitus"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 242,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MBX-102 400",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: MBX-102",
+            "Drug: Metformin"
+          ]
+        },
+        {
+          "label": "MBX-102 600",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: MBX-102",
+            "Drug: Metformin"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Metformin"
+          ]
+        },
+        {
+          "label": "Actos",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "30-45 mg",
+          "interventionNames": [
+            "Drug: Actos",
+            "Drug: Metformin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MBX-102",
+          "description": "capsule",
+          "armGroupLabels": [
+            "MBX-102 400",
+            "MBX-102 600"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "matching placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Actos",
+          "description": "over-encapsulated to match MBX-102 and placebo",
+          "armGroupLabels": [
+            "Actos"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Metformin",
+          "description": "greater than or equal to 1500 mg/kg day",
+          "armGroupLabels": [
+            "Actos",
+            "MBX-102 400",
+            "MBX-102 600",
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in HbA1c from baseline and compared to placebo",
+          "timeFrame": "24 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in fasting plasma glucose (FPG) from baseline and vs. placebo",
+          "timeFrame": "24 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with type 2 diabetes who have been on metformin for the last 6 months and are taking a stable dose of metformin (≥ 1500 mg/d) as monotherapy for at least the last 3 months\n* Male or female, 18-70 years of age\n* All female patients must be surgically sterile or post-menopausal (at least 40 years of age with no history of menses for at least 2 years; or any age with no history of menses for at least 6 months and serum FSH ≥ 40 mIU/mL) or must agree to use two medically accepted methods of contraception including a barrier method. Depo contraceptives are excluded.\n* Female patients must not be pregnant or lactating\n* BMI ≥ 26 (patients of Asian Indian origin ≥ 22) kg/m2\n* HbA1c ≥ 7.5%, ≤ 10.5%\n* FPG ≥ 120 mg/dL, ≤ 240 mg/dL\n\nExclusion Criteria:\n\n* History of diabetes secondary to pancreatitis or pancreatectomy\n* Any history of ketoacidosis\n* History of insulin use within last one year (insulin use while hospitalized is acceptable)\n* Weight loss \\> 10 pounds in the three months prior to screening visit\n* History of TZD use (Actos® or Avandia®) within 6 months of screening visit\n* History of TZD discontinuation due to side effect or lack of efficacy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Douglas Denham, M.D.",
+          "affiliation": "dgd Research, Inc.",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Thomas W. Littlejohn, M.D.",
+          "affiliation": "Piedmont Medical Research Associates",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Michael Guice, M.D.",
+          "affiliation": "American Institute of Research",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "K. M. Prasanna Kumar, MD",
+          "affiliation": "M. S. Ramaiah Memorial Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Veerasamy Seshiah, MD",
+          "affiliation": "Dr. V. Seshiah Diabetes Care & Research Institute",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sanjay Kalra, MD",
+          "affiliation": "Bharti Research Institute of Diabetes & Endocrinology",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sailesh Lodha, MD",
+          "affiliation": "Fortis Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Ariachery C Ammini, MD",
+          "affiliation": "All India Institute of Medical Sciences",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Prema Varthakavi, MD",
+          "affiliation": "BYL Nair Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sanjiv Shah, MD",
+          "affiliation": "Diabetes Action Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Manoj Chadha, MD",
+          "affiliation": "PD Hindhuja National Hospital & Medical Research Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Mathew Thomas, MD",
+          "affiliation": "Health & Research Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sanjay Reddy, MD",
+          "affiliation": "Bangalore Diabetes Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Ganapati Bantwal, MD",
+          "affiliation": "St Johns Medical College Hospital, Bangalore, India",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Aravind S Sosale, MD",
+          "affiliation": "Diacon Hospital Diabetes & Research Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Vaishali Deshmukh, MD",
+          "affiliation": "Deenanath Mangeshkar Hospital & Research Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Abhay Mutha, MD",
+          "affiliation": "Diabetes Care & Research Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Nihal Thomas, MD",
+          "affiliation": "Christian Medical College, Vellore, India",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Kirtikumar Modi, MD",
+          "affiliation": "Medwin Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Sunil Jain, MD",
+          "affiliation": "Diabetes Thyroid Hormone Research Institute Pvt. Ltd.",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Pramod Gandhi, MD",
+          "affiliation": "Gandhi Endocrinology & Diabetes Centre",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Rakesh Kumar Sahay, MD",
+          "affiliation": "Mediciti Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Harish Kumar, MD",
+          "affiliation": "Amrita Institute of Medical Sciences",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Rubin Savedra, MD",
+          "affiliation": "Association of International Professionals, dba Nevada Alliance Against Diabetes",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Teresa Sligh, MD",
+          "affiliation": "Translational Research Group, Inc. dba Providence Clinical Research",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Prabha Adhikari, MD",
+          "affiliation": "Kasturba Medical College Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Navneet Agrawal, MD",
+          "affiliation": "Diabetes, Obesity and Thyroid Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Swamy Miryala, MD",
+          "affiliation": "Kamineni Hospitals Pvt, Ltd.",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Providence Clinical Research",
+          "city": "Burbank",
+          "state": "California",
+          "zip": "91505",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.18084,
+            "lon": -118.30897
+          }
+        },
+        {
+          "facility": "American Institute of Research",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90017",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Nevada Alliance Against Diabetes",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "zip": "89101",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          }
+        },
+        {
+          "facility": "Piedmont Medical Research Associates",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "DGD Research, Inc.",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Kamineni Hospitals Pvt, Ltd.",
+          "city": "Hyderabad",
+          "state": "Andhra Pradesh",
+          "zip": "50008",
+          "country": "India"
+        },
+        {
+          "facility": "Bangalore Diabetes Centre",
+          "city": "Bangalore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          }
+        },
+        {
+          "facility": "Diacon Hospital Diabetes & Research Centre",
+          "city": "Bangalore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          }
+        },
+        {
+          "facility": "M. S. Ramaiah Memorial Hospital",
+          "city": "Bangalore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          }
+        },
+        {
+          "facility": "St. John's Medical College & Hospital",
+          "city": "Bangalore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          }
+        },
+        {
+          "facility": "Dr. V. Seshiah Diabetes Care & Research Institute",
+          "city": "Chennai",
+          "country": "India",
+          "geoPoint": {
+            "lat": 13.08784,
+            "lon": 80.27847
+          }
+        },
+        {
+          "facility": "Mediciti Hospital",
+          "city": "Hyderabad",
+          "country": "India",
+          "geoPoint": {
+            "lat": 17.38405,
+            "lon": 78.45636
+          }
+        },
+        {
+          "facility": "Medwin Hospital",
+          "city": "Hyderabad",
+          "country": "India",
+          "geoPoint": {
+            "lat": 17.38405,
+            "lon": 78.45636
+          }
+        },
+        {
+          "facility": "Diabetes Thyroid Hormone Research Institute Pvt. Ltd.",
+          "city": "Indore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 22.71792,
+            "lon": 75.8333
+          }
+        },
+        {
+          "facility": "Fortis Hospital",
+          "city": "Jaipur",
+          "country": "India",
+          "geoPoint": {
+            "lat": 26.91962,
+            "lon": 75.78781
+          }
+        },
+        {
+          "facility": "Bharti Research Institute of Diabetes & Endocrinology",
+          "city": "Karnāl",
+          "country": "India",
+          "geoPoint": {
+            "lat": 29.69197,
+            "lon": 76.98448
+          }
+        },
+        {
+          "facility": "Amrita Institute of Medical Sciences",
+          "city": "Kochi",
+          "country": "India",
+          "geoPoint": {
+            "lat": 9.93988,
+            "lon": 76.26022
+          }
+        },
+        {
+          "facility": "Diabetes Action Centre",
+          "city": "Mumbai",
+          "zip": "400067",
+          "country": "India",
+          "geoPoint": {
+            "lat": 19.07283,
+            "lon": 72.88261
+          }
+        },
+        {
+          "facility": "BYL Nair Hospital",
+          "city": "Mumbai",
+          "country": "India",
+          "geoPoint": {
+            "lat": 19.07283,
+            "lon": 72.88261
+          }
+        },
+        {
+          "facility": "PD Hindhuja National Hospital",
+          "city": "Mumbai",
+          "country": "India",
+          "geoPoint": {
+            "lat": 19.07283,
+            "lon": 72.88261
+          }
+        },
+        {
+          "facility": "Gandhi Endocrinology & Diabetes Centre",
+          "city": "Nagpur",
+          "country": "India",
+          "geoPoint": {
+            "lat": 21.14631,
+            "lon": 79.08491
+          }
+        },
+        {
+          "facility": "All India Institute of Medical Sciences",
+          "city": "New Delhi",
+          "country": "India",
+          "geoPoint": {
+            "lat": 28.62137,
+            "lon": 77.2148
+          }
+        },
+        {
+          "facility": "Deenanath Mangeshkar Hospital & Research Centre",
+          "city": "Pune",
+          "country": "India",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          }
+        },
+        {
+          "facility": "Diabetes Care & Research Centre",
+          "city": "Pune",
+          "country": "India",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          }
+        },
+        {
+          "facility": "Health & Research Centre",
+          "city": "Trivendrum",
+          "country": "India"
+        },
+        {
+          "facility": "Christian Medical College",
+          "city": "Vellore",
+          "country": "India",
+          "geoPoint": {
+            "lat": 12.9184,
+            "lon": 79.13255
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000593473",
+          "term": "arhalofenate"
+        },
+        {
+          "id": "D000077205",
+          "term": "Pioglitazone"
+        },
+        {
+          "id": "D008687",
+          "term": "Metformin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D045162",
+          "term": "Thiazolidinediones"
+        },
+        {
+          "id": "D013844",
+          "term": "Thiazoles"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D001645",
+          "term": "Biguanides"
+        },
+        {
+          "id": "D006146",
+          "term": "Guanidines"
+        },
+        {
+          "id": "D000578",
+          "term": "Amidines"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

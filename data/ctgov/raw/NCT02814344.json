@@ -1,0 +1,158 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02814344",
+      "orgStudyIdInfo": {
+        "id": "PI10-PR-GONDRY"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      },
+      "briefTitle": "Comparative Study of the Propagation of Uterine Electrical Activity (EHG) in Pregnant Women During Pregnancy and During Labour",
+      "officialTitle": "Comparative Study of the Propagation of Uterine Electrical Activity (EHG) in Pregnant Women During Pregnancy and During Labour",
+      "acronym": "PropEHG"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-07",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Investigator choice",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-08-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-10-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-10-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-06-23",
+      "studyFirstSubmitQcDate": "2016-06-23",
+      "studyFirstPostDateStruct": {
+        "date": "2016-06-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2020-07-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The original aspect of the methodology proposed for this study concerns the use of as many as 16 electrodes to study the propagation and coordination (or synchronization) of uterine contraction. Over the last two years, the Compiègne University of Technology and the University of Reykjavik (Iceland) teams have developed the tools required to obtain good quality signals during electrohysterography and have worked on filtering and mapping of uterine electrical activity derived from these signals."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Uterine Contraction",
+        "Pregnancy",
+        "Delivery, Obstetric"
+      ],
+      "keywords": [
+        "labour"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "pregnant women not in labour",
+          "description": "from 24 weeks of gestation until term, provided that they are not in labour\n\nElectrohysterography",
+          "interventionNames": [
+            "Device: Electrohysterography"
+          ]
+        },
+        {
+          "label": "women in labour",
+          "description": "Electrohysterography",
+          "interventionNames": [
+            "Device: Electrohysterography"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Electrohysterography",
+          "armGroupLabels": [
+            "pregnant women not in labour",
+            "women in labour"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "parameter H2",
+          "description": "To demonstrate a difference of propagation of the electrical signal during a physiological contraction of pregnancy and uterine contraction during delivery. The parameter H2 (nonlinear correlation coefficient) will be used to measure propagation of the electrical signal.",
+          "timeFrame": "H2 value measured at each contraction during 1 hour"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* singleton pregnancy\n\nExclusion Criteria:\n\n* Minor patient\n* twin pregnancy or more",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "pregnant women",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jean GONDRY, MD, PhD",
+          "affiliation": "CHU Amiens",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU Amiens",
+          "city": "Amiens",
+          "zip": "80054",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

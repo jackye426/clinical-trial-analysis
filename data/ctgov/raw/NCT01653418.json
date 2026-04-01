@@ -1,0 +1,2109 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01653418",
+      "orgStudyIdInfo": {
+        "id": "201208046"
+      },
+      "organization": {
+        "fullName": "Washington University School of Medicine",
+        "class": "OTHER"
+      },
+      "briefTitle": "Phase II Study of V-BEAM Conditioning Regimen Prior to Second Autologous Stem Cell Transplantation",
+      "officialTitle": "A Phase II Study of V-BEAM (Bortezomib, Carmustine, Etoposide, Cytarabine, and Melphalan) as Conditioning Regimen Prior to Second Autologous Stem Cell Transplantation for Multiple Myeloma",
+      "acronym": "V-BEAM"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to the high rate of morbidity and mortality",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-07-23",
+      "studyFirstSubmitQcDate": "2012-07-26",
+      "studyFirstPostDateStruct": {
+        "date": "2012-07-31",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2014-09-26",
+      "resultsFirstSubmitQcDate": "2014-10-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2014-10-15",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-10-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-10-15",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Washington University School of Medicine",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "BEAM regimen (BCNU, etoposide, cytarabine, and melphalan) is the most commonly used conditioning regimen for relapsed/refractory lymphoma patients needing autologous stem cell transplantation. Since these components are all effective in myeloma and bortezomib has shown promising results in the transplant setting, here the investigators propose a phase II study to investigate the combination of bortezomib and BEAM as a new conditioning regimen for patients who relapse or progress after the first autologous transplantation and for whom a second autologous transplant is considered."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 10,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "V-BEAM + Stem Cell Infusion",
+          "type": "EXPERIMENTAL",
+          "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0",
+          "interventionNames": [
+            "Drug: Bortezomib",
+            "Drug: Carmustine",
+            "Drug: Etoposide",
+            "Drug: Cytarabine",
+            "Drug: Melphalan",
+            "Procedure: Stem cell infusion"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bortezomib",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ],
+          "otherNames": [
+            "Velcade"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Carmustine",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ],
+          "otherNames": [
+            "BCNU, BiCNU®"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Etoposide",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ],
+          "otherNames": [
+            "Vepesid, VP-16"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cytarabine",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ],
+          "otherNames": [
+            "Ara-C, Cytosar-U, 1-β-Arabinofuranosylcytosine, Arabinosylcytosine, Cytosine arabinoside"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Melphalan",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ],
+          "otherNames": [
+            "Alkeran®, L-PAM"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Stem cell infusion",
+          "armGroupLabels": [
+            "V-BEAM + Stem Cell Infusion"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete Response Rate (Complete Response + Stringent Complete Response)",
+          "description": "Defined by the International Myeloma Working Group (IMWG) criteria",
+          "timeFrame": "Day +100"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Progression-free Survival (PFS)",
+          "description": "PFS is defined as the duration from transplant to time of first progression, death, relapse after CR, or the date the patient was last known to be in remission.\n\nResponse will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "timeFrame": "Median follow-up of 6 months (range: 6.0-12.0 months)"
+        },
+        {
+          "measure": "Overall Response Rate (ORR)",
+          "description": "ORR includes Partial Response (PR) + Very Good Partial Response (VGPR) + Complete Response (CR)\n\nResponse will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "timeFrame": "3 months following Day +100 visit"
+        },
+        {
+          "measure": "Very Good Partial Response Rate (VGPR+nCR+sCR+CR)",
+          "description": "Response will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "timeFrame": "Day +100"
+        },
+        {
+          "measure": "Toxicity of V-BEAM",
+          "description": "Graded per the NCI Common Terminology Criteria for Adverse Events (CTCAE) version 4.0.\n\nPatients are evaluated from first receiving study treatment until a 30-day follow-up after the conclusion of treatment for adverse events not resulting in death. Adverse events resulting in death will be evaluated through Day +100.\n\nThis outcomes measures the common toxicities observed. Please refer to the Serious Adverse Event and Other Adverse Event sections of the results for further details.",
+          "timeFrame": "30 days after end of treatment / Day +100"
+        },
+        {
+          "measure": "Time to Neutrophil Engraftment After V-BEAM.",
+          "description": "Time to neutrophil engraftment is defined as duration between Day 0 to the first day of ANC \\> 0.5x109/L post transplant when it is sustained for more than three consecutive days.",
+          "timeFrame": "Day +100"
+        },
+        {
+          "measure": "Number of Participants With Overall Survival (OS)",
+          "description": "OS is defined as the duration from the time of transplant to death or last follow-up.",
+          "timeFrame": "Median follow-up of 6 months (range: 6-12 months)"
+        },
+        {
+          "measure": "Treatment Related Mortality (TRM) of V-BEAM",
+          "timeFrame": "Day +100"
+        },
+        {
+          "measure": "Time to Platelet Engraftment After V-BEAM.",
+          "description": "Time to platelet engraftment is defined as the duration between Day 0 to the first day of platelet count sustained at \\> 20x109/L without transfusion. The median time to neutrophil and platelet engraftment will be reported.",
+          "timeFrame": "Day +100"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient must have a histologically confirmed diagnosis of multiple myeloma.\n* Patient must have received a prior autologous stem cell transplantation with melphalan conditioning for multiple myeloma with subsequent disease progression and repeat autologous stem cell transplantation is deemed appropriate by the treating physicians.\n* Patient must receive induction chemotherapy including 2 to 4 cycles of anti-myeloma therapy including bortezomib, with or without immune modulating agents and/or corticosteroids, Completion of induction therapy will occur within 30 days of first study drug dose.\n* Patient must have ≥ 2x106/kg CD34+ autologous stem cells available for transplantation.\n* Patient must be ≥ 18 years of age.\n* Patient must have life expectancy of greater than 6 months.\n* Patient must have an ECOG performance status ≤ 2 or Karnofsky performance status ≥ 60% (see Appendices A and B)\n* Patient must have normal bone marrow and organ function as defined below within 14 days prior to first study drug dose (conditioning regimen):\n\n  * Absolute neutrophil count ≥500/mm3\n  * Platelets ≥ 50,000/mm3\n  * Hemoglobin ≥ 8 g/dl\n  * Total bilirubin ≤ 1.5 x IULN\n  * AST(SGOT)/ALT(SGPT) ≤ 3.0 x IULN\n  * Creatinine clearance (Appendix C) ≥30 mL/min/1.73m2\n* Women of childbearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control, abstinence) prior to study entry through Day +100 visit. Should a woman become pregnant or suspect she is pregnant while participating in this study, she must inform her treating physician immediately.\n* Patient must be able to understand and willing to sign an IRB approved written informed consent document.\n\nExclusion Criteria:\n\n* Patient must not be refractory to induction therapy. Refractory is defined as disease progression while on therapy or within 30 days following completion of therapy.\n* Patient must not have had disease progression requiring active treatment within 12 months of previous autologous stem cell transplant. Maintenance therapy is not considered active treatment.\n* Patient must not have peripheral neuropathy ≥ grade 3 based on NCI CTCAE v 4.0 (Appendix D).\n* Patient must not be receiving renal replacement therapy, hemodialysis, or peritoneal dialysis.\n* Patient must not have another concurrent malignancy requiring treatment.\n* Patient must not be receiving any other investigational agents within 14 days prior to the first dose of study drug.\n* Patient must not have known brain metastases. Patients with known brain metastases must be excluded from this clinical trial because of their poor prognosis and because they often develop progressive neurologic dysfunction that would confound the evaluation of neurologic and other adverse events.\n* Patient must not have a history of allergic reactions attributed to compounds of similar chemical or biologic composition to bortezomib, carmustine, etoposide, cytarabine, and melphalan, or other agents used in the study.\n* Patient must not have an uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.\n* Patient must not be pregnant and/or breastfeeding.\n\nInclusion of Women and Minorities\n\n-Both men and women and members of all races and ethnic groups are eligible for this trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ravi Vij, M.D.",
+          "affiliation": "Washington University School of Medicine",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Washington University School of Medicine",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63122",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Alvin J. Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine",
+          "url": "http://www.siteman.wustl.edu"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "The study opened to participant enrollment on 09/20/2012 and closed to participant enrollment on 06/18/2013.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "V-BEAM + Stem Cell Infusion",
+          "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "V-BEAM + Stem Cell Infusion",
+          "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "10"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "64.5",
+                      "lowerLimit": "48",
+                      "upperLimit": "69"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Durie-Salmon Stage of Myeloma on Diagnosis",
+          "description": "STAGE I\n\n* Hemoglobin \\>10g/dL\n* Serum calcium normal or \\<10.5mg/dL\n* Bone x-ray, normal bone structure (scale 0), or solitary bone plasmacytoma only\n* Low M-component production rates IgG value \\<5g/dL; IgA value \\<3g/dL\n* Urine light chain M-component on electrophoresis \\<4g/24h\n\nSTAGE II -Neither Stage I or Stage III\n\nSTAGE III\n\n* Hemoglobin \\<8.5g/dL\n* Serum calcium \\>12mg/dL\n* Advanced lytic bone lesions (scale 3) -High M-component production rates IgG value \\>7g/dL IgA value \\>5g/dL- Bence Jones protein \\>12g/24h\n\nSUBCLASS\n\n-A: relatively normal renal function (serum creatinine) \\<2.0 mg/dL",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Stage I",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage IIA",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage IIIA",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "International Staging System (ISS) Stage of Myeloma on Diagnosis",
+          "description": "STAGE I\n\n-Serum beta-2 microglobulin is less than 3.5 (mg/L) and the albumin level is above 3.5 (g/L)\n\nSTAGE II -Neither stage I or III\n\nSTAGE III\n\n-Serum beta-2 microglobulin is greater than 5.5",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Stage I",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage II",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage III",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Unknown",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monoclonal Protein Type",
+          "description": "Antibodies typically consist of 2 heavy chains and 2 light chains. There are 5 kinds of heavy chains termed IgG, IgA, IgM, IgD, and IgE; and 2 distinct types of light chain, termed kappa and lambda. In myeloma, all the abnormal plasma cells make the same antibody. Therefore the myeloma can be classified by the type of light and heavy chains produced, such as IgG kappa, IgG lambda, IgA kappa, or IgA lambda, etc.\n\nOccasionally, the malignant plasma cells make only the light chain component of the antibody. These patients are said to have \"light chain myeloma.\"",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "IgG",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "IgA",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Light chain only",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Time to Progression from First Transplant",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "months",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "29",
+                      "lowerLimit": "17",
+                      "upperLimit": "97"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Time from Diagnosis to V-BEAM transplant",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "months",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "42",
+                      "lowerLimit": "27",
+                      "upperLimit": "118"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of Prior Therapies (including prior transplant)",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "prior therapies",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4",
+                      "lowerLimit": "3",
+                      "upperLimit": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Complete Response Rate (Complete Response + Stringent Complete Response)",
+          "description": "Defined by the International Myeloma Working Group (IMWG) criteria",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Progression-free Survival (PFS)",
+          "description": "PFS is defined as the duration from transplant to time of first progression, death, relapse after CR, or the date the patient was last known to be in remission.\n\nResponse will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Median follow-up of 6 months (range: 6.0-12.0 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "No relapse/progression",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Relapse/progression at 12 months",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Response Rate (ORR)",
+          "description": "ORR includes Partial Response (PR) + Very Good Partial Response (VGPR) + Complete Response (CR)\n\nResponse will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "3 months following Day +100 visit",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Partial response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Very good partial response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Complete response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Very Good Partial Response Rate (VGPR+nCR+sCR+CR)",
+          "description": "Response will be assessed per the International Myeloma Working Group (IMWG) Response Criteria.",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Toxicity of V-BEAM",
+          "description": "Graded per the NCI Common Terminology Criteria for Adverse Events (CTCAE) version 4.0.\n\nPatients are evaluated from first receiving study treatment until a 30-day follow-up after the conclusion of treatment for adverse events not resulting in death. Adverse events resulting in death will be evaluated through Day +100.\n\nThis outcomes measures the common toxicities observed. Please refer to the Serious Adverse Event and Other Adverse Event sections of the results for further details.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "30 days after end of treatment / Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Neutropenic fever",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Clostridium difficile colitis",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Neutropenic colitis without Clostridium difficile",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sepsis",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mucositis (grade 1-2)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mucositis (grade 3-4)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Diarrhea (grade 3-4)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hepatic toxicity (grade 3-4)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Peripheral neuropathy (grade 1-2)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Toxic death",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Neutrophil Engraftment After V-BEAM.",
+          "description": "Time to neutrophil engraftment is defined as duration between Day 0 to the first day of ANC \\> 0.5x109/L post transplant when it is sustained for more than three consecutive days.",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "days",
+          "timeFrame": "Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10",
+                      "lowerLimit": "9",
+                      "upperLimit": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Overall Survival (OS)",
+          "description": "OS is defined as the duration from the time of transplant to death or last follow-up.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Median follow-up of 6 months (range: 6-12 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Expired Day +3",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Expired Day +18",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Alive",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Treatment Related Mortality (TRM) of V-BEAM",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Platelet Engraftment After V-BEAM.",
+          "description": "Time to platelet engraftment is defined as the duration between Day 0 to the first day of platelet count sustained at \\> 20x109/L without transfusion. The median time to neutrophil and platelet engraftment will be reported.",
+          "populationDescription": "Two participants without evaluable responses due to early mortality were not included in this analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "days",
+          "timeFrame": "Day +100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "V-BEAM + Stem Cell Infusion",
+              "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "More than 20 x 10^9/L",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "22.5",
+                      "lowerLimit": "17",
+                      "upperLimit": "36"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "More than 50 x 10^9/L",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "23",
+                      "lowerLimit": "17",
+                      "upperLimit": "46"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Patients are evaluated from first receiving study treatment until a 30-day follow-up after the conclusion of treatment for adverse events not resulting in death. Adverse events resulting in death will be evaluated through Day +100.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "V-BEAM + Stem Cell Infusion",
+          "description": "Bortezomib IV or SC (1.3mg/m2) on Days -6, -3, +1 and +4 Carmustine IV (300mg/m2) on Day -7 Etoposide IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Cytarabine IV twice daily (100 mg/m2) on Days -6, -5, -4, and -3 Melphalan IV (140 mg/m2) on Day-2 Stem cell infusion on Day 0",
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 10,
+          "otherNumAffected": 10,
+          "otherNumAtRisk": 10
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Febrile neutropenia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Multi-organ failure",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Sepsis (death)",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Acute gout attack",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Acute kidney injury",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Anemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Aspartate aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Aspiration",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Atelectasis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Atrial fibrillation",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Blood bilirubin increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cachexia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Clostridium difficile positive colitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Creatinine increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 9,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Dyspnea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Edema - limbs",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Enterocolitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Esophageal infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Febrile neutropenia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 9,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Generalized muscle weakness",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Group B strep bacteremia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hyperglycemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypoalbuminemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypocalcemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypokalemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hyponatremia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypophosphatemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypoxia",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Left ventricular systolic dysfunction",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Lung infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Lymphocyte count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Mucositis - oral",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Neutrophil count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Peripheral sensory neuropathy",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Platelet count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Pleural effusion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Rash (maculo-papular)",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Rectal hemorrhage",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Sepsis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Sinus tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Supraventricular tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Typhlitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "White blood cell decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 10
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "2 early deaths caused a concern for safety and resulted in suspension of enrollment in May 2013. After a review of the data, the investigators determined that this regimen had unexpected toxicity \\& the trial was closed to enrollment in June 2013."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Ravi Vij, M.D.",
+        "organization": "Washington University School of Medicine",
+        "email": "rvij@dom.wustl.edu",
+        "phone": "314-454-8304"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069286",
+          "term": "Bortezomib"
+        },
+        {
+          "id": "D002330",
+          "term": "Carmustine"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D003561",
+          "term": "Cytarabine"
+        },
+        {
+          "id": "D008558",
+          "term": "Melphalan"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001897",
+          "term": "Boronic Acids"
+        },
+        {
+          "id": "D000148",
+          "term": "Acids, Noncarboxylic"
+        },
+        {
+          "id": "D000143",
+          "term": "Acids"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D001896",
+          "term": "Boron Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011719",
+          "term": "Pyrazines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D009607",
+          "term": "Nitrosourea Compounds"
+        },
+        {
+          "id": "D014508",
+          "term": "Urea"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009603",
+          "term": "Nitroso Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D001087",
+          "term": "Arabinonucleosides"
+        },
+        {
+          "id": "D009705",
+          "term": "Nucleosides"
+        },
+        {
+          "id": "D009706",
+          "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D010649",
+          "term": "Phenylalanine"
+        },
+        {
+          "id": "D024322",
+          "term": "Amino Acids, Aromatic"
+        },
+        {
+          "id": "D000598",
+          "term": "Amino Acids, Cyclic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

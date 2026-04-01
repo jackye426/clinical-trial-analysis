@@ -1,0 +1,289 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04573634",
+      "orgStudyIdInfo": {
+        "id": "PHARM-20-COVID19-START"
+      },
+      "organization": {
+        "fullName": "University of Kentucky",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Registry Study of COVID-19 Serologic and Virologic Testing to Accelerate Recovery and Transition",
+      "officialTitle": "A Registry Study of COVID-19 Serologic and Virologic Testing to Accelerate Recovery and Transition (START) - Assessment of COVID19 Penetrance in HCW and Non HCW in Kentucky",
+      "acronym": "START"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-09",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Low accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-05-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-09-30",
+      "studyFirstSubmitQcDate": "2020-09-30",
+      "studyFirstPostDateStruct": {
+        "date": "2020-10-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-09-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-09-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Jill M Kolesar",
+        "investigatorTitle": "Professor",
+        "investigatorAffiliation": "University of Kentucky"
+      },
+      "leadSponsor": {
+        "name": "Jill M Kolesar",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The co-primary objectives of this study are to:\n\n1. Determine and compare the COVID-19 antibody positivity rate in health care workers and patients without a known COVID-19 infection\n2. Determine if PCR negativity for COVID-19 early in quarantine predicts negativity at Day 14 in quarantining individuals",
+      "detailedDescription": "This is a prospective cohort study designed to identify the prevalence of IgG antibodies to SARS CoV-2 as well as to assess risk factors for IgG positivity. It will compare rates of positivity and risk factors among healthcare workers and non-healthcare workers and assess the ability of PCR negativity at day 3 or 4, 5, 7, or 10 to predict negativity on day 14 in individuals quarantining after a COVID exposure.\n\nIn addition to having a standard of care clinical antibody test, both healthcare workers, quarantining individuals, and patients will be asked to fill out a survey to assess risk factors for COVID infection and provide a research blood sample. Quarantining individuals will also have standard of care PCR testing on days 3 or 4, 5, 7, 10, and 14 of the quarantine period.\n\nCollected blood samples will be used to assess for the presence of neutralizing antibodies and measure antibodies with a research test. An annual blood specimen and survey will be collected from each study participant for up to 2 years total after study entry."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Covid19",
+        "SARS-CoV Infection"
+      ],
+      "keywords": [
+        "prevalance",
+        "risk-factor",
+        "population",
+        "Kentucky",
+        "antibody",
+        "SARS CoV-2",
+        "seroconversion",
+        "physical distancing",
+        "PCR",
+        "quarantine"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Nasal swabs, whole blood, serum, plasma and buffy coat"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Health Care Workers",
+          "description": "Health-care workers undergoing standard of care assessment of SARS-CoV-2 serology testing at UKHC."
+        },
+        {
+          "label": "Eligible Patients",
+          "description": "Patients undergoing standard of care assessment of SARS-CoV-2 serology testing at UKHC."
+        },
+        {
+          "label": "Quarantining Individuals",
+          "description": "Individuals with a COVID-19 exposure requiring quarantine who are asymptomatic and who will receive standard of care SARS-CoV-2 PCR testing."
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Prevalence of COVID-19",
+          "description": "Proportion of people with IgG antibodies against SARS CoV-2 using a standard of care, Clinical Laboratory Improvement Amendments (CLIA), IgG antibody test.",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "PCR Conversion in Exposed Individuals",
+          "description": "Determine the average time point at which PCR conversion occurs following exposure.",
+          "timeFrame": "14 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Individuals (health-care workers and patients) undergoing standard of care assessment of SARS-CoV-2 serology testing\n* Individuals with a COVID-19 exposure requiring quarantine who are asymptomatic and who will receive standard of care SARS-CoV-2 PCR testing.\n* Able to understand and sign the Informed Consent and Research Authorization From.\n\nExclusion Criteria:\n\n* Prisoners\n* Patients with psychiatric illness that would limit compliance\n* Patients with social situations that would limit compliance",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Individuals (health-care workers and patients) undergoing standard of care assessment of SARS-CoV-2 serology testing at the University of Kentucky or individuals with a COVID-19 exposure requiring quarantine who are asymptomatic and who will receive standard of care testing. Notably, these individuals may not have active COVID infection; they will be assessed for antibodies which is evidence of a prior, asymptomatic COVID infection or infection associated with a known exposure as diagnosed by polymerase chain reaction (PCR).",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jill Kolesar, PharmD, MS",
+          "affiliation": "University of Kentucky",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Derek Forster, MD",
+          "affiliation": "University of Kentucky",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Kentucky",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "zip": "40536",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        },
+        {
+          "id": "D045169",
+          "term": "Severe Acute Respiratory Syndrome"
+        },
+        {
+          "id": "D006679",
+          "term": "HIV Seropositivity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D015658",
+          "term": "HIV Infections"
+        },
+        {
+          "id": "D000086982",
+          "term": "Blood-Borne Infections"
+        },
+        {
+          "id": "D003141",
+          "term": "Communicable Diseases"
+        },
+        {
+          "id": "D015229",
+          "term": "Sexually Transmitted Diseases, Viral"
+        },
+        {
+          "id": "D012749",
+          "term": "Sexually Transmitted Diseases"
+        },
+        {
+          "id": "D016180",
+          "term": "Lentivirus Infections"
+        },
+        {
+          "id": "D012192",
+          "term": "Retroviridae Infections"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D007153",
+          "term": "Immunologic Deficiency Syndromes"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

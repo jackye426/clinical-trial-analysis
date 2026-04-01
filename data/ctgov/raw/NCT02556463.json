@@ -1,0 +1,389 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02556463",
+      "orgStudyIdInfo": {
+        "id": "D6410C00001"
+      },
+      "organization": {
+        "fullName": "MedImmune LLC",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of MEDI9197 in Subjects With Solid Tumors or CTCL and in Combination With Durvalumab and/or Palliative Radiation in Subjects With Solid Tumors",
+      "officialTitle": "A Phase I, First-Time-in-Human Study of MEDI9197, a TLR 7/8 Agonist, Administered Intratumorally as a Single Agent in Subjects With Solid Tumors or CTCL and in Combination With Durvalumab and/or Palliative Radiation in Subjects With Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Company strategy",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-11-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-10-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-10-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-09-01",
+      "studyFirstSubmitQcDate": "2015-09-21",
+      "studyFirstPostDateStruct": {
+        "date": "2015-09-22",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-12-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-12-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "MedImmune LLC",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluate MEDI9197 when administered by intratumoral injection to subjects with solid tumors and in combination with durvalumab in subjects with solid tumors.",
+      "detailedDescription": "This is a multicenter, open-label study to evaluate the TLR 7/8 agonist MEDI9197 delivered by IT injection to subjects with solid tumors and in combination with durvalumab in subjects with solid tumors. The study has a dose escalation design using mTPI-2 to evaluate a range of doses."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumors",
+        "CTCL",
+        "Cancer"
+      ],
+      "keywords": [
+        "MEDI9197",
+        "TLR 7/8 Agonist",
+        "Durvalumab",
+        "MEDI4736",
+        "Imfinzi"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 53,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Escalation MEDI9197",
+          "type": "EXPERIMENTAL",
+          "description": "MEDI9197",
+          "interventionNames": [
+            "Drug: MEDI9197"
+          ]
+        },
+        {
+          "label": "Escalation MEDI9197 with durvalumab",
+          "type": "EXPERIMENTAL",
+          "description": "MEDI9197 in combination with durvalumab",
+          "interventionNames": [
+            "Drug: MEDI9197",
+            "Biological: durvalumab"
+          ]
+        },
+        {
+          "label": "Escalation MEDI9197 durvalumab radiation",
+          "type": "EXPERIMENTAL",
+          "description": "MEDI9197 in combination with durvalumab and palliative radiation",
+          "interventionNames": [
+            "Drug: MEDI9197",
+            "Biological: durvalumab"
+          ]
+        },
+        {
+          "label": "MEDI9197 with palliative radiation",
+          "type": "EXPERIMENTAL",
+          "description": "MEDI9197 in combination with palliative radiation",
+          "interventionNames": [
+            "Drug: MEDI9197"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MEDI9197",
+          "description": "Subjects will receive MEDI9197 (every 4 weeks) as monotherapy (or MEDI9197 every 8 weeks + durvalumab every 4 weeks)(PA6)",
+          "armGroupLabels": [
+            "Escalation MEDI9197",
+            "Escalation MEDI9197 durvalumab radiation",
+            "Escalation MEDI9197 with durvalumab",
+            "MEDI9197 with palliative radiation"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "durvalumab",
+          "description": "Subjects will receive durvalumab every 4 weeks",
+          "armGroupLabels": [
+            "Escalation MEDI9197 durvalumab radiation",
+            "Escalation MEDI9197 with durvalumab"
+          ],
+          "otherNames": [
+            "MEDI4736"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety and tolerability as determined by assessment of dose limiting toxicities and the maximum tolerated dose or maximal assessed dose per protocol of MEDI9197 when administered by intratumoral injection to subjects with solid tumor cancers",
+          "description": "The primary endpoint will be the number (%) of subjects with dose-limiting toxicities, adverse and serious adverse events and other safety parameters.",
+          "timeFrame": "From time of informed consent through 4 weeks after last dose of investigational product"
+        },
+        {
+          "measure": "Safety and tolerability as determined by assessment of dose limiting toxicities and the maximum tolerated dose or maximal assessed dose per protocol of MEDI9197 when administered by intratumoral injection to subjects with CTCL",
+          "description": "The primary endpoint will be the number (%) of subjects with dose-limiting toxicities, adverse and serious adverse events and other safety parameters.",
+          "timeFrame": "From time of informed consent through 6 months after last dose of investigational product"
+        },
+        {
+          "measure": "Safety & tolerability as determined by dose limiting toxicities and maximum tolerated or assessed dose of MEDI9197 administered by IT injection in combo with durvalumab and durvalumab plus palliative radiation to subjects with solid tumor cancers.",
+          "description": "The primary endpoint will be the number (%) of subjects with dose-limiting toxicities, adverse and serious adverse events and other safety parameters.",
+          "timeFrame": "From time of informed consent through 90 days after last dose of investigational product"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The maximum concentration of MEDI9197 after the first injection",
+          "timeFrame": "Pre-dose to 24 hours post first dose"
+        },
+        {
+          "measure": "The apparent terminal half-life of MEDI9197",
+          "timeFrame": "Pre-dose to 24 hours post first dose"
+        },
+        {
+          "measure": "Percent change from baseline in cluster of differentiation 8 tumor infiltrating lymphocytes in tumor tissue",
+          "timeFrame": "Baseline to Day 50"
+        },
+        {
+          "measure": "Percent change from baseline in serum inflammatory cytokine levels",
+          "timeFrame": "Pre-dose to end of study, up to 24 months"
+        },
+        {
+          "measure": "Percent change from baseline in tumor measurements",
+          "timeFrame": "Pre-dose to disease progression, up to 12 months"
+        },
+        {
+          "measure": "Objective response rate",
+          "timeFrame": "Pre-dose to end of study, up to 24 months"
+        },
+        {
+          "measure": "Duration of response",
+          "timeFrame": "Pre-dose to end of study, up to 24 months"
+        },
+        {
+          "measure": "Percent change from baseline in CAILDS for subjects with CTCL",
+          "timeFrame": "Pre-dose to disease progression, up to 12 months"
+        },
+        {
+          "measure": "Percent change from baseline in mSWAT scored for subjects with CTCL",
+          "timeFrame": "Pre-dose to disease progression, up to 12 months"
+        },
+        {
+          "measure": "Percent change from baseline in Investigator Global Assessment (IGA) for subjects with CTCL",
+          "timeFrame": "Pre-dose to disease progression, up to 12 months"
+        },
+        {
+          "measure": "Percent change from baseline in Subject Global Assessment (SGA) for subjects with CTCL",
+          "timeFrame": "Pre-dose to disease progression, up to 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for All Subjects (Parts 1, 2 and 3)\n\n1. Written informed consent and any locally required authorizations.\n2. Male and female subjects at least 18 years at the time of screening.\n3. Adequate organ function within 14 days of enrollment confirmed by laboratory results.\n4. Systemic corticosteroids at doses exceeding 12 mg/day prednisone or equivalent.\n5. ECOG 0 or 1.\n6. Highly effective method of contraception from the date of the screening pregnancy test, and continued precautions for 6 months after the final dose of investigational product.\n7. Baseline Child-Pugh Score of A1 to B7.\n8. Life expectancy ≥ 12 weeks, as estimated by Royal Marsden Hospital Score of 0 or 1 at baseline.\n9. Subjects with hepatocellular carcinoma (HCC) are eligible if the tumor is defined as nodular type 1 or 2 only.\n\n   Additional Inclusion Criteria for Subjects in Parts 1 and 3\n10. Metastatic/locally advanced solid tumor malignancy that has progressed on, is refractory to, or for which there is no standard of care therapy.\n11. For subjects with cutaneous/subcutaneous lesions, subjects must have more than one measurable target lesion, at baseline, with a minimum of one lesion that meets protocol specified criteria.\n12. For subjects with deep-seated lesions, subjects must have more than one measurable target lesion at baseline (RECIST v1.1), with a minimum of one deep-seated lesion suitable for image-guided injection and that meets protocol specified criteria.\n\n    Additional Inclusion Criteria for Subjects in Part 2 (Closed to Enrollment as of Protocol Amendment 6)\n13. Clinical diagnosis of CTCL, including documentation of a skin biopsy with histological findings consistent with CTCL or unconfirmed diagnosis of CTCL with confirmation biopsy at screening.\n14. Stage IB, IIA, or IIB disease: T1, T2 or T3 (patches, plaques or tumors) with measurable lesions.\n15. Previous treatment with at least one standard therapy used to treat the stage of disease at study entry; Stage IB, IIA or IIB CTCL.\n16. Measurable skin disease with at least 2 lesions amenable to response assessment.\n17. At least one lesion must be amenable to injection, ie, ≥ 1.5 cm in the longest diameter.\n\nExclusion Criteria:\n\nAny of the following would exclude the subject from participation in the study:\n\n1. Subjects who have received prior immunotherapy \\[(including but not limited to CTLA-4, oncolytic virus, oncolytic peptide-all require 100 day washout), programmed death ligand (PDL)-1, or programmed cell death 1 antagonists-both require 14 day washout)\\] are NOT permitted to enroll, with protocol exceptions.\n2. Pregnant or lactating.\n3. Active bacterial, fungal, or viral infections, including chronic or active hepatitis B, chronic or active hepatitis C, or active hepatitis A. Prior documented infections must have resolved.\n4. Active or prior documented autoimmune or inflammatory disorders, with exceptions per protocol. Includes known allergy to sesame oil and/or nuts.\n5. Immune-deficiency states - myelodysplastic disorders, marrow failures, human immunodeficiency virus (HIV) infection, history of solid organ transplant or bone marrow allograft, or recent pregnancy.\n6. Requires continuous (daily) anticoagulation or antiplatelet therapy (including anti aggregants), acetylsalicylic acid (ASA) or nonsteroidal anti-inflammatory drugs (NSAIDs).\n7. History of coagulopathy resulting in uncontrolled bleeding or other bleeding disorders.\n8. Rapidly progressing disease per protocol.\n9. Untreated or uncontrolled central nervous system (CNS) involvement.\n10. Any concurrent chemotherapy, immunotherapy, or biologic or hormonal therapy for cancer treatment; with exceptions per protocol.\n11. Unresolved toxicities from prior anticancer therapy, defined as having not resolved to NCI CTCAE v4.03 Grade 0 or 1, with exception of alopecia, vitiligo.\n12. Uncontrolled concurrent illness.\n13. Cardiac exclusions: New York Heart Association Class 3 or 4 congestive heart failure, uncontrolled hypertension, acute coronary syndrome within 6 months, clinical important cardiac arrhythmia, mean QTC interval corrected for heart rate \\>500ms.\n14. Major surgery within 4 weeks prior to study entry or still recovering from prior surgery.\n15. Receipt of live, attenuated vaccine within 28 days prior to study entry.\n16. Receipt of any systemic anticancer therapy not mentioned above within the last 2 weeks or 5 half-lives.\n17. Cognitive disorder such that informed consent cannot be obtained directly from the subject\n18. Subjects who have previously participated in this study and received MEDI9197, or concurrent enrollment in another clinical study involving an investigational treatment.\n19. Subjects who have received prior TLR agonists, both systemic and topical.\n20. Patients who have received prior therapeutic radiation within 28 days of dosing. All toxicities from prior radiotherapy must have resolved to ≤ Grade 1 or baseline prior to dosing.\n21. Body weight \\< 35 kg\n22. Subjects enrolling in Part 3 (ie, receiving durvalumab) must not have a history of interstitial lung disease or pneumonitis.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "MedImmune LLC",
+          "affiliation": "MedImmune LLC",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Research Site",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10029",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "zip": "27599-7305",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 1Z6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Villejuif",
+          "zip": "94805",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "33037117",
+          "type": "DERIVED",
+          "citation": "Siu L, Brody J, Gupta S, Marabelle A, Jimeno A, Munster P, Grilley-Olson J, Rook AH, Hollebecque A, Wong RKS, Welsh JW, Wu Y, Morehouse C, Hamid O, Walcott F, Cooper ZA, Kumar R, Ferte C, Hong DS. Safety and clinical activity of intratumoral MEDI9197 alone and in combination with durvalumab and/or palliative radiation therapy in patients with advanced solid tumors. J Immunother Cancer. 2020 Oct;8(2):e001095. doi: 10.1136/jitc-2020-001095."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000626991",
+          "term": "MEDI9197"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

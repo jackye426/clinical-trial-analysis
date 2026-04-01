@@ -1,0 +1,376 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05101928",
+      "orgStudyIdInfo": {
+        "id": "CRRF ID 3008"
+      },
+      "organization": {
+        "fullName": "Ottawa Hospital Research Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Ozurdex Monotherapy Trial",
+      "officialTitle": "Ozurdex as Monotherapy for Treatment of Non-infectious Intermediate, Posterior, or Panuveitis",
+      "acronym": "OM"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-03",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "The study was withdrawn due to insufficient participant enrollment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-11-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-01-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-01-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-10-11",
+      "studyFirstSubmitQcDate": "2021-10-21",
+      "studyFirstPostDateStruct": {
+        "date": "2021-11-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Chloe Gottlieb",
+        "investigatorTitle": "Primary Co-Investigator",
+        "investigatorAffiliation": "Ottawa Hospital Research Institute"
+      },
+      "leadSponsor": {
+        "name": "Ottawa Hospital Research Institute",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will investigate the efficacy and safety of OZURDEX® (dexamethasone intravitreal implants; DEX, Allergan, Inc. Irvine, CA) as monotherapy for the treatment of non-infectious intermediate-, posterior- or panuveitis. This is a prospective randomized controlled clinical trial taking place at the University of Ottawa Eye Institute, Ottawa, Ontario, Canada, and other possible centers in Canada. Consecutive consenting subjects who meet inclusion/exclusion criteria will be selected to participate in this study. The subjects must have either non-infectious intermediate, posterior, or panuveitis. The subjects will be randomly chosen to be part of one of two groups; one group will receive DEX as monotherapy and the other group will receive oral prednisone. Approximately 84 eyes (42 per arm) will take part in study. The primary outcome will measure the proportion of eyes with a vitreous haze score of 0 six months post initial treatment. Secondary measures will include best corrected visual acuity (BCVA), central retinal thickness (CRT) measured by spectral-domain optical coherence tomography (SD-OCT), time to vitreous haze resolution and time to failure defined at number of months with DEX implant until an adjunct therapy is indicated. Baseline measurements will be recorded within 1 month prior to treatment in both groups, with follow up measurements collected at 0, 1, 2, 4, 6 and 12 months post-operatively."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Uveitis, Posterior",
+        "Uveitis, Intermediate",
+        "Panuveitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Intravitreal Dexamethasone Implant Group",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects randomized to the experimental group will receive a 0.7mg intravitreal dexamethasone (DEX) implant which will be injected in the vitreous cavity as one of the treatments of interest in this study.",
+          "interventionNames": [
+            "Drug: Ozurdex 0.7mg Ophthalmic Implant"
+          ]
+        },
+        {
+          "label": "Prednisone Taper Group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects randomized to the comparator group will receive oral prednisone. The initial dose is expected to range between 40 to 60mg of oral prednisone per day, with gradual tapering to the lowest dose that controls inflammation and eventually transitioning to a maintenance dose. Maintenance dose will be gradually lowered as per standard of care if remission is achieved for 6 to 12 months.",
+          "interventionNames": [
+            "Drug: Prednisone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ozurdex 0.7mg Ophthalmic Implant",
+          "description": "A 0.7mg intravitreal dexamethasone implant will be used for the treatment of posterior, intermediate and panuveitis for minimum of 6 months.",
+          "armGroupLabels": [
+            "Intravitreal Dexamethasone Implant Group"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Prednisone",
+          "description": "The comparator will be a prednisone taper which is currently the standard care for the uveitis types of focus.",
+          "armGroupLabels": [
+            "Prednisone Taper Group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of patients with Vitreous Haze score of 0 at 6 months",
+          "description": "This score (using NEI/SUN criteria) is used to grade intraocular inflammation based on vitreous cells and protein exudation. A lower score is indicative of less inflammation which is the goal when using either Ozurdex implant or a oral prednisone.",
+          "timeFrame": "Measurements obtained at 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Best Corrected Visual Acuity at various time points",
+          "description": "This score will be used to determine the functional outcome (visual acuity) with the treatments.",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Proportion of patients with vitreous haze improvement by 1, and 2 units from baseline to various time points",
+          "description": "This score will be used to look at the degree of changes in the inflammation.",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Time to vitreous haze score of 0 from baseline to various time points",
+          "description": "This will be used to assess if there are differences in time to achieving lowest possible inflammation amongst groups.",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Anterior chamber cells/flare from baseline to various time points",
+          "description": "Using SUN grading criteria, the proportion of patients with cells grade 0, 0.5+, 1+, 2+, 3+, 4+ and flare grade of 0, 1+, 2+, 3+, 4+ will be determined at Month 6.",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Change in central average thickness (µm) from baseline to various time points",
+          "description": "This score will be used to assess anatomical changes (e.g. cystoid macular edema) with treatment",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Change in central average volume (in mm3) from baseline to various time points",
+          "description": "This score will be used to assess anatomical changes (e.g. cystoid macular edema) with treatment",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months, 12 months"
+        },
+        {
+          "measure": "Change in National Eye Institute Visual Function Questionnaire 25 Score",
+          "description": "This will be used to determine impact of disease on the subject's quality of life. The worst possible score is 0 while best is 100. The higher the score, the higher the subjective visual function.",
+          "timeFrame": "Baseline and 12mo"
+        },
+        {
+          "measure": "Incidence of complications",
+          "description": "Measure complication of treatment including but not limited to cataracts formation, ocular hypertension, vitreous hemorrhage, and endophthalmitis.",
+          "timeFrame": "Anywhere between baseline to 12 months"
+        },
+        {
+          "measure": "Percentage of patients with Vitreous Haze score of 0 at various time points",
+          "description": "This score (using NEI/SUN criteria) is used to grade intraocular inflammation based on vitreous cells and protein exudation. A lower score is indicative of less inflammation which is the goal when using either Ozurdex implant or a oral prednisone.",
+          "timeFrame": "Measurements obtained at: 1 month, 2 months, 4 months, 6 months (primary outcome), 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18 years\n* Diagnosis of non-infectious intermediate, posterior, or panuveitis in at least one eye\n* Active uveitic disease at Screening/Baseline defined by the presence of at least 1 of the following parameters: 1) Active, inflammatory, chorioretinal and/or inflammatory retinal vascular lesion 2) ≥ 1+ vitreous haze (NEI/SUN criteria)\n\nExclusion Criteria:\n\n* Presence of isolated anterior uveitis\n* Evidence of macular edema due to diabetes, retinal vein occlusion or any other ocular conditions\n* Confirmed or suspected active ocular disease or infections\n* Intraocular surgery in the past 6 months\n* History of glaucoma\n* Intraocular pressure (IOP) of \\>21 mmHg at Screening/Baseline or confirmed normal-tension glaucoma\n* Intravitreal or periocular injection within 6 months prior to screening.\n* Unable to tolerate systemic corticosteroids\n* Prior topical corticosteroid within 1 month of screening\n* Prior non-steroidal anti-inflammatory, systemic steroids, or immunomodulatory therapy (e.g. methotrexate) within 1 month of screening\n* For women: pregnant or breast feeding, or planning to become pregnant while enrolled in the study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Ottawa Hospital Research Institute - Vision Research Centre",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "zip": "K1H8L6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.41117,
+            "lon": -75.69812
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015866",
+          "term": "Uveitis, Posterior"
+        },
+        {
+          "id": "D015867",
+          "term": "Uveitis, Intermediate"
+        },
+        {
+          "id": "D015864",
+          "term": "Panuveitis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014605",
+          "term": "Uveitis"
+        },
+        {
+          "id": "D014603",
+          "term": "Uveal Diseases"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002123",
+          "term": "Calcium Dobesilate"
+        },
+        {
+          "id": "D014785",
+          "term": "Vision, Ocular"
+        },
+        {
+          "id": "D011241",
+          "term": "Prednisone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001557",
+          "term": "Benzenesulfonates"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001190",
+          "term": "Arylsulfonates"
+        },
+        {
+          "id": "D017739",
+          "term": "Arylsulfonic Acids"
+        },
+        {
+          "id": "D013451",
+          "term": "Sulfonic Acids"
+        },
+        {
+          "id": "D013456",
+          "term": "Sulfur Acids"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D055537",
+          "term": "Light Signal Transduction"
+        },
+        {
+          "id": "D015398",
+          "term": "Signal Transduction"
+        },
+        {
+          "id": "D001669",
+          "term": "Biochemical Phenomena"
+        },
+        {
+          "id": "D055598",
+          "term": "Chemical Phenomena"
+        },
+        {
+          "id": "D002468",
+          "term": "Cell Physiological Phenomena"
+        },
+        {
+          "id": "D012677",
+          "term": "Sensation"
+        },
+        {
+          "id": "D009424",
+          "term": "Nervous System Physiological Phenomena"
+        },
+        {
+          "id": "D055687",
+          "term": "Musculoskeletal and Neural Physiological Phenomena"
+        },
+        {
+          "id": "D009799",
+          "term": "Ocular Physiological Phenomena"
+        },
+        {
+          "id": "D011244",
+          "term": "Pregnadienediols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

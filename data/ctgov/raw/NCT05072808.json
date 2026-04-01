@@ -1,0 +1,279 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05072808",
+      "orgStudyIdInfo": {
+        "id": "IRB-19-09-1259"
+      },
+      "organization": {
+        "fullName": "Wayne State University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Improving Asthma Referrals Following Emergency Department Evaluation",
+      "officialTitle": "Improving Asthma Referrals Following Emergency Department Evaluation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-11-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-04-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-04-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-22",
+      "studyFirstSubmitQcDate": "2021-10-05",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-12-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-12-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Amy Delaroche",
+        "investigatorTitle": "Assistant Professor",
+        "investigatorAffiliation": "Wayne State University"
+      },
+      "leadSponsor": {
+        "name": "Wayne State University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Asthma is the most common chronic condition among children and many children seek emergency department (ED) care. A key aspect of ED asthma management at the time of discharge is appropriate outpatient referral. Part of the challenge for ED providers is determining which patients require intensive outpatient support as ED providers often do not have the time or familiarity with the asthma guidelines to appropriately stratify asthma severity. Thus, the aim of this study is to determine whether the proportion of children referred to outpatient asthma care can be improved by incorporating a previously validated tool \\[the Pediatric Asthma Control and Communication Instrument for the Emergency Department (PACCI- ED)\\] into ED clinical care.",
+      "detailedDescription": "Emergency department (ED) physicians play an important role in the management of pediatric asthma through acute intervention, family education, and appropriate referral to outpatient resources. However, time constraints in the ED limit physicians' ability to appropriately stratify both asthma severity and outpatient referrals. The Pediatric Asthma Control and Communication Instrument for the Emergency Department (PACCI-ED) improves ED providers assessment of asthma control and disease burden. We hypothesize that implementation of the PACCI-ED at the point of care may help to facilitate appropriate referrals to outpatient asthma care.\n\nED providers will be randomized to the control or intervention group. Providers in the intervention group will receive the results of the parent-completed PACCI-ED accompanied by a one page summary of referral recommendations aligned with asthma guidelines and based upon asthma severity. Providers in the control group will not receive this information and will provide 'usual care'. All providers will complete a brief demographic questionnaire. School-aged children with a history of asthma presenting to the ED for an asthma exacerbation and discharged home who consent to participate will be assigned to the control or the intervention group based upon the ED provider caring for the patient during their ED encounter. Parents will complete a brief demographic questionnaire, the PACCI-ED, and answer two short qualitative audio-recorded questions about barriers to asthma care during their ED visit. Following the ED visit, additional data will be abstracted from the electronic medical record including outpatient referrals placed at the time of ED discharge and follow-up with the referrals within a one-month time-frame."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Asthma in Children"
+      ],
+      "keywords": [
+        "Asthma",
+        "Emergency Department",
+        "Children",
+        "Referral",
+        "Pediatric Asthma Control and Communication Instrument for the Emergency Department",
+        "PACCI-ED"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "CARE_PROVIDER"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 76,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Intervention Group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "ED Providers randomized to the Intervention Group will be able to view the results of the parent-completed questionnaire, the Pediatric Asthma Control and Communication Instrument for the Emergency Department (PACCI-ED), and outpatient referral recommendations aligned with asthma severity.",
+          "interventionNames": [
+            "Other: View PACCI-ED and referral recommendations"
+          ]
+        },
+        {
+          "label": "Control Group",
+          "type": "NO_INTERVENTION",
+          "description": "ED providers randomized to the Control Group will neither receive the results of the parent-completed PACCI-ED or specific recommendations for outpatient referrals. Patients randomized to the control group will receive usual care."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "View PACCI-ED and referral recommendations",
+          "description": "Results of parent completed PACCI-ED and referral recommendations",
+          "armGroupLabels": [
+            "Intervention Group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of referrals",
+          "description": "Proportion of referrals for outpatient asthma care placed in the electronic medical record.",
+          "timeFrame": "Eight months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Proportion of subspecialty referrals",
+          "description": "Proportion of subspecialty referrals for outpatient asthma care (e.g. allergy/immunology, pulmonology) placed in the electronic medical record.",
+          "timeFrame": "Eight months"
+        },
+        {
+          "measure": "Patient and provider characteristics",
+          "description": "Patient (e.g. age, asthma history) and provider (e.g. training, years in practice) self-reported demographics.",
+          "timeFrame": "Eight months"
+        },
+        {
+          "measure": "Completed outpatient clinic visits following a referral",
+          "description": "Number of patients attending the outpatient clinic visit within 30 days of the referral requested in the electronic medical record at the time of the ED visit.",
+          "timeFrame": "30 days following the ED visit"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Presenting to Children's Hospital of Michigan (CHM), Detroit, Emergency Department (ED) for an acute asthma exacerbation\n* History of asthma as reported by parents\n\nExclusion Criteria:\n\n* Transfer from outside ED for a higher level of care\n* Admitted to the hospital following pediatric ED evaluation\n* Significant co-morbidity (pulmonary, cardiac, or other systemic disease)\n* Hemodynamic instability\n* Non-English speaking\n* Previously enrolled in this study\n* Patients without their primary caregiver at ED presentation\n* Not under the care of CHM ED provider who has consented to be a part of the study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "5 Years",
+      "maximumAge": "11 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Amy M DeLaroche, MBBS",
+          "affiliation": "Detroit Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Children's Hospital of Michigan",
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25091437",
+          "type": "BACKGROUND",
+          "citation": "Akinbami LJ, Moorman JE, Simon AE, Schoendorf KC. Trends in racial disparities for asthma outcomes among children 0 to 17 years, 2001-2010. J Allergy Clin Immunol. 2014 Sep;134(3):547-553.e5. doi: 10.1016/j.jaci.2014.05.037. Epub 2014 Aug 1."
+        },
+        {
+          "pmid": "16777838",
+          "type": "BACKGROUND",
+          "citation": "Rachelefsky GS, Kennedy S, Stone A. Enhancing the role of the emergency department in the identification and management of childhood asthma. Pediatrics. 2006 Apr;117(4 Pt 2):S57-62. doi: 10.1542/peds.2005-2000b. No abstract available."
+        },
+        {
+          "pmid": "24219842",
+          "type": "BACKGROUND",
+          "citation": "Goldberg EM, Laskowski-Kos U, Wu D, Gutierrez J, Bilderback A, Okelo SO, Garro A. The Pediatric Asthma Control and Communication Instrument for the Emergency Department (PACCI-ED) improves physician assessment of asthma morbidity in pediatric emergency department patients. J Asthma. 2014 Mar;51(2):200-8. doi: 10.3109/02770903.2013.859267. Epub 2013 Dec 4."
+        },
+        {
+          "pmid": "26667853",
+          "type": "BACKGROUND",
+          "citation": "Wu DJ, Hipolito E, Bilderback A, Okelo SO, Garro A. Predicting future emergency department visits and hospitalizations for asthma using the Pediatric Asthma Control and Communication Instrument - Emergency Department version (PACCI-ED). J Asthma. 2016;53(4):387-91. doi: 10.3109/02770903.2015.1115520. Epub 2016 Jan 22."
+        },
+        {
+          "pmid": "30663904",
+          "type": "BACKGROUND",
+          "citation": "Pade KH, Agnihotri NT, Vangala S, Thompson LR, Wang VJ, Okelo SO. Asthma specialist care preferences among parents of children receiving emergency department care for asthma. J Asthma. 2020 Feb;57(2):188-195. doi: 10.1080/02770903.2019.1565768. Epub 2019 Jan 21."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001249",
+          "term": "Asthma"
+        },
+        {
+          "id": "D004630",
+          "term": "Emergencies"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

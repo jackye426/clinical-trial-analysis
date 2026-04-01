@@ -1,0 +1,273 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02326389",
+      "orgStudyIdInfo": {
+        "id": "3636"
+      },
+      "organization": {
+        "fullName": "Boston University Charles River Campus",
+        "class": "OTHER"
+      },
+      "briefTitle": "Exercise and Cognitive Training",
+      "officialTitle": "Exercise and Cognitive Training"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-12-18",
+      "studyFirstSubmitQcDate": "2014-12-22",
+      "studyFirstPostDateStruct": {
+        "date": "2014-12-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-05-31",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-06-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Susan Mcgurk",
+        "investigatorTitle": "Associate Professor",
+        "investigatorAffiliation": "Boston University"
+      },
+      "leadSponsor": {
+        "name": "Boston University Charles River Campus",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the potential benefits of combining cognitive remediation and exercise in improving cognitive functioning and response to psychiatric rehabilitation.",
+      "detailedDescription": "Impaired cognitive functioning is a common feature of schizophrenia and other serious mental illnesses that is related to poorer psychosocial functioning and less benefit from psychiatric rehabilitation. Research shows that cognitive remediation for persons with serious mental illness improves cognitive functioning and response to psychiatric rehabilitation. There is also evidence that physical activity such as aerobic exercise confers a benefit to cognitive functioning in both clinical and general population samples. The cognitive benefit of exercise is hypothesized to be the result of enhanced brain-derived neurotrophic factor (BDNF; a protein that promotes plasticity, reduces degeneration, and stimulates nerve cell survival). However, the potential synergistic effects of cognitive remediation and exercise on cognitive functioning have not been investigated in persons with serious mental illness. This pilot randomized controlled trial will evaluate the impact of adding a peer run exercise program to a standardized cognitive remediation program on cognitive functioning in 30 people with schizophrenia, schizoaffective disorder or bipolar disorder. All study participants will receive a 10-week cognitive remediation program shown in previous research to improve cognitive functioning. One-half (N = 15) of the participants will also receive a peer-led exercise program designed to promote cardiovascular fitness. The primary research questions addressed are: 1) Does the addition of the exercise program to cognitive remediation lead to greater improvements in cognitive functioning than cognitive remediation alone?, and, 2) Are improvements in cognitive functioning mediated (explained) by exercise-induced increases in BDNF? The results of this pilot study will inform the design of a larger, more definitive trial to evaluate the potential benefits of combining cognitive remediation and exercise in improving cognitive functioning and response to psychiatric rehabilitation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Schizophrenia",
+        "Schizoaffective Disorder",
+        "Bipolar Disorder"
+      ],
+      "keywords": [
+        "Cognitive functioning"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Exercise and Cognitive Remediation",
+          "type": "EXPERIMENTAL",
+          "description": "The exercise intervention is a 10-week program involving 40 minutes of aerobic exercise targeting 60-75% of maximum heart rate on 3 days each week, with an additional 5-minute stretching warm up and cool down. The experimental group will participate in the exercise intervention as well as cognitive remediation.",
+          "interventionNames": [
+            "Behavioral: Exercise",
+            "Behavioral: Cognitive Remediation"
+          ]
+        },
+        {
+          "label": "Cognitive Remediation Only",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will be engaged in 30 hours of computer-based cognitive exercises with a standardized, widely used software package (Cogpack, Version 7.0, Marker Software), shown to improve cognitive functioning in multiple studies. One-hour sessions will be conducted 3 times per week for 10 weeks.",
+          "interventionNames": [
+            "Behavioral: Cognitive Remediation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Exercise",
+          "description": "The exercise intervention is a 10-week program involving 40 minutes of aerobic exercise targeting 60-75% of maximum heart rate on 3 days each week, with an additional 5-minute stretching warm up and cool down.",
+          "armGroupLabels": [
+            "Exercise and Cognitive Remediation"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Cognitive Remediation",
+          "description": "Participants will be engaged in 30 hours of computer-based cognitive exercises with a standardized, widely used software package (Cogpack, Version 7.0, Marker Software), shown to improve cognitive functioning in multiple studies. One-hour sessions will be conducted 3 times per week for 10 weeks.",
+          "armGroupLabels": [
+            "Cognitive Remediation Only",
+            "Exercise and Cognitive Remediation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Composite Measure of Change in Neurocognitive functioning",
+          "description": "The neurocognitive outcome variables will be assessed at baseline, the week following the 10-week program, and 2 weeks later. Neurocognitive tests for primary outcome variables are from the MATRICS Neurocognition Committee for use with people with schizophrenia. These include tests of 1) attention and vigilance, 2) verbal working memory, 3) verbal learning, 4) visual learning, and 5) information processing speed.",
+          "timeFrame": "post- 10 week intervention and 2 weeks after end of intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. a DSM-5 diagnosis of schizophrenia, schizoaffective disorder or bipolar disorder based on the Structured Diagnostic Interview for DSM-5;\n2. no changes in prescribed psychotropic medication dosage or type for at least 1 month;\n3. medical clearance from a physician to participate in the exercise program;\n4. currently exhibiting a sedentary lifestyle, as defined by exercising less than 3 days/wk for at least 20 minutes each time;\n5. no current active suicidal ideation; and 6) fluent in English.\n\nExclusion Criteria:\n\n1. positive screen for a major neurocognitive disorder (as indicated by a score below 23 on the Folstein Mini Mental Exam or a positive score on the HELPS Brain Injury Screening using only cognitive items for \"P\" items);\n2. DSM-5 diagnosis of substance use disorder other than nicotine or caffeine in the last 6 months, or bulimia within the last 6 months;\n3. body mass index greater than 45; a BMI of 45 was selected as the upper limit in order to screen out individuals with Class III obesity who might be more prone to musculoskeletal injuries than individuals with a BMI at or less than 45; and\n4. for women, currently pregnant, plans to be pregnant in the next year, or currently breastfeeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Susan McGurk, PhD",
+          "affiliation": "Boston University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Michael Otto, PhD",
+          "affiliation": "Boston University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Boston University",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34022474",
+          "type": "DERIVED",
+          "citation": "McGurk SR, Otto MW, Fulford D, Cutler Z, Mulcahy LP, Talluri SS, Qiu WQ, Gan Q, Tran I, Turner L, DeTore NR, Zawacki SA, Khare C, Pillai A, Mueser KT. A randomized controlled trial of exercise on augmenting the effects of cognitive remediation in persons with severe mental illness. J Psychiatr Res. 2021 Jul;139:38-46. doi: 10.1016/j.jpsychires.2021.04.033. Epub 2021 May 13."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012559",
+          "term": "Schizophrenia"
+        },
+        {
+          "id": "D011618",
+          "term": "Psychotic Disorders"
+        },
+        {
+          "id": "D001714",
+          "term": "Bipolar Disorder"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019967",
+          "term": "Schizophrenia Spectrum and Other Psychotic Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D000068105",
+          "term": "Bipolar and Related Disorders"
+        },
+        {
+          "id": "D019964",
+          "term": "Mood Disorders"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015444",
+          "term": "Exercise"
+        },
+        {
+          "id": "D000072466",
+          "term": "Cognitive Remediation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009043",
+          "term": "Motor Activity"
+        },
+        {
+          "id": "D009068",
+          "term": "Movement"
+        },
+        {
+          "id": "D009142",
+          "term": "Musculoskeletal Physiological Phenomena"
+        },
+        {
+          "id": "D055687",
+          "term": "Musculoskeletal and Neural Physiological Phenomena"
+        },
+        {
+          "id": "D001521",
+          "term": "Behavior Therapy"
+        },
+        {
+          "id": "D011613",
+          "term": "Psychotherapy"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

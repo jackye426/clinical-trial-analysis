@@ -1,0 +1,185 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03456908",
+      "orgStudyIdInfo": {
+        "id": "F18 17-008847"
+      },
+      "organization": {
+        "fullName": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "briefTitle": "F-18 TFB-PET Studies in Cancer Patients Undergoing NIS-containing Viral Therapies",
+      "officialTitle": "F-18 TFB-PET Studies in Cancer Patients Undergoing NIS-containing Viral Therapies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-09",
+      "overallStatus": "COMPLETED",
+      "startDateStruct": {
+        "date": "2018-03-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-02-06",
+      "studyFirstSubmitQcDate": "2018-03-05",
+      "studyFirstPostDateStruct": {
+        "date": "2018-03-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-09-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-09-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Tim DeGrado",
+        "investigatorTitle": "Professor of Radiology",
+        "investigatorAffiliation": "Mayo Clinic"
+      },
+      "leadSponsor": {
+        "name": "Mayo Clinic",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this proposal is to perform first-in-man evaluation of the imaging probe F-18 tetrafluoroborate (BF4) as a PET imaging biomarker for expression of the human sodium/iodide symporter (hNIS) in tissues. .",
+      "detailedDescription": "The goal of this proposal is to perform first-in-man evaluation of the imaging probe F-18 tetrafluoroborate (BF4) as a PET imaging biomarker for expression of the human sodium/iodide symporter (hNIS) in tissues. Imaging of functional hNIS activity in tissues with \\[18F\\]BF4 is anticipated to provide superior sensitivity and image quality to Tc-99m SPECT for monitoring hNIS transduction effected by viral therapies. The proposed work is designed to 1) evaluate the imaging feasibility in comparison with Tc-99m SPECT of hNIS expression in a) 10 myeloma patients treated with Edmonston Measles virus-NIS (MV-NIS) and b) 10 endometrial cancer patients treated with vesicular stomatitis virus engineered to express human interferon-and NIS (VSV-hINF-NIS). This data will be necessary to support future regulatory submissions."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Myeloma Before MV-NIS Treatment",
+        "Endometrial Cancer Before VSV-hINF-NIS Treatment"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "myeloma before MV-NIS treatment",
+          "type": "EXPERIMENTAL",
+          "description": "Perform \\[18F\\]BF4-PET and \\[99mTc\\]pertechnetate-SPECT imaging in 10 patients with myeloma before MV-NIS treatment, and at Day 8-9 to monitor NIS activity in the tumors. To show the correlation of positive regional uptake with tissue histopathology for NIS, biopsies will be taken, when accessible, after the day 8 scan. Patients will be selected from subjects electing to participate in IRB 06-005263 at Mayo Clinic: \"Phase I/II Trial of Systemic Administration of Edmonston Strain of Measles Virus, Genetically Engineered to Express NIS, with or without Cyclophosphamide, in Patients with Recurrent or Refractory Multiple Myeloma\",",
+          "interventionNames": [
+            "Combination Product: 18F-TFB-PET"
+          ]
+        },
+        {
+          "label": "endometrial cancer before VSV-hINF-NIS treatment",
+          "type": "EXPERIMENTAL",
+          "description": "Perform \\[18F\\]BF4-PET and \\[99mTc\\]pertechnetate-SPECT imaging in 10 patients with endometrial cancer before VSV-hINF-NIS treatment, and at Day 3-5 to monitor NIS activity in the tumors. To show the correlation of positive regional uptake with tissue histopathology for NIS, biopsies will be taken, when accessible, after the day 3-5 scan. Phase I Trial of Systemic Administration of Vesicular Stomatitis Virus Genetically Engineered to Express NIS and Human Interferon, in Patients with Metastatic and/or Incurable Endometrial and Epithelial Ovarian Cancer\", IRB 15-007000",
+          "interventionNames": [
+            "Combination Product: 18F-TFB-PET"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "COMBINATION_PRODUCT",
+          "name": "18F-TFB-PET",
+          "description": "Infusion of F-18 TFB and PET / CT imaging",
+          "armGroupLabels": [
+            "endometrial cancer before VSV-hINF-NIS treatment",
+            "myeloma before MV-NIS treatment"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluate the uptake and distribution of the imaging agent 18F-TFB",
+          "description": "This is a preliminary study and all analyses will be exploratory in nature.",
+          "timeFrame": "up to 10 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Imaging Sensitivities",
+          "description": "Comparisons will be made between 18F -TFB-PET/CT scans and 99mTc-SPECT/CT scans for feasibility to monitor expression of NIS in tumors following oncoviral treatments in the subjects",
+          "timeFrame": "up to 10 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nMyeloma Patients\n\n1. Patients who are currently participating in Mayo Clinic MV-NIS trial (IRB: 06-005263) and agree to enroll in additional 18F-TFB PET studies.\n2. Subjects are greater than 21 years of age.\n3. Subjects must provide written informed consent.\n4. Agree to provide biopsy of tumor indicated on PET for research purposes, if accessible.\n\nEndometrial Cancer Patients\n\n1 Patients who are currently participating in Mayo Clinic VSV-hINF-NIS trial (IRB 15-007000) and agree to enroll in additional 18F -TFB-PET studies.\n\n2\\. Subjects are greater than 21 years of age. 3. Subjects must provide written informed consent. 4. Agree to provide biopsy of tumor indicated on PET for research purposes, if accessible.\n\nExclusion Criteria:\n\nMyeloma Patients\n\nPatients with any of the following are ineligible to enroll in this study:\n\n1. Current clinically significant cardiovascular disease. Clinically significant cardiovascular disease usually includes one or more of the following:\n\n   1. Cardiac surgery or myocardial infarction within the last 6 months.\n   2. Unstable angina.\n   3. Coronary artery disease that required a change in medication within the last 3 months.\n   4. Decompensated congestive heart failure.\n   5. Significant cardiac arrhythmia or conduction disturbance, particularly those resulting in atrial or ventricular fibrillation, or causing syncope, near syncope, or other alterations in mental status.\n   6. Severe mitral or aortic valvular disease.\n   7. Uncontrolled high blood pressure.\n   8. Congenital heart disease. Before enrolling a patient with any of the above conditions, the co- investigator must contact the principal investigator.\n2. History of drug or alcohol abuse within the last year, or prior prolonged history of abuse.\n3. Clinically significant infectious disease, including AIDS or HIV infection or previous positive test for hepatitis B, hepatitis C, HIV-1, or HIV-2.\n4. Women of childbearing potential must not be pregnant (negative urine β-HCG at the time of screen) or lactating over the course of the study. A commercial urine dipstick test will be performed within 48 hours prior to injection of 18F-TFB PET unless the screening urine pregnancy test falls within 48 hours of injection.\n5. Patients who, in the opinion of the investigator, are otherwise unsuitable for a study of this type.\n6. History of severe drug allergy or hypersensitivity.\n7. Patients who had received an investigational medication within the last 30 days or who have participated in a clinical trial involving medications other than the related MV-NIS or VSV-NIS viruses in the last 30 days. Additionally, the time between the last dose of the previous experimental medication and enrollment (completion of screening assessments) must be at least equal to 5 times the terminal half-life of the previous experimental medication.\n8. Patients with current clinically significant medical comorbidities that might pose a potential safety risk, interfere with the absorption or metabolism of the study medication, or limit interpretation of the study results. These include but are not limited to clinically significant hepatic, renal, pulmonary, metabolic or endocrine disease, cancer, HIV infection and AIDS.\n9. Patients who are taking drugs with narrow therapeutic windows, such as theophylline, or warfarin, heparin and other anticoagulant therapies.\n\nEndometrial Cancer Patients\n\nPatients with any of the following are ineligible to enroll in this study:\n\n1. Current clinically significant cardiovascular disease. Clinically significant cardiovascular disease usually includes one or more of the following:\n\n   1. Cardiac surgery or myocardial infarction within the last 6 months.\n   2. Unstable angina.\n   3. Coronary artery disease that required a change in medication within the last 3 months.\n   4. Decompensated congestive heart failure.\n   5. Significant cardiac arrhythmia or conduction disturbance, particularly those resulting in atrial or ventricular fibrillation, or causing syncope, near syncope, or other alterations in mental status.\n   6. Severe mitral or aortic valvular disease.\n   7. Uncontrolled high blood pressure.\n   8. Congenital heart disease. Before enrolling a patient with any of the above conditions, the co- investigator must contact the principal investigator.\n2. History of drug or alcohol abuse within the last year, or prior prolonged history of abuse.\n3. Clinically significant infectious disease, including AIDS or HIV infection or previous positive test for hepatitis B, hepatitis C, HIV-1, or HIV-2.\n4. Women of childbearing potential must not be pregnant (negative urine β-HCG at the time of screen) or lactating over the course of the study. A commercial urine dipstick test will be performed within 48 hours prior to injection of 18F-TFB PET unless the screening urine pregnancy test falls within 48 hours of injection.\n5. Patients who, in the opinion of the investigator, are otherwise unsuitable for a study of this type.\n6. History of severe drug allergy or hypersensitivity.\n7. Patients who had received an investigational medication within the last 30 days or who have participated in a clinical trial with any experimental medication in the last 30 days. Additionally, the time between the last dose of the previous experimental medication and enrollment (completion of screening assessments) must be at least equal to 5 times the terminal half-life of the previous experimental medication.\n8. Patients with current clinically significant medical comorbidities, that might pose a potential safety risk, interfere with the absorption or metabolism of the study medication or limit interpretation of the study results. These include but are not limited to clinically significant hepatic, renal, pulmonary, metabolic or endocrine disease, cancer, HIV infection and AIDS.\n9. Patients who are taking drugs with narrow therapeutic windows, such as theophylline, or warfarin, heparin and other anticoagulant therapies.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Timothy R DeGrado, PhD",
+          "affiliation": "Mayo Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Mayo Clinic",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Mayo Clinic Clinical Trials",
+          "url": "https://www.mayo.edu/research/clinical-trials"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "N/A no plan to share IPD"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

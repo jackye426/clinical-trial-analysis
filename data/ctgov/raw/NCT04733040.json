@@ -1,0 +1,491 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04733040",
+      "orgStudyIdInfo": {
+        "id": "MOR202C205"
+      },
+      "organization": {
+        "fullName": "Biogen",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Efficacy, Safety and PK/PD of MOR202 in Anti-PLA2R+ Membranous Nephropathy (aMN) (NewPLACE)",
+      "officialTitle": "A Phase IIa, Open-Label, 2-Arm Multicenter Clinical Trial to Evaluate the Efficacy, Safety and PK/PD of the Human Anti-CD38 Antibody MOR202 in Anti-PLA2R Antibody Positive Membranous Nephropathy (NewPLACE)",
+      "acronym": "NewPLACE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-14",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-12-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-18",
+      "studyFirstSubmitQcDate": "2021-01-26",
+      "studyFirstPostDateStruct": {
+        "date": "2021-02-01",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2024-12-10",
+      "dispFirstPostDateStruct": {
+        "date": "2024-02-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "HI-Bio, A Biogen Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This 2-arm, multi-center, open-label, parallel-group phase II trial will assess the efficacy, safety and pharmacokinetics/pharmacodynamics of the human antibody MOR202 in subjects with anti-PLA2R antibody-positive membranous nephropathy indicated for immunosuppressive therapy",
+      "detailedDescription": "After treatment, subjects will enter a repeat treatment period (3 months) if necessary; and a final follow-up period of 15 to 18 months.\n\nStudy Sponsor, originally HI-Bio, Inc., is now HI-Bio, A Biogen Company."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Glomerulonephritis",
+        "Membranous Nephropathy",
+        "antiPLA2R Positive"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MOR202 5 Doses",
+          "type": "EXPERIMENTAL",
+          "description": "5 doses administered on Day 1, 8, 15, 29, and 57",
+          "interventionNames": [
+            "Drug: MOR202"
+          ]
+        },
+        {
+          "label": "MOR202 2 Doses",
+          "type": "EXPERIMENTAL",
+          "description": "2 doses administered on Day 1 and 15",
+          "interventionNames": [
+            "Drug: MOR202"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MOR202",
+          "description": "MOR202 will be administered as an intravenous infusion",
+          "armGroupLabels": [
+            "MOR202 2 Doses",
+            "MOR202 5 Doses"
+          ],
+          "otherNames": [
+            "Felzartamab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "efficacy: percent change of anti-PLA2R antibody levels",
+          "description": "efficacy of 2 different dosing regimens of MOR202 in subjects with anti-PLA2R antibody positive MN",
+          "timeFrame": "3 months compared to baseline"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "efficacy: immunological complete response (ICR) rate",
+          "description": "efficacy of 2 different dosing regimens of MOR202",
+          "timeFrame": "ICR rate at 3 months, 6 months, 12 months and 24 months"
+        },
+        {
+          "measure": "efficacy: overall proteinuria response (OPR) rate",
+          "description": "efficacy of 2 different dosing regimens of MOR202",
+          "timeFrame": "OPR rate at 6 months, 12 months and 24 months."
+        },
+        {
+          "measure": "safety: determined by the frequency, incidence and severity of TEAEs",
+          "description": "frequency, incidence and severity of treatment-emergent adverse events",
+          "timeFrame": "through treatment completion, an average of 3 months per treatment period"
+        },
+        {
+          "measure": "PK profile",
+          "description": "MOR202 serum concentrations after multiple i.v. administrations",
+          "timeFrame": "through study completion, an average of 1 year"
+        },
+        {
+          "measure": "immunogenicity",
+          "description": "number of subjects developing anti-MOR202 antibodies",
+          "timeFrame": "through study completion, an average of 1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects ≥ 18 to ≤ 80 years (at date of signing the informed consent form \\[ICF\\]).\n* Urine protein to creatinine ratio (UPCR) of ≥ 3.0 g/g or proteinuria ≥ 3.5 g/24 h\n* Estimated glomerular filtration rate (eGFR) ≥ 50 ml/min/1.73 m² (eGFR \\>30 and \\< 50 ml/min/1.73 m² can be included provided an interstitial fibrosis and tubular atrophy (IFTA) score of \\< 25% in a kidney biopsy)\n* Not in spontaneous remission despite proper treatment with angiotensin-converting enzyme inhibitors (ACEI), angiotensin receptor blockers (ARBs) (sufficient dose and treatment duration) as per clinical practice and scientific guidelines. If the subject is intolerant to ACEI and ARBs, the reason must be documented and approval for enrollment be obtained from the Medical Monitor.\n* Systolic blood pressure (BP) ≤150 mmHg and diastolic BP ≤100 mmHg after 5 minutes of rest.\n* Serum anti-PLA2R antibodies ≥ 50.0 RU/mL determined by Euroimmun ELISA.\n* Female subjects: A female is eligible to participate if she is not pregnant, not breastfeeding, and at least one of the following conditions applies:\n\n  1. Not a female of childbearing potential (FCBP)\n  2. A FCBP who agrees to follow the contraceptive guidance during the treatment period and for at least 3 months after the last dose of MOR202\n\nKey Exclusion Criteria:\n\n* Hemoglobin \\< 80 g/L.\n* Thrombocytopenia: Platelets \\< 100.0 x 10\\^9/L.\n* Neutropenia: Neutrophils \\< 1.5 x 10\\^9/L.\n* Leukopenia: Leukocytes \\< 3.0 x 10\\^9/L.\n* Hypogammaglobulinemia: Serum immunoglobulins ≤ 4.0 g/L.\n\nSubjects may receive supportive therapies to meet the above criteria\n\n* B-cells \\< 5 x 10\\^6/L\n* Diabetes mellitus type 2: Subjects with type 2 diabetes mellitus may only enter the clinical trial if a kidney biopsy performed within 6 months prior to screening shows MN without evidence of diabetic nephropathy and diabetes is controlled, as shown by:\n\n  1. Glycated hemoglobin (HbA1c) \\<8.0 % or 64 mmol/mol.\n  2. No diabetic retinopathy known.\n  3. No peripheral neuropathy known.\n* Total bilirubin, aspartate aminotransferase or alanine aminotransferase \\>1.5 x ULN, alkaline phosphatase \\>3.0 x ULN.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Medical Director",
+          "affiliation": "HI-Bio, A Biogen Company",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Managadze National Center of Urology",
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          }
+        },
+        {
+          "facility": "Tbilisi State Medical University and Ingorokva High Medical Technology University Clinic",
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          }
+        },
+        {
+          "facility": "University Hospital Aachen",
+          "city": "Aachen",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.77664,
+            "lon": 6.08342
+          }
+        },
+        {
+          "facility": "Charite",
+          "city": "Berlin",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "facility": "DaVita Clinical Research",
+          "city": "Düsseldorf",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.22172,
+            "lon": 6.77616
+          }
+        },
+        {
+          "facility": "Uniklinikum",
+          "city": "Essen",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Hospital of Johannes Gutenberg University",
+          "city": "Mainz",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.98185,
+            "lon": 8.28008
+          }
+        },
+        {
+          "facility": "General Hospital of Athens",
+          "city": "Athens",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "General Hospital of Heraklion Venizeleio-Papaneio",
+          "city": "Heraklion",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 35.32787,
+            "lon": 25.14341
+          }
+        },
+        {
+          "facility": "University General Hospital of Patras",
+          "city": "Pátrai",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 38.2462,
+            "lon": 21.73508
+          }
+        },
+        {
+          "facility": "General Hospital of Thessaloniki",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          }
+        },
+        {
+          "facility": "Botkin Hospital Moscow",
+          "city": "Moscow",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "facility": "First Pavlov State Medical University of St. Petersburg",
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Hallym University Sacred Heart Hospital",
+          "city": "Chuncheon",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.87472,
+            "lon": 127.73417
+          }
+        },
+        {
+          "facility": "JeJu National University Hospital",
+          "city": "Jeju City",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 33.50972,
+            "lon": 126.52194
+          }
+        },
+        {
+          "facility": "Konkuk University Hospital",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Kyung Hee University Hospital at Gangdong",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Seoul National University Bundang Hospital",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Chang Gung Memorial Hospital",
+          "city": "Kaohsiung City",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          }
+        },
+        {
+          "facility": "Shuang Ho Hospital",
+          "city": "New Taipei City",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.06199,
+            "lon": 121.45703
+          }
+        },
+        {
+          "facility": "China Medical University Hospital",
+          "city": "Taichung",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          }
+        },
+        {
+          "facility": "Taichung Veterans General Hospital",
+          "city": "Taichung",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          }
+        },
+        {
+          "facility": "National Taiwan University Hospital",
+          "city": "Taipei",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        },
+        {
+          "facility": "Kings College",
+          "city": "London",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Nottingham Renal and Transplant Unit",
+          "city": "Nottingham",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.9536,
+            "lon": -1.15047
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40465397",
+          "type": "DERIVED",
+          "citation": "Ahmad SB, Jefferson JA. Targeting B Cells and Plasma Cells in Glomerular Disease. J Am Soc Nephrol. 2025 Jun 4;36(9):1844-1857. doi: 10.1681/ASN.0000000772."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "In accordance with Biogen's Clinical Trial Transparency and Data Sharing Policy on https://www.biogentrialtransparency.com/",
+      "url": "https://vivli.org/"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005921",
+          "term": "Glomerulonephritis"
+        },
+        {
+          "id": "D015433",
+          "term": "Glomerulonephritis, Membranous"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009393",
+          "term": "Nephritis"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000709267",
+          "term": "felzartamab"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

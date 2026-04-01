@@ -1,0 +1,279 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03592264",
+      "orgStudyIdInfo": {
+        "id": "OBI-3424-001"
+      },
+      "organization": {
+        "fullName": "OBI Pharma, Inc",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Phase I/II Study of OBI-3424 in Subjects with Advanced Solid Tumors",
+      "officialTitle": "A Phase I/II Study of OBI-3424 in Subjects with Advanced Solid Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Little evidence of clinical activity in tumor types enrolled",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-07-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-02-13",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-03-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-05-21",
+      "studyFirstSubmitQcDate": "2018-07-09",
+      "studyFirstPostDateStruct": {
+        "date": "2018-07-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-10-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "OBI Pharma, Inc",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "A first-in-human open-label, Phase I/II study to evaluate the safety, tolerability, MTD/RP2D, PK, and preliminary efficacy of OBI-3424 administered as a single agent."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Solid Tumor",
+        "Pancreatic Adenocarcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 68,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Dose escalation phase",
+          "type": "EXPERIMENTAL",
+          "description": "OBI-3424 (1.0 mg/m\\^2 to 14.0 mg/m\\^2) will be administered by IV infusion on Days 1 and 8 of each 21-day cycle or Day 1 of each 21-day cycle to determine the MTD and RP2D with a classic 3+3 dose escalation design.",
+          "interventionNames": [
+            "Drug: OBI-3424"
+          ]
+        },
+        {
+          "label": "Cohort expansion phase",
+          "type": "EXPERIMENTAL",
+          "description": "OBI-3424 (12 mg/m\\^2) will be administered by IV infusion on Day 1 of each 21-day cycle.",
+          "interventionNames": [
+            "Drug: OBI-3424"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "OBI-3424",
+          "description": "liquid formulation for Intravenous infusion",
+          "armGroupLabels": [
+            "Cohort expansion phase",
+            "Dose escalation phase"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence and severity of adverse events (AEs)",
+          "description": "Adverse events will be graded according to the Common Toxicity Criteria for Adverse Events (CTCAE) version 5.0.",
+          "timeFrame": "Adverse events will be noted as it occurs. Timeframe for measure begins after first administration of study drug until 30 days after last dose of study drug. Study duration defined as up to 2 years from the first dose."
+        },
+        {
+          "measure": "Assess safety changes in electrocardiogram (ECG)",
+          "description": "Resting 12-lead ECGs will be obtained from all subjects' pre-OBI-3424 infusion and within 15 minutes post-OBI-3424 infusion in order to assess any impact OBI-3424 may have on the QT interval as assessed by the Fridericia's Correction Formula (QTcF).",
+          "timeFrame": "Day 1 Cycles 1 and 2 (each cycle is 21 days)"
+        },
+        {
+          "measure": "Assess safety changes of body weight.",
+          "description": "If during treatment a subject's body weight changes by \\>10%, the dose should be adjusted.",
+          "timeFrame": "Day 1 of each cycle (there are 34 cycles; 21 days for each cycle)"
+        },
+        {
+          "measure": "Number of participants with dose limiting toxicities (DLTs)",
+          "description": "A DLT is defined as the occurrence of Grade 3/4 adverse events within the first cycle (the first 21 days) of treatment that are considered by the investigator to be at least possibly related to OBI-3424.",
+          "timeFrame": "Throughout Cycle 1 (21 days for each cycle)"
+        },
+        {
+          "measure": "Define the Recommended Phase 2 Dose (RP2D)",
+          "description": "Determination of the MTD, based on the frequently of DLTs observed in Cycle 1 in subjects recruited to the Dose Escalation Phase.",
+          "timeFrame": "Days 1 and 8 of each cycle (all 34 cycles and there are 21 days for each cycle)"
+        },
+        {
+          "measure": "Pharmacokinetics (PK) - Time to maximum concentration (Tmax)",
+          "description": "Tmax of OBI-3424 and OBI-2660 will be computed for each subject where possible.",
+          "timeFrame": "Days 1 and 8 of Cycle 1 (first cycle of 34 cycles and there are 21 days for each cycle)"
+        },
+        {
+          "measure": "PK - Maximum peak plasma concentration (Cmax)",
+          "description": "Cmax of OBI-3424 and OBI-2660 will be computed for each subject where possible.",
+          "timeFrame": "Days 1 and 8 of Cycle 1 (first cycle of 34 cycles and there are 21 days for each cycle)"
+        },
+        {
+          "measure": "PK - The magnitude of the slope of the linear regression of the log concentration vs. time profile during the terminal phase (Kel)",
+          "description": "Kel of OBI-3424 and OBI-2660 will be computed for each subject where possible.",
+          "timeFrame": "Days 1 and 8 of Cycle 1 (first cycle of 34 cycles and there are 21 days for each cycle)"
+        },
+        {
+          "measure": "PK - Half-life (T1/2)",
+          "description": "T1/2 computed as ln (2)/Kel of OBI-3424 and OBI-2660 will be computed for each subject where possible.",
+          "timeFrame": "Days 1 and 8 of Cycle 1 (first cycle of 34 cycles and there are 21 days for each cycle)"
+        },
+        {
+          "measure": "PK - Area under the concentration-time curve (AUClast)",
+          "description": "AUClast from Hour 0 through the last quantifiable concentration time (LQCT), where LQCT is the time at which the last sample with a quantifiable concentration was drawn",
+          "timeFrame": "Days 1 and 8 of Cycle 1 (Cycle 1 is 21 days)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria (all subjects):\n\n1. At least 18 years of age\n2. Ability to understand the purposes and risks of the study and has signed a written informed consent form approved by the investigator's Institutional Review Board (IRB)/Independent Ethics Committee (IEC)\n3. Recovered from toxicities of prior therapy to Grade 0 or 1\n4. Measurable disease by Response Evaluation Criteria in Solid Tumors (RECIST version 1.1) criteria\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n6. Acceptable liver function:\n\n   1. Bilirubin ≤1.5 × institutional ULN\n   2. AST and ALT ≤3.0 × ULN, or ≤5.0 × ULN for subjects with liver involvement\n7. Acceptable renal function:\n\n   a. Creatinine clearance \\>30 mL/min according to the Cockcroft-Gault formula\n8. Acceptable hematologic status (without hematologic support, other than red blood cell transfusion):\n\n   1. ANC ≥1500 cells/μL\n   2. Platelet count ≥100,000/μL\n   3. Hemoglobin ≥9.0 g/dL (prior packed red blood cell transfusion or erythropoietin support is allowed).\n9. Females of childbearing potential must not have had unprotected sexual intercourse within 30 days before study entry and must agree to use a highly effective method of contraception (e.g., total abstinence, an intrauterine device, a double-barrier method \\[such as condom plus diaphragm with spermicide\\], a contraceptive implant, an oral contraceptive, or have a vasectomized partner with confirmed azoospermia) throughout the entire study period and for 30 days after study drug discontinuation.\n\n   Dose Escalation Phase Subjects Only (Inclusion Criteria):\n10. Histologically or cytologically confirmed solid malignancy that is metastatic or unresectable and for which standard curative or palliative measures do not exist or are no longer effective\n11. Tumor progression after most recent therapy\n\n    Expansion Phase Subjects Only (Inclusion Criteria):\n12. Available tumor tissue, either archival or fresh (fresh preferred).\n13. For treatment, an AKR1C3 IHC H-score of ≥ 100 using a validated IHC assay in one of the following tumor types to be enrolled in the respective cohort:\n\n    1. Cohort A: Pancreatic Adenocarcinoma\n    2. Cohort B: Basket (any solid tumor type other than pancreatic adenocarcinoma)\n\nExclusion Criteria:\n\n1. Prior radiotherapy to more than 25% of the bone marrow\n2. Symptomatic brain metastases, unless previously treated and well controlled for at least 4 weeks after central nervous system (CNS)-directed treatment as ascertained by clinical examination and brain imaging (magnetic resonance imaging \\[MRI\\] or computed tomography \\[CT\\]) during the Screening Period. Patients with known leptomeningeal disease are excluded.\n3. Previously treated malignancies, except for adequately treated non-melanoma skin cancer, in situ cancer, or other cancers whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the current study\n4. Patients with hepatocellular carcinoma (applies to Expansion Phase only)\n5. Major surgery, other than diagnostic surgery, within 4 weeks prior to Day 1, without complete recovery\n6. Active, uncontrolled bacterial, viral, or fungal infections, requiring systemic therapy\n7. Treatment with radiation therapy, surgery, chemotherapy, targeted therapies or hormones within 3 weeks prior to study entry (6 weeks for nitrosoureas or mitomycin C)\n8. Concomitant use of strong CYP3A4 inhibitors/inducers\n9. Concomitant use of naproxen within a 48-hour window before and after OBI-3424 dosing\n10. Females who are pregnant or breast-feeding\n11. Concomitant disease or condition that could interfere with the conduct of the study, or that would, in the opinion of the investigator, pose an unacceptable risk to the subject in this study\n12. Unwillingness or inability to comply with the study protocol for any reason",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Apostolia Tsimberidou, MD, PHD",
+          "affiliation": "M.D. Anderson Cancer Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Scripps Clinic Torrey Pines",
+          "city": "La Jolla",
+          "state": "California",
+          "zip": "92037",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90033",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Rutgers Cancer Institute of New Jersey",
+          "city": "New Brunswick",
+          "state": "New Jersey",
+          "zip": "08903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.48622,
+            "lon": -74.45182
+          }
+        },
+        {
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "37173365",
+          "type": "DERIVED",
+          "citation": "Tsimberidou AM, Verschraegen CF, Wesolowski R, Shia CS, Hsu P, Pearce TE. Phase 1 dose-escalation study evaluating the safety, pharmacokinetics, and clinical activity of OBI-3424 in patients with advanced or metastatic solid tumors. Br J Cancer. 2023 Aug;129(2):266-274. doi: 10.1038/s41416-023-02280-4. Epub 2023 May 12."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2025-08-05",
+        "submissionInfos": [
+          {
+            "releaseDate": "2025-08-05",
+            "resetDate": "2025-08-21",
+            "mcpReleaseN": 17
+          }
+        ]
+      }
+    }
+  },
+  "hasResults": false
+}

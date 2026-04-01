@@ -1,0 +1,138 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04448600",
+      "orgStudyIdInfo": {
+        "id": "2019-A03233-54"
+      },
+      "organization": {
+        "fullName": "Fondation Ophtalmologique Adolphe de Rothschild",
+        "class": "NETWORK"
+      },
+      "briefTitle": "Bone Conduction Implant and MRI",
+      "officialTitle": "Baha Bone Conduction Implants and Magnetic Resonance Imaging",
+      "acronym": "BAHA-IRM"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-09-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-09-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-09-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-06-22",
+      "studyFirstSubmitQcDate": "2020-06-25",
+      "studyFirstPostDateStruct": {
+        "date": "2020-06-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Fondation Ophtalmologique Adolphe de Rothschild",
+        "class": "NETWORK"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Bone conduction implants (BCI) are widely used in cases of conductive/ mixed hearing loss or single side deafness when surgical treatment or air hearing aids are not feasible. There are two types of BCI, abutments (which pass through the skin) and magnets (where a subcutaneous magnet is coupled to an external magnet). Pathologies (such as cholesteatoma) leading to the insertion of this hearing implant often require prolonged MRI follow-up. However, both the abutment and the magnet are responsible for imaging artifacts that limit its interpretation. Frequency and extent of these artifacts remain unclear in the literature. In our experience, the magnet, due to its size and composition, produces larger artifacts than the abutment. The main objective of our study is to compare MRI artifacts for each of these device types (abutment and magnet).",
+      "detailedDescription": "The patients included in the study will all have a cerebral MRI as part of the cholesteatoma follow-up or for the assessment of cerebral or inner ear pathology.\n\n* ENT evaluation: The position of the implant will be evaluated. The distance from the external ear canal (center of the abutment or center of the magnet) will be measured on the patient using a ribbon meter. The angle between the implant and the orbital plane (in degrees) will be evaluated on a profile photograph.\n* Imaging evaluation: MRI examinations will be anonymized and sent to a single core laboratory for reading. One reader, a board-certified neuroradiologist with 5 years of experience in inner ear imaging, blinded to all data, will review all MRI examinations on a dedicated workstation with the Carestream Vue PACS software (Carestream Health, Rochester, NY). The main outcome measures will be the size of artifacts and the interpretability of sequences. The following MRI sequences will be performed on a 1.5T scanner (1.5T Philips®, Ingenia), covering the temporal bones :\n\nROUTINE SEQUENCES\n\n* 2D Diffusion weighted-imaging (WI)\n* High-resolution 3D T2-WI TSE (DRIVE)\n* Post-contrast 2D T1-WI TSE (axial and coronal planes)\n\nADDITIONAL SEQUENCES (approximately 20 minutes of additional acquisition time) :\n\n* 2D DWI (axial and coronal) phase inverted\n* 2D T2-WI TSE (axial and coronal planes)\n* High-resolution 3D T2-WI gradient echo (bFFE)\n* post contrast 3D T1-WI TSE and gradient echo (THRIVE)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bone Anchored Devices",
+        "Osseo-Integrated Implants",
+        "MRI Scans",
+        "Artifacts"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "MRI",
+          "description": "The patients included in the study will all have a cerebral MRI as part of the cholesteatoma follow-up or for the assessment of cerebral or inner ear pathology.\n\n\\- ENT evaluation"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Artifact size, measured in millimeters, on MRI sequences.",
+          "description": "mm",
+          "timeFrame": "baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria Patient over 18 years old Patient with a Baha bone conduction hearing implant, who must perform an MRI examination of the brain, internal auditory canal or middle ear, with or without injection Affiliate or beneficiary of a social security scheme Express consent to participate in the study Exclusion Criteria Patient benefiting from a legal protection measure Pregnant or lactating woman MRI examination not feasible Contraindications to the practice of an MRI: ocular metallic foreign body,certain implanted materials, pacemakers, claustrophobia Contraindications to gadolinium injection, if an MRI is prescribed with gadolinium contrast agent injection allergy, known renal failure: glomerular filtration rate inferior to 30mL by min",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with a Baha magnet or abutment hearing implant and having to perform a brain MRI.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fondation Ophtalmologique Adolphe de Rothschild (FOR)",
+          "city": "Paris",
+          "zip": "75019",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

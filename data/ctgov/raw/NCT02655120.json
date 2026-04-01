@@ -1,0 +1,261 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02655120",
+      "orgStudyIdInfo": {
+        "id": "2005-0503"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "TC 183",
+          "type": "OTHER",
+          "domain": "therapy cellulaire number, ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "Autologous Bone Marrow and BMP7 Treatment in the Necrosis in the Femoral Head of the Adult",
+      "officialTitle": "Evaluation of the Efficiency of Autologous Bone Marrow no Concentrated to Associate at BMP7 Treatment of Necrosis of the Femoral Head of the Adult",
+      "acronym": "BMP7"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "stopping the marketing of BMP7",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2005-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-11-12",
+      "studyFirstSubmitQcDate": "2016-01-11",
+      "studyFirstPostDateStruct": {
+        "date": "2016-01-13",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-05-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-05-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The main objective of the study is to evaluate the effectiveness of the injection of bone marrow unconcentrated more R BMP 7 to repair necrosis of the femoral head with stage I-III classification FICAT.",
+      "detailedDescription": "Rationale and Objectives Epiphyseal necrosis are common in young adults (2000 new cases per year in the Nord Pas -de- Calais region) resulting in severe functional impairment and disability . Drilling is the procedure most simple, but its effectiveness and safety are discussed ( fracture risk , long discharge period , success rates below 50 % until stage III). However, it can be optimized in two ways: 1) reducing morbidity and discharge period by reducing the diameter of the channel and percutaneous achievement , 2 ) increase efficiency , including coverage contribution of stem cells and osteogenic hormone . The purpose of this study is to test the effectiveness of the contribution of these elements to the healing necrosis .\n\nMaterial, Method, and primary endpoint This is a prospective multicenter clinical trial randomized double-blind . The effect of addition of autologous bone marrow stem cells and BMP7 on healing necrosis is assessed by magnetic resonance imaging ( NMRI ) and is the primary endpoint . Patients are randomly assigned to two arms : 1 ) Group I: a simple drilling is practiced , 2 ) Group II : the drilling is completed by a joint supply of autologous marrow unconcentrated and recombinant BMP7 ( OP1 ) . Necrosis of the femoral head with stage I to III are retained Ficat (only stage III with a recess of less than 3 mm are used , corresponding I-III according to Steinberg ) . Forty patients are included in each arm . A IRMN practiced preoperatively and at 6 months and 2 years. Clinical evaluation will be continued up to 5 years in testing the survival rate ( criterion censorship = recovery by hip ) Expected results and possible implications In terms of radiological stabilization ( NMRI ) the effectiveness of single drilling necrosis stage I to III Ficat is 60 % ( non- stabilization or worsening of size). The hypothesis tested is a gain stabilization ( and / or recovery) of 20 % . The clinical efficacy of single drilling necrosis stage I to III Ficat is estimated at 50 % (50% recovery by prosthesis in 5 years) . The assumption is a 20% improvement in the rate of success of the intervention . Reducing morbidity due to technical modifications has been previously tested. If the assumption of success is reached, the indications of drilling could be reinforced especially for patients with multiple visceral defects usually supported on the websites of University Hospital of Lille and Amiens and CH Roubaix ( organ transplant or tissue , ethyl , .. ) ."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Aseptic Necrosis of Femur Head"
+      ],
+      "keywords": [
+        "Femoral head necrosis",
+        "Autologous Bone Marrow",
+        "BMP7"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 41,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Bone Marrow +BMP7",
+          "type": "EXPERIMENTAL",
+          "description": "The drilling is completed by a joint supply of autologous marrow unconcentrated and recombinant BMP7 (OP1)",
+          "interventionNames": [
+            "Biological: Bone Marrow +BMP7"
+          ]
+        },
+        {
+          "label": "Drilling",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Group I: a simple drill is practiced",
+          "interventionNames": [
+            "Procedure: Drilling"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Drilling",
+          "armGroupLabels": [
+            "Drilling"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Bone Marrow +BMP7",
+          "armGroupLabels": [
+            "Bone Marrow +BMP7"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Necrosis volume",
+          "description": "Varying the volume of necrosis in MRI, student test comparing the mean (independent samples).",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Merle d'aubigné hip score",
+          "description": "variation of functional score, according to the two groups, by ANOVA repeated measures",
+          "timeFrame": "6 and 24 months"
+        },
+        {
+          "measure": "Measurement of radiographic stage variation between pre-operative and 24 months radiographies using concentric circles of Möse",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Comparison of hip survival by measuring the number of revisions for hip replacement in the 2 groups",
+          "description": "Hip survival (= no revision for hip replacement) will be assessed using Kaplan-Meier curves and Logrank test.",
+          "timeFrame": "60 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient aged between 18 and 60 years male or female.\n* Necrosis of the femoral head stage I to III FICAT (stage III with depression of less than 3 mm)\n* Nontraumatic osteonecrosis\n* Patient can undergo general anesthesia or locoregional\n* Having given his consent\n* Able to understand the constraints of the study\n\nExclusion Criteria:\n\n* Refusing to participate in the study\n* Active infection at the site\n* Cancer changing\n* Pregnancy\n* Necrosis posttraumatic\n* Having already undergone surgery on the surgical site\n* Contraindication to the practice of NMRI\n* Contraindication to the use of OP1 (BMP7): collagen, arthritis, scleroderma, lupus\n* Patient participating in another ongoing study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "60 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Henri Migaud, MD, PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHRU de LILLE - service d'orthopédie C",
+          "city": "Lille",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005271",
+          "term": "Femur Head Necrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010020",
+          "term": "Osteonecrosis"
+        },
+        {
+          "id": "D001847",
+          "term": "Bone Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D009336",
+          "term": "Necrosis"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D054544",
+          "term": "Arthroplasty, Subchondral"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001178",
+          "term": "Arthroplasty"
+        },
+        {
+          "id": "D019637",
+          "term": "Orthopedic Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D019651",
+          "term": "Plastic Surgery Procedures"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,687 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05593575",
+      "orgStudyIdInfo": {
+        "id": "SPH3127-202"
+      },
+      "organization": {
+        "fullName": "Shanghai Pharmaceuticals Holding Co., Ltd",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Efficacy and Safety of SPH3127 Tablets on Treating the Diabetic Kidney Disease",
+      "officialTitle": "A Multicenter, Randomized, Double-blind, Active-controlled, Parallel, Dose-finding Phase 2 Clinical Study to Evaluate the Efficacy and Safety of SPH3127 Tablets in the Treatment of Diabetic Kidney Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-03-22",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-10-20",
+      "studyFirstSubmitQcDate": "2022-10-24",
+      "studyFirstPostDateStruct": {
+        "date": "2022-10-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Shanghai Pharmaceuticals Holding Co., Ltd",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To preliminarily evaluate the efficacy and safety of the renin inhibitor (SPH3127 tablets) in reduction in proteinuria in patients with diabetic kidney disease with valsartan as the comparator, and determine the recommended dose."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetic Kidney Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 305,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SPH3127-1",
+          "type": "EXPERIMENTAL",
+          "description": "1 tablet of SPH3127 (50 mg) ，3 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "interventionNames": [
+            "Drug: SPH3127+SPH3127matching placebo+valsartan matching placebo"
+          ]
+        },
+        {
+          "label": "SPH3127-2",
+          "type": "EXPERIMENTAL",
+          "description": "2 tablet of SPH3127 (50 mg) ，2 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "interventionNames": [
+            "Drug: SPH3127+SPH3127matching placebo+valsartan matching placebo"
+          ]
+        },
+        {
+          "label": "SPH3127-3",
+          "type": "EXPERIMENTAL",
+          "description": "4 tablet of SPH3127 (50 mg) ，1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "interventionNames": [
+            "Drug: SPH3127+valsartan matching placebo"
+          ]
+        },
+        {
+          "label": "SPH3127-4",
+          "type": "EXPERIMENTAL",
+          "description": "4 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan , orally, once daily for 12 consecutive weeks",
+          "interventionNames": [
+            "Drug: SPH3127 matching placebo+valsartan"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SPH3127+SPH3127matching placebo+valsartan matching placebo",
+          "description": "1 tablet of SPH3127 (50 mg) ，3 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "armGroupLabels": [
+            "SPH3127-1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "SPH3127+SPH3127matching placebo+valsartan matching placebo",
+          "description": "2 tablet of SPH3127 (50 mg) ，2 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "armGroupLabels": [
+            "SPH3127-2"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "SPH3127+valsartan matching placebo",
+          "description": "4 tablet of SPH3127 (50 mg) ， 1 capsule of valsartan matching placebo, orally, once daily for 12 consecutive weeks",
+          "armGroupLabels": [
+            "SPH3127-3"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "SPH3127 matching placebo+valsartan",
+          "description": "4 tablets of SPH3127 (50mg)matching placebo， 1 capsule of valsartan, orally, once daily for 12 consecutive weeks",
+          "armGroupLabels": [
+            "SPH3127-4"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage change from baseline in UACR",
+          "description": "Percentage change from baseline in log-transformed UACR at the end of Week 12 of treatment",
+          "timeFrame": "at the end of Week 12 of treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage change from baseline in UACR",
+          "description": "Percentage change from baseline in log-transformed UACR at the end of Weeks 2, 4 and 8 of treatment",
+          "timeFrame": "at the end of Weeks 2, 4 and 8 of treatment"
+        },
+        {
+          "measure": "Percentage change from baseline in UPCR",
+          "description": "Percentage change from baseline in log-transformed UPCR at the end of Weeks 2, 4, 8 and 12 of treatment",
+          "timeFrame": "at the end of Weeks 2, 4, 8 and 12 of treatment"
+        },
+        {
+          "measure": "The change trend of eGFR",
+          "description": "The change trend of eGFR from baseline to the end of Weeks 2, 4, 8 and 12 of treatment",
+          "timeFrame": "from baseline to the end of Weeks 2, 4, 8 and 12 of treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subjects who are diagnosed with type 2 diabetes who have been treated with at least one hypoglycemic therapy within 12 months prior to screening, with basically stable blood glucose level during screening;\n2. During screening period, 120 mmHg ≤ sitting SBP ≤ 160 mmHg and sitting DBP \\< 110 mmHg;\n3. Laboratory results before randomization should be: 1) at least twice the result of UCAR should be 30 mg/g ≤ UACR \\< 3000mg/g at W-8, W-4, W-2, and W0; 2) EGFR ≥ 45mL/min/1.73 m2 at W-4 and W0; 3) AST and ALT ≤ 2 times the upper limit of normal (ULN), and total bilirubin ≤ 1.5 times ULN at W0; 4) hemoglobin ≥ 90 g/L at W0; 5) 3.5 mmol/L ≤Serum potassium ≤ 4.8 mmol/L at W-4 and W0;\n4. Subjects who agree to take effective contraceptive measures with their spouses throughout the study period and for up to 12 weeks after the last dose;\n5. Subjects who thoroughly learn about the nature, significance, possible benefits, possible inconvenience and potential risks of the trial, and understand the study procedures and voluntarily sign the informed consent form prior to their participation in the trial.\n\nExclusion Criteria:\n\n1. Sitting SBP \\>140 mmHg and/or sitting DBP \\>90 mmHg at baseline (W0);\n2. Color ultrasonography of renal artery indicated renal artery stenosis;\n3. ① Acute renal insufficiency② acute nephritic syndrome, polycystic kidney, kidney stone, nephrotic syndrome; ③there is evidence that proteinuria originates from primary and secondary renal diseases other than hypertensive renal damage; ④ gross hematuria in the past one year.\n4. During the screening/run-in period, major modifications need to be made to the subject's corresponding treatment regimen due to poor control of other underlying diseases based on the investigator's judgement;\n5. Subjects with fundus lesions in malignant hypertensive, such as retinal hemorrhage and papilledema;\n6. Subjects who need to continuously take glucocorticoids, anti-tumor chemical or biological agents, and non-steroidal anti-inflammatory drugs during the study period;\n7. Subjects with a history of acute myocardial infarction, coronary artery revascularization, Class IV heart failure, acute cerebral infarction, cerebral hemorrhage and transient ischemic attack within 3 months prior to randomization;\n8. Subjects who have abnormal thyroid function tests with clinically significance;\n9. Subjects with poor control of diabetes: HbA1c ≥ 9.0% at W0;\n10. Subjects who have undergone major surgery within 3 months prior to screening or need to undergo major surgery during the trial;\n11. Subjects whose medication adherence in the run-in period is \\< 80% or \\> 120%;\n12. Subjects with a history of gastrointestinal surgery that may significantly change the absorption, distribution, metabolism and excretion of drugs;\n13. Subjects who are known to be allergic to renin inhibitors, ARBs, ACEIs and their excipients, or those with hypersensitive constitution, or those who experience serious adverse reactions;\n14. Women during pregnancy or lactating;\n15. Subjects who need transplantation before randomization and during the trial;\n16. Subjects with HIV infection, hepatitis B infection, hepatitis C infection, or other active infections;\n17. Subjects who have a history of malignant tumor, and those who are suspected of malignant tumor;\n18. Subjects with a past and current history of mental illness;\n19. Subjects with a history of drug abuse or alcohol abuse within 2 years prior to screening;\n20. Subjects who have participated in clinical trials of other drugs/devices as a subject within 3 months prior to screening;\n21. Subjects with other diseases or conditions that the investigator considers not suitable for this trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "The Second Hospital of Anhui Medical University",
+          "city": "Hefei",
+          "state": "Anhui",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.86389,
+            "lon": 117.28083
+          }
+        },
+        {
+          "facility": "The 900 Hospital of the Joint Service Support Force of the People's Liberation Army of China",
+          "city": "Fuzhou",
+          "state": "Fujian",
+          "country": "China",
+          "geoPoint": {
+            "lat": 26.06139,
+            "lon": 119.30611
+          }
+        },
+        {
+          "facility": "Sun Yat-sen Memorial Hospital, Sun Yat-sen University",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital，Sun Yat sen University",
+          "city": "Guangzhou",
+          "state": "Guangdong",
+          "country": "China",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital of Guangxi Medical University",
+          "city": "Nanning",
+          "state": "Guangxi",
+          "country": "China",
+          "geoPoint": {
+            "lat": 22.81667,
+            "lon": 108.31667
+          }
+        },
+        {
+          "facility": "Guizhou Provincial People's Hospital",
+          "city": "Guiyang",
+          "state": "Guizhou",
+          "country": "China",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          }
+        },
+        {
+          "facility": "Harbin Medical University Affiliated Fourth Hospital",
+          "city": "Harbin",
+          "state": "Heilongjiang",
+          "country": "China",
+          "geoPoint": {
+            "lat": 45.75,
+            "lon": 126.65
+          }
+        },
+        {
+          "facility": "Luoyang Third People's Hospital",
+          "city": "Luoyang",
+          "state": "Henan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 34.67345,
+            "lon": 112.43684
+          }
+        },
+        {
+          "facility": "Renmin Hospital of Wuhan University",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          }
+        },
+        {
+          "facility": "The Third Hospital of Wuhan",
+          "city": "Wuhan",
+          "state": "Hubei",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          }
+        },
+        {
+          "facility": "The Third Xiangya Hospital of Central South University",
+          "city": "Changsha",
+          "state": "Hunan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          }
+        },
+        {
+          "facility": "The Second Norman Bethune Hospital of Jilin University",
+          "city": "Changchun",
+          "state": "Jilin",
+          "country": "China",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          }
+        },
+        {
+          "facility": "The First People's Hospital of Yinchuan",
+          "city": "Yinchuan",
+          "state": "Ningxia",
+          "country": "China",
+          "geoPoint": {
+            "lat": 38.46806,
+            "lon": 106.27306
+          }
+        },
+        {
+          "facility": "Qinghai University Affiliated Hospital",
+          "city": "Xining",
+          "state": "Qinghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 36.62554,
+            "lon": 101.75739
+          }
+        },
+        {
+          "facility": "Xi'an Daxing Hospital",
+          "city": "Xi’an",
+          "state": "Shanxi",
+          "country": "China",
+          "geoPoint": {
+            "lat": 35.99785,
+            "lon": 113.52486
+          }
+        },
+        {
+          "facility": "Chengdu Second People's Hospital",
+          "city": "Chengdu",
+          "state": "Sichuan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          }
+        },
+        {
+          "facility": "Suining Central Hospital",
+          "city": "Suining",
+          "state": "Sichuan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.50802,
+            "lon": 105.57332
+          }
+        },
+        {
+          "facility": "Zigong Fourth People's Hospital",
+          "city": "Zigong",
+          "state": "Sichuan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 29.34162,
+            "lon": 104.77689
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xinjiang Medical University",
+          "city": "Ürümqi",
+          "state": "Xinjiang",
+          "country": "China",
+          "geoPoint": {
+            "lat": 43.80096,
+            "lon": 87.60046
+          }
+        },
+        {
+          "facility": "Taizhou Municipal Hospital",
+          "city": "Taizhou",
+          "state": "Zhejiang",
+          "country": "China",
+          "geoPoint": {
+            "lat": 28.66266,
+            "lon": 121.43312
+          }
+        },
+        {
+          "facility": "Beijing Tsinghua Changgeng Hospital",
+          "city": "Beijin",
+          "country": "China",
+          "geoPoint": {
+            "lat": 35.93305,
+            "lon": 111.40836
+          }
+        },
+        {
+          "facility": "Beijing Anzhen Hospital，Capital Medical University",
+          "city": "Beijing",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        },
+        {
+          "facility": "Beijing Tiantan Hospital，Capital Medical University",
+          "city": "Beijing",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        },
+        {
+          "facility": "Beijing Tongren Hospital",
+          "city": "Beijing",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        },
+        {
+          "facility": "Peking Union Medical College Hospital",
+          "city": "Beijing",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        },
+        {
+          "facility": "Xiangya Hospital Central South University",
+          "city": "Changsha",
+          "country": "China",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          }
+        },
+        {
+          "facility": "Chengdu Seventh People's Hospital",
+          "city": "Chengdu",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          }
+        },
+        {
+          "facility": "Sichuan Provincial People's Hospital",
+          "city": "Chengdu",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          }
+        },
+        {
+          "facility": "West China Hospital of Sichuan University",
+          "city": "Chengdu",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          }
+        },
+        {
+          "facility": "Shunde Hospital of Southern Medical University",
+          "city": "Foshan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 23.02677,
+            "lon": 113.13148
+          }
+        },
+        {
+          "facility": "The Second Affiliated Hospital of Hainan Medical University",
+          "city": "Haikou",
+          "country": "China",
+          "geoPoint": {
+            "lat": 20.03421,
+            "lon": 110.34651
+          }
+        },
+        {
+          "facility": "Huizhou First Hospital",
+          "city": "Huizhou",
+          "country": "China",
+          "geoPoint": {
+            "lat": 23.11147,
+            "lon": 114.41523
+          }
+        },
+        {
+          "facility": "Qilu Hospital of Shandong University",
+          "city": "Jinan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital of Shandong First Medical University",
+          "city": "Jinan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          }
+        },
+        {
+          "facility": "Ningbo No.2 Hospital",
+          "city": "Ningbo",
+          "country": "China",
+          "geoPoint": {
+            "lat": 29.87819,
+            "lon": 121.54945
+          }
+        },
+        {
+          "facility": "Affiliated Zhongshan Hospital of Fudan University，Qingpu Branch",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Ruijin Hospital affiliated to Shanghai Jiaotong University School of Medicine",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Shanghai Fengxian District Central Hospital",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Shanghai Minhang District Central Hospital",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Sheng Jing Hospital of China Medical University",
+          "city": "Shenyang",
+          "country": "China",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital of China Medical University",
+          "city": "Shenyang",
+          "country": "China",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          }
+        },
+        {
+          "facility": "The Seventh Affiliated Hospital，Sun Yat-sen University",
+          "city": "Shenzhen",
+          "country": "China",
+          "geoPoint": {
+            "lat": 22.54554,
+            "lon": 114.0683
+          }
+        },
+        {
+          "facility": "Second Hospital of Shanxi Medical University",
+          "city": "Taiyuan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 37.86944,
+            "lon": 112.56028
+          }
+        },
+        {
+          "facility": "Union Hospital Tongji Medical College Huazhong University of Science and Technology",
+          "city": "Wuhan",
+          "country": "China",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          }
+        },
+        {
+          "facility": "The First Affiliated Hospital of Xi'an Jiaotong University",
+          "city": "Xi'an",
+          "country": "China",
+          "geoPoint": {
+            "lat": 34.25833,
+            "lon": 108.92861
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "38682786",
+          "type": "DERIVED",
+          "citation": "Natale P, Palmer SC, Navaneethan SD, Craig JC, Strippoli GF. Angiotensin-converting-enzyme inhibitors and angiotensin receptor blockers for preventing the progression of diabetic kidney disease. Cochrane Database Syst Rev. 2024 Apr 29;4(4):CD006257. doi: 10.1002/14651858.CD006257.pub2."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003928",
+          "term": "Diabetic Nephropathies"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D048909",
+          "term": "Diabetes Complications"
+        },
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

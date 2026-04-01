@@ -1,0 +1,440 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05537025",
+      "orgStudyIdInfo": {
+        "id": "AROMMP7-1001"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2023-504964-41",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Arrowhead Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of ARO-MMP7 Inhalation Solution in Healthy Subjects and Patients With Idiopathic Pulmonary Fibrosis",
+      "officialTitle": "A Phase 1/2a Study Evaluating the Effects of ARO-MMP7 Inhalation Solution in Healthy Subjects and Patients With Idiopathic Pulmonary Fibrosis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-01-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-09-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-09-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-09-08",
+      "studyFirstSubmitQcDate": "2022-09-08",
+      "studyFirstPostDateStruct": {
+        "date": "2022-09-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Arrowhead Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety, tolerability, pharmacokinetics (PK) and pharmacodynamics (PD) of ARO-MMP7 in normal healthy volunteers (NHVs) and in participants with idiopathic pulmonary fibrosis (IPF). The study will initiate with NHVs receiving single ascending doses of ARO-MMP7. Following evaluation of safety and pharmacodynamic (PD) data, participants will receive multiple doses of ARO-MMP7."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 105,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ARO-MMP7",
+          "type": "EXPERIMENTAL",
+          "description": "single or multiple doses of ARO-MMP7 by inhalation of nebulized solution",
+          "interventionNames": [
+            "Drug: ARO-MMP7 Inhalation Solution"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "single or multiple doses of placebo by inhalation of nebulized solution",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "ARO-MMP7 Inhalation Solution",
+          "description": "ARO-MMP7 by inhalation of nebulized solution",
+          "armGroupLabels": [
+            "ARO-MMP7"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Calculated volume of normal saline (0.9% NaCl) to match active treatment by inhalation of nebulized solution",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Treatment-Emergent Adverse Events (TEAEs) Over Time",
+          "timeFrame": "From first dose of study drug through the end of study (EOS; up to 85 days, or until sputum MMP7 protein concentration is ≥ 70% of the baseline value, whichever is later)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change From Baseline Over Time in Forced Expiratory Volume (FEV1)",
+          "timeFrame": "Baseline through EOS (up to 85 days, or until serum MMP7 protein concentration is ≥ 70% of the baseline value, whichever is later)"
+        },
+        {
+          "measure": "Change From Baseline Over Time in Forced Vital Capacity (FVC)",
+          "timeFrame": "Baseline through EOS (up to 85 days, or until serum MMP7 protein concentration is ≥ 70% of the baseline value, whichever is later)"
+        },
+        {
+          "measure": "Change From Baseline Over Time in Diffusing Capacity for Carbon Monoxide (DLCO)",
+          "timeFrame": "Baseline through EOS (up to 85 days, or until serum MMP7 protein concentration is ≥ 70% of the baseline value, whichever is later)"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Maximum Observed Plasma Concentration (Cmax)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Area Under the Plasma Concentration versus Time Curve from Zero to 24 Hours (AUC0-24)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Area Under the Plasma Concentration versus Time Curve from Zero to the Last Quantifiable Plasma Concentration (AUClast)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Area Under the Plasma Concentration versus Time Curve from Zero to Infinity (AUCinf)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Terminal Elimination Half-Life (t1/2)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Apparent Systemic Clearance (CL/F)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Apparent Terminal Phase Volume of Distribution (VZ/F)",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30, and (IPF only) Days 8, 22, and 36"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Recovery of Unchanged Drug in Urine Over 0 to 24 Hours (Amount excreted; Ae) in NHVs",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Percentage of Administered Drug Recovered in Urine Over 0 to 24 Hours in NHVs",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30"
+        },
+        {
+          "measure": "PK of ARO-MMP7: Renal Clearance (CLr) in NHVs",
+          "timeFrame": "single dose phase: up to 168 hours post-dose; multiple dose phase: up to 6 hours post-dose on Days 1 and 15 or 29, 24 hours post-dose on Days 2 and 30"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria (NHVs):\n\n* Normal pulmonary function tests at Screening\n* Normal electrocardiogram (ECG) at Screening\n* Non-smoking\n* Female participants cannot be pregnant or lactating\n* Male and female participants of childbearing potential must agree to use highly effective contraception and must not donate eggs/sperm during the study and for at least 90 days following end of study or last dose of study drug, whichever is later.\n\nInclusion Criteria (IPF Participants):\n\n* Age ≥ 45 years at Screening\n* Clinical diagnosis consistent with IPF based upon established criteria confirmed by review of high-resolution computed tomography (HRCT) and surgical lung biopsy findings (if available)\n* Safely able to undergo bronchoscopy\n* Stable IPF disease at Screening with minimum life expectancy of ≥ 12 months from Screening\n* Female participants cannot be pregnant or lactating\n* Male and female participants of childbearing potential must agree to use highly effective contraception and must not donate eggs/sperm during the study and for at least 90 days following end of study or last dose of study drug, whichever is later.\n\nExclusion Criteria (NHVs):\n\n* Acute lower respiratory infection within 30 days prior to first dose or acute upper respiratory infection within 7 days prior to first dose\n* Positive COVID-19 test during Screening window\n* Any history of chronic pulmonary disease or anaphylaxis\n* Human immunodeficiency virus (HIV) infection, seropositive for hepatitis B virus (HBV), seropositive for hepatitis C virus (HCV)\n* Uncontrolled hypertension\n* History of significant cardiac disease\n* History of major surgery within 12 weeks prior to first dose\n* Unwilling to limit alcohol consumption to within moderate limits for the duration of the study\n* Use of illicit drugs\n* Use of an investigational agent or device within 30 days prior to first dose\n\nExclusion Criteria (IPF Participants):\n\n* Interstitial lung disease (ILD) associated with known primary cause\n* Positive COVID-19 test during Screening window\n* IPF exacerbation within 6 weeks prior to first dose\n* Lower respiratory tract infection requiring antibiotics or antivirals within 30 days prior to first dose\n* Smoking cigarettes or e-cigarettes within 3 months prior to first dose\n* Use of systemic corticosteroid therapy within 30 days prior to first dose\n* Initiation or cessation of antifibrotic therapy or change of antifibrotic dose regimen within 10 weeks prior to first dose\n* Any history of lung transplant or plan to undergo transplant during the course of the study\n* Any concomitant pulmonary disease that could interfere with the evaluation of the study drug or interpretation of patient safety or study results\n* HIV infection, seropositive for HBV, seropositive for HCV\n* Uncontrolled hypertension\n* History of significant cardiac disease\n* History of major surgery within 12 weeks prior to first dose\n* Unwilling to limit alcohol consumption to within moderate limits for the duration of the study\n* Use of illicit drugs\n* Use of an investigational agent or device within 30 days prior to first dose\n\nNote: additional inclusion/exclusion criteria may apply per protocol",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Research Site 1",
+          "city": "Copenhagen",
+          "zip": "DA-2100",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Odense",
+          "zip": "DK-5000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.39594,
+            "lon": 10.38831
+          }
+        },
+        {
+          "facility": "Research Site 1",
+          "city": "Ancona",
+          "zip": "60126",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.60717,
+            "lon": 13.5103
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Florence",
+          "zip": "50134",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          }
+        },
+        {
+          "facility": "Research Site 3",
+          "city": "Milan",
+          "zip": "20122",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Research Site 4",
+          "city": "Milan",
+          "zip": "20122",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Research Site 5",
+          "city": "Milan",
+          "zip": "20123",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Research Site 1",
+          "city": "Auckland",
+          "zip": "1010",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -36.84853,
+            "lon": 174.76349
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Christchurch",
+          "zip": "08011",
+          "country": "New Zealand",
+          "geoPoint": {
+            "lat": -43.53333,
+            "lon": 172.63333
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Seoul",
+          "zip": "05505",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Research Site 3",
+          "city": "Soeul",
+          "zip": "21565",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 36.9168,
+            "lon": 126.7319
+          }
+        },
+        {
+          "facility": "Research Site 1",
+          "city": "Ulsan",
+          "zip": "44033",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 35.53722,
+            "lon": 129.31667
+          }
+        },
+        {
+          "facility": "Research Site 3",
+          "city": "Santander",
+          "state": "Cantabria",
+          "zip": "39008",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.46589,
+            "lon": -3.80493
+          }
+        },
+        {
+          "facility": "Research Site 1",
+          "city": "Barcelona",
+          "zip": "08017",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Oviedo",
+          "zip": "33011",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.36029,
+            "lon": -5.84476
+          }
+        },
+        {
+          "facility": "Research Site 1",
+          "city": "Birmingham",
+          "zip": "B15 2GW",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.48142,
+            "lon": -1.89983
+          }
+        },
+        {
+          "facility": "Research Site 2",
+          "city": "Edinburgh",
+          "zip": "EH16 4SA",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 55.95206,
+            "lon": -3.19648
+          }
+        },
+        {
+          "facility": "Research Site 4",
+          "city": "Manchester",
+          "zip": "M23 9QZ",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        },
+        {
+          "facility": "Research Site 3",
+          "city": "Manchester",
+          "zip": "M8 5RB",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D054990",
+          "term": "Idiopathic Pulmonary Fibrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011658",
+          "term": "Pulmonary Fibrosis"
+        },
+        {
+          "id": "D017563",
+          "term": "Lung Diseases, Interstitial"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

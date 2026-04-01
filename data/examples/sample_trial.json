@@ -1,0 +1,61 @@
+{
+  "trial_id": "NCT00000001",
+  "title": "Sample Phase 3 Trial — Type 2 Diabetes",
+  "sponsor": "Example Pharma Inc.",
+  "funding_type": "industry",
+  "phase": "3",
+  "indication": "Type 2 Diabetes",
+  "year": 2022,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT00000001"
+  ],
+  "data_availability": "full CONSORT diagram in manuscript",
+  "funnel_counts": {
+    "interest": 1200,
+    "contacted": null,
+    "screened": 620,
+    "eligible": 210,
+    "consented": 160,
+    "enrolled": 140,
+    "completed": 118
+  },
+  "primary_failure_node": "screened_to_eligible",
+  "primary_failure_reason": "HbA1c not within protocol range",
+  "failure_type": "eligibility_mismatch",
+  "predictable_upstream": true,
+  "intake_ownership": "site_level",
+  "recruitment_model": ["clinic_referred", "site_gated"],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": true,
+    "requires_imaging_pre_enrollment": false,
+    "requires_run_in": false,
+    "requires_in_person_visit_pre_eligibility": true,
+    "requires_app_or_diary": false,
+    "requires_diagnosis_confirmation": true,
+    "requires_biomarker_or_central_testing": false
+  },
+  "burden_profile": {
+    "visit_burden": "medium",
+    "compliance_burden": "low",
+    "tech_requirement": "no",
+    "procedure_burden": "low"
+  },
+  "dropout_reasons": [
+    {
+      "stage": "screened_to_eligible",
+      "category": "lab_fail",
+      "count": 290,
+      "source_text": "HbA1c outside 7.5–11% window"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lost_to_follow_up",
+      "count": 22,
+      "source_text": "Lost to follow-up at 6-month visit"
+    }
+  ],
+  "value_opportunity": {
+    "category": "eligibility_filtering",
+    "strength": "high"
+  }
+}

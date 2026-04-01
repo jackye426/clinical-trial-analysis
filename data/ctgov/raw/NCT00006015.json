@@ -1,0 +1,911 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00006015",
+      "orgStudyIdInfo": {
+        "id": "CDR0000068024"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "U10CA031946",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/U10CA031946"
+        },
+        {
+          "id": "CALGB-89902"
+        }
+      ],
+      "organization": {
+        "fullName": "National Cancer Institute (NCI)",
+        "class": "NIH"
+      },
+      "briefTitle": "Combination Chemotherapy Plus Trastuzumab in Treating Patients With Advanced, Recurrent, or Metastatic Colorectal Cancer",
+      "officialTitle": "Phase II Study Evaluating the Combination of 5-Fluorouracil, Leucovorin, Oxaliplatin, and Herceptin in the Treatment of Patients With Metastatic Colorectal Cancer Who Have Progressed After 5-FU and/or Irinotecan-Containing Therapy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2011-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of sufficient accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2000-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2002-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2003-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2000-07-05",
+      "studyFirstSubmitQcDate": "2003-01-26",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-05-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-05-03",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Monica M Bertagnolli",
+        "oldOrganization": "Cancer and Leukemia Group B"
+      },
+      "leadSponsor": {
+        "name": "National Cancer Institute (NCI)",
+        "class": "NIH"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die. Monoclonal antibodies such as trastuzumab can locate tumor cells and either kill them or deliver tumor-killing substances to them without harming normal cells.\n\nPURPOSE: This phase II trial is studying combination chemotherapy plus trastuzumab to see how well it works in treating patients with advanced, recurrent, or metastatic colorectal cancer.",
+      "detailedDescription": "OBJECTIVES:\n\n* Determine the response rate of patients who overexpress HER-2/neu with metastatic colorectal adenocarcinoma who have progressed on at least 1 prior, but no more than 2 prior, chemotherapy regimens for metastatic colorectal cancer treated with fluorouracil, leucovorin calcium, oxaliplatin, and trastuzumab (Herceptin).\n* Determine the time to progression of these patients treated with this regimen.\n* Determine the overall toxicity of this regimen in these patients.\n\nOUTLINE: Patients receive trastuzumab (Herceptin) IV over 30-90 minutes on days 1, 8, 15, and 22, followed by oxaliplatin IV over 2 hours on days 1 and 15, and then followed by leucovorin calcium IV over 2 hours on days 1, 8, and 15. Fluorouracil IV is administered at the midpoint of the leucovorin calcium infusion on days 1, 8, and 15. Treatment continues every 28 days in the absence of unacceptable toxicity or disease progression.\n\nPROJECTED ACCRUAL: A total of 20-45 patients will be accrued for this study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Cancer"
+      ],
+      "keywords": [
+        "stage IV colon cancer",
+        "stage IV rectal cancer",
+        "recurrent colon cancer",
+        "recurrent rectal cancer",
+        "adenocarcinoma of the colon",
+        "adenocarcinoma of the rectum"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Combination Chemotx",
+          "type": "EXPERIMENTAL",
+          "description": "Combination chemotherapy for metastatic colorectal cancer in patients who have disease progression after 5-FU and/or irinotecan-containing therapy",
+          "interventionNames": [
+            "Biological: trastuzumab",
+            "Drug: fluorouracil",
+            "Drug: leucovorin calcium",
+            "Drug: oxaliplatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "trastuzumab",
+          "description": "4 mg/kg IV infusion Day 1, then weekly 2 mg/kg IV infusion (on Days 8, 15, \\& 22)",
+          "armGroupLabels": [
+            "Combination Chemotx"
+          ],
+          "otherNames": [
+            "Herceptin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "fluorouracil",
+          "description": "500 mg/sq m IV push weekly for 3 weeks, followed by a 1 wk break",
+          "armGroupLabels": [
+            "Combination Chemotx"
+          ],
+          "otherNames": [
+            "5-FU"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "leucovorin calcium",
+          "description": "500 mg/sq m IV infusion over 2 hours weekly for 3 weeks, then a 1 wk break",
+          "armGroupLabels": [
+            "Combination Chemotx"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "oxaliplatin",
+          "description": "85 mg/sq m IV infusion over 2 hours Days 1 \\& 15 of each cycle",
+          "armGroupLabels": [
+            "Combination Chemotx"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "timeFrame": "Every 2 tx cycles"
+        },
+        {
+          "measure": "Time to progression",
+          "timeFrame": "Every 2 tx cycles"
+        },
+        {
+          "measure": "Overall toxicity",
+          "timeFrame": "Each cycle during tx"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically confirmed advanced, recurrent, or metastatic colorectal adenocarcinoma\n* Resected CNS metastases stable greater than 1 month after completion of radiotherapy for CNS metastases eligible\n\n  * No existing CNS metastases allowed\n* Measurable disease\n\n  * At least 1 dimension as at least 20 mm with conventional techniques OR\n  * At least 10 mm with spiral CT scan\n  * No truly nonmeasurable lesions:\n\n    * Bone lesions\n    * Leptomeningeal disease\n    * Lymphangitis cutis/pulmonis\n    * Abdominal masses not confirmed and followed by imaging techniques\n    * Cystic lesions\n* Must have progressed on at least 1 prior, but no more than 2 prior, fluorouracil and/or irinotecan containing treatment regimens for metastatic colorectal cancer\n* Must have documented HER-2/neu overexpression by immunohistochemistry staining\n\n  * Staining score at least 2+\n\nPATIENT CHARACTERISTICS:\n\nAge:\n\n* 18 and over\n\nPerformance status:\n\n* ECOG 0-2\n\nLife expectancy:\n\n* Not specified\n\nHematopoietic:\n\n* Granulocyte count at least 1,500/mm3\n* Platelet count at least 100,000/mm3\n\nHepatic:\n\n* Bilirubin no greater than 2.0 mg/dL\n* AST no greater than 2.5 times upper limit of normal\n\nRenal:\n\n* Creatinine normal OR\n* Creatinine clearance at least 60 mL/min\n\nCardiovascular:\n\n* No history of cardiac ischemia or congestive heart failure\n* LVEF at least 50% by ECG or MUGA\n\nOther:\n\n* Not pregnant or nursing\n* Fertile patients must use effective contraception\n* No concurrent second malignancy except nonmelanoma skin cancers or carcinoma in situ of the cervix unless completed therapy and considered to be at less than 30% risk of relapse\n\nPRIOR CONCURRENT THERAPY:\n\nBiologic therapy:\n\n* Not specified\n\nChemotherapy:\n\n* See Disease Characteristics\n* No prior platinum containing chemotherapy\n* At least 3 weeks since prior chemotherapy and recovered\n* No other concurrent chemotherapy\n\nEndocrine therapy:\n\n* Not specified\n\nRadiotherapy:\n\n* At least 3 weeks since prior radiotherapy and recovered\n\nSurgery:\n\n* Not specified",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jeffrey W. Clark, MD",
+          "affiliation": "Massachusetts General Hospital",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Veterans Affairs Medical Center - Birmingham",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35233-1996",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "University of California San Diego Cancer Center",
+          "city": "La Jolla",
+          "state": "California",
+          "zip": "92093-0658",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - San Francisco",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94121",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "UCSF Cancer Center and Cancer Research Institute",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94143-0128",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "CCOP - Christiana Care Health Services",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "zip": "19899",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.74595,
+            "lon": -75.54659
+          }
+        },
+        {
+          "facility": "Lombardi Cancer Center",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "zip": "20007",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "Walter Reed Army Medical Center",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "zip": "20307-5000",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "CCOP - Mount Sinai Medical Center",
+          "city": "Miami Beach",
+          "state": "Florida",
+          "zip": "33140",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.79065,
+            "lon": -80.13005
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Chicago (Westside Hospital)",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Chicago Cancer Research Center",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60637-1470",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Hematology Oncology Associates of the Quad Cities",
+          "city": "Bettendorf",
+          "state": "Iowa",
+          "zip": "52722",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.52448,
+            "lon": -90.51569
+          }
+        },
+        {
+          "facility": "Holden Comprehensive Cancer Center",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52242-1009",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Togus",
+          "city": "Togus",
+          "state": "Maine",
+          "zip": "04330",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.27451,
+            "lon": -69.7031
+          }
+        },
+        {
+          "facility": "Marlene and Stewart Greenebaum Cancer Center, University of Maryland",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Massachusetts General Hospital Cancer Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "University of Massachusetts Memorial Medical Center - University Campus",
+          "city": "Worcester",
+          "state": "Massachusetts",
+          "zip": "01655",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.26259,
+            "lon": -71.80229
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Minneapolis",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55417",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "University of Minnesota Cancer Center",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Columbia (Truman Memorial)",
+          "city": "Columbia",
+          "state": "Missouri",
+          "zip": "65201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.95171,
+            "lon": -92.33407
+          }
+        },
+        {
+          "facility": "Ellis Fischel Cancer Center - Columbia",
+          "city": "Columbia",
+          "state": "Missouri",
+          "zip": "65203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.95171,
+            "lon": -92.33407
+          }
+        },
+        {
+          "facility": "Barnes-Jewish Hospital",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68198-7680",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "facility": "CCOP - Southern Nevada Cancer Research Foundation",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "zip": "89106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          }
+        },
+        {
+          "facility": "Norris Cotton Cancer Center",
+          "city": "Lebanon",
+          "state": "New Hampshire",
+          "zip": "03756-0002",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Buffalo",
+          "city": "Buffalo",
+          "state": "New York",
+          "zip": "14215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.88645,
+            "lon": -78.87837
+          }
+        },
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "city": "Buffalo",
+          "state": "New York",
+          "zip": "14263-0001",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.88645,
+            "lon": -78.87837
+          }
+        },
+        {
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10021",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "New York Presbyterian Hospital - Cornell Campus",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10021",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Mount Sinai Medical Center, NY",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10029",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "State University of New York - Upstate Medical University",
+          "city": "Syracuse",
+          "state": "New York",
+          "zip": "13210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Syracuse",
+          "city": "Syracuse",
+          "state": "New York",
+          "zip": "13210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          }
+        },
+        {
+          "facility": "CCOP - Syracuse Hematology-Oncology Associates of Central New York, P.C.",
+          "city": "Syracuse",
+          "state": "New York",
+          "zip": "13217",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          }
+        },
+        {
+          "facility": "Lineberger Comprehensive Cancer Center, UNC",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "zip": "27599-7295",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Durham",
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27705",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "facility": "Duke Comprehensive Cancer Center",
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27710",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "facility": "CCOP - Southeast Cancer Control Consortium",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27104-4241",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "Comprehensive Cancer Center at Wake Forest University",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157-1082",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "Arthur G. James Cancer Hospital - Ohio State University",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43210-1240",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "facility": "University of Tennessee Cancer Institute",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "zip": "38103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Memphis",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "zip": "38104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          }
+        },
+        {
+          "facility": "Green Mountain Oncology Group",
+          "city": "Bennington",
+          "state": "Vermont",
+          "zip": "05201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.87813,
+            "lon": -73.19677
+          }
+        },
+        {
+          "facility": "Vermont Cancer Center",
+          "city": "Burlington",
+          "state": "Vermont",
+          "zip": "05401-3498",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.47588,
+            "lon": -73.21207
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - White River Junction",
+          "city": "White River Junction",
+          "state": "Vermont",
+          "zip": "05009",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.64896,
+            "lon": -72.31926
+          }
+        },
+        {
+          "facility": "Veterans Affairs Medical Center - Richmond",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23249",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        },
+        {
+          "facility": "MBCCOP - Massey Cancer Center",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23298-0037",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "type": "RESULT",
+          "citation": "Clark JW, Niedzwiecki D, Hollis D, et al.: Phase II trial of 5-fluororuacil (5-FU), leucovorin (LV), oxaliplatin (Ox), and trastuzamab (T) for patients with metastatic colorectal cancer (CRC) refractory to initial therapy. [Abstract] Proceedings of the American Society of Clinical Oncology 22: A-3584, 2003."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D003110",
+          "term": "Colonic Neoplasms"
+        },
+        {
+          "id": "D012004",
+          "term": "Rectal Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000068878",
+          "term": "Trastuzumab"
+        },
+        {
+          "id": "D005472",
+          "term": "Fluorouracil"
+        },
+        {
+          "id": "D002955",
+          "term": "Leucovorin"
+        },
+        {
+          "id": "D000077150",
+          "term": "Oxaliplatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D014498",
+          "term": "Uracil"
+        },
+        {
+          "id": "D011744",
+          "term": "Pyrimidinones"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005575",
+          "term": "Formyltetrahydrofolates"
+        },
+        {
+          "id": "D013763",
+          "term": "Tetrahydrofolates"
+        },
+        {
+          "id": "D005492",
+          "term": "Folic Acid"
+        },
+        {
+          "id": "D011622",
+          "term": "Pterins"
+        },
+        {
+          "id": "D011621",
+          "term": "Pteridines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D003067",
+          "term": "Coenzymes"
+        },
+        {
+          "id": "D045762",
+          "term": "Enzymes and Coenzymes"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

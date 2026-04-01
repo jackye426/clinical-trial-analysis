@@ -1,0 +1,2255 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02298192",
+      "orgStudyIdInfo": {
+        "id": "NN9068-4056"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2012-004625-25",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "id": "U1111-1135-6634",
+          "type": "OTHER",
+          "domain": "WHO"
+        }
+      ],
+      "organization": {
+        "fullName": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Clinical Trial Comparing Efficacy and Safety of Insulin Degludec/Liraglutide (IDegLira) in Subjects With Type 2 Diabetes Mellitus Using Two Different Titration Algorithms",
+      "officialTitle": "A Clinical Trial Comparing Efficacy and Safety of Insulin Degludec/Liraglutide (IDegLira) in Subjects With Type 2 Diabetes Mellitus Using Two Different Titration Algorithms",
+      "acronym": "DUAL™ VI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-11-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-12-23",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-12-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-11-19",
+      "studyFirstSubmitQcDate": "2014-11-19",
+      "studyFirstPostDateStruct": {
+        "date": "2014-11-21",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2016-12-22",
+      "resultsFirstSubmitQcDate": "2017-04-24",
+      "resultsFirstPostDateStruct": {
+        "date": "2017-05-23",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2016-12-06",
+      "dispFirstSubmitQcDate": "2016-12-06",
+      "dispFirstPostDateStruct": {
+        "date": "2016-12-08",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-04-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-05-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is conducted in Europe, North America and the United States of America.\n\nThe aim of this trial is to compare two different titration algorithms of insulin degludec/liraglutide."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes",
+        "Diabetes Mellitus, Type 2"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 420,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Once weekly titration",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: insulin degludec/liraglutide"
+          ]
+        },
+        {
+          "label": "Twice weekly titration",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: insulin degludec/liraglutide"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "insulin degludec/liraglutide",
+          "description": "For subcutaneous (s.c., under the skin) injection, once daily. Subjects will be instructed to continue with the same dose of OADs (metformin alone or in combination with pioglitazone), as prior to the trial.",
+          "armGroupLabels": [
+            "Once weekly titration",
+            "Twice weekly titration"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change From Baseline in HbA1c",
+          "description": "Change in glycosylated haemoglobin A1c (HbA1c) (%) from baseline after 32 weeks of treatment.",
+          "timeFrame": "Week 0, week 32"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "HbA1c Below 7.0%",
+          "description": "Responders to HbA1c below 7% after 32 weeks of treatment.",
+          "timeFrame": "Week 0, week 32"
+        },
+        {
+          "measure": "HbA1c Below or Equal to 6.5%",
+          "description": "Responders to HbA1c below or equal to 6.5% after 32 weeks of treatment.",
+          "timeFrame": "Week 0, week 32"
+        },
+        {
+          "measure": "Number of Treatment Emergent Severe or Blood Glucose (BG) Confirmed Symptomatic Hypoglycaemic Episodes",
+          "description": "An episode that is severe according to the ADA classification or BG confirmed by a plasma glucose value \\<3.1 mmol/L (56 mg/dL) with symptoms consistent with hypoglycaemia.",
+          "timeFrame": "Week 0-32"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Type 2 diabetes mellitus\n* Male or female equal to or above 18 years of age\n* HbA1c (glycosylated haemoglobin) 7.0 - 10.0% \\[53 mmol/mol - 86 mmol/mol\\] (both inclusive), confirmed by the central laboratory\n* Stable daily treatment with metformin (above or equal to 1500 mg or max tolerated dose) with or without pioglitazone (above orequal to 30 mg) for at least 90 days prior to screening\n* Body Mass Index (BMI) below or equal to 40 kg/m\\^2\n\nExclusion Criteria:\n\n* Current use of any anti-diabetic drugs (except for metformin and pioglitazone) or anticipated change in concomitant medication, which, in the opinion of the investigator, could interfere with the glucose metabolism (e.g. systemic corticosteroids)\n* Previous and / or current treatment with insulin (short term treatment due to intercurrent illness, including gestational diabetes, is allowed at the discretion of the investigator)\n* Treatment with glucagon-like peptide-1 (GLP-1) receptor agonists, sulpfonylurea, glinides, dipeptidyl peptidase 4 (DPP-4) inhibitors or sodium-glucose co-transporter 2 (SGLT2) inhibitors within 90 days prior to the screening visit\n* Impaired liver function, defined as alanine aminotransferase (ALAT) above or equal to 2.5 times upper normal range (UNR)\n* Impaired renal function defined as serum-creatinine above or equal to 133 micromol/L (above or equal to 1.5 mg/dL) for males and above or equal to 125 micromol/L (above or equal to 1.4 mg/dL) for females, or as defined according to local contraindications for metformin\n* Screening calcitonin above or equal to 50 ng/L\n* Proliferative retinopathy or maculopathy (macular oedema) requiring acute treatment, according to investigator's clinical judgment\n* Personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN2)\n* History of pancreatitis (acute or chronic)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Global Clinical Registry (GCR, 1452)",
+          "affiliation": "Novo Nordisk A/S",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Hamilton",
+          "state": "Alabama",
+          "zip": "35570",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.14232,
+            "lon": -87.98864
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Chandler",
+          "state": "Arizona",
+          "zip": "85224",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.30616,
+            "lon": -111.84125
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Glendale",
+          "state": "Arizona",
+          "zip": "85306-4652",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.53865,
+            "lon": -112.18599
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Glendale",
+          "state": "Arizona",
+          "zip": "85308",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.53865,
+            "lon": -112.18599
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Mesa",
+          "state": "Arizona",
+          "zip": "85213",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.42227,
+            "lon": -111.82264
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "zip": "85018",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "zip": "85020",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Tucson",
+          "state": "Arizona",
+          "zip": "85741",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Anaheim",
+          "state": "California",
+          "zip": "92801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.83529,
+            "lon": -117.9145
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Palm Springs",
+          "state": "California",
+          "zip": "92262",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.8303,
+            "lon": -116.54529
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Walnut Creek",
+          "state": "California",
+          "zip": "94598",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.90631,
+            "lon": -122.06496
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Colorado Springs",
+          "state": "Colorado",
+          "zip": "80904",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.83388,
+            "lon": -104.82136
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Boynton Beach",
+          "state": "Florida",
+          "zip": "33472",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.52535,
+            "lon": -80.06643
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Clearwater",
+          "state": "Florida",
+          "zip": "33765",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.96585,
+            "lon": -82.8001
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Hallandale",
+          "state": "Florida",
+          "zip": "33009",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.9812,
+            "lon": -80.14838
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33173",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Orlando",
+          "state": "Florida",
+          "zip": "32801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33603",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Conyers",
+          "state": "Georgia",
+          "zip": "30094-5965",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.66761,
+            "lon": -84.01769
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Blackfoot",
+          "state": "Idaho",
+          "zip": "83221",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.19047,
+            "lon": -112.34498
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60607",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46254",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Crestview Hills",
+          "state": "Kentucky",
+          "zip": "41017-3464",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.02728,
+            "lon": -84.58494
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Troy",
+          "state": "Michigan",
+          "zip": "48098",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.60559,
+            "lon": -83.14993
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "zip": "89103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Nashua",
+          "state": "New Hampshire",
+          "zip": "03063",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.76537,
+            "lon": -71.46757
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "West Seneca",
+          "state": "New York",
+          "zip": "14224",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.85006,
+            "lon": -78.79975
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Greensboro",
+          "state": "North Carolina",
+          "zip": "27408",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.07264,
+            "lon": -79.79198
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Norman",
+          "state": "Oklahoma",
+          "zip": "73069",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22257,
+            "lon": -97.43948
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19107",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Greer",
+          "state": "South Carolina",
+          "zip": "29651",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.93873,
+            "lon": -82.22706
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Spartanburg",
+          "state": "South Carolina",
+          "zip": "29303",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.94957,
+            "lon": -81.93205
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Humboldt",
+          "state": "Tennessee",
+          "zip": "38343",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.81979,
+            "lon": -88.9159
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Kingsport",
+          "state": "Tennessee",
+          "zip": "37660",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.54843,
+            "lon": -82.56182
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77008",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Katy",
+          "state": "Texas",
+          "zip": "77450",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.78579,
+            "lon": -95.8244
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78240",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Newport News",
+          "state": "Virginia",
+          "zip": "23606",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.98038,
+            "lon": -76.42975
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23294",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Linz",
+          "zip": "4021",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.30639,
+            "lon": 14.28611
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Mödling",
+          "zip": "2340",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.08605,
+            "lon": 16.28921
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "St. Stefan",
+          "zip": "8511",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 46.57161,
+            "lon": 14.70872
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vienna",
+          "zip": "1010",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vienna",
+          "zip": "1090",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vienna",
+          "zip": "1130",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vienna",
+          "zip": "1230",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Kozloduy",
+          "zip": "3320",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.77691,
+            "lon": 23.73001
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Lukovit",
+          "zip": "5770",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.2,
+            "lon": 24.16667
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Rousse",
+          "zip": "7000",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.84872,
+            "lon": 25.9534
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Sofia",
+          "zip": "1784",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Varna",
+          "zip": "9002",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.21912,
+            "lon": 27.91024
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Burnaby",
+          "state": "British Columbia",
+          "zip": "V5G 1T4",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.26636,
+            "lon": -122.95263
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Coquitlam",
+          "state": "British Columbia",
+          "zip": "V3K 3P4",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.2846,
+            "lon": -122.78217
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Surrey",
+          "state": "British Columbia",
+          "zip": "V3S 2N6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.10635,
+            "lon": -122.82509
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Moncton",
+          "state": "New Brunswick",
+          "zip": "E1G 1A7",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.09454,
+            "lon": -64.7965
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Halifax",
+          "state": "Nova Scotia",
+          "zip": "B3K 2M5",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 44.64269,
+            "lon": -63.57688
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Liverpool",
+          "state": "Nova Scotia",
+          "zip": "B0T 1K0",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 44.03639,
+            "lon": -64.72044
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "London",
+          "state": "Ontario",
+          "zip": "N6G 2M1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 42.98339,
+            "lon": -81.23304
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Waterloo",
+          "state": "Ontario",
+          "zip": "N2J 1C4",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.4668,
+            "lon": -80.51639
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Olomouc, Lazce",
+          "zip": "77900",
+          "country": "Czechia"
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Pilsen",
+          "zip": "30166",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.74747,
+            "lon": 13.37759
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Pilsen",
+          "zip": "32600",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.74747,
+            "lon": 13.37759
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Prague",
+          "zip": "140 46",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Trutnov",
+          "zip": "541 01",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.56101,
+            "lon": 15.9127
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Budapest",
+          "zip": "1089",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Budapest",
+          "zip": "1135",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Debrecen",
+          "zip": "4043",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Szombathely",
+          "zip": "H-9700",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.23088,
+            "lon": 16.62155
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Zalaegerszeg",
+          "zip": "8900",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 46.83695,
+            "lon": 16.84401
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Barnaul",
+          "zip": "656024",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 53.36199,
+            "lon": 83.72786
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Barnaul",
+          "zip": "656045",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 53.36199,
+            "lon": 83.72786
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Cheboksary",
+          "zip": "428000",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 56.13218,
+            "lon": 47.246
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Saint Petersburg",
+          "zip": "194354",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Saint Petersburg",
+          "zip": "194358",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Samara",
+          "zip": "443041",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 53.20767,
+            "lon": 50.13553
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Belgrade",
+          "zip": "11000",
+          "country": "Serbia",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Bratislava",
+          "zip": "81108",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 48.14816,
+            "lon": 17.10674
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Bratislava",
+          "zip": "82102",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 48.14816,
+            "lon": 17.10674
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Bratislava",
+          "zip": "851 01",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 48.14816,
+            "lon": 17.10674
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Dunajská Streda",
+          "zip": "92901",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 47.99268,
+            "lon": 17.61211
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Sabinov",
+          "zip": "08301",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 49.10309,
+            "lon": 21.0988
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vranov nad Topľou",
+          "zip": "09301",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 48.88836,
+            "lon": 21.68479
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Žilina",
+          "zip": "01207",
+          "country": "Slovakia",
+          "geoPoint": {
+            "lat": 49.22315,
+            "lon": 18.73941
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "type": "RESULT",
+          "citation": "Safety and Efficacy of Insulin Degludec/Liraglutide(IDegLira) Titrated Once Weekly (1 Wk) vs. Twice Weekly (2 Wk) in Patients (pts) with T2D Uncontrolled on Oral Antidiabetic Drugs: DUAL VI Study; Stewart B. Harris et al. American Diabetes Association - 76th Annual Scientific Sessions; 10 June 2016"
+        },
+        {
+          "pmid": "28124817",
+          "type": "RESULT",
+          "citation": "Harris SB, Kocsis G, Prager R, Ridge T, Chandarana K, Halladin N, Jabbour S. Safety and efficacy of IDegLira titrated once weekly versus twice weekly in patients with type 2 diabetes uncontrolled on oral antidiabetic drugs: DUAL VI randomized clinical trial. Diabetes Obes Metab. 2017 Jun;19(6):858-865. doi: 10.1111/dom.12892. Epub 2017 Mar 3."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Clinical Trials at Novo Nordisk",
+          "url": "http://novonordisk-trials.com"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Stable daily treatment with metformin (≥1500 mg or max tolerated dose) ± pioglitazone (≥30 mg) for at least 90 days prior to screening",
+      "recruitmentDetails": "The trial was conducted at 80 sites in 9 countries as follows:Austria: 6 sites; Bulgaria: 5 sites; Canada: 7 sites, Czech Republic:5 sites; Hungary: 4 sites, Russian Federation: 6 sites; Serbia: 4sites, Slovakia: 7 sites; United States: 36 sites.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "IDegLira (1WT)",
+          "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+        },
+        {
+          "id": "FG001",
+          "title": "IDegLira",
+          "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "210"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "210"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "191"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "204"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Unclassified",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal criteria",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Full analysis set (FAS): Included all randomised subjects. The subjects in IDegLira (IWT) and IDegLira are 210 in each arm.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "IDegLira (1WT)",
+          "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+        },
+        {
+          "id": "BG001",
+          "title": "IDegLira",
+          "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "210"
+            },
+            {
+              "groupId": "BG001",
+              "value": "210"
+            },
+            {
+              "groupId": "BG002",
+              "value": "420"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "56.6",
+                      "spread": "10.3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "57.0",
+                      "spread": "9.6"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "56.8",
+                      "spread": "9.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "99"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "197"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "111"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "112"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "223"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "HbA1c",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "percentage",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8.2",
+                      "spread": "0.9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8.1",
+                      "spread": "0.9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8.1",
+                      "spread": "0.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline in HbA1c",
+          "description": "Change in glycosylated haemoglobin A1c (HbA1c) (%) from baseline after 32 weeks of treatment.",
+          "populationDescription": "Full analysis set (FAS) included all randomised subjects. 20 subjects in the IDegLira (1WT) and 10 subjects in the IDegLira arm did not contribute to the analysis for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "percentage",
+          "timeFrame": "Week 0, week 32",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "IDegLira (1WT)",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+            },
+            {
+              "id": "OG001",
+              "title": "IDegLira",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "189"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "200"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.01",
+                      "spread": "1.09"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-2.02",
+                      "spread": "0.98"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "The null hypothesis was tested against the alternative hypothesis of non-inferiority as given by H0: D ≥0.30% against HA: D \\<0.30%.",
+              "nonInferiorityType": "NON_INFERIORITY_OR_EQUIVALENCE",
+              "nonInferiorityComment": "The null hypothesis was tested against the alternative hypothesis of non-inferiority as given by H0: D ≥0.30% against HA: D \\<0.30%.",
+              "pValue": "0.012",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "Treatment Contrast",
+              "paramValue": "0.12",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-0.04",
+              "ciUpperLimit": "0.28"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "HbA1c Below 7.0%",
+          "description": "Responders to HbA1c below 7% after 32 weeks of treatment.",
+          "populationDescription": "Full analysis set (FAS) included all randomised subjects. 20 subjects in the IDegLira (1WT) and 10 subjects in the IDegLira arm did not contribute to the analysis for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Week 0, week 32",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "IDegLira (1WT)",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+            },
+            {
+              "id": "OG001",
+              "title": "IDegLira",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "189"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "200"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "170"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "179"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "HbA1c Below or Equal to 6.5%",
+          "description": "Responders to HbA1c below or equal to 6.5% after 32 weeks of treatment.",
+          "populationDescription": "Full analysis set (FAS) included all randomised subjects. 20 subjects in the IDegLira (1WT) and 10 subjects in the IDegLira arm did not contribute to the analysis for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "particpants",
+          "timeFrame": "Week 0, week 32",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "IDegLira (1WT)",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+            },
+            {
+              "id": "OG001",
+              "title": "IDegLira",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "189"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "200"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "158"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "170"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Treatment Emergent Severe or Blood Glucose (BG) Confirmed Symptomatic Hypoglycaemic Episodes",
+          "description": "An episode that is severe according to the ADA classification or BG confirmed by a plasma glucose value \\<3.1 mmol/L (56 mg/dL) with symptoms consistent with hypoglycaemia.",
+          "populationDescription": "Safety Analysis Set (SAS): Included all subjects receiving at least one dose of trial product. Subjects contributed to the evaluation \"as treated\". One subject in the IDegLira (1WT) arm did not contribute to the analysis for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Number of episodes",
+          "timeFrame": "Week 0-32",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "IDegLira (1WT)",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira once weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on titration day."
+            },
+            {
+              "id": "OG001",
+              "title": "IDegLira",
+              "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "209"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "210"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "97"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Defined as an event that has onset date on or after the first day of exposure to randomised treatment and no later than seven days after the last day of randomised treatment. (Visit 1- Visit 36)",
+      "description": "Safety Analysis Set (SAS): Included all subjects receiving at least one dose of trial product. Subjects contributed to the evaluation \"as treated\".",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "IDegLira (1WT)",
+          "description": "Subjects received IDegLira once weekly in combination with metformin alone or in combination with pioglitazone in a 1:1 manner at visit 2 and were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36 mg liraglutide), and the maximum dose was 50 dose steps (50 units IDeg/1.8 mg liraglutide).The daily dose for metformin (≥1500 mg or max tolerated dose) and pioglitazone (≥30 mg) The dose of IDegLira was to be adjusted once weekly based on the mean of 2 fasting SMPG values measured pre-breakfast in the morning of two consecutive days corresponding to one obtained on the day before titration and one obtained on the titration day. The first dose of trial product was to be administered either on the day of randomisation (visit 2) or the day after.",
+          "seriousNumAffected": 7,
+          "seriousNumAtRisk": 209,
+          "otherNumAffected": 24,
+          "otherNumAtRisk": 209
+        },
+        {
+          "id": "EG001",
+          "title": "IDegLira",
+          "description": "Subjects inadequately controlled on metformin either alone or in combination with pioglitazone were randomized in a 1:1 manner to receive IDegLira once daily. The subjects were stratified by their OAD treatment prior to entering the trial. The starting dose of IDegLira was 10 dose steps (10 units IDeg/0.36mg liraglutide), and the maximum dose was 50 dose steps (50units/1.8mg liraglutide) The daily dose for metformin was ≥ 1500mg or max tolerated dose and ≥ 30mg for pioglitazone. In the IDegLira twice weekly titration group (1WT), the dose of IDegLira was adjusted based on the mean of 3 fasting SMPG values measured pre-breakfast in the morning of three consecutive days corresponding to one obtained on each of two days before titration and one obtained on titration day.",
+          "seriousNumAffected": 14,
+          "seriousNumAtRisk": 210,
+          "otherNumAffected": 19,
+          "otherNumAtRisk": 210
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Appendicitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Atrial fibrillation",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Blood glucose increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Cellulitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Cholecystitis infective",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Circulatory collapse",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Colitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Endometrial adenocarcinoma",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Enteritis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Gastroenteritis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Haematuria",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Hyperglycaemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Meniscus injury",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Migraine",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Nephrolithiasis",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Non-cardiac chest pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Peripheral arterial occlusive disease",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Post procedural infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Spinal pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Supraventricular tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Umbilical hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 210
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 16,
+              "numAffected": 13,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 13,
+              "numAffected": 9,
+              "numAtRisk": 210
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 16,
+              "numAffected": 11,
+              "numAtRisk": 209
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 20,
+              "numAffected": 11,
+              "numAtRisk": 210
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "At the end of the trial, one or more scientific publications may be prepared collaboratively by the investigator (s) and Novo Nordisk. Novo Nordisk reserves the right to postpone publication and/or communication for upto 60 days to protect intellectual property."
+      },
+      "pointOfContact": {
+        "title": "Public Access to Clinical Trials",
+        "organization": "Novo Nordisk A/S",
+        "email": "clinicaltrials@novonordisk.com"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000613158",
+          "term": "IDegLira"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

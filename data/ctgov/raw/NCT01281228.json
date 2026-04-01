@@ -1,0 +1,334 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01281228",
+      "orgStudyIdInfo": {
+        "id": "DC2010Exbrain001"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2010-023635-42",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Amsterdam UMC, location VUmc",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Effect of GLP-1 Receptor Activation on Central Reward and Satiety in Obesity and Diabetes",
+      "officialTitle": "The Effect of GLP-1 Receptor Activation on Central Reward and Satiety Circuits in Response to Food Stimuli in Obesity and Diabetes",
+      "acronym": "Braini-Ex"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-06",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-01-20",
+      "studyFirstSubmitQcDate": "2011-01-20",
+      "studyFirstPostDateStruct": {
+        "date": "2011-01-21",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-06-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-06-03",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "RG IJzerman",
+        "investigatorTitle": "Dr.",
+        "investigatorAffiliation": "Amsterdam UMC, location VUmc"
+      },
+      "leadSponsor": {
+        "name": "Amsterdam UMC, location VUmc",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Eli Lilly and Company",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "Bristol-Myers Squibb",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Glucagon-like peptide 1 (GLP-1) based therapies, such as exenatide, are already successfully employed in the treatment of Type 2 Diabetes (T2DM). Exenatide improves glycemic control and is associated with reduced food intake and body weight. The investigators hypothesize that it affects central reward and satiety circuits and that this may contribute to the weight loss.",
+      "detailedDescription": "The aim of the project is to determine 1) whether GLP-1 receptor activation of CNS reward and satiety circuits occurs, in the context of food(-related) stimuli; if this effect is altered in obese and diabetic compared to lean individuals 2) if it is independent of other postprandial metabolic and hormonal changes 3) if this effect is GLP-1-receptor-mediated 4) if the CNS changes correlate with subsequent feeding behaviour.\n\nMethods The investigators will compare 16 obese T2DM-patients, 16 normoglycemic obese and 16 healthy lean individuals, with respect to food(-related) neuronal activity in central reward and satiety circuits by blood oxygen level-dependent (BOLD) fMRI. fMRI will be performed during intravenous infusion of a) the GLP-1 receptor agonist exenatide; b) exenatide and a GLP-1 receptor antagonist (exendin 9-39)(to investigate whether the exenatide-induced effects are GLP-1-receptor mediated) or c) saline; in randomized order, on separate days. To tease out concomitant postprandial metabolic and hormonal influences, measurements will be performed during a somatostatin pancreatic clamp with replacement of basal insulin, glucagon and growth hormone. Finally, to correlate changes in brain activity with subsequent feeding behavior, the investigators will measure food intake, self-reported hunger, satiety and mood, during a choice-buffet after the scanning.\n\nExpected Results This project will gain insight into (CNS) mechanisms underlying the observed effects of the GLP-1 receptor agonist exenatide on food intake and body weight in obese, diabetic and healthy lean individuals. These findings may increase our understanding of the development of obesity and weight loss problems in obese and diabetic individuals and the role of GLP-1 in the central regulation of feeding behavior/appetite control."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus",
+        "Diabetes Mellitus, Type 2",
+        "Obesity"
+      ],
+      "keywords": [
+        "Exenatide",
+        "Type 2 diabetes mellitus",
+        "Incretin hormones",
+        "GLP-1 agonist",
+        "Satiety",
+        "Reward"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "exenatide",
+          "type": "EXPERIMENTAL",
+          "description": "Infusion of exenatide; loading dose 50 ng/min during 30 min, followed by a maintenance dose 20ng/min for the rest of the tests.",
+          "interventionNames": [
+            "Drug: exenatide"
+          ]
+        },
+        {
+          "label": "exenatide + exendin (9-39)",
+          "type": "EXPERIMENTAL",
+          "description": "exenatide infusion: loading dose 50 ng/min during 30 min, followed by a maintenance dose 20 ng/min for the rest of the test. And infusion of exendin(9-39) 600pM/kg/min.",
+          "interventionNames": [
+            "Drug: exenatide + exendin (9-39)"
+          ]
+        },
+        {
+          "label": "saline",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "saline infusion, with the same infusion speed",
+          "interventionNames": [
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "exenatide",
+          "description": "The loading dose is 50 ng/min during 30 min, followed by a maintenance dose 20 ng/min for the rest of the tests.",
+          "armGroupLabels": [
+            "exenatide"
+          ],
+          "otherNames": [
+            "Byetta"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "exenatide + exendin (9-39)",
+          "description": "The loading dose is 50 ng/min during 30 min, followed by a maintenance dose 20 ng/min for the rest of the tests. Exendin 9-39 will be infused intravenously at doses of 600 pM/kg • min.",
+          "armGroupLabels": [
+            "exenatide + exendin (9-39)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "saline infusion",
+          "armGroupLabels": [
+            "saline"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Differences in neuronal activity in CNS reward and satiety circuits",
+          "description": "Differences in neuronal activity in CNS reward and satiety circuits (including striatum, amygdala, orbitofrontal cortex, insula, hypothalamus), as represented by BOLD fMRI signal change from baseline (%) in response to food(-related) stimuli, between obese T2DM patients, normoglycemic obese individuals and normoglycemic healthy lean subjects.",
+          "timeFrame": "1 hour"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Feeding behavior",
+          "description": "Feeding behavior, measured as quantitative (kcal) and qualitative (energy density as well as nutrient composition; carbohydrate/fat/protein) changes in food choice during a choice-buffet lunch, will be compared between groups and conditions.",
+          "timeFrame": "2 hours"
+        },
+        {
+          "measure": "Self-reported hunger",
+          "description": "Self-reported hunger, satiety, fullness and prospective food consumption, will be rated on 100 mm visual analogue scales before and after the meal.",
+          "timeFrame": "2 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nFor all 3 study groups:\n\n1. age 18-70 years.\n2. Men and women. For women, only postmenopausal women (as ascertained by serum FSH) will be included in order to avoid variations related to the menstrual cycle.\n3. To promote comparability and to overcome the interference of lateralization, only right-handed persons will be included.\n\nFor the healthy lean subjects, inclusion criteria will be:\n\n1. body-mass index (BMI) of \\<25 kg/m2\n2. stable bodyweight (\\<5% reported change during the previous 3 months)\n3. Normal fasting and 2-h postload glucose as ascertained during a 75-g oral glucose tolerance test (OGTT)\n\nFor the normoglycemic obese individuals, inclusion criteria will be:\n\n1. body-mass index (BMI) ≥30 kg/m2\n2. stable bodyweight (\\<5% reported change during the previous 3 months)\n3. Normal fasting and 2-h postload glucose as ascertained during a 75-g oral glucose tolerance test (OGTT)\n\nFor the obese T2DM individuals, inclusion criteria will be:\n\n1. Diagnosed with T2DM (20) \\> 3 months prior to screening\n2. BMI ≥30 kg/m2\n3. HbA1c 6.2-8.5%\n4. Treatment with metformin at a stable dose for at least 3 months.\n\nExclusion Criteria:\n\nIn the obese T2DM patients, no blood glucose- and weight lowering agents will be allowed within 3 months before screening except for metformin. The normoglycemic lean and obese individuals will not be allowed to take blood glucose-lowering agents at any time before and during the study.\n\nFor all individuals, exclusion criteria will be:\n\n1. congestive heart failure (NYHA II-IV)\n2. chronic renal failure (glomerular filtration rate \\< 60 mL/min/1.73m2 per Modification of Diet in Renal Disease (MDRD)) or serious liver impairment\n3. a history of gastrointestinal disorders, including gastroparesis, pancreatitis and cholelithiasis\n4. neurological illness\n5. malignancy\n6. pregnancy or breast feeding\n7. implantable devices\n8. substance abuse\n9. addiction\n10. contra-indication for MRI, such as claustrophobia or pacemaker\n11. any psychiatric illness, including eating disorders and depression\n12. hypersensitivity to the active substance or to any of the excipients\n13. chronic use of glucocorticoids or centrally acting drugs within 2 weeks immediately prior to screening\n14. use of cytostatic or immuno-modulatory agents\n15. participation in other studies\n16. individuals who have received treatment within the last 30 days with a drug that has not received regulatory approval for any indication at the time of study entry\n17. individuals who are investigator site personnel directly affiliated with the study, or are immediate family of investigator site personnel directly affiliated with the study. Immediate family is defined as a spouse, parent, child, or sibling, whether biological or legally adopted\n18. individuals who have previously completed or withdrawn from this study or any other study investigating GLP-1 receptor agonist or dipeptidyl peptidase (DPP)-4 within 6 months\n19. individuals, who in the opinion of the investigator, are unsuitable in any other way to participate in this study\n20. individuals who are employed by Amylin Pharmaceutical Inc. or Eli Lilly \\& company (that is, employees, temporary contract workers, or designees responsible for conducting the study). Immediate family of Amylin or Lilly employees may participate in sponsored clinical trials, but are not permitted to participate at an Amylin or Lilly facility. Immediate family is defined as a spouse, parent, child, or sibling, whether biological or legally adopted\n21. poor commandment of the Dutch language or any (mental) disorder that precludes full understanding the purpose, instruction and hence participation in the study.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michaela Diamant, MD PhD",
+          "affiliation": "VU University Medical Center, Diabetes Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "VU University Medical Center",
+          "city": "Amsterdam",
+          "state": "De Boelelaan 1117",
+          "zip": "1007MB",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25071023",
+          "type": "DERIVED",
+          "citation": "van Bloemendaal L, IJzerman RG, Ten Kulve JS, Barkhof F, Konrad RJ, Drent ML, Veltman DJ, Diamant M. GLP-1 receptor activation modulates appetite- and reward-related brain areas in humans. Diabetes. 2014 Dec;63(12):4186-96. doi: 10.2337/db14-0849. Epub 2014 Jul 28."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        },
+        {
+          "id": "D009765",
+          "term": "Obesity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D050177",
+          "term": "Overweight"
+        },
+        {
+          "id": "D044343",
+          "term": "Overnutrition"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D001835",
+          "term": "Body Weight"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077270",
+          "term": "Exenatide"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D014688",
+          "term": "Venoms"
+        },
+        {
+          "id": "D045424",
+          "term": "Complex Mixtures"
+        },
+        {
+          "id": "D014118",
+          "term": "Toxins, Biological"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

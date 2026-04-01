@@ -1,0 +1,62 @@
+{
+  "n_trials": 212,
+  "by_overall_status": {
+    "TERMINATED": 117,
+    "COMPLETED": 95
+  },
+  "biggest_loss_stage": {
+    "enrolled_to_completed": 212
+  },
+  "dropout_category_counts": {
+    "other": 5904,
+    "disease_progression": 1236,
+    "consent_refusal": 1039,
+    "adverse_event": 971,
+    "lost_to_follow_up": 864,
+    "protocol_deviation": 53
+  },
+  "completed_only": {
+    "n_trials": 95,
+    "completion_rate": {
+      "n_with_value": 95,
+      "mean": 0.8122530947091927
+    },
+    "enrolled": {
+      "n_with_value": 95,
+      "mean": 421.9894736842105
+    },
+    "completed": {
+      "n_with_value": 95,
+      "mean": 371.86315789473684
+    },
+    "dropout_category_counts": {
+      "other": 2039,
+      "disease_progression": 1053,
+      "lost_to_follow_up": 465,
+      "consent_refusal": 457,
+      "adverse_event": 440,
+      "protocol_deviation": 12
+    }
+  },
+  "stopped": {
+    "n_stopped": 117,
+    "why_stopped_text_present": 109,
+    "why_stopped_text_missing": 8,
+    "why_stopped_category": {
+      "other": 59,
+      "recruitment_failure": 18,
+      "safety": 12,
+      "funding": 10,
+      "unknown": 8,
+      "covid19": 4,
+      "sponsor_business": 3,
+      "efficacy_or_futility": 1,
+      "operational": 1,
+      "regulatory": 1
+    }
+  },
+  "completion_rate": {
+    "n_with_value": 209,
+    "mean": 0.7438144752667105
+  }
+}

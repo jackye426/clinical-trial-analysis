@@ -1,0 +1,218 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06729385",
+      "orgStudyIdInfo": {
+        "id": "PBIS"
+      },
+      "organization": {
+        "fullName": "Capital Medical University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Blood Proteome Profiling Identifies Biomarkers in Ischemic Stroke",
+      "officialTitle": "The Blood Proteome Profiling Identifies Biomarkers Associated with Prognosis in Ischemic Stroke Due to Large Artery Atherosclerosis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-12-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-02-20",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-02-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-12-08",
+      "studyFirstSubmitQcDate": "2024-12-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-12-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Ji Xunming,MD,PhD",
+        "investigatorTitle": "MD.PhD",
+        "investigatorAffiliation": "Capital Medical University"
+      },
+      "leadSponsor": {
+        "name": "Capital Medical University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endovascular thrombectomy and intravenous thrombolysis have become key therapeutic approaches for acute ischemic stroke. However, due to time window limitations, many patients are unable to receive reperfusion therapy, and the majority only receive supportive treatment. Ischemic stroke-related complications, including edema and infection, gradually subside after 7 days post-stroke, with the patient's condition generally stabilizing. Endogenous repair mechanisms will play a critical role in the coming months. This study aims to predict prognostic biomarkers for ischemic stroke patients who have not undergone reperfusion therapy, using blood proteomics data. All samples in our study are derived from this experiment. Our goal is to elucidate the molecular mechanisms underlying post-reperfusion prognosis and to provide insights for optimizing stroke treatment strategies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stroke"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "3 Months",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Obvious group",
+          "description": "Patients with large artery atherosclerotic ischemic stroke, presenting 7 to 30 days after onset, and who have not received reperfusion therapy.",
+          "interventionNames": [
+            "Diagnostic Test: The blood Proteome Profiling"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "The blood Proteome Profiling",
+          "description": "Patients who meet the inclusion criteria will undergo fasting blood collection for proteomics analysis upon admission.",
+          "armGroupLabels": [
+            "Obvious group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Primary Outcome Measures:",
+          "description": "Modified Rankin Scale score (mRS) at 90 days The Modified Rankin Scale (mRS) at 90 days was used to assess functional outcomes. The mRS is a widely utilized scale to measure the degree of disability or dependence in daily activities among stroke patients.\n\nMinimum value: 0 (indicating no symptoms or disability) Maximum value: 6 (indicating death) Interpretation: Higher scores represent worse outcomes, reflecting greater levels of disability or mortality.",
+          "timeFrame": "3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18.\n* Clinical signs consistent with acute ischemic stroke (TOAST classification: large artery atherosclerosis)\n* 7 to 30 days from symptom onset.\n\nExclusion Criteria:\n\n* Severe infection or multiple organ failure.\n* Untreated moderate or severe coronary artery stenosis, or a history of coronary artery bypass surgery.\n* Ongoing hemodialysis or peritoneal dialysis, or severe renal insufficiency characterized by a glomerular filtration rate (GFR) of less than 30 ml/min or serum creatinine levels exceeding 220 mmol/L (2.5 mg/dl).\n* Known intracranial aneurysm or cerebral arteriovenous malformation.\n* Malignant brain tumor or central nervous system (CNS) infection.\n* Pre-existing neurological or psychiatric conditions that could confound the neurological or functional assessments.\n* Baseline platelet count \\<50 × 109/L.\n* Pregnancy or lactation at the time of admission.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with large artery atherosclerotic ischemic stroke, presenting 7 to 30 days after onset, and who have not received reperfusion therapy.",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Xuanwu Hospital",
+          "city": "Beijing",
+          "state": "Beijing Municipality",
+          "zip": "100053",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        },
+        {
+          "facility": "People's hospital of Xiushan Country",
+          "city": "Chongqing",
+          "state": "Chongqing Municipality",
+          "zip": "409900",
+          "country": "China",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          }
+        },
+        {
+          "facility": "Nanyang Nanshi Hospital",
+          "city": "Nanyang",
+          "state": "Henan",
+          "zip": "473065",
+          "country": "China",
+          "geoPoint": {
+            "lat": 33.00524,
+            "lon": 112.54659
+          }
+        },
+        {
+          "facility": "Liuyang Jili Hospital, Hunan, China",
+          "city": "Changsha",
+          "state": "Hunan",
+          "zip": "410399",
+          "country": "China",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

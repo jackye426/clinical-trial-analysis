@@ -1,0 +1,243 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04439409",
+      "orgStudyIdInfo": {
+        "id": "19CH103"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2019-A01343-54",
+          "type": "OTHER",
+          "domain": "ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire de Saint Etienne",
+        "class": "OTHER"
+      },
+      "briefTitle": "Variability of the Autonomic Nervous System (ANS) During Cluster Headache (CH).",
+      "officialTitle": "AVASNA : Variability of the Autonomic Nervous System (ANS) During Cluster Headache (CH).",
+      "acronym": "AVASNA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No inclusions for 2 years",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-08-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-12-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-12-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-06-18",
+      "studyFirstSubmitQcDate": "2020-06-18",
+      "studyFirstPostDateStruct": {
+        "date": "2020-06-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire de Saint Etienne",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Cluster Headache (CH) is associated with ipsilateral vegetative signs, related to parasympathetic system hyperactivity and/or signs of sympathetic hypoactivity. The precise mechanism of Cluster Headache (CH) is still unknown. The question is whether these dysautonomic disorders are simply secondary to the Cluster Headache (CH) process or whether they are the triggering factor.",
+      "detailedDescription": "This study cares about the evolution of the Autonomic Nervous System (ANS) in Cluster Headache (CH) seizures. Patients will be offered Holter ECG to study the temporal relationships between changes in Autonomic Nervous System (ANS) activity during Headache (CH) seizures and changes in Autonomic Nervous System (ANS) activity before and after seizure treatment, using heart rate variability measurement.\n\nThe hypothesis is that there would be an initial temporary sympathetic activation, followed quickly by parasympathetic hyperactivation and a return to a state of equilibrium."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cluster Headache"
+      ],
+      "keywords": [
+        "Cluster Headache",
+        "Autonomic Nervous System",
+        "Seizure",
+        "Holter",
+        "Electrocardiogram",
+        "(LF/HF) ratio",
+        "Daytime seizure",
+        "Night seizure"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "OTHER",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patients with Cluster Headache (CH)",
+          "description": "Patients with Cluster Headache (CH) will be included. They will have a Holter electrocardiogram during 7 days.",
+          "interventionNames": [
+            "Device: Holter electrocardiogram"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Holter electrocardiogram",
+          "description": "Holter electrocardiogram will be carried during 7 days to measure heart's electrical activity continuously.",
+          "armGroupLabels": [
+            "Patients with Cluster Headache (CH)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Low Frequency/High Frequency (LF/HF) ratio at the onset of the first night seizure",
+          "description": "Comparison of the Low Frequency/High Frequency (LF/HF) ratio at the onset of the first night seizure during the basal period, pre-seizure, seizure and after the seizure.",
+          "timeFrame": "Day: 7"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Low Frequency/High Frequency (LF/HF) ratio at the onset of the first daytime seizure",
+          "description": "Comparison of the Low Frequency/High Frequency (LF/HF) ratio at the onset of the first daytime seizure during the basal period, pre-seizure, seizure and after the seizure.",
+          "timeFrame": "Day: 7"
+        },
+        {
+          "measure": "Low Frequency during daytime and night seizure",
+          "description": "Comparison of measure of Low Frequency during daytime and night seizure.",
+          "timeFrame": "Day: 7"
+        },
+        {
+          "measure": "High Frequency (HF) during daytime and night seizure",
+          "description": "Comparison of measure of High Frequency (HF) during daytime and night seizure.",
+          "timeFrame": "Day: 7"
+        },
+        {
+          "measure": "Correlation between several parameters",
+          "description": "Correlation between Heart Rate Variability (HRV), changes in the Low Frequency/High Frequency (LF/HF) ratio, the Low Frequency (LF) and the High Frequency (HF), and the intensity of pain measured on the Visual Analog Scale (VAS).",
+          "timeFrame": "Day: 7"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient over 18 years of age\n* Affiliated or entitled to a Social Security scheme\n* Resident in the territories of the hospital grouping of Loire territory (located less than 50 km away)\n* Whose diagnosis of episodic or chronic Cluster Headache (CH) has been confirmed according to International Classification of Headache Disorders (ICHD)- 3 criteria\n* With a regular sinus rhythm and heart rate\n\nExclusion Criteria:\n\n* Conditions contraindicating the use of injectable sumatriptan\n* Conditions likely to affect the Autonomic Nervous System (ANS): dysautonomic sensory neuropathies, sleep apnea syndrome, etc.\n* Cognitive or language disorders that may interfere with pain assessment and seizure follow-up.\n* Patients taking treatments that may modify the Autonomic Nervous System (ANS): catecholamine (adrenaline, noradrenaline, dopamine), B-stimulants (isoprenaline, dobutamine, dopexamine, salbutamol, terbutaline, fenoterol, orciprenaline, clenbuterol, salmeterol, formoterol), B-blockers, alpha-stimulants (midodrine, alpha-methyl-dopa, clonidine, rilmenidine, moxonidine), alpha-blockers (phentolamine, prazosin, urapidil), amphetamine, tyramine, ephedrine, selegiline, cocaine, imipramine.\n* Impossibility to submit to the medical follow-up of the program for geographical, social or psychological reasons.\n* Patient deprived of liberty or under guardianship.\n* Patient with preventive background treatment of Cluster Headache (CH).",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with Cluster Headache (CH) will be included.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Christelle CREAC'H, MD",
+          "affiliation": "CHU SAINT-ETIENNE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU Saint-Etienne",
+          "city": "Saint-Etienne",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003027",
+          "term": "Cluster Headache"
+        },
+        {
+          "id": "D012640",
+          "term": "Seizures"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D051303",
+          "term": "Trigeminal Autonomic Cephalalgias"
+        },
+        {
+          "id": "D051270",
+          "term": "Headache Disorders, Primary"
+        },
+        {
+          "id": "D020773",
+          "term": "Headache Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

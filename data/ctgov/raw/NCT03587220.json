@@ -1,0 +1,393 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03587220",
+      "orgStudyIdInfo": {
+        "id": "N-20180034"
+      },
+      "organization": {
+        "fullName": "Aalborg University",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Mechanistic Evaluation of the Nociceptive Desensitizing Properties of Topical Capsaicin",
+      "officialTitle": "En undersøgelse af Mekanismerne Bag Nociceptiv Desensibilisering forårsaget af Topikal Capsaicin"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-08-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-08-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-06-21",
+      "studyFirstSubmitQcDate": "2018-07-13",
+      "studyFirstPostDateStruct": {
+        "date": "2018-07-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-04-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-04-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Silvia Lo Vecchio",
+        "investigatorTitle": "Biologist, PhD",
+        "investigatorAffiliation": "Aalborg University"
+      },
+      "leadSponsor": {
+        "name": "Aalborg University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this project is to study the role of transient receptor potential (TRP-) channel V1 (TRPV1+) fibers in the development of cutaneous inflammation induced by epidermal Ultraviolet-B damage. Moreover, in this project the investigators want to evaluate if the capsaicin-desensitization action can still be induced in a skin area pretreated with topical, local anesthetic lidocaine.",
+      "detailedDescription": "In this project the Ultraviolet- B pain model, a model using type B ultraviolet rays to induce a first-degree sunburn, will be used to induce a non-specific inflammation in the skin. This model is well-known to produce both peripheral and central hyperalgesia through sensitization of peripheral and central nociceptors. Capsaicin, the active substance in chili peppers, is currently used to treat peripheral neuropathic pain, and prolonged application of 8% capsaicin patch causes profound desensitization to painful heat stimuli and itch provocations. Therefore, the investigators would like to monitor the development of unspecific UVB-cutaneous inflammation and consequent neurogenic flare in a capsaicin pre-treated area. Moreover the investigators want to test if pre-treating the skin with lidocaine can reduce the pain associated with the capsaicin application without affecting its desensitization action."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Capsaicin",
+        "Ultaviolet B Light Burn",
+        "Neuropathic Pain",
+        "Lidocaine"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 44,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Capsaicin+UVB group",
+          "type": "EXPERIMENTAL",
+          "description": "All subjects will be treated with capsaicin, placebo + UVB, or Capsaicin+UVB.",
+          "interventionNames": [
+            "Drug: Capsaicin Topical",
+            "Radiation: Ultraviolet-B (UVB) irradiation"
+          ]
+        },
+        {
+          "label": "Capsaicin + EMLA group",
+          "type": "EXPERIMENTAL",
+          "description": "All subjects will be pre-treated with lidocain cream before capsaicin application",
+          "interventionNames": [
+            "Drug: Capsaicin Topical",
+            "Other: Histamine 1%",
+            "Drug: Lidocaine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Capsaicin Topical",
+          "description": "Capsaicin patches (dosage form: patch 8% Qutenza) will be applied on 4x4 cm squared areas on the volar forearm. The patches will be left in place for 24h and 3 hours after which they will be removed.",
+          "armGroupLabels": [
+            "Capsaicin + EMLA group",
+            "Capsaicin+UVB group"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Ultraviolet-B (UVB) irradiation",
+          "description": "Two circular areas (Ø 2 cm) on the forearm are irradiated with 2 x MED (Minimal Erythema Dose) dose of UVB using a calibrated UVB machine (290-320nm wavelength), Saal Mann Multi Tester (Mann Saal, LT SBC 400 Herford, Germany).",
+          "armGroupLabels": [
+            "Capsaicin+UVB group"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Histamine 1%",
+          "description": "To deliver histamine, standard allergy skin prick test (SPT) lancets are applied. The lancets have a 1 mm shouldered tip adapt to introduce a small amount of test substance extremely locally and approximately at the dermo-epidermal junction.",
+          "armGroupLabels": [
+            "Capsaicin + EMLA group"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lidocaine",
+          "description": "Cutaneous anaesthesia will be topically induced by using EMLA cream 5%, a local anaesthetic cream consisting of equal parts of lidocaine and prilocaine (1g contains 25 mg of lidocaine and 25 mg of prilocaine)",
+          "armGroupLabels": [
+            "Capsaicin + EMLA group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Superficial blood perfusion measured by a Speckle contrast imager (FLPI, Moor Instruments, England).",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        },
+        {
+          "measure": "Measurement of Warm Detection Thresholds and Heat thresholds by using a PATHWAY ATS (Medoc Ltd, Israel) thermal sensory testing device.",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        },
+        {
+          "measure": "Measurement of Pain to Supra-threshold Heat Stimuli by using a PATHWAY ATS (Medoc Ltd, Israel) thermal sensory testing device.",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        },
+        {
+          "measure": "Measurement of Mechanical Pain Thresholds and Sensitivity using a pin-prick set consisting of 8 needles each having a diameter of 0.6 mm and different force applications: 0.8, 1.6, 3.2, 6.4, 12.8, 25.6, 50.1 and 60.0 g.",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        },
+        {
+          "measure": "Trans-epidermal Water Loss (TEWL) using a 2x2 cm probe to measure the humidity gradient of the skin.",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "assessment of pain rating by using a visual analog scales (VAS)",
+          "description": "The subject will report the peak and average of the perceived pain sensation during the last 24 hours (on a VAs scale from 0 indicating 'no pain' to100 indicating 'worst imaginable pain').",
+          "timeFrame": "Change from baseline to 24 h"
+        },
+        {
+          "measure": "Itch rating by using a visual analog scales (VAS)",
+          "description": "Itch is monitored for 9 minutes using a visual analog scale from 0 indicating 'no itch' to100 indicating 'worst imaginable itch.",
+          "timeFrame": "Changes from baseline to 7 days after intervention"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Healthy men and women\n* 18-60 years\n* Caucasian descent (only in sub-study 1)\n* Speak and understand English\n\nExclusion criteria:\n\n* Pregnancy or lactation\n* Drug addiction defined as any use of cannabis, opioids or other drugs\n* Previous or current neurologic, musculoskeletal or mental illnesses\n* Lack of ability to cooperate\n* Current use of medications that may affect the trial\n* Skin diseases\n* Consumption of alcohol or painkillers 24 hours before the study days and between these\n* Moles or tattoos in the area to be treated or tested.\n* Exposure of the irradiated area to UV radiation (e.g., sun) 48 hours before the study days and between these\n* Acute or chronic pain\n* Participation in other trials within 1 week of study entry (4 weeks in the case of pharmaceutical trials)\n* Known history of anaphylactic shock, or local allergy (contact dermatitis) to lidocaine, prilocaine or other local anaesthetics of the amide type.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "60 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Silvia Lo Vecchio",
+          "city": "Aalborg",
+          "state": "North Denmark",
+          "zip": "9000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 57.048,
+            "lon": 9.9187
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009437",
+          "term": "Neuralgia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010523",
+          "term": "Peripheral Nervous System Diseases"
+        },
+        {
+          "id": "D009468",
+          "term": "Neuromuscular Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002211",
+          "term": "Capsaicin"
+        },
+        {
+          "id": "D011827",
+          "term": "Radiation"
+        },
+        {
+          "id": "D000090324",
+          "term": "Tumor Protein, Translationally-Controlled 1"
+        },
+        {
+          "id": "D008012",
+          "term": "Lidocaine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D053284",
+          "term": "Polyunsaturated Alkamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000475",
+          "term": "Alkenes"
+        },
+        {
+          "id": "D006839",
+          "term": "Hydrocarbons, Acyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D002396",
+          "term": "Catechols"
+        },
+        {
+          "id": "D010636",
+          "term": "Phenols"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D012991",
+          "term": "Solanaceous Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005229",
+          "term": "Fatty Acids, Monounsaturated"
+        },
+        {
+          "id": "D005231",
+          "term": "Fatty Acids, Unsaturated"
+        },
+        {
+          "id": "D005227",
+          "term": "Fatty Acids"
+        },
+        {
+          "id": "D008055",
+          "term": "Lipids"
+        },
+        {
+          "id": "D055585",
+          "term": "Physical Phenomena"
+        },
+        {
+          "id": "D047908",
+          "term": "Intracellular Signaling Peptides and Proteins"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D009363",
+          "term": "Neoplasm Proteins"
+        },
+        {
+          "id": "D000083",
+          "term": "Acetanilides"
+        },
+        {
+          "id": "D000813",
+          "term": "Anilides"
+        },
+        {
+          "id": "D000814",
+          "term": "Aniline Compounds"
+        },
+        {
+          "id": "D000588",
+          "term": "Amines"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,292 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01907009",
+      "nctIdAliases": [
+        "NCT02349347"
+      ],
+      "orgStudyIdInfo": {
+        "id": "PR 2012 06"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2012-000351-14",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Barts & The London NHS Trust",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Phase II Study Evaluating Intravenous Melphalan With Autologous Whole Blood Stem Cell Transplantation Over Three Cycles In Patients With Castration-Resistant Prostate Cancer (MEL-CAP)",
+      "officialTitle": "A Phase II Study Evaluating Intravenous Melphalan With Autologous Whole Blood Stem Cell Transplantation Over Three Cycles In Patients With Castration-Resistant Prostate Cancer (MEL-CAP)",
+      "acronym": "MEL-CAP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Early termination",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-12-22",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-12-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-07-22",
+      "studyFirstSubmitQcDate": "2013-07-22",
+      "studyFirstPostDateStruct": {
+        "date": "2013-07-24",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2023-04-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-04-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Barts & The London NHS Trust",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The management of (castration-resistant) prostate cancer (CRPC) is becoming increasingly complex. The use of peripheral anti-androgens with gonadorelin analogues (maximum androgen blockade) is common place. Following the failure of such an approach, several strategies may be employed. Both corticosteroids and estrogens have a role and increasingly chemotherapy is being used. The demonstration of enhanced survival using 3 weekly docetaxel has meant that this is viewed by many as the standard of care for fit patients.\n\nMelphalan is an established alkylating drug that has demonstrated some activity in CRPC, but to date, myelosuppression has prevented adequate dosing. We have recently conducted a phase I dose escalation study using melphalan and whole blood stem cell re-infusion and it shows that median overall survival is 22 months, which is higher than the median survival rate of 19 months for Docetaxel\n\nData from a previous phase I study has proved the successful administration of higher doses of IV Melphalan in combination with autologous blood infusion in patients with Castration-resistant prostate cancer.\n\nRapid falls in circulating tumour cells were seen within 2 weeks of starting Melphalan, however slow platelet recovery meant longer periods of platelet transfusion. For this study we intend to assess the efficacy of an intensified intravenous melphalan with autologous whole blood stem cell transplantation over three treatment cycles.\n\n39 patients will be enrolled over a 3 year period and at least 17 patients need to survive progression free at least 6-months for this study to be considered positive.\n\nMel-CAP is a combination chemotherapy consisting of two chemotherapy drugs:\n\nMELPHALAN and LENOGRASTIM for 3 cycles alternately."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Castrate Resistant Prostate Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 29,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Registration.",
+          "type": "EXPERIMENTAL",
+          "description": "MELCAP study has only one arm. All suitable patients will receive 3 cycles of melphalan and lenograstim alternately.\n\nPatient will start with a 3 day lenograstim (at 10mcg/kg/day) to boost up the blood cell count.\n\nUpon reaching sufficient blood cell count, patients will undergo a venesection and roughly a pint of blood is taken. After this patients will receive first cycle of Melphalan (60mg/m2). The following day patient will receive back the previously given whole blood. A treament break of 6 days between the cycles is given. After the break the patient will be given Lenograstim (10mcg/kg/day)for 6 days (until sufficient).\n\nThe above regimen is repeated for cycle 2 and cycle 3 with only exception of Melphalan is given at 40mg/m2. After the cycle 3, Lenograstrim is given at 263 mcg/day for 10 days.\n\nUpon treatment completion, patients will be followed for 2 years. If the patients show disease progression, they will start hormone therapy.",
+          "interventionNames": [
+            "Drug: Melphalan",
+            "Drug: Lenograstim"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Melphalan",
+          "description": "Patients will receive Melphalan in three cycles In the first cycle they recieve 60mg/m2 and then 40mg/m2 in the next two cycles.",
+          "armGroupLabels": [
+            "Registration."
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lenograstim",
+          "description": "Starting Lenograstim will be at 10mcg/kg/day and between cycles at 10mcg/kgs/day.\n\nAfter the third cycle patient will receive 263mcg/day for 10 days.",
+          "armGroupLabels": [
+            "Registration."
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To determine the efficacy of intensified intravenous Melphalan with autologous whole blood stem cell transplantation in patients with castration resistant prostate cancer using progression free survival.",
+          "timeFrame": "6 months progression free survival"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "To determine weather early falls (two weeks)in circulating tumor cells (CTC)predict the progression free survival",
+          "timeFrame": "2 weeks"
+        },
+        {
+          "measure": "To assess the changes in prostate specific antigen pre and post treament",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "To study progression free survival and overall survival",
+          "timeFrame": "6 months."
+        },
+        {
+          "measure": "To assess the effect of this schedule in reintroduction of hormone senstivity",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "To study the Quality of life.",
+          "description": "QLQ-30 and PR-25 questionnaires will be collected.",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Men aged ≥18 years\n2. Histological diagnosis of prostate cancer\n3. Progressive Castration-resistant Prostate Cancer defined as:\n\n   * a rising PSA; or\n   * development of new sites of disease in the presence of a suppressed testosterone (\\<1.5 nmol/l); or\n   * if testosterone \\>1.5 nmol/l, maximum androgen blockade failure (MAB) (MAB = GnRH analogue and peripheral anti-androgen - flutamide 250 mg 3x/day or bicalutamide 50 mg/ day or cyproterone 100mg 3x/day)\n4. ECOG performance status 0-2\n5. Adequate haematological reserve:\n\n   * Unsupported Hb \\>9.0 g/l\n   * Platelets \\>100x109/l\n   * WBC \\>3x109/l\n   * Neutrophils \\>1.5x109/l\n6. Renal sufficiency:\n\n   •Creatinine \\<200 µmol/l\n7. Hepatic sufficiency:\n\n   * Bilirubin \\<30 µmol/l\n   * ALT \\<3xULN unless due to liver metastasis\n8. Able to give written informed consent and comply with the protocol study procedures\n\nExclusion Criteria:\n\n1. Patients who have suffered a previous hypersensitivity reaction to melphalan\n2. Patients with known hypersensitivity to lenograstim or to any of the excipients\n3. History of myeloid malignancy\n4. Lenograstim should not be administered concurrently with cytotoxic chemotherapy (i.e. on the same day)\n5. Previous invasive carcinoma \\<3 years prior to study entry\n6. Cardiac condition contra-indicating large volume venesection (i.e., active angina or cardiac failure)\n7. Current treatment with another investigational medicinal (chemotherapeutic) product or participation in another investigational therapeutic (chemotherapy)study, at any time during the treatment period and 30 days preceding study entry.\n8. Life expectancy \\<12 weeks\n9. Unwilling or unable to provide written informed consent",
+      "healthyVolunteers": false,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jonathan Shamash, MD FRCP",
+          "affiliation": "Barts & The London NHS Trust",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "St Batholowmew's Hospital NHS",
+          "city": "London",
+          "zip": "EC1A 7BE",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008558",
+          "term": "Melphalan"
+        },
+        {
+          "id": "D000078224",
+          "term": "Lenograstim"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D010649",
+          "term": "Phenylalanine"
+        },
+        {
+          "id": "D024322",
+          "term": "Amino Acids, Aromatic"
+        },
+        {
+          "id": "D000598",
+          "term": "Amino Acids, Cyclic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D016179",
+          "term": "Granulocyte Colony-Stimulating Factor"
+        },
+        {
+          "id": "D003115",
+          "term": "Colony-Stimulating Factors"
+        },
+        {
+          "id": "D006023",
+          "term": "Glycoproteins"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D016298",
+          "term": "Hematopoietic Cell Growth Factors"
+        },
+        {
+          "id": "D016207",
+          "term": "Cytokines"
+        },
+        {
+          "id": "D036341",
+          "term": "Intercellular Signaling Peptides and Proteins"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

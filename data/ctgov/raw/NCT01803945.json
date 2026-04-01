@@ -1,0 +1,253 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01803945",
+      "orgStudyIdInfo": {
+        "id": "MJFF AVE8112 MAD PD"
+      },
+      "organization": {
+        "fullName": "Michael J. Fox Foundation for Parkinson's Research",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Multiple Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of AVE8112 in Patients With Parkinson's Disease",
+      "officialTitle": "A Multiple Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of AVE8112 in Patients With Parkinson's Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "First milestone was not met.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-02-26",
+      "studyFirstSubmitQcDate": "2013-03-01",
+      "studyFirstPostDateStruct": {
+        "date": "2013-03-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-10-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-10-06",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Michael J. Fox Foundation for Parkinson's Research",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Sanofi",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, double-blind, placebo-controlled, multiple-ascending dose study of orally administered AVE8112 in patients with Parkinson's Disease (PD).",
+      "detailedDescription": "This is a randomized, double-blind, placebo-controlled, multiple-ascending dose study of orally administered AVE8112 in patients with Parkinson's Disease (PD). Sequential cohorts of eight patients with PD will be administered ascending oral doses of AVE8112 (n=6) or placebo (n=2) once a day for 14 days. Dosing for subsequent cohorts will only proceed, and the dose level selected, after the safety and tolerability of the previous cohort has been reviewed. Doses are planned to be 1.0, 2.0, 3.0, and 4.0 mg once a day for 14 days. These are planned treatments, but doses may be modified based on safety review of previous cohort(s). In addition, cohorts may be added to reconfirm a previously administered dose, and/or a titration strategy may be employed to reach a desired dose.\n\nPatients will be assessed in clinic for 30 hours following the initial oral dose of AVE8112 or placebo. Subsequent dosing will occur on an outpatient basis. Patients will receive telephone calls on Days 3 and 10 to monitor for adverse events (AEs) and concomitant medications, and will also be assessed in the clinic on Study Days 7 (outpatient), 14 (outpatient), and 28 (± 3 days) (Follow-up visit). Safety assessments will include physical examinations, vital signs, ECGs, clinical laboratory evaluations, Movement Disorder Society Unified Parkinson's Disease Rating Scale (MDS-UPDRS), and Columbia Suicide Severity Rating Scale (C-SSRS). Pharmacodynamic assessment will include the Parkinson's Disease Cognitive Rating Scale (PD-CRS)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Parkinson's Disease"
+      ],
+      "keywords": [
+        "Parkinson's disease",
+        "cognitive impairment",
+        "movement disorder"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Placebo Group",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Sequential cohorts of eight patients with PD will be administered ascending oral doses of AVE8112 (n=6) or placebo (n=2) once a day for 14 days. Patients will be assessed in clinic for 30 hours following the initial oral dose of AVE8112 or placebo",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "AVE8112",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Sequential cohorts of eight patients with PD will be administered ascending oral doses of AVE8112 (n=6) or placebo (n=2) once a day for 14 days. Dosing for subsequent cohorts will only proceed, and the dose level selected, after the safety and tolerability of the previous cohort has been reviewed. Doses are planned to be 1.0, 2.0, 3.0, and 4.0 mg once a day for 14 days. These are planned treatments, but doses may be modified based on safety review of previous cohort(s). In addition, cohorts may be added to reconfirm a previously administered dose, and/or a titration strategy may be employed to reach a desired dose. Patients will be assessed in clinic for 30 hours following the initial oral dose of AVE8112 or placebo",
+          "interventionNames": [
+            "Drug: AVE8112"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AVE8112",
+          "armGroupLabels": [
+            "AVE8112"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Placebo Group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Maximum Tolerated Dose (MTD)",
+          "timeFrame": "Continuous; Patients will be assessed for a period of 28 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Pharmacodynamics",
+          "timeFrame": "Continuous; Patients will be assesed for a period of 28 days"
+        },
+        {
+          "measure": "Pharmacokinetics",
+          "timeFrame": "Continuous; Patients will be assessed for a period of 28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Aged 35 to 70, inclusive, with a diagnosis of PD, currently being treated with a stable regimen (at least 4 weeks) of anti-parkinsonian drugs which include at least one L 3,4 dihydroxyphenylalanine (L DOPA)-containing therapy with or without dopamine agonist at Screening.\n* Patients must have at least two of the following: resting tremor, bradykinesia, rigidity (must have either resting tremor or bradykinesia), or gait disturbances as assessed during physical/neurological exam at the Screening visit.\n* A diagnosis of PD for 10 years or less at Screening.\n* Hoehn and Yahr stage I - III.\n* Male or female age 30 years or older at time of PD diagnosis.\n* Body Mass Index (BMI) of approximately ≥18 to ≤32 kg/m2; and a total body weight \\> 50 kg (l10 lbs).\n* Female patients must be of non-childbearing potential.\n\nExclusion Criteria:\n\n* Clinically significant history or evidence of cardiovascular, respiratory, hepatic, renal, gastrointestinal, endocrine, neurological, immunological, or psychiatric disorder(s) as determined by the Investigator or designee.\n* Female patients that are breastfeeding or female patients with a positive serum pregnancy test.\n* Use of cholinergic medications or those with cholinergic effects.\n* History of orthostatic hypotension or symptomatic drop in SBP.\n* Any subject who has advanced Parkinson's Disease.\n* Evidence of severe depression (score of \\>10 on Quick Inventory of Depressive Symptomatology - Self Rated \\[QIDS-SR\\]).\n* Personal and/or familial history of a significant suicide attempt.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "35 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "California Clinical Trials",
+          "city": "Glendale",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.14251,
+            "lon": -118.25508
+          }
+        },
+        {
+          "facility": "PARAXEL International",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010300",
+          "term": "Parkinson Disease"
+        },
+        {
+          "id": "D060825",
+          "term": "Cognitive Dysfunction"
+        },
+        {
+          "id": "D009069",
+          "term": "Movement Disorders"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020734",
+          "term": "Parkinsonian Disorders"
+        },
+        {
+          "id": "D001480",
+          "term": "Basal Ganglia Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D000080874",
+          "term": "Synucleinopathies"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        },
+        {
+          "id": "D003072",
+          "term": "Cognition Disorders"
+        },
+        {
+          "id": "D019965",
+          "term": "Neurocognitive Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

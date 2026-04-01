@@ -1,0 +1,326 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02104843",
+      "orgStudyIdInfo": {
+        "id": "AI443-115"
+      },
+      "organization": {
+        "fullName": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Drug Interaction Between Daclatasvir/Asunaprevir/BMS-791325 and Rosuvastatin",
+      "officialTitle": "Effect of Daclatasvir/Asunaprevir/BMS-791325 Three Drug Antiviral Combination Therapy on the Pharmacokinetics of Rosuvastatin"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-04"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-04-02",
+      "studyFirstSubmitQcDate": "2014-04-02",
+      "studyFirstPostDateStruct": {
+        "date": "2014-04-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-07-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-07-18",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Bristol-Myers Squibb",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary purpose is to assess the effect of Daclatasvir (DCV)/Asunaprevir (ASV)/BMS-791325 combination therapy on the exposure of Rosuvastatin.",
+      "detailedDescription": "IND Number: 79,599/101,943\n\nPrimary Purpose: Other - Phase 1 Clinical Pharmacology drug interaction study in healthy subjects"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hepatitis C"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1: DCV/ASV/BMS-791325 FDC + BMS-791325 + Rosuvastatin",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment A: Rosuvastatin tablet orally on specified days\n\nTreatment B: Daclatasvir, Asunaprevir and BMS-791325 Fixed dose combination (FDC) + BMS-791325 tablet orally on specified days\n\nTreatment C: Daclatasvir, Asunaprevir and BMS-791325 FDC + BMS-791325 + Rosuvastatin tablet orally on specified days",
+          "interventionNames": [
+            "Drug: Daclatasvir, Asunaprevir and BMS-791325 FDC",
+            "Drug: BMS-791325",
+            "Drug: Rosuvastatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Daclatasvir, Asunaprevir and BMS-791325 FDC",
+          "armGroupLabels": [
+            "Arm 1: DCV/ASV/BMS-791325 FDC + BMS-791325 + Rosuvastatin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "BMS-791325",
+          "armGroupLabels": [
+            "Arm 1: DCV/ASV/BMS-791325 FDC + BMS-791325 + Rosuvastatin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rosuvastatin",
+          "armGroupLabels": [
+            "Arm 1: DCV/ASV/BMS-791325 FDC + BMS-791325 + Rosuvastatin"
+          ],
+          "otherNames": [
+            "Crestor®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Maximum observed concentration (Cmax) of Rosuvastatin",
+          "timeFrame": "Day 1 (predose) to Day 5 (96 hours) and Day 15 (predose) to Day 19 (96 hours)"
+        },
+        {
+          "measure": "Area under the concentration-time curve from time zero to the time of the last quantifiable concentration (AUC(0-T)) of Rosuvastatin",
+          "timeFrame": "Day 1 (predose) to Day 5 (96 hours) and Day 15 (predose) to Day 19 (96 hours)"
+        },
+        {
+          "measure": "Area under the concentration-time curve from time zero extrapolated to infinite time (AUC(INF)) of Rosuvastatin",
+          "timeFrame": "Day 1 (predose) to Day 5 (96 hours) and Day 15 (predose) to Day 19 (96 hours)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time of maximum observed concentration (Tmax) of Rosuvastatin",
+          "timeFrame": "Days 1 and 15 (predose through 96 hours)"
+        },
+        {
+          "measure": "Half life (T-HALF) of Rosuvastatin",
+          "timeFrame": "Days 1 and 15 (predose through 96 hours)"
+        },
+        {
+          "measure": "Apparent total body clearance (CLT/F) of Rosuvastatin",
+          "timeFrame": "Days 1 and 15 (predose through 96 hours)"
+        },
+        {
+          "measure": "Maximum observed concentration (Cmax) of Daclatasvir, Asunaprevir and BMS-791325 and BMS-794712",
+          "timeFrame": "Day 15 (predose through 12 hours) and Days 13 and 14 pre-AM-dose"
+        },
+        {
+          "measure": "Trough observed plasma concentration (predose) (Ctrough) of Daclatasvir, Asunaprevir and BMS-791325 and BMS-794712",
+          "timeFrame": "Day 15 (predose through 12 hours) and Days 13 and 14 pre-AM-dose"
+        },
+        {
+          "measure": "Area under the concentration-time curve in one dosing interval [AUC(TAU)] of Daclatasvir, Asunaprevir and BMS-791325 and BMS-794712",
+          "timeFrame": "Day 15 (predose through 12 hours) and Days 13 and 14 pre-AM-dose"
+        },
+        {
+          "measure": "Time of maximum observed concentration (Tmax) of Daclatasvir, Asunaprevir and BMS-791325 and BMS-794712",
+          "timeFrame": "Day 15 (predose through 12 hours) and Days 13 and 14 pre-AM-dose"
+        },
+        {
+          "measure": "Observed plasma concentration at 12 hours after dosing in a pharmacokinetic (PK) profile (C12) of Daclatasvir, Asunaprevir and BMS-791325 and BMS-794712",
+          "timeFrame": "Day 15 (predose through 12 hours) and Days 13 and 14 pre-AM-dose"
+        },
+        {
+          "measure": "Safety measured by incidence of Adverse events (AEs), Serious adverse events (SAEs) and AEs leading to discontinuation",
+          "timeFrame": "Days 1 through 19"
+        },
+        {
+          "measure": "Safety measured by results of vital sign measurements, Electrocardiogram (ECGs), physical examinations and clinical laboratory tests",
+          "timeFrame": "Days 1 through 19"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "For more information regarding BMS clinical trial participation, please visit www.BMSStudyConnect.com\n\nInclusion Criteria:\n\n* Healthy subjects with no clinically significant deviations from normal in medical history, physical exam findings, 12 lead ECG measurements and clinical laboratory tests\n* Females must be of non-childbearing potential\n\nExclusion Criteria:\n\n* Women of childbearing potential\n* Any significant acute or chronic medical condition\n* Inability to tolerate oral medications\n* Inability to be venipunctured and/or tolerate venous access\n* Abnormal liver function tests\n* Current or recent (within 3 months of dosing) gastrointestinal disease",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "45 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bristol Myers Squibb",
+          "affiliation": "Bristol-Myers Squibb",
+          "role": "STUDY_DIRECTOR"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006526",
+          "term": "Hepatitis C"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000086982",
+          "term": "Blood-Borne Infections"
+        },
+        {
+          "id": "D003141",
+          "term": "Communicable Diseases"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D006525",
+          "term": "Hepatitis, Viral, Human"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018178",
+          "term": "Flaviviridae Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D006505",
+          "term": "Hepatitis"
+        },
+        {
+          "id": "D008107",
+          "term": "Liver Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C549273",
+          "term": "daclatasvir"
+        },
+        {
+          "id": "C571889",
+          "term": "asunaprevir"
+        },
+        {
+          "id": "C587012",
+          "term": "8-cyclohexyl-N-((dimethylamino)sulfonyl)-1,1a,2,12b-tetrahydro-11-methoxy-1a-((3-methyl-3,8-diazabicyclo(3.2.1)oct-8-yl)carbonyl)cycloprop(d)indolo(2,1-a)(2)benzazepine-5-carboxamide"
+        },
+        {
+          "id": "D000068718",
+          "term": "Rosuvastatin Calcium"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013449",
+          "term": "Sulfonamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D005464",
+          "term": "Fluorobenzenes"
+        },
+        {
+          "id": "D006845",
+          "term": "Hydrocarbons, Fluorinated"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D013450",
+          "term": "Sulfones"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

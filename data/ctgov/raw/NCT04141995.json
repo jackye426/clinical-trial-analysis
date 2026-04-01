@@ -1,0 +1,413 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04141995",
+      "orgStudyIdInfo": {
+        "id": "0668-19-FB"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "1P50CA127297-01A2",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/1P50CA127297-01A2"
+        }
+      ],
+      "organization": {
+        "fullName": "University of Nebraska",
+        "class": "OTHER"
+      },
+      "briefTitle": "FOLFIRINOX With Digoxin in Patients With Resectable Pancreatic Cancer",
+      "officialTitle": "A Phase IIa (Pilot) Study of Neoadjuvant Chemotherapy With Folinic Acid, 5-FU, Irinotecan and Oxaliplatin (FOLFIRINOX) With Digoxin in Patients With Resectable Pancreatic Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to low accrual and futility",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-02-12",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-05-13",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-05-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-10-18",
+      "studyFirstSubmitQcDate": "2019-10-25",
+      "studyFirstPostDateStruct": {
+        "date": "2019-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-08-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Nebraska",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine the feasibility and safety of combining digoxin as a modulator of the hypoxia pathway in combination with FOLinic acid, 5-Fluorouracil, IRINotecan and OXaliplatin (FOLFIRINOX) in participants with resectable pancreatic cancer.",
+      "detailedDescription": "Participants with resectable pancreatic cancer will be treated with oxaliplatin 85 mg/m² IV over 2 hours, irinotecan 150 mg/m² given concurrently with folinic acid 400 mg/m² IV over 90 min, followed by a 46-hour infusion of 5-fluorouracil 2400 mg/m². Slow oral digitalization will be used starting with a daily dose of 0.125 (participants over age 65) or 0.25 mg (participants 65 or younger) per mouth daily. A steady-state will be achieved after five half-lives, which is about 7 to 10 days in the average participant. The initial blood level will be obtained one week after starting digoxin. Assuming the digoxin level is at steady-state and the renal function is stable, there is a linear relationship between digoxin dose and serum concentration. The target digoxin level is between 0.8 to 1.2 ng/mL. Participants will receive IV chemotherapy at 2 week intervals. Re-staging imaging will be performed after 4 doses. If the participants has stable or responsive disease, an additional 4 doses will be given followed by re-staging imaging. The participant will then undergo surgical exploration \\~ 4 weeks after the last dose of chemotherapy.\n\nThe primary endpoint is clinical toxicity. Other endpoints are status of pathologic margins, response rate, pathologic stage, progression-free survival, and overall survival. The correlative endpoint is baseline exome sequencing of circulating cell free tumor DNA. Measurement of quantity of circulating cell free tumor DNA at 4 week intervals while on chemotherapy and prior to surgery; resume at 3 month intervals after surgery. Genomic DNA will be collected at baseline for pharmacogenetic studies of polymorphisms that may be pertinent for the drugs used in the study. Blood will be collected for analysis of possible biomarkers of response to digoxin modulation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pancreas Cancer",
+        "Adenocarcinoma of the Pancreas"
+      ],
+      "keywords": [
+        "Resectable"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment",
+          "type": "EXPERIMENTAL",
+          "description": "Participants start FOLFIRINOX. They will also begin digoxin and take it up to 4-5 months time period in patients with resectable pancreatic cancer. Digoxin is taken at the time of neo-adjuvant chemotherapy treatment, prior to surgery. After surgery, participants will continue with post-adjuvant chemotherapy.",
+          "interventionNames": [
+            "Drug: Digoxin",
+            "Drug: 5Fluorouracil",
+            "Drug: Calcium Leucovorin",
+            "Drug: Irinotecan",
+            "Drug: Oxaliplatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Digoxin",
+          "description": "Tablet, Oral: Generic: 0.125 mg, 0.25 mg",
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "otherNames": [
+            "Lanoxin",
+            "Digitek",
+            "Digox"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "5Fluorouracil",
+          "description": "5-FU will be given as a 46 hour continuous IV infusion",
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "otherNames": [
+            "Adrucil",
+            "5-FU"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Calcium Leucovorin",
+          "description": "IV injection over 90 minutes",
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "otherNames": [
+            "Folinic Acid"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Irinotecan",
+          "description": "IV administration over 90 minutes",
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "otherNames": [
+            "Camptothecin-11",
+            "CPT-11",
+            "Camptosar"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Oxaliplatin",
+          "description": "IV administration",
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "otherNames": [
+            "Eloxatin"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of patients able to undergo resection surgery",
+          "description": "Regimen will be considered for further investigation if 14 of the 20 patients are able to undergo resection",
+          "timeFrame": "16 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage of subjects with grade 4 thrombocytopenia and grade 3-4 diarrhea",
+          "description": "Continuous monitoring will be performed to monitor toxicity using Pocock stopping boundary that yields the probability of crossing the boundary at most 0.05 when the toxicity rate is equal to 0.182 or 0.28 separately.",
+          "timeFrame": "16 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pathologically confirmed pancreatic adenocarcinoma. Participants must have resectable disease with no evidence of distant metastasis.\n* 19 years of age or older.\n* Eastern Cooperative Oncology Group (ECOG) Performance Scale (PS) of 0-1 (fully active to restricted in strenuous activity).\n* Chemotherapy for malignancies other than pancreatic cancer completed \\> 5 years ago and is no evidence of the prior malignancy at time of study entry.\n* Radiographically assessable disease.\n* Initial absolute neutrophil count (ANC) greater than or equal to 1000/μL and platelet count greater than or equal to 100,000/μL.\n* Normal serum potassium, magnesium and corrected calcium level.\n* Serum creatinine less than or equal to 2.0 mg/dL.\n* Total bilirubin \\<= 1.5 mg/dL \\[unless the participant has Gilbert disease with elevated non-conjugated (indirect) bilirubin; in such cases, the indirect bilirubin should be \\<= 1.0 mg/dL\\].\n* If participant has biliary obstruction, biliary decompression will be required. Either endoscopic placement of biliary stent or percutaneous transhepatic drainage are acceptable. Once biliary drainage has been established, institution of FOLFOX therapy may proceed when the total bilirubin falls to \\<= 5.0 mg/dL. The addition of irinotecan will be delayed until the total bilirubin is 1.5 mg/dL or lower.\n* Awareness of the neoplastic nature of his/her disease and willingly provide written, informed consent after being informed of the procedure to be followed, the experimental nature of the therapy, alternatives, potential benefits, side-effects, risks, and discomforts.\n* No prior chemotherapy for pancreatic cancer.\n\nExclusion Criteria:\n\n* Unable to undergo staging laparoscopy, such as a prior history of multiple abdominal operations in which laparoscopy may not be technically feasible or might be potentially harmful.\n* A contra-indication to receiving digoxin therapy (e.g., AV block, sick sinus syndrome, bradycardia, hypersensitivity to digoxin or digitalis preparations).\n* Uncontrolled inter-current illness including, but not limited to ongoing or active infection requiring intravenous antibiotics, symptomatic congestive heart failure, unstable angina pectoris, or serious, uncontrolled cardiac arrhythmia, that might jeopardize the ability of the participant to receive the therapy in this study with reasonable safety.\n* Pregnant and nursing women (risk posed by chemotherapy agents). Female participants of childbearing potential must have a negative urine pregnancy test before receiving the first dose of study drug.\n* Prior malignancy except for adequately treated basal cell or squamous cell skin cancer, adequately treated non-invasive carcinomas, or other cancers from which the participant has been disease-free least 5 years.\n* Known HIV infection or active hepatitis B or C infection (concern for increased toxicity).\n* Active autoimmune disease \\[e.g., rheumatoid arthritis (RA), systemic lupus erythematosus (SLE), ulcerative colitis (UC), Crohn's Disease, multiple sclerosis (MS), ankylosing spondylitis (AS)\\].\n* Recognized acquired, hereditary, or congenital immunodeficiency disease including cellular immunodeficienciess, hypogammaglobulinemia, or dysgammaglobulinemia.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "19 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jean Grem, MD",
+          "affiliation": "University of Nebraska",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Nebraska Medical Center",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68198",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004077",
+          "term": "Digoxin"
+        },
+        {
+          "id": "D005472",
+          "term": "Fluorouracil"
+        },
+        {
+          "id": "D002955",
+          "term": "Leucovorin"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D000077150",
+          "term": "Oxaliplatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004071",
+          "term": "Digitalis Glycosides"
+        },
+        {
+          "id": "D002298",
+          "term": "Cardenolides"
+        },
+        {
+          "id": "D002301",
+          "term": "Cardiac Glycosides"
+        },
+        {
+          "id": "D002297",
+          "term": "Cardanolides"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D014498",
+          "term": "Uracil"
+        },
+        {
+          "id": "D011744",
+          "term": "Pyrimidinones"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005575",
+          "term": "Formyltetrahydrofolates"
+        },
+        {
+          "id": "D013763",
+          "term": "Tetrahydrofolates"
+        },
+        {
+          "id": "D005492",
+          "term": "Folic Acid"
+        },
+        {
+          "id": "D011622",
+          "term": "Pterins"
+        },
+        {
+          "id": "D011621",
+          "term": "Pteridines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D003067",
+          "term": "Coenzymes"
+        },
+        {
+          "id": "D045762",
+          "term": "Enzymes and Coenzymes"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

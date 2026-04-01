@@ -1,0 +1,1862 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01310855",
+      "orgStudyIdInfo": {
+        "id": "CDR0000696313"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "UCL-10/0035"
+        },
+        {
+          "id": "ZENECA-ISSRECE00002"
+        },
+        {
+          "id": "EUDRACT-2010-021531-13"
+        },
+        {
+          "id": "CRUKE/10/044"
+        }
+      ],
+      "organization": {
+        "fullName": "University College, London",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cediranib Maleate With or Without Gefitinib in Treating Patients With Recurrent or Progressive Glioblastoma",
+      "officialTitle": "Multi-Center, Randomized, Double-Blind Phase II Study Comparing Cediranib (AZD2171) Plus Gefitinib (Iressa, ZD1839) With Cediranib Plus Placebo in Subjects With Recurrent/Progressive Glioblastoma (DORIC Trial)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "closed to recruitment early due to AstraZeneca not developing cediranib further",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-03-05",
+      "studyFirstSubmitQcDate": "2011-03-05",
+      "studyFirstPostDateStruct": {
+        "date": "2011-03-09",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2016-12-02",
+      "resultsFirstSubmitQcDate": "2016-12-02",
+      "resultsFirstPostDateStruct": {
+        "date": "2017-01-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-05-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-05-31",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University College, London",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "AstraZeneca",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Cediranib Maleate and gefitinib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth and by blocking blood flow to the tumor. It is not yet known whether cediranib maleate given together with gefitinib is more effective than cediranib maleate given alone in treating patients with recurrent or progressive glioblastoma.\n\nPURPOSE: This randomized phase II trial is studying the side effects of giving cediranib maleate together with gefitinib and to see how well it works compared with giving cediranib maleate together with a placebo in treating patients with recurrent or progressive glioblastoma.",
+      "detailedDescription": "OBJECTIVES:\n\n* To compare progression-free survival, overall survival, radiological response, and safety and tolerability of cediranib maleate in combination with gefitinib versus cediranib maleate in combination with a placebo in patients with recurrent or progressive glioblastoma following standard front-line treatment.\n\nOUTLINE: This is a multicenter study.\n\nPatients receive cediranib maleate and gefitinib or cediranib maleate and a placebo once daily on days 1-42. Courses repeat every 6 weeks in the absence of disease progression or unacceptable toxicity.\n\nBlood and tissue samples are collected from some patients for genetic profiling and biomarker analysis.\n\nPeer Reviewed and Funded or Endorsed by Cancer Research UK."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Glioblastoma"
+      ],
+      "keywords": [
+        "adult giant cell glioblastoma",
+        "adult glioblastoma",
+        "adult gliosarcoma",
+        "recurrent adult brain tumor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cediranib & Gefitinib",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Cediranib maleate 30mg od orally and gefitinib 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.",
+          "interventionNames": [
+            "Drug: cediranib maleate",
+            "Drug: gefitinib"
+          ]
+        },
+        {
+          "label": "Cediranbib & placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Cediranib maleate 30mg od orally and placebo 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.",
+          "interventionNames": [
+            "Drug: cediranib maleate",
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "cediranib maleate",
+          "armGroupLabels": [
+            "Cediranbib & placebo",
+            "Cediranib & Gefitinib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "gefitinib",
+          "armGroupLabels": [
+            "Cediranib & Gefitinib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Cediranbib & placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free Survival",
+          "description": "Progression free survival (PFS) defined as the time from the date of randomisation to the date of first progression or death due to any cause, whichever one comes first.\n\nThe progression definition will be based on modified RANO criteria (Wen 2010), such that progression will be defined as the earliest time that at least one of the following occurs:\n\n1. Clinical deterioration\n2. Failure to return for evaluation as a result of death or deteriorating condition\n\n   Or, by retrospective radiographic central review:\n3. Any new lesion\n4. Increase in ≥25% of sum of the products of perpendicular diameters of enhancing lesions compared with baseline scan, on stable or increasing doses of steroids (dexamethasone) compared to baseline (T1 post-contrast scan)\n5. Clear progression of non-measureable disease\n6. Significant increase in T2/FLAIR non-enhancing lesion - on stable or increasing steroids (dexamethasone) compared with baseline or best response not caused by co-morbid events.",
+          "timeFrame": "from the date of randomisation to the date of first progression or death due to any cause, until 6 months from the date the last patient finished trial treatment (the day after the date that the last trial drug was taken)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall Survival",
+          "timeFrame": "from date of randomization to date of Death due to any cause."
+        },
+        {
+          "measure": "Radiographic Response Rate",
+          "timeFrame": "from baseline scan to six week and 12 week scans"
+        },
+        {
+          "measure": "Progression-free Survival Rate at 6 Months",
+          "timeFrame": "from the date of randomisation to 6 months"
+        },
+        {
+          "measure": "Steroid Use",
+          "timeFrame": "from randomization to first increase in dexamethasone dose"
+        },
+        {
+          "measure": "Time to Deterioration of Neurological Status",
+          "timeFrame": "from date of randomization to the date of first neurological status worsening in comparison to baseline (first of 2 confirmatory reports at 2 consecutive visits, 6 weeks apart) as assessed by the clinician, or until date of death, whichever is first."
+        },
+        {
+          "measure": "Safety and Tolerability",
+          "timeFrame": "from date of randomisation to death"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically or cytologically confirmed glioblastoma\n* Measurable disease by MRI\n* Completed standard first-line treatment for glioblastoma including surgery (unless not received due to anatomical location), radiotherapy and temozolomide (last dose given at least 28 days prior to enrollment)\n\n  * No other prior treatment for glioblastoma except Gliadel or steroids\n* Recurrent or progressive disease after standard first-line treatment\n\n  * No disease progression within 3 months of completion of radiotherapy\n* No intra- or peri-tumoral hemorrhage\n\nPATIENT CHARACTERISTICS:\n\n* Karnofsky performance status 70-100%\n* Mini-mental status score ≥ 15\n* Life expectancy ≥ 12 weeks\n* Serum bilirubin, ALT/AST, creatinine, and urine protein normal\n* Adequate bone marrow reserve\n* Not pregnant or nursing\n* Normal ECG\n* No history of familial long QT syndrome\n* No absorption or swallowing difficulties\n* No uncontrolled hypertension or cardiac ventricular arrhythmias\n* No current or history of uncontrolled hypertension or requiring maximal doses of calcium channel blockers\n* No severe or uncontrolled disease\n* No history of lung disease\n* No recent hemorrhage or hemoptysis\n* No known hypersensitivity to cediranib maleate, gefitinib, or any excipients\n* No history of other malignancies except adequately treated basal cell or squamous cell carcinoma or carcinoma in situ within the past 5 years, unless disease-free for 2 years with tissue diagnosis\n* No known HIV positivity\n* No known hepatitis B or C infection\n* No unhealed surgical incision\n* Not involved in planning or conducting this study\n\nPRIOR CONCURRENT THERAPY:\n\n* See Disease Characteristics\n* Recovered from prior anticancer therapy, including radiotherapy\n* At least 3 months since prior cranial radiation\n* At least 30 days since prior investigational drugs\n* At least 28 days since prior craniotomy\n* At least 2 weeks since prior enzyme-inducing antiepileptic drugs\n* At least 2 weeks since prior and no concurrent dexamethasone (\\> 8 mg/day) or equivalent\n* At least 14 days since prior major surgery or brain biopsy\n* No concurrent steroids OR on stable dose 5 days prior to baseline MRI\n* No other concurrent anticancer therapy, except for steroids (dexamethasone only)\n* No previous enrollment on the current study\n* No prior inhibitors of angiogenesis, EGFR, or downstream targets\n* No prior radiosurgery or brachytherapy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "120 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Paul Mulholland, PhD, MRCP, MSC, MBBS",
+          "affiliation": "University College London Hospitals",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University College Hospital",
+          "city": "London",
+          "state": "England",
+          "zip": "NW1 2BU",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Queen Elizabeth Hospital",
+          "city": "Birmingham",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.48142,
+            "lon": -1.89983
+          }
+        },
+        {
+          "facility": "Bristol Haematology and Oncology Centre",
+          "city": "Bristol",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.45523,
+            "lon": -2.59665
+          }
+        },
+        {
+          "facility": "Addenbrooke's Hospital",
+          "city": "Cambridge",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.2,
+            "lon": 0.11667
+          }
+        },
+        {
+          "facility": "Royal Surrey County Hospital",
+          "city": "Guildford",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.23536,
+            "lon": -0.57427
+          }
+        },
+        {
+          "facility": "Castle Hill Hospital",
+          "city": "Hull",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.7446,
+            "lon": -0.33525
+          }
+        },
+        {
+          "facility": "Charing Cross Hospital",
+          "city": "London",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "The Christie NHS Foundation Trust",
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        },
+        {
+          "facility": "Southampton General Hospital",
+          "city": "Southampton",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 50.90395,
+            "lon": -1.40428
+          }
+        },
+        {
+          "facility": "Royal Marsden Hospital",
+          "city": "Sutton",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.35,
+            "lon": -0.2
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "27232884",
+          "type": "DERIVED",
+          "citation": "Brown N, McBain C, Nash S, Hopkins K, Sanghera P, Saran F, Phillips M, Dungey F, Clifton-Hadley L, Wanek K, Krell D, Jeffries S, Khan I, Smith P, Mulholland P. Multi-Center Randomized Phase II Study Comparing Cediranib plus Gefitinib with Cediranib plus Placebo in Subjects with Recurrent/Progressive Glioblastoma. PLoS One. 2016 May 27;11(5):e0156369. doi: 10.1371/journal.pone.0156369. eCollection 2016."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Trial closed prematurely because cediranib manufacture was discontinued by AZ. Only 38 patients were recruited",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Cediranib & Gefitinib",
+          "description": "Cediranib maleate 30mg od orally and gefitinib 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\ngefitinib"
+        },
+        {
+          "id": "FG001",
+          "title": "Cediranbib & Placebo",
+          "description": "Cediranib maleate 30mg od orally and placebo 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\nPlacebo"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "comment": "112 patients were to be recruited but 38 recruited due to the early discontinuation of cediranib",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "19"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "19"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Cediranib & Gefitinib",
+          "description": "Cediranib maleate 30mg od orally and gefitinib 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\ngefitinib"
+        },
+        {
+          "id": "BG001",
+          "title": "Cediranbib & Placebo",
+          "description": "Cediranib maleate 30mg od orally and placebo 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\nPlacebo"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "19"
+            },
+            {
+              "groupId": "BG001",
+              "value": "19"
+            },
+            {
+              "groupId": "BG002",
+              "value": "38"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "30"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "54.4",
+                      "lowerLimit": "30",
+                      "upperLimit": "71"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "56.9",
+                      "lowerLimit": "40",
+                      "upperLimit": "69"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "55.7",
+                      "lowerLimit": "30",
+                      "upperLimit": "71"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "27"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United Kingdom",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Progression-free Survival",
+          "description": "Progression free survival (PFS) defined as the time from the date of randomisation to the date of first progression or death due to any cause, whichever one comes first.\n\nThe progression definition will be based on modified RANO criteria (Wen 2010), such that progression will be defined as the earliest time that at least one of the following occurs:\n\n1. Clinical deterioration\n2. Failure to return for evaluation as a result of death or deteriorating condition\n\n   Or, by retrospective radiographic central review:\n3. Any new lesion\n4. Increase in ≥25% of sum of the products of perpendicular diameters of enhancing lesions compared with baseline scan, on stable or increasing doses of steroids (dexamethasone) compared to baseline (T1 post-contrast scan)\n5. Clear progression of non-measureable disease\n6. Significant increase in T2/FLAIR non-enhancing lesion - on stable or increasing steroids (dexamethasone) compared with baseline or best response not caused by co-morbid events.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "90% Confidence Interval",
+          "unitOfMeasure": "months",
+          "timeFrame": "from the date of randomisation to the date of first progression or death due to any cause, until 6 months from the date the last patient finished trial treatment (the day after the date that the last trial drug was taken)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Cediranib & Gefitinib",
+              "description": "Cediranib maleate 30mg od orally and gefitinib 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\ngefitinib"
+            },
+            {
+              "id": "OG001",
+              "title": "Cediranbib & Placebo",
+              "description": "Cediranib maleate 30mg od orally and placebo 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\ncediranib maleate\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.6",
+                      "lowerLimit": "2.8",
+                      "upperLimit": "4.1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2.8",
+                      "lowerLimit": "2.1",
+                      "upperLimit": "3.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Survival",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from date of randomization to date of Death due to any cause.",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Radiographic Response Rate",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from baseline scan to six week and 12 week scans",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Progression-free Survival Rate at 6 Months",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from the date of randomisation to 6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Steroid Use",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from randomization to first increase in dexamethasone dose",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Deterioration of Neurological Status",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from date of randomization to the date of first neurological status worsening in comparison to baseline (first of 2 confirmatory reports at 2 consecutive visits, 6 weeks apart) as assessed by the clinician, or until date of death, whichever is first.",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Safety and Tolerability",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "from date of randomisation to death",
+          "denomUnitsSelected": "Participants"
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Cediranib & Gefitinib",
+          "description": "Cediranib maleate 30mg od orally and gefitinib 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\nDue to the early discontinuation of Cediranib by AZ, the trial was discontinued early so that only 38 patients (19 per arm) were recruited. One patient in the Cediranib arm did not complete their patient diary, and it was not known how much of the trial treatment they had. Therefore the adverse events reported by the patient could not be attributed to the trial treatment and they were excluded from all analyses.",
+          "seriousNumAffected": 5,
+          "seriousNumAtRisk": 18,
+          "otherNumAffected": 16,
+          "otherNumAtRisk": 18
+        },
+        {
+          "id": "EG001",
+          "title": "Cediranbib & Placebo",
+          "description": "Cediranib maleate 30mg od orally and placebo 500mg od orally. Each cycle of treatment lasts 6 weeks. Treatment will continue until confirmation of progression, patient decision or the development of unacceptable toxicity (if there is radiological progression only treatment can continue if the investigator has the opinion that the patient is receiving benefit.\n\nDue to the early discontinuation of Cediranib by AZ, the trial was discontinued early so that only 38 patients (19 per arm) were recruited.",
+          "seriousNumAffected": 7,
+          "seriousNumAtRisk": 19,
+          "otherNumAffected": 12,
+          "otherNumAtRisk": 19
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Pulmonary embolism",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Thromboembolic event",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Fall",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Sinus tachycardia",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Ataxia",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "Cognitive disturbance",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "dysphasia",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "headache",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "movement involuntary",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other, hemispatial neglect of right arm",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other - right arm numbness",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other - right homonymous hemiopia",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other - reduced mobility",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other - weakness in right arm",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "seizure",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "stroke",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "confusion",
+          "organSystem": "Psychiatric disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "lung infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "sepsis",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "skin infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "wound infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "cushingoid",
+          "organSystem": "Endocrine disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "hypertension",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "thromboembolic event",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "fatigue",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 6,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "cognitive disburbance",
+          "organSystem": "Psychiatric disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "confusion",
+          "organSystem": "Psychiatric disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "fall",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "lymphopenia",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "cholesterol high",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "hypertrigylceridomia",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "GGT increased",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "haemorrage",
+          "organSystem": "Blood and lymphatic system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "dysphasia",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "headache",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "pain",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "seizure",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "other",
+          "organSystem": "Nervous system disorders",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "movements involuntary",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "paresthesia",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "eye disorder",
+          "organSystem": "Eye disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "blurred vision",
+          "organSystem": "Eye disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "mucositis oral",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "stomatitis",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "skin ulceration",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "muscle weakness right handed",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "generalised muscle weakness",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "musculoskeletal and connective tissue disorder",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "cushingoid",
+          "organSystem": "Endocrine disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "anorexia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "hyperglycemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "rash pustular",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "sepsis",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "infection",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 19
+            }
+          ]
+        },
+        {
+          "term": "aspartate aminotransferase increased",
+          "organSystem": "Investigations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 19
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "The excerpts below are present on all site agreements between site staff (including PI) and the sponsor:\n\n* The Site shall ensure that only those of its employees or officers directly concerned with the conduct of the Trial at the Site shall have access to the Confidential Information relating to the Trial.\n* The Site agrees it will not publish any information, data or results without the express written permission of the TMG, such permission not to be unreasonably withheld."
+      },
+      "pointOfContact": {
+        "title": "Mark Phillips",
+        "organization": "UCL and CTC Cancer Trials Centre",
+        "email": "ctc.doric@ucl.ac.uk",
+        "phone": "0207 679 9139"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005909",
+          "term": "Glioblastoma"
+        },
+        {
+          "id": "D018316",
+          "term": "Gliosarcoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001254",
+          "term": "Astrocytoma"
+        },
+        {
+          "id": "D005910",
+          "term": "Glioma"
+        },
+        {
+          "id": "D018302",
+          "term": "Neoplasms, Neuroepithelial"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C500926",
+          "term": "cediranib"
+        },
+        {
+          "id": "D000077156",
+          "term": "Gefitinib"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011799",
+          "term": "Quinazolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

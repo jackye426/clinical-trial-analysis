@@ -1,0 +1,209 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01783132",
+      "orgStudyIdInfo": {
+        "id": "1852011"
+      },
+      "organization": {
+        "fullName": "Orion Corporation, Orion Pharma",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Optimization of Inhaled Corticosteroid Treatment in Adult Patients With Asthma Guided by Exhaled NO Measurement at Home",
+      "officialTitle": "Optimization of Inhaled Corticosteroid Treatment in Adult Patients With Asthma Guided by Exhaled NO Measurement at Home",
+      "acronym": "OCTAGEN"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Changing conditions for the device in one of the participation companies",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-12-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-04-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-04-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-01-11",
+      "studyFirstSubmitQcDate": "2013-01-31",
+      "studyFirstPostDateStruct": {
+        "date": "2013-02-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2019-09-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-09-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Orion Corporation, Orion Pharma",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Aerocrine AB",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To compare the clinical outcome (effectiveness) of single inhaled corticosteroid (ICS) controller treatment guided by exhaled NO measurement made at home with usual care asthma management with regard to asthma control (primary outcome), asthma-related quality of life, lung function, airway inflammation, medication use, and asthma events.\n\nTo understand changes in patient behaviour triggered by daily FENO measurement at home, for example treatment adherence and voluntary allergen exposure.",
+      "detailedDescription": "The design is a pragmatic randomized controlled, open-label, parallel group study Screening visit 1 and visit 2 is separated with a 2-4 week run-in period. At screening visit, Informed Consent is signed and atopic asthma confirmed, spirometry is performed and questionnaires responded to. At visit 2 venous blood samples are taken and serum stored at -20 °C for later transport to Uppsala Biobank, Exhaled NO is measured at both visit using NIOX MINO (blinded in control group).\n\n* The active group if on combination inhaler, will switch to Giona Easyhaler (same budesonide equivalent as before study entry) and Oxis (same formoterol equivalent as before study entry). These patients will receive a NIOX MINO and will be taught about the adjustment of ICS treatment according to daily exhaled NO measurement at home and a personalized treatment algorithm.\n* The control group will stay on previous controller treatment (only changed if indicated by symptoms at visit) according to usual care.\n* Both groups will switch short-acting beta-2-agonist to Buventol Easyhaler.\n* Both groups will report symptoms (ACQ) monthly and in connection to asthma events via an ePRO system (ViedocMe, PCG). Active group will report NO values on a weekly basis via the same system.\n\nThere will be a follow-up clinic visit 3 at 6 months with exhaled NO measurement (blinded in control group) and limited set of questionnaires. A second follow-up visit 4 at 12 months with exhaled NO, spirometry, full set of questionnaires and blood sample will be made."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Asthma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "SOC",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 142,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Budesonide",
+          "type": "OTHER",
+          "description": "Asthma treated patient with Budesonide for 1 year, 4 different dosage according to measurement of exhaled NO done with NIOX MINO.",
+          "interventionNames": [
+            "Device: NIOX MINO"
+          ]
+        },
+        {
+          "label": "Standard of care",
+          "type": "NO_INTERVENTION",
+          "description": "Asthma treated patient with standard of care during 1 year. Exhaled NO measurement will be done 4 times/year, and compared afterwards with the Budesonide group."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "NIOX MINO",
+          "description": "Active group (Budesonide) will be measuring exhaled NO at least 3 times/week at home to control their Asthma treatment via a algorithm schedule. The control group (Standard of care) will be measuring exhaled NO 4 times/year at study site.",
+          "armGroupLabels": [
+            "Budesonide"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Asthma symptoms in correlation to grade of inflammation in airways",
+          "description": "To determine if ICS treatment guided by daily FENO measurement with a device \"NIOX MINO\" at home will improve asthma symptom control compared to usual care asthma management",
+          "timeFrame": "Up to 1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18, ≤64 years\n* Physician-diagnosis of asthma\n* Regular inhaled budesonide (Giona Easyhaler, Pulmicort Turbuhaler, Novopulmon Novolizer or Symbicort Turbuhaler) treatment since at least 6 months\n* Verified allergy to at least one airborne perennial allergen after objective testing (ImmunoCAP Rapid Asthma/Rhinitis Adult)\n* ACQ \\>1.0\n* Can read and understand the Swedish language\n* Written informed consent signed\n\nExclusion Criteria:\n\n* Regular tobacco use within past 6 months\n* ≥10 pack-years smoking history\n* Keeping a furred pet at home\n* Treatment with Singulair\n* \\>4 prednisolone courses last 12 months\n* Ongoing pregnancy or lactation\n* Participation in another clinical trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "64 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Kjell Alving, Dr",
+          "affiliation": "Aerocrine AB",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Lungkliniken, Universitetssjukhuset i Uppsala",
+          "city": "Uppsala",
+          "zip": "751 85",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 59.85882,
+            "lon": 17.63889
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001249",
+          "term": "Asthma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

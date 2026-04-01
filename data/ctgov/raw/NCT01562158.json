@@ -1,0 +1,716 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01562158",
+      "orgStudyIdInfo": {
+        "id": "F7BMT-1360"
+      },
+      "organization": {
+        "fullName": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Efficacy and Safety of Activated Recombinant Human Factor VII in Treatment of Bleeding in Patients Following Allogeneic Stem Cell Transplantation",
+      "officialTitle": "A Multi-centre, Randomised, Double-blind, Parallel Groups, Placebocontrolled Trial on Efficacy and Safety of Activated Recombinant Factor VII (rFVIIa/NovoSeven®) in Treatment of Bleeding in Patients Following Stem Cell Transplantation (SCT)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2001-04"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2003-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2003-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-03-22",
+      "studyFirstSubmitQcDate": "2012-03-22",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-23",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-01-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-01-11",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novo Nordisk A/S",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is conducted in Asia, Europe and Oceania. The aim of this trial is to evaluate the efficacy of placebo and activated recombinant human factor VII in patients having undergone allogeneic or autologous stem cell transplantation."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acquired Bleeding Disorder",
+        "Bleeding During/Following Surgery"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Procedure: standard therapy",
+            "Drug: placebo"
+          ]
+        },
+        {
+          "label": "Low dose",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Procedure: standard therapy",
+            "Drug: activated recombinant human factor VII"
+          ]
+        },
+        {
+          "label": "Medium dose",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Procedure: standard therapy",
+            "Drug: activated recombinant human factor VII"
+          ]
+        },
+        {
+          "label": "High dose",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Procedure: standard therapy",
+            "Drug: activated recombinant human factor VII"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "standard therapy",
+          "description": "Standard treatment of bleeding",
+          "armGroupLabels": [
+            "High dose",
+            "Low dose",
+            "Medium dose",
+            "Placebo"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "activated recombinant human factor VII",
+          "description": "Two days repeated treatment regimen - low dose administered i.v. (into the vein)",
+          "armGroupLabels": [
+            "Low dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "activated recombinant human factor VII",
+          "description": "Two days repeated treatment regimen - medium dose administered i.v. (into the vein)",
+          "armGroupLabels": [
+            "Medium dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "activated recombinant human factor VII",
+          "description": "Two days repeated treatment regimen - high dose administered i.v. (into the vein)",
+          "armGroupLabels": [
+            "High dose"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "Placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Effect on bleeding, defined as change in bleeding score"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Transfusion requirements"
+        },
+        {
+          "measure": "Bleeding evaluation"
+        },
+        {
+          "measure": "Adverse events"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who have undergone allogeneic or autologous stem cell transplantation\n\nExclusion Criteria:\n\n* Known or suspected allergy to trial product\n* Participation in other trials with unapproved drugs or trials with equal or similar objective",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Global Clinical Registry (GCR, 1452)",
+          "affiliation": "Novo Nordisk A/S",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "zip": "27599-7035",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Herston",
+          "zip": "4029",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.44453,
+            "lon": 153.01852
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Parkville",
+          "zip": "3050",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.78333,
+            "lon": 144.95
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Westmead",
+          "zip": "2145",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.80383,
+            "lon": 150.98768
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Vienna",
+          "zip": "A -1090",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Copenhagen",
+          "zip": "2100",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Helsinki",
+          "zip": "00029",
+          "country": "Finland",
+          "geoPoint": {
+            "lat": 60.16952,
+            "lon": 24.93545
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Besançon",
+          "zip": "25030",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Lille",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Tours",
+          "zip": "37044",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Cologne",
+          "zip": "50924",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Dresden",
+          "zip": "01307",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.05089,
+            "lon": 13.73832
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Hamburg",
+          "zip": "20246",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Hanover",
+          "zip": "30625",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.37052,
+            "lon": 9.73322
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Idar-Oberstein",
+          "zip": "55743",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.71443,
+            "lon": 7.30776
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "München",
+          "zip": "81377",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Regensburg",
+          "zip": "93042",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.01513,
+            "lon": 12.10161
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Tübingen",
+          "zip": "72076",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.52266,
+            "lon": 9.05222
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Wiesbaden",
+          "zip": "65191",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.08601,
+            "lon": 8.24435
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Haifa",
+          "zip": "31096",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Jerusalem",
+          "zip": "91120",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Florence",
+          "zip": "50134",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Genova",
+          "zip": "16132",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.21604,
+            "lon": 11.87211
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Pesaro",
+          "zip": "61100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.90921,
+            "lon": 12.9164
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Rome",
+          "zip": "00144",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Udine",
+          "zip": "33100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 46.0693,
+            "lon": 13.23715
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Gdansk",
+          "zip": "80-952",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Katowice",
+          "zip": "40-029",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 50.2597,
+            "lon": 19.02173
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Poznan",
+          "zip": "60-569",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Warsaw",
+          "zip": "00-909",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Warsaw",
+          "zip": "02-097",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Wroclaw",
+          "zip": "50-345",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Wroclaw",
+          "zip": "53-439",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Singapore",
+          "zip": "169608",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Barcelona",
+          "zip": "08036",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Santander",
+          "zip": "39008",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.46589,
+            "lon": -3.80493
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Valencia",
+          "zip": "46026",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Gothenburg",
+          "zip": "413 45",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 57.70716,
+            "lon": 11.96679
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Stockholm",
+          "zip": "141 86",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 59.32938,
+            "lon": 18.06871
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Uppsala",
+          "zip": "751 85",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 59.85882,
+            "lon": 17.63889
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Basel",
+          "zip": "4031",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.55839,
+            "lon": 7.57327
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Zurich",
+          "zip": "8091",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Bangkok",
+          "zip": "10330",
+          "country": "Thailand",
+          "geoPoint": {
+            "lat": 13.75398,
+            "lon": 100.50144
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "geoPoint": {
+            "lat": 13.75398,
+            "lon": 100.50144
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "London",
+          "zip": "W12 OHS",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Novo Nordisk Investigational Site",
+          "city": "Manchester",
+          "zip": "M20 4BX",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "16102099",
+          "type": "RESULT",
+          "citation": "Pihusch M, Bacigalupo A, Szer J, von Depka Prondzinski M, Gaspar-Blaudschun B, Hyveled L, Brenner B; F7BMT-1360 Trial Investigators. Recombinant activated factor VII in treatment of bleeding complications following hematopoietic stem cell transplantation. J Thromb Haemost. 2005 Sep;3(9):1935-44. doi: 10.1111/j.1538-7836.2005.01523.x."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Clinical Trials at Novo Nordisk",
+          "url": "http://novonordisk-trials.com"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D059039",
+          "term": "Standard of Care"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019984",
+          "term": "Quality Indicators, Health Care"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D006298",
+          "term": "Health Services Administration"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

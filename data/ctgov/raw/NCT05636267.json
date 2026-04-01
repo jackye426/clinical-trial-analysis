@@ -1,0 +1,319 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05636267",
+      "orgStudyIdInfo": {
+        "id": "AK119-201"
+      },
+      "organization": {
+        "fullName": "Akeso",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of AK119 and AK112 With or Without Chemotherapy for NSCLC Patients",
+      "officialTitle": "A Multicenter, Open-Label, Phase Ib/II Study of AK119 and AK112 With or Without Chemotherapy in Patients With EGFR-mutant Locally Advanced or Metastatic Non-squamous Non-small Cell Lung Cancer Who Have Failed to Epidermal Growth Factor Receptor Tyrosine Kinase Inhibitor (EGFR-TKI) Treatment"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to sponsor strategic development reprioritization.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-02-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-02-24",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-04-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-11-09",
+      "studyFirstSubmitQcDate": "2022-11-23",
+      "studyFirstPostDateStruct": {
+        "date": "2022-12-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Akeso",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase Ib/II study to evaluate the safety, tolerability, pharmacokinetics, and anti-tumor activity of AK119 and AK112 With or Without Chemotherapy for NSCLC patients."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "NSCLC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "AK119 + AK112",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive AK119 plus AK112 via intravenously (IV) Q3W, up to 2 years.",
+          "interventionNames": [
+            "Drug: AK119",
+            "Drug: AK112"
+          ]
+        },
+        {
+          "label": "AK119 + AK112 + Pemetrexed + Carboplatin",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive AK119 and AK112 plus pemetrexed and carboplatin via intravenously (IV) Q3W, up to 4 cycles. Afterward, AK119 and AK112 plus pemetrexed will continue to be treated up to 2 years.",
+          "interventionNames": [
+            "Drug: AK119",
+            "Drug: AK112",
+            "Drug: Pemetrexed",
+            "Drug: Carboplatin"
+          ]
+        },
+        {
+          "label": "AK112",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will receive AK112 monotherapy via intravenously (IV) Q3W, up to 2 years.",
+          "interventionNames": [
+            "Drug: AK112"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AK119",
+          "description": "AK119 IV every 3 weeks.",
+          "armGroupLabels": [
+            "AK119 + AK112",
+            "AK119 + AK112 + Pemetrexed + Carboplatin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "AK112",
+          "description": "AK112 IV every 3 weeks.",
+          "armGroupLabels": [
+            "AK112",
+            "AK119 + AK112",
+            "AK119 + AK112 + Pemetrexed + Carboplatin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed",
+          "description": "Pemetrexed IV every 3 weeks.",
+          "armGroupLabels": [
+            "AK119 + AK112 + Pemetrexed + Carboplatin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Carboplatin",
+          "description": "Carboplatin IV every 3 weeks.",
+          "armGroupLabels": [
+            "AK119 + AK112 + Pemetrexed + Carboplatin"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of subjects with dose limiting toxicities (DLTs)",
+          "description": "DLTs will be assessed during the first 3 weeks of treatment. DLTs are defined as toxicities that meet pre-defined severity criteria, and assessed as having a suspected relationship to study drug, and unrelated to disease, disease progression, inter-current illness, or concomitant medications that occurs within the DLT observation period.",
+          "timeFrame": "During the first 3 weeks"
+        },
+        {
+          "measure": "Number of subjects with adverse events (AEs)",
+          "description": "AE refers to any untoward medical occurrence or deterioration of existing medical event after the subject signed the ICF, whether or not considered related to the study treatment.",
+          "timeFrame": "From the time of informed consent signed through 90 days after the last dose of study drug"
+        },
+        {
+          "measure": "Objective response rate (ORR)",
+          "description": "ORR is defined as the proportion of subjects with confirmed CR or confirmed PR.",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS)",
+          "description": "PFS is defined as the time from the start of treatment until the first documentation of disease progression or death due to any cause, whichever occurs first (based on RECIST Version 1.1).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Disease control rate (DCR)",
+          "description": "DCR is defined as the proportion of subjects with CR, PR, or SD (based on RECIST Version 1.1).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Duration of response (DoR)",
+          "description": "DoR is defined as the duration from the first documentation of objective response to the first documented disease progression (based on RECIST Version 1.1) or death due to any cause, whichever occurs first.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Time to response (TTR)",
+          "description": "TTR is defined as the time from the start of the treatment to the first objective tumor response observed for patients who achieved CR or PR (based on RECIST Version 1.1).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Overall survival (OS)",
+          "description": "OS defined as the time from the first dose to death from any cause.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Maximum observed concentration (Cmax) of AK119 and AK112",
+          "description": "The PK parameters include serum concentrations of AK119 and AK112 at different timepoints after study drug administration.",
+          "timeFrame": "From first dose of study drug through last dose"
+        },
+        {
+          "measure": "Number of subjects who develop detectable anti-drug antibodies (ADAs)",
+          "description": "The immunogenicity of AK119 and AK112 will be assessed by summarizing the number of subjects who develop detectable antidrug antibodies (ADAs).",
+          "timeFrame": "From first dose of study drug through last dose"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Be able to understand and voluntarily sign the written informed consent, which must be signed before the designated research procedure.\n2. Age ≥ 18 and ≤ 75, male or female.\n3. Local advanced or metastatic non-squamous NSCLC confirmed by histology or cytology according to eighth edition of the TNM classification for lung cancer.\n4. EGFR activating mutation confirmed by tumor histology, cytology or hematology.\n5. Failed to previous EGFR-TKI treatment.\n6. ECOG performance status 0 to1.\n7. Life expectancy ≥3 months.\n8. At least one measurable lesion according to RECIST v1.1.\n9. Adequate organ function.\n\nExclusion Criteria:\n\n1. Histological or cytological pathology confirmed the presence of small cell carcinoma or squamous cell carcinoma.\n2. Have suffered from the second primary active malignant tumor in the past 3 years.\n3. There are other driving gene mutations that can obtain effective treatment.\n4. Receipt of the following treatments or procedures: immunotherapy, including immunocheckpoint inhibitors, immunocheckpoint agonists, immunocellular therapy, and any other treatment targeting tumor immune mechanism; systematic chemotherapy in the advanced stage (IIIB-IV); anti-angiogenesis drugs, except for small molecule anti-angiogenesis drugs with drug withdrawal more than 4 weeks; extensive radiotherapy within 4 weeks; EGFR-TKIs within 2 weeks.\n5. Symptomatic central nervous system metastases.\n6. The toxicity of previous anti-tumor therapy has not been alleviated.\n7. Uncontrolled massive ascites, pleural effusion or pericardial effusion.\n8. Active autoimmune diseases in the past 2 years.\n9. History of interstitial lung disease or noninfectious pneumonitis.\n10. Suffering from clinically significant cardiovascular or cerebrovascular diseases.\n11. History of severe bleeding tendency or coagulation dysfunction.\n12. History of deep vein thrombosis, pulmonary embolism or any other serious thromboembolism in the past 3 months.\n13. Serious infection in the past 4 weeks.\n14. Acute exacerbation of chronic obstructive pulmonary disease or asthma in the past 4 weeks.\n15. History of human immunodeficiency virus (HIV) infection.\n16. History of severe hypersensitivity reactions to other mAbs.\n17. History of organ transplantation.\n18. Any other conditions that, in the opinion of the investigator, may increase the risk when receiving the investigational product.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Yilong Wu, PhD",
+          "affiliation": "Guangdong Provincial People's Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Guangdong Provincial People's Hospital",
+          "city": "Guangzhou",
+          "country": "China",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000068437",
+          "term": "Pemetrexed"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006147",
+          "term": "Guanine"
+        },
+        {
+          "id": "D007042",
+          "term": "Hypoxanthines"
+        },
+        {
+          "id": "D011688",
+          "term": "Purinones"
+        },
+        {
+          "id": "D011687",
+          "term": "Purines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005971",
+          "term": "Glutamates"
+        },
+        {
+          "id": "D024342",
+          "term": "Amino Acids, Acidic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D000600",
+          "term": "Amino Acids, Dicarboxylic"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

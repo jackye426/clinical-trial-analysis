@@ -1,0 +1,291 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02540616",
+      "orgStudyIdInfo": {
+        "id": "2013-006-01"
+      },
+      "organization": {
+        "fullName": "University of Minnesota",
+        "class": "OTHER"
+      },
+      "briefTitle": "Transcranial Electrical Stimulation for Mal de Debarquement Syndrome",
+      "officialTitle": "Transcranial Electrical Stimulation for Mal de Debarquement Syndrome"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-03",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Study hypothesis was faulty",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2022-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2015-09-02",
+      "studyFirstSubmitQcDate": "2015-09-03",
+      "studyFirstPostDateStruct": {
+        "date": "2015-09-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2023-03-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-03-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Minnesota",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this study is to determine whether external neuromodulation using transcranial electrical stimulation (TES) can reduce the perception of self-motion that is experienced by patients with MdDS. Mal de debarquement is translated as the \"sickness of disembarkment,\" and refers to the chronic feeling of rocking dizziness that occurs after exposure to passive motion. A similar form of rocking dizziness can be experienced without a motion trigger in individuals with certain risk factors.\n\nTreatment for MdDS is limited and morbidity is high.The goal of the study is to determine whether TES can suppress the rocking dizziness of MdDS either as a standalone therapy or as an adjunctive therapy to other forms of neuromodulation such as transcranial magnetic stimulation. The investigators will determine the optimal treatment duration and stimulation parameters.",
+      "detailedDescription": "Eligible participants who meet study criteria and pass the safety screen will be invited to participate in the study. If TES is used as add-on treatment to repetitive transcranial magnetic stimulation (rTMS), the training for TES application will be done on-site. However, in a portion of the study that does not involve rTMS, remote training will be performed via a webcam provided that a suitable \"Study Buddy\" is available to assist the participant.\n\nParticipants will maintain web-based diaries of their symptoms for up to four weeks prior to treatment with TES. Before the actual treatment sessions are started, the subjects will complete baseline questionnaires online which will be repeated once a week for up to 12 weeks. Over the course of the study, the subjects will also keep a daily log of their sessions such as how many sessions they performed, for how long, and whether they had any side effects with each session.\n\nThe studies will include a sham arm, allocated at a ratio of 1:1. On-site studies will involve the application of EEG, MRI, balance, cognitive, and visual/auditory stimulation tests."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Mal de Debarquement Syndrome"
+      ],
+      "keywords": [
+        "MdDS",
+        "TES",
+        "TMS"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "interventionModelDescription": "Participants will be randomized to a real vs a sham stimulation arm. The sham arm will be offered real treatment after unblinding.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Transcranial Electrical Stimulation-Real",
+          "type": "EXPERIMENTAL",
+          "description": "The participant will perform real TES. The forms of TES used in this study will include transcranial direct current stimulation (tDCS), transcranial alternating current stimulation (tACS), or transcranial random noise stimulation (tRNS). Each stimulation session will last for 20-minutes.",
+          "interventionNames": [
+            "Device: Transcranial Electrical Stimulation"
+          ]
+        },
+        {
+          "label": "Transcranial Electrical Stimulation-Sham",
+          "type": "SHAM_COMPARATOR",
+          "description": "The participant will perform sham TES for 20-minutes. The form of sham TES will depend on the active arm, e.g. if tACS is on the active arm, then the sham tACS will be a different frequency of stimulation. If tDCS is the active arm, then a short ramp up of tDCS followed by a ramp down (about 60-seconds) will be used as the sham arm.",
+          "interventionNames": [
+            "Device: Transcranial Electrical Stimulation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Transcranial Electrical Stimulation",
+          "description": "A form of external neuromodulation using electrodes on the surface of the head. We will be using the TCT tDCS device (www.trans.cranial.com) or devices constructed by our research group or collaborators.",
+          "armGroupLabels": [
+            "Transcranial Electrical Stimulation-Real",
+            "Transcranial Electrical Stimulation-Sham"
+          ],
+          "otherNames": [
+            "Transcranial Direct Current Stimulation (tDCS)",
+            "Transcranial Alternating Current Stimulation (tACS)",
+            "Transcranial Random Noise Stimulation (tRNS)",
+            "Sham Transcranial Stimulation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dizziness Handicap Inventory",
+          "description": "This is a well validated 100 point self-reported scale with Functional, Physical, and Emotional components.",
+          "timeFrame": "10 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Mal de Debarquement Balance Rating Scale",
+          "description": "This is a 10 point self-reported scale that assesses the severity of rocking dizziness and its effect on balance function.",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Hospital Anxiety and Depression Scale",
+          "description": "This is a well validated 42 point self-reported scale of anxiety and dizziness.",
+          "timeFrame": "10 years"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "SF-12",
+          "description": "Well established Quality of Life Scale",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Motion Sickness Susceptibility Scale",
+          "description": "Measures motion sickness susceptibility before and after age 12",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Neo-Five Factor Inventory",
+          "description": "Quantifies the five major personality traits",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Empathy Quotient",
+          "description": "40 item online or 20 item abbreviated scale to determine strength of empathic traits",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Functional Activities Scale",
+          "description": "Measures comfort with doing some basic activities of daily living",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Memory Questionnaire",
+          "description": "Measures subjective impressions of prospective and retrospective memory",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Multidimensional Fatigue Inventory",
+          "description": "Measures general, physical, and mental fatigue",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Edinburgh Handedness Scale",
+          "description": "Standard measure of handedness",
+          "timeFrame": "10 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥18 years old\n2. Willing and capable of interacting with the informed consent process\n3. Primary disorder being a persistent perception of motion with no other cause determined after a careful interview.\n4. Able to identity a study buddy and provide contact information\n\nExclusion Criteria:\n\n1. Subjects who cannot comply with study conditions.\n2. Active psychiatric condition such as mania or psychosis\n3. Unstable medical condition\n4. Implanted metal in the head or neck (metal or shrapnel, deep brain stimulators, aneurysm clips, cochlear stimulators, retinal implants, etc). Dental fillings are acceptable.\n5. Any active skin disorder that affects skin integrity of the scalp.\n6. Pregnant",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Yoon-Hee Cha, MD",
+          "affiliation": "University of Minnesota",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Minnesota",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55414",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "35120184",
+          "type": "DERIVED",
+          "citation": "Cha YH, Gleghorn D, Doudican BC. Double-blind randomized N-of-1 trial of transcranial alternating current stimulation for mal de debarquement syndrome. PLoS One. 2022 Feb 4;17(2):e0263558. doi: 10.1371/journal.pone.0263558. eCollection 2022."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "Anonymized data will be shared once recruitment is sufficient to prevent the inadvertent identification of participants by demographic or clinical characteristics"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C537840",
+          "term": "Mal de debarquement"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D065908",
+          "term": "Transcranial Direct Current Stimulation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004599",
+          "term": "Electric Stimulation Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D003295",
+          "term": "Convulsive Therapy"
+        },
+        {
+          "id": "D013000",
+          "term": "Psychiatric Somatic Therapies"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        },
+        {
+          "id": "D004597",
+          "term": "Electroshock"
+        },
+        {
+          "id": "D011580",
+          "term": "Psychological Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

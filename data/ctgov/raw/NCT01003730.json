@@ -1,0 +1,224 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01003730",
+      "orgStudyIdInfo": {
+        "id": "0120080132"
+      },
+      "organization": {
+        "fullName": "Rutgers, The State University of New Jersey",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Effects of Different Ventilator Strategies on Inflammation and Injury in Normal Lungs",
+      "officialTitle": "The Effects of Different Ventilator Strategies on Inflammation and Injury in Normal Lungs"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "PI has left the UMDNJ but may resume the study in her new place of employment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2009-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-10-21",
+      "studyFirstSubmitQcDate": "2009-10-28",
+      "studyFirstPostDateStruct": {
+        "date": "2009-10-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-05-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-05-05",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Medicine and Dentistry of New Jersey",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This research is being done to determine if there is a way the investigators can improve the techniques that they use to assist patients with their breathing during surgery. The majority of surgeries require patients to concurrently undergo general anesthesia. This usually includes a breathing tube and a machine that breathes for the patient during the duration of the surgery. The doctors would like to investigate the effects of this type of anesthesia to healthy adult patients and whether they can improve the way they give general anesthesia to patients. The investigators plan to ask approximately 200 patients to participate. If the patients decide to participate in the study,some additions will be made to the standard anesthetic care they receive. The patients will additionally be monitored for adequate oxygenation in their blood as well as level of inflammation in their blood and lungs. The patients' breathing tube will be bathed with warm normal saline and suctioned twice during the operation. When these procedures are done the patients will be asleep and not be aware of what is happening.",
+      "detailedDescription": "The ability to provide mechanical ventilation that will not injure and may protect normal lungs during major surgical procedures of long duration may improve postoperative outcomes and decrease morbidity and mortality. The aim of the current study was to identify ventilator strategies that are less damaging to normal lungs. The investigators plan to compare three ventilation strategies commonly utilized in the operating room in normal lungs. One group will be ventilated with high tidal volume (15 mL/kg PBW) and low PEEP (3 cm H2O), another group ventilated with low tidal volume (6 mL/kg PBW) and low PEEP (3 cm H2O) and the final group ventilated with low tidal volume (6 mL/kg PBW) and high PEEP (10 cm H2O). This study will show the effects of these commonly used methods of ventilation on pulmonary mechanics, systemic and pulmonary inflammatory markers and outcomes in patients with normal lungs undergoing surgery of long duration."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Respiratory Distress Syndrome"
+      ],
+      "keywords": [
+        "Intraoperative protective ventilation strategies"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "High tidal volume (15mL/kg PBW0 with low PEEP (3cm H2O",
+          "interventionNames": [
+            "Other: Ventilator settings"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Low tidal volume (6mL/kg PBW) and high PEEP (3cm H2O)",
+          "interventionNames": [
+            "Other: Ventilator settings"
+          ]
+        },
+        {
+          "label": "3",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "low tidal volume (6mL/kg PBW) and high PEEP (10cm H2O)",
+          "interventionNames": [
+            "Other: Ventilator settings"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Ventilator settings",
+          "description": "Active Comparison of three different parameters of ventilator settings. Results of arterial blood gases and cytokine levels.",
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "cytokine levels in serum and bronchial aspirate",
+          "timeFrame": "during the operative procedure"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "arterial blood gases",
+          "timeFrame": "during the operative procedure"
+        },
+        {
+          "measure": "subject post-operative outcome:mortality, pulmonary complications, major cardiac morbidity, LOS, readmission",
+          "timeFrame": "wothin 30 days of surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Elective surgery under general anesthesia expected to take 4 hours or more positioned supine for surgery\n\nExclusion Criteria:\n\n* Subjects who have HIV or who have had Radiation or chemotherapy for cancer\n* Subjects undergoing surgery on chest or lings\n* Subjects who have obstructive sleep apnea (OSA), asthma, tuberculosis, chronic obstructive pulmonary disease",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Ellise Delphin, MD",
+          "affiliation": "Rutgers, The State University of New Jersey",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "UMDNJ/University Hospital",
+          "city": "Newark",
+          "state": "New Jersey",
+          "zip": "07101",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.73566,
+            "lon": -74.17237
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "11149435",
+          "type": "BACKGROUND",
+          "citation": "Wrigge H, Zinserling J, Stuber F, von Spiegel T, Hering R, Wetegrove S, Hoeft A, Putensen C. Effects of mechanical ventilation on release of cytokines into systemic circulation in patients with normal pulmonary function. Anesthesiology. 2000 Dec;93(6):1413-7. doi: 10.1097/00000542-200012000-00012."
+        },
+        {
+          "pmid": "16132888",
+          "type": "BACKGROUND",
+          "citation": "Wrigge H, Uhlig U, Baumgarten G, Menzenbach J, Zinserling J, Ernst M, Dromann D, Welz A, Uhlig S, Putensen C. Mechanical ventilation strategies and inflammatory responses to cardiac surgery: a prospective randomized clinical trial. Intensive Care Med. 2005 Oct;31(10):1379-87. doi: 10.1007/s00134-005-2767-1. Epub 2005 Aug 17."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012128",
+          "term": "Respiratory Distress Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

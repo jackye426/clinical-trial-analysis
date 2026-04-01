@@ -1,0 +1,638 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03100253",
+      "orgStudyIdInfo": {
+        "id": "IRFMN-RA-6453"
+      },
+      "organization": {
+        "fullName": "Mario Negri Institute for Pharmacological Research",
+        "class": "OTHER"
+      },
+      "briefTitle": "Rheumatoid Arthritis Treatment After First Anti-TNF INvestiGation",
+      "officialTitle": "Open-label, Randomized Controlled Trial Comparing Tocilizumab to Anti-TNF Treatment and Discovery of Biomarkers for Treatment Selection in Rheumatoid Arthritis Patients With Inadequate Response to a First Anti-TNF",
+      "acronym": "RAFTING"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow recrutiment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-03-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-12-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-03-17",
+      "studyFirstSubmitQcDate": "2017-04-03",
+      "studyFirstPostDateStruct": {
+        "date": "2017-04-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-09-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-09-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Mario Negri Institute for Pharmacological Research",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To compare the efficacy of switching to a different molecular target (from TNF to IL6) versus cycling to a second TNF inhibitor in patients with active RA, who have not adequately responded to a previous treatment with a first anti-TNF.",
+      "detailedDescription": "New drugs for the treatment of rheumatoid arthritis (RA) with action on specific molecular target (e.g. anti-TNF) have improved the prognosis of patients with an inadequate response to conventional therapy such as methotrexate (MTX).\n\nHowever, approximately 50% of patients treated with first-line anti-TNF discontinue treatment after two years due to ineffectiveness or adverse events. The second line treatment involves the use of another anti-TNF drug or switching to a different molecular target (anti-IL6, -CD20 or CTLA-4-Ig) in combination with MTX."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "keywords": [
+        "Rheumatoid Arthritis",
+        "Tocilizumab",
+        "anti-TNF treatment"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 208,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "\"Switching\" strategy",
+          "type": "EXPERIMENTAL",
+          "description": "Tocilizumab \\[RoActemra®\\] \\[ATC: L04AC07\\] 8 mg/kg i.v. every 4 weeks OR 162 mg s.c every seven days",
+          "interventionNames": [
+            "Drug: Tocilizumab"
+          ]
+        },
+        {
+          "label": "\"Cycling\" strategy",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "1. Etanercept if initial failure to monoclonal antibodies: infliximab, adalimumab, golimumab or certolizumab OR\n2. Infliximab, adalimumab, golimumab or certolizumab if initial failure to the receptor fusion protein, etanercept.",
+          "interventionNames": [
+            "Drug: Etanercept",
+            "Drug: Infliximab",
+            "Drug: Adalimumab",
+            "Drug: Golimumab",
+            "Drug: Certolizumab Pegol"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tocilizumab",
+          "description": "8 mg/kg i.v. every 4 weeks OR 162 mg s.c every seven days",
+          "armGroupLabels": [
+            "\"Switching\" strategy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Etanercept",
+          "description": "a. Etanercept if initial failure to monoclonal antibodies: infliximab, adalimumab, golimumab or certolizumab",
+          "armGroupLabels": [
+            "\"Cycling\" strategy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Infliximab",
+          "description": "infliximab if initial failure to the receptor fusion protein, etanercept.",
+          "armGroupLabels": [
+            "\"Cycling\" strategy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Adalimumab",
+          "description": "adalimumab if initial failure to the receptor fusion protein, etanercept.",
+          "armGroupLabels": [
+            "\"Cycling\" strategy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Golimumab",
+          "description": "golimumab if initial failure to the receptor fusion protein, etanercept.",
+          "armGroupLabels": [
+            "\"Cycling\" strategy"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Certolizumab Pegol",
+          "description": "Certolizumab Pegol if initial failure to the receptor fusion protein, etanercept.",
+          "armGroupLabels": [
+            "\"Cycling\" strategy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of patients with good EULAR",
+          "description": "the proportion of patients with good EULAR response",
+          "timeFrame": "24 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Proportion of patients with a good/moderate EULAR",
+          "description": "Proportion of patients with a good/moderate EULAR response",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Proportion of patients with a good/moderate EULAR",
+          "description": "Proportion of patients with a good/moderate EULAR response",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Proportion of patients with ACR20/50/70 response",
+          "description": "Proportion of patients with ACR20/50/70 response",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Proportion of patients with ACR20/50/70 response",
+          "description": "Proportion of patients with ACR20/50/70 response",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "description": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "description": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "timeFrame": "48 weeks"
+        },
+        {
+          "measure": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "description": "Proportion of patients with a remission according to DAS28/SDAI/CDAI",
+          "timeFrame": "96 weeks"
+        },
+        {
+          "measure": "Van Der Heijde Modified Total Sharp Score [X-ray score]",
+          "description": "Van Der Heijde Modified Total Sharp Score \\[X-ray score\\]",
+          "timeFrame": "48 weeks"
+        },
+        {
+          "measure": "Van Der Heijde Modified Total Sharp Score [X-ray score]",
+          "description": "Van Der Heijde Modified Total Sharp Score \\[X-ray score\\]",
+          "timeFrame": "96 weeks"
+        },
+        {
+          "measure": "Health Assessment Questionnaire (HAQ) score",
+          "description": "Health Assessment Questionnaire (HAQ) score",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Health Assessment Questionnaire (HAQ) score",
+          "description": "Health Assessment Questionnaire (HAQ) score",
+          "timeFrame": "48 weeks"
+        },
+        {
+          "measure": "Health Assessment Questionnaire (HAQ) score",
+          "description": "Health Assessment Questionnaire (HAQ) score",
+          "timeFrame": "96 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18 years at the time of signing the informed consent form and either male or female.\n* Diagnosis of RA according to the 1987 ACR classification criteria OR 2010 ACR/EULAR classification criteria at least 6 months prior to screening.\n* Patients with persistent RA disease activity whilst being treated with an initial TNFi agent on a background MTX up to 20-25 mg/week for at least 12 weeks defined according to SIR and EULAR guidelines as: primary non-response: failing to improve DAS28 by ≥ 1.2 or failing to achieve DAS28 ≤ 3.2 within the first three to six months of starting the initial TNFi; secondary non-response: determined by physician decision with evidence of flare and deterioration in DAS28 of ≥ 1.2.\n* Methotrexate (MTX) dose stable for 28 days prior to screening.\n* Patients on NSAIDs and / or corticosteroids must remain on an unchanged regimen for at least 28 days prior to study drug administration.\n* The patient must be able to comply with the study visit schedule and other protocol requirements.\n* The patient understands the purpose of the study and is able and willing to sign the informed consent form, according to ICH/GCP.\n* Signed written informed consent for biological analysis.\n* Female patients with reproductive potential must have a negative serum pregnancy test within 7 days prior to start of trial. Women of childbearing potential and male patients must be willing to practice acceptable methods of contraception during treatment and for 6 months (female patients) and 3 months (male patients) after discontinuation of treatment.\n\nExclusion Criteria:\n\n* Patients who have previously received more than 1 TNFi drug OR any other biological therapy.\n* Patients with inflammatory joint disease of different origin or any arthritis with onset prior to 16 years of age.\n* Patients taking any disease-modifying antirheumatic drug (DMARDs) (e.g. all except methotrexate). Discontinuation must occur at least 28 days prior to study treatment start.\n* History or presence of other disease, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of an investigational drug.\n* Known hypersensitivity to any active substance or excipients of study drug.\n* Pregnancy or breast feeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mauro Galeazzi",
+          "affiliation": "Azienda Ospedaliera Universitaria Senese Policlinico Santa Maria alle Scotte",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Azienda Consorziale Ospedaliera Policlinico",
+          "city": "Bari",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.12066,
+            "lon": 16.86982
+          }
+        },
+        {
+          "facility": "Azienda Socio Sanitaria Territoriale - Papa Giovanni XXIII",
+          "city": "Bergamo",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.69601,
+            "lon": 9.66721
+          }
+        },
+        {
+          "facility": "Policlinico Sant'Orsola Malpighi",
+          "city": "Bologna",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.49381,
+            "lon": 11.33875
+          }
+        },
+        {
+          "facility": "Ospedale Centrale di Bolzano",
+          "city": "Bolzano",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 46.49067,
+            "lon": 11.33982
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Policlinico Vittorio Emanuele",
+          "city": "Catania",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera-Universitaria S.Anna c/o Nuovo Arcispedale S. Anna",
+          "city": "Cona",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.80583,
+            "lon": 11.7069
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Santa Croce e Carle",
+          "city": "Cuneo",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.39071,
+            "lon": 7.54828
+          }
+        },
+        {
+          "facility": "Università di Firenze",
+          "city": "Florence",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Di Messina",
+          "city": "Messina",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 38.19394,
+            "lon": 15.55256
+          }
+        },
+        {
+          "facility": "Istituto Ortopedico Gaetano Pini",
+          "city": "Milan",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Policlinico di Modena",
+          "city": "Modena",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.64783,
+            "lon": 10.92539
+          }
+        },
+        {
+          "facility": "Policlinico Universitario Monserrato",
+          "city": "Monserrato",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 39.25642,
+            "lon": 9.1444
+          }
+        },
+        {
+          "facility": "Asl Napoli 1 centro",
+          "city": "Naples",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "facility": "Ospedale Maggiore di Parma",
+          "city": "Parma",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.79935,
+            "lon": 10.32618
+          }
+        },
+        {
+          "facility": "Fondazione IRCCS Policlinico San Matteo",
+          "city": "Pavia",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.19205,
+            "lon": 9.15917
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera San Camillo Forlanini",
+          "city": "Roma",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "city": "Rozzano",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          }
+        },
+        {
+          "facility": "Ospedale SS Annunziata",
+          "city": "Sassari",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 40.72586,
+            "lon": 8.55552
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Città della Salute e della Scienza",
+          "city": "Torino",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.88856,
+            "lon": 11.99138
+          }
+        },
+        {
+          "facility": "Ospedale Santa Chiara",
+          "city": "Trento",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 46.06787,
+            "lon": 11.12108
+          }
+        },
+        {
+          "facility": "Azienda Sanitaria Universitaria Integrata di Udine Sanata Maria della Misericordia",
+          "city": "Udine",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 46.0693,
+            "lon": 13.23715
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliera Universitaria Integrata Verona - Policlinico GB Rossi",
+          "city": "Verona",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.43854,
+            "lon": 10.9938
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001172",
+          "term": "Arthritis, Rheumatoid"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001168",
+          "term": "Arthritis"
+        },
+        {
+          "id": "D007592",
+          "term": "Joint Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D012216",
+          "term": "Rheumatic Diseases"
+        },
+        {
+          "id": "D003240",
+          "term": "Connective Tissue Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C502936",
+          "term": "tocilizumab"
+        },
+        {
+          "id": "D000068800",
+          "term": "Etanercept"
+        },
+        {
+          "id": "D000069285",
+          "term": "Infliximab"
+        },
+        {
+          "id": "D000068879",
+          "term": "Adalimumab"
+        },
+        {
+          "id": "C529000",
+          "term": "golimumab"
+        },
+        {
+          "id": "D000068582",
+          "term": "Certolizumab Pegol"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007141",
+          "term": "Immunoglobulin Fc Fragments"
+        },
+        {
+          "id": "D007128",
+          "term": "Immunoglobulin Fragments"
+        },
+        {
+          "id": "D010446",
+          "term": "Peptide Fragments"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D007127",
+          "term": "Immunoglobulin Constant Regions"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D018124",
+          "term": "Receptors, Tumor Necrosis Factor"
+        },
+        {
+          "id": "D018121",
+          "term": "Receptors, Cytokine"
+        },
+        {
+          "id": "D011971",
+          "term": "Receptors, Immunologic"
+        },
+        {
+          "id": "D011956",
+          "term": "Receptors, Cell Surface"
+        },
+        {
+          "id": "D008565",
+          "term": "Membrane Proteins"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D011092",
+          "term": "Polyethylene Glycols"
+        },
+        {
+          "id": "D011108",
+          "term": "Polymers"
+        },
+        {
+          "id": "D046911",
+          "term": "Macromolecular Substances"
+        },
+        {
+          "id": "D007140",
+          "term": "Immunoglobulin Fab Fragments"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

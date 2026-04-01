@@ -1,0 +1,956 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05473715",
+      "orgStudyIdInfo": {
+        "id": "21912"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2022-000690-73",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Bayer",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study to Learn How Well Aflibercept Injected Into the Eye Works and How Safe it is When Given in Customized Treatment Intervals in Patients With an Eye Disease Called Neovascular Age-related Macular Degeneration After Start of Treatment",
+      "officialTitle": "A Parallel-group Phase 4, Open-label, Two-arm Study to Assess the Safety and Efficacy of Intravitreal (IVT) Aflibercept With Proactive Customized Treatment Intervals in Patients ≥50 Years of Age With No Fluid Due to Choroidal Neovascularization (CNV) Lesions Secondary to Neovascular (Wet) Age-related Macular Degeneration (nAMD) Following Treatment Initiation With Aflibercept",
+      "acronym": "XPAND"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study terminated due to administrative reasons not related to efficacy or safety.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-04-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-07-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-07-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-07-22",
+      "studyFirstSubmitQcDate": "2022-07-22",
+      "studyFirstPostDateStruct": {
+        "date": "2022-07-26",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-07-09",
+      "resultsFirstSubmitQcDate": "2024-09-22",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-10-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-09-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-10-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Bayer",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Researchers are looking for a better way to treat people who have neovascular (wet) age-related macular degeneration (nAMD or wet AMD). In people with wet AMD, the body makes too much of a protein called vascular endothelial growth factor (VEGF). This causes too many blood vessels to grow in the area of sharpest vision in the eye, called macula. Fluid buildup due to leakage from these vessels can damage the macula, leading to vision problems such as blurring or a blind spot in the central (straight ahead) vision needed for reading or face recognition or car driving. Wet AMD is common in people aged 50 and older.\n\nThe study treatment intravitreal aflibercept (also called BAY865321) is injected into the eye. It works by blocking the VEGF protein and thus reduces blood vessel growth. It has already been approved for patients with wet AMD to be given as intravitreal injection monthly at start and then every 8 weeks or longer. Repeated injections of aflibercept prevent worsening of vision but place a burden on the patient.\n\nDoctors try to increase the time between injections (treatment interval) in routine clinical practice based on individual patient needs. This is called treat and extend (T\\&E). Treatment intervals are stepwise extended or shortened depending on how the treatment works. This is checked with optical coherence tomography (OCT), an imaging technique used to observe relevant changes in the eye.\n\nThe main purpose of this study is to learn how well aflibercept works if treatment intervals are extended faster (timepoint of extension is the same for both treatments arms), compared to standard T\\&E regimen in people with wet AMD in a preselected patient population with no fluid after treatment initiation.\n\nTo answer this, researchers will assess changes in vision called best corrected visual acuity (BCVA) between study start and after 36 weeks. Changes will then be compared between participants whose treatment intervals were extended early and those on standard T\\&E regimen.\n\nAll participants will receive 2 mg aflibercept as intravitreal injection for up to 52 weeks in intervals of every 4 to 16 weeks.\n\nEach participant will be in the study for up to 56 weeks. During this time 4 visits to the study site are set for all participants. The other visits are set individually. A final phone call is planned 3 days after treatment at the end of study.\n\nDuring the study, the doctors and their study team will:\n\n* check patients' eye health using various eye examination techniques (slit lamp microscopy, OCT, and ophthalmoscopy) that may necessitate eye drops to widen the pupil)\n* measure patients' eye vision (BCVA)\n* do physical examinations\n* check vital signs\n* ask the participants questions about how they are feeling and what adverse events they are having.\n\nAn adverse event is any medical problem that a participant has during a study. Doctors keep track of all adverse events that happen in studies, even if they do not think the adverse events might be related to the study treatments.\n\nIn addition, participants in the fast extension arm will be provided with a home monitoring OCT device."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Neovascular (Wet) Age-related Macular Degeneration"
+      ],
+      "keywords": [
+        "Aflibercept",
+        "Anti-vascular endothelial growth factor",
+        "Treatment interval extension"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Customized treatment interval",
+          "type": "EXPERIMENTAL",
+          "description": "After the initial study injection at baseline, participants will receive their next study injection at Week 16. Participants in this study arm will also be issued a home monitoring device, which will allow for regular OCT monitoring (at least 5 times a week) at home.",
+          "interventionNames": [
+            "Drug: Aflibercept(BAY86-5321, Eylea)"
+          ]
+        },
+        {
+          "label": "Treat and extend (T&E) 2 week adjustment",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants will receive treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria are met.",
+          "interventionNames": [
+            "Drug: Aflibercept(BAY86-5321, Eylea)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Aflibercept(BAY86-5321, Eylea)",
+          "description": "2mg, intravitreal (IVT) injection",
+          "armGroupLabels": [
+            "Customized treatment interval",
+            "Treat and extend (T&E) 2 week adjustment"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in Best-corrected Visual Acuity (BCVA) (Early Treatment Diabetic Retinopathy Study [ETDRS] Letters)",
+          "description": "Visual function was assessed using the ETDRS protocol (Early Treatment Diabetic Retinopathy Study Research Group. 1985). Visual acuity examiners must be certified to ensure consistent measurement of BCVA.",
+          "timeFrame": "Approximately 11 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Intravitreal (IVT) Aflibercept Injections",
+          "description": "Participant took aflibercept on study eye.",
+          "timeFrame": "Approximately 11 weeks"
+        },
+        {
+          "measure": "Number of Patients Achieving Pre-defined Treatment Intervals",
+          "description": "Pre-defined treatment intervals are: ≥4, ≥8, ≥10, ≥12¸ ≥14, and 16 weeks.",
+          "timeFrame": "Approximately 11 weeks"
+        },
+        {
+          "measure": "Change in BCVA (ETDRS Letters)",
+          "description": "Visual function was assessed using the ETDRS protocol (Early Treatment Diabetic Retinopathy Study Research Group. 1985). Visual acuity examiners must be certified to ensure consistent measurement of BCVA.",
+          "timeFrame": "Approximately 11 weeks"
+        },
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Treatment-emergent Serious Adverse Events (TESAEs)",
+          "description": "AEs that occurred or worsened after the first injection of study drug and no later than 30 days after the last injection of study drug was considered as treatment-emergent adverse events (TEAEs).",
+          "timeFrame": "Approximately 11 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent and able to read (or if unable to read due to visual impairment, be read to verbatim by the person administering the informed consent or a family member), understand, and willing to sign the informed consent form (ICF).\n* Men and women ≥50 years of age.\n* At treatment initiation, active macular neovascular lesions secondary to nAMD (Patients with polypoidal choroidal vasculopathy or retinal angiomatous proliferation are eligible to participate in the study, and their condition should be captured in the electronic case report form \\[eCRF\\]).\n* Treatment initiation with 3 × monthly IVT aflibercept injections (Weeks -16, -12, and -8 to planned study baseline visit) resulting in absence of any fluid at week -8.\n* ETDRS BCVA of at least 25 letters (20/320 Snellen equivalent) in the study eye at screening visit.\n* Willing, committed, and able to return for all clinic visits and complete all study-related procedures.\n* Able to use the provided monitoring device and willing to perform 5 × weekly self-assessments in the Investigator's opinion.\n* Women and men of reproductive potential must agree to use adequate contraception when sexually active. This applies for the time period between signing of the ICF and 3 months after the last administration of study drug.\n\nExclusion Criteria:\n\n* Any contraindication to IVT anti-vascular endothelial growth factor (VEGF) treatment or treatment with Eylea® as detailed in the Summary of Product Characteristics (SmPC).\n* Any prior ocular (in the study eye) or systemic treatment (including investigational agents) or surgery for nAMD, except the 3 × monthly IVT aflibercept injections required for treatment initiation and dietary supplements or vitamins.\n* Any presence of intraretinal and subretinal fluid.\n* Any ocular or systemic condition expected to interfere with study outcomes and procedures, including but not limited to:\n\n  * Scar, fibrosis or other lesions (e.g., retinal pigment epithelium \\[RPE\\] tears, macular hole stage 2 or above and others) involving the center of the macula in the study eye.\n  * Clinically relevant opacities or conditions involving the optic media including cataract, corneal dystrophies or s.p. corneal transplant in the study eye.\n  * Uncontrolled glaucoma (defined as IOP ≥25 mm Hg despite treatment with antiglaucoma medication) in the study eye or prior trabeculectomy or other filtration surgery in the study eye.\n  * Intraocular surgery, periocular surgery, or cataract surgery within 90 days before Day 1 in the study eye, except the IVT aflibercept injections required for treatment initiation and any history of vitrectomy, retinal radiation therapy, retinal detachment or treatment or surgery for retinal detachment in the study eye.\n  * Aphakia or pseudophakia with absence of posterior capsule (unless as a result of an yttrium aluminum garnet posterior capsulotomy) in the study eye.\n* Participation as a patient in any clinical study within 12 weeks before screening.\n* Close affiliation with the investigational site; e.g., a close relative of the Investigator, dependent person (e.g., employee or student of the investigational site).\n* Previously screen failed patients for this study.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "50 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Retina Center of Ottawa",
+          "city": "Ottawa",
+          "state": "Ontario",
+          "zip": "K2B7E9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.41117,
+            "lon": -75.69812
+          }
+        },
+        {
+          "facility": "GOGiunta ophtalmologie",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "zip": "J1J 2B8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.40008,
+            "lon": -71.89908
+          }
+        },
+        {
+          "facility": "Bristol Eye Hospital",
+          "city": "Bristol",
+          "zip": "BS12LX",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.45523,
+            "lon": -2.59665
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Click here to find information about studies related to Bayer Healthcare products conducted in Europe",
+          "url": "http://www.clinicaltrialsregister.eu/"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "Availability of this study's data will later be determined according to Bayer's commitment to the EFPIA/PhRMA \"Principles for responsible clinical trial data sharing\". This pertains to scope, timepoint and process of data access. As such, Bayer commits to sharing upon request from qualified researchers patient-level clinical trial data, study-level clinical trial data, and protocols from clinical trials in patients for medicines and indications approved in the US and EU as necessary for conducting legitimate research. This applies to data on new medicines and indications that have been approved by the EU and US regulatory agencies on or after January 01, 2014.\n\nInterested researchers can use www.vivli.org to request access to anonymized patient-level data and supporting documents from clinical studies to conduct research. Information on the Bayer criteria for listing studies and other relevant information is provided in the member section of the portal."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Four participants were screened; 3 were randomized and treated.",
+      "recruitmentDetails": "Study enrolled participants in 2 countries, between 25 Apr 2023 (first participant first visit) and 11 Jul 2023 (termination date).",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Customized Treatment Interval",
+          "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+        },
+        {
+          "id": "FG001",
+          "title": "Standard T&E",
+          "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Trial terminate",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Customized Treatment Interval",
+          "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+        },
+        {
+          "id": "BG001",
+          "title": "Standard T&E",
+          "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "2"
+            },
+            {
+              "groupId": "BG001",
+              "value": "1"
+            },
+            {
+              "groupId": "BG002",
+              "value": "3"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in Best-corrected Visual Acuity (BCVA) (Early Treatment Diabetic Retinopathy Study [ETDRS] Letters)",
+          "description": "Visual function was assessed using the ETDRS protocol (Early Treatment Diabetic Retinopathy Study Research Group. 1985). Visual acuity examiners must be certified to ensure consistent measurement of BCVA.",
+          "populationDescription": "The study was terminated before any participant reached primary completion (Week 36), therefore no analyses were performed.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Approximately 11 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Customized Treatment Interval",
+              "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+            },
+            {
+              "id": "OG001",
+              "title": "Standard T&E",
+              "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Intravitreal (IVT) Aflibercept Injections",
+          "description": "Participant took aflibercept on study eye.",
+          "populationDescription": "The study was terminated before any participant reached either primary completion (Week 36) or study completion (Week 52), therefore no analyses were performed.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Approximately 11 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Customized Treatment Interval",
+              "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+            },
+            {
+              "id": "OG001",
+              "title": "Standard T&E",
+              "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "0 aflibercept injection",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "1 aflibercept injection",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Patients Achieving Pre-defined Treatment Intervals",
+          "description": "Pre-defined treatment intervals are: ≥4, ≥8, ≥10, ≥12¸ ≥14, and 16 weeks.",
+          "populationDescription": "The study was terminated before any participant reached study completion (Week 52), therefore no analyses were performed.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Approximately 11 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Customized Treatment Interval",
+              "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+            },
+            {
+              "id": "OG001",
+              "title": "Standard T&E",
+              "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "2"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "NA",
+                      "comment": "The study was terminated before any participant took the second injection."
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "NA",
+                      "comment": "The study was terminated before any participant took the second injection."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change in BCVA (ETDRS Letters)",
+          "description": "Visual function was assessed using the ETDRS protocol (Early Treatment Diabetic Retinopathy Study Research Group. 1985). Visual acuity examiners must be certified to ensure consistent measurement of BCVA.",
+          "populationDescription": "The study was terminated before any participant reached study completion (Week 52), therefore no analyses were performed.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Approximately 11 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Customized Treatment Interval",
+              "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+            },
+            {
+              "id": "OG001",
+              "title": "Standard T&E",
+              "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Treatment-emergent Serious Adverse Events (TESAEs)",
+          "description": "AEs that occurred or worsened after the first injection of study drug and no later than 30 days after the last injection of study drug was considered as treatment-emergent adverse events (TEAEs).",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Approximately 11 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Customized Treatment Interval",
+              "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home."
+            },
+            {
+              "id": "OG001",
+              "title": "Standard T&E",
+              "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "After the first injection of study drug and no later than 30 days after the last injection of study drug, up to 78 days. Adverse event reporting for the all-cause mortality considers all deaths that occurred at any time during the study before the last contact, up to 78 days.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Customized Treatment Interval",
+          "description": "After the initial study injection at baseline, participants received their next study injection at Week 16. Participants in this study arm were also issued a home monitoring device, which allowed for regular OCT monitoring (at least 5 times a week) at home.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 2,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 2,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 2
+        },
+        {
+          "id": "EG001",
+          "title": "Standard T&E",
+          "description": "Participants received treatment in intervals maintained (8 weeks) or adjusted in 2 weeks increments each time (up to a maximum of 16 weeks and minimum of 4 weeks), as long as all extension/shortening criteria were met.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 1,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "The trial was terminated due to administrative reasons not related to efficacy or safety."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Therapeutic Area Head",
+        "organization": "Bayer AG",
+        "email": "clinical-trials-contact@bayer.com",
+        "phone": "30 300139003"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2022-05-25",
+          "uploadDate": "2024-07-09T02:26",
+          "filename": "Prot_000.pdf",
+          "size": 1059004
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2023-03-10",
+          "uploadDate": "2024-07-09T02:26",
+          "filename": "SAP_001.pdf",
+          "size": 1680219
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "France",
+        "Germany",
+        "Spain"
+      ],
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-08-01",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008268",
+          "term": "Macular Degeneration"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012162",
+          "term": "Retinal Degeneration"
+        },
+        {
+          "id": "D012164",
+          "term": "Retinal Diseases"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C533178",
+          "term": "aflibercept"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

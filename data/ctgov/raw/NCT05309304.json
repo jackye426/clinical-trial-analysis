@@ -1,0 +1,254 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05309304",
+      "orgStudyIdInfo": {
+        "id": "BXU567633"
+      },
+      "organization": {
+        "fullName": "Baxter Healthcare Corporation",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Cefazolin PK Study 3g vs 2g",
+      "officialTitle": "Pharmacokinetic Study of Cefazolin 3 g/150 mL in Subjects Weighing Greater Than or Equal to 120 kg Versus Cefazolin 2 g/100 mL in Subjects Weighing Less Than 120 kg"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-02-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-08-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-08-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-25",
+      "studyFirstSubmitQcDate": "2022-03-25",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-10-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-10-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Baxter Healthcare Corporation",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Study is to characterize the safety and tolerability of cefazolin after a single IV administration in healthy subjects in a 3 g/150 mL presentation to meet the increasing clinical need for the indication of perioperative prophylaxis in this patient population weighing greater than or equal to (≥) 120 kg."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "3 g cefazolin",
+          "type": "EXPERIMENTAL",
+          "description": "Healthy adult subjects weighing ≥120 kg. (g=grams)",
+          "interventionNames": [
+            "Drug: Cefazolin"
+          ]
+        },
+        {
+          "label": "2 g cefazolin",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Healthy adult subjects weighing \\<120 kg. (g=grams)",
+          "interventionNames": [
+            "Drug: Cefazolin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cefazolin",
+          "description": "Cefazolin Injection - 2 g/100 mL or 3 g/150 mL",
+          "armGroupLabels": [
+            "2 g cefazolin",
+            "3 g cefazolin"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Area under the curve (AUC)",
+          "description": "Cefazolin in plasma.",
+          "timeFrame": "Day 1 (15 minutes prior to dosing as a baseline measurement and at 2, 10, 20, 30, 45, 60, 90, 120, 150, 180, 240, 300,360, 420, and 480 minutes post-dosing)"
+        },
+        {
+          "measure": "Maximum concentration (Cmax)",
+          "description": "Cefazolin in plasma",
+          "timeFrame": "Day 1 (15 minutes prior to dosing as a baseline measurement and at 2, 10, 20, 30, 45, 60, 90, 120, 150, 180, 240, 300,360, 420, and 480 minutes post-dosing)"
+        },
+        {
+          "measure": "Number of subjects with TEAEs",
+          "description": "Treatment Emergent Adverse Events (TEAEs)",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with Non-serious TEAEs",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with Serious TEAEs",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with TEAEs related to study treatment",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with Serious TEAEs related to study treatment",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with TEAEs leading to withdrawal",
+          "timeFrame": "Day 1 to Day 10"
+        },
+        {
+          "measure": "Number of subjects with phlebitis at the infusion site",
+          "timeFrame": "Day 1 to Day 10"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject provides informed consent (approved by an Institutional Review Board \\[IRB\\]) before any study specific evaluation is performed.\n* Subject is between the ages of 18 and 55 years (both inclusive).\n* A female subject is eligible to participate if she is not pregnant, breastfeeding, and not planning to become pregnant at Screening and upon Admission to the clinic.\n* Subject must agree to use an adequate method of contraception\n\n  * For male subjects: Subjects willing to follow approved birth control methods (a double barrier method) from signed ICF to Follow up call as judged by the Investigator(s), such as condom with spermicide, condom with diaphragm, or abstinence. Subjects should also not donate sperm during this time.\n  * For female subjects: Female subjects of childbearing potential, defined as a woman ≤ 55 years of age who has not had a partial or full hysterectomy or oophorectomy, must have a negative serum beta-human chorionic gonadotropin (β-hCG) pregnancy test at Screening and Admission. Subjects of childbearing potential must use a medically acceptable means of contraception from signed ICF to Follow up call. Subjects should also not participate in egg donation during this time.\n* Subject must, in the opinion of the Investigator, be in good health based upon medical history, physical examination (including vital signs) and clinical laboratory tests assessed at the time of Screening.\n* Subject is a nonsmoker or has quit smoking at least 6 months before the dose of study drug.\n\nExclusion Criteria:\n\n* Subject has a known history of hypersensitivity to cefazolin, any of its components, or any beta lactam antibiotic.\n* Subject has active or recurring clinically significant renal, hepatic, skin, head, ears, eyes, nose, throat, respiratory, cardiovascular, gastrointestinal, endocrine/metabolic, genitourinary, neurologic, hematologic, musculoskeletal, immunologic, allergic, psychological/psychiatric, or other disease requiring medical treatment.\n* Subject has an active malignancy of any type other than nonmelanomatous skin malignancies.\n* Subject has any history of alcohol abuse or drug addiction.\n* Subject has a positive test result for drugs of abuse (opiates, methadone, cocaine, amphetamines, cannabinoids, barbiturates, benzodiazepines, tricyclic antidepressants, oxycodone), cotinine, or alcohol.\n* Subject has any history of relevant drug and/or food allergies as judged by the Investigator.\n* Subjects who have received any IMP in a clinical research study within 5 halflives or within 30 days prior to first dose. However, in no event, shall the time between last receipt of IMP and first dose be less than 30 days.\n* Subject has received probenecid within 4 weeks before dosing, or any other overthe-counter medication (including vitamins, herbal supplements, or dietary supplements) within 2 weeks before dosing.\n* Subject has donated or lost 550 mL or more of blood (including plasmapheresis) within 60 days before the first dose of study drug.\n* Subject has a positive test result for human immunodeficiency virus (HIV; 1 or 2) antibody, hepatitis B surface antigen, or hepatitis C virus antibody.\n* Subject has any clinically significant illness within 5 days before the first dose of study drug as judged by the Investigator.\n* Subject is a member of the professional or ancillary personnel involved in the study.\n* Subject is deemed not suitable for entry into the study in the opinion of the Investigator.\n* Failed facility's COVID-19 screening questions or tested positive for COVID-19 in a polymerase chain reaction (PCR) test on Study Day.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "55 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Baxter Investigational Site",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21225",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Sharing of Clinical Trial Data: Baxter is committed to sharing clinical trial data with external medical experts and scientific researchers in the interest of advancing public health. As such, Baxter will supply anonymized Individual Patient Datasets (IPD) and supporting documents (synopsis of clinical study reports, protocol and SAP's)",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR"
+      ],
+      "timeFrame": "Upon approval of a legitimate research request.",
+      "accessCriteria": "Research requests will be reviewed by qualified medical and scientific experts within the company. If Baxter agrees to the release of clinical data for research purposes, the requestor will be required to sign a data sharing agreement (DSA) in order to ensure protection of patient confidentiality and any intellectual property rights of Baxter prior to the release of any data.",
+      "url": "https://www.baxter.com/clinical-trial-transparency-and-data-sharing-policy"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002437",
+          "term": "Cefazolin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002511",
+          "term": "Cephalosporins"
+        },
+        {
+          "id": "D047090",
+          "term": "beta-Lactams"
+        },
+        {
+          "id": "D007769",
+          "term": "Lactams"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D013843",
+          "term": "Thiazines"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

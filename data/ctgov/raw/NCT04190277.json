@@ -1,0 +1,451 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04190277",
+      "orgStudyIdInfo": {
+        "id": "2019-A01975-52"
+      },
+      "organization": {
+        "fullName": "Centre d'Etudes et de Recherche pour l'Intensification du Traitement du Diabète",
+        "class": "OTHER"
+      },
+      "briefTitle": "Safety Assessment of DBLUS System in Adolescent and Adult Patients With Type 1 Diabetes and Assessment of Its Clinical Efficacy (DIABELOOP SP8)",
+      "officialTitle": "Safety Assessment of DBLUS System in Adolescent and Adult Patients With Type 1 Diabetes and Assessment of Its Clinical Efficacy in a Randomized Trial for 3 Months Followed by an Extension Period",
+      "acronym": "DIABELOOP SP8"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Covid-19",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-01-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-03-16",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-06-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-11-19",
+      "studyFirstSubmitQcDate": "2019-12-04",
+      "studyFirstPostDateStruct": {
+        "date": "2019-12-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-04-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-04-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre d'Etudes et de Recherche pour l'Intensification du Traitement du Diabète",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial is a randomized trial including a 3-month single-arm part and a 6-month extension phase.\n\n* Following randomization between the 1st group and 2nd group, a 2-week baseline period in open-loop for 148 adults and 30 adolescents will be performed. Patients will receive the standard of care treatment including their usual subcutaneous insulin pump augmented with continuous glucose measurement with Dexcom G6.\n* Then, a 3-month study phase will be performed during 12 weeks:\n\n  * 1st group (111 adults randomized from 148 adults and 30 adolescents) will receive the treatment via the Closed-loop System (closed-loop condition).\n  * 2nd group (37 adult controls randomized from 148 adults) will receive the standard of care treatment including their usual subcutaneous insulin pump augmented with continuous glucose measurement with Dexcom G6 (open loop condition).\n* An extension period of 6 months with the Closed-loop System (closed-loop condition) will be performed at the end of the study phase for all patients enrolled."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus, Type 1",
+        "Closed-Loop"
+      ],
+      "keywords": [
+        "Artificial Pancreas",
+        "Adolescents",
+        "Adults"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 184,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "36-week Closed-Loop",
+          "type": "EXPERIMENTAL",
+          "description": "2-week baseline period in open-loop condition, then 12-week period in closed-loop condition followed by a 24-week extension period in closed-loop condition",
+          "interventionNames": [
+            "Device: Open-loop condition",
+            "Device: Closed-loop condition"
+          ]
+        },
+        {
+          "label": "12-week open-loop and 24-week closed-loop",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "2-week baseline period in open-loop condition, then 12-week period in open-loop condition followed by a 24-week extension period in closed-loop condition",
+          "interventionNames": [
+            "Device: Open-loop condition",
+            "Device: Closed-loop condition"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Open-loop condition",
+          "description": "Patient's standard insulin pump setting combined with continuous glucose monitoring sensor",
+          "armGroupLabels": [
+            "12-week open-loop and 24-week closed-loop",
+            "36-week Closed-Loop"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Closed-loop condition",
+          "description": "Closed-loop algorithm system paired with continuous glucose monitoring sensor",
+          "armGroupLabels": [
+            "12-week open-loop and 24-week closed-loop",
+            "36-week Closed-Loop"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence rate of Serious Adverse Device Effect occuring during the 12-week closed-loop period",
+          "timeFrame": "12-weeks closed-loop period"
+        },
+        {
+          "measure": "Percentage of time spent in hypoglycemia (glucose level below 70mg/dL (3.9 mmol/L)) between baseline period (2-week period) and in-home study phase in closed-loop (12-week period) for the whole patients of the \"single-arm\" part",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "14-week baseline & closed-loop period"
+        },
+        {
+          "measure": "Difference in percentage of time spent in hypoglycemia (<70mg/dL) during 12 weeks between closed-loop and open-loop",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "12-week period"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage of sensor time in glucose level o < 50mg/dL (2.8 mmol/L) o < 60 mg/dL (3.3 mmol/L) o < 70mg/dL (3.9 mmol/L)",
+          "description": "measured by the Dexcom G6 CGM",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Number of hypoglycemic episodes with beginning and end of episode o < 70 mg/dL (3.9 mmol/L) o ≤ 54 mg/dL (3 mmol/L)",
+          "description": "as measured by the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Incidence of severe hypoglycemia: o Number of severe hypoglycemic episodes needing a third-party intervention o Number of severe hypoglycemic episodes with loss of consciousness o Number of hospitalizations because of a severe hypoglycemia episode",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Number of severe hyperglycemia episodes with beginning and end of episode : o > 350 mg/dL (19.4 mmol/L) o > 360 mg/dL (20 mmol/L) or significant ketosis (plasmatic ketones > 3 mmol/L) as defined by the ADA.",
+          "description": "as measured by the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Incidence of severe hyperglycemia: o Number of hospitalizations because of ketoacidosis (i.e. incidence of DKA)",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Number of technical incidents leading to the interruption of the closed loop",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Number of serious adverse events, serious adverse device events, unanticipated adverse device effects",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Area under the curve (AUC) from CGM analysis",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Risk of hypoglycemia and hyperglycemia (LBGI/HBGI)",
+          "description": "Low Blood Glucose Interstitial \\& High Blood Glucose Interstitial as measured by the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Percentage of time spent in the 70-180 mg/dL target range",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during 12 weeks during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Percentage of time spent in the 70-180 mg/dL target range",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Percentage of sensor time in glucose level : o < 50 mg/dL (2.8 mmol/L), o < 54 mg/dL (3.0 mmol/L) o < 60 mg/dL (3.3 mmol/L), o < 70 mg/dL (3.9 mmol/L)",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Percentage of sensor time in glucose range 54-70 mg/dL (3.0 - 3.9 mmol/L)",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Percentage of sensor time in glucose range 70-140 mg/dL (3.9 - 7.8 mmol/L)",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Percentage of sensor time in glucose level o > 180 mg/dL (10.0 mmol/L), o > 250 mg/dL (13.9 mmol/L), o > 300 mg/dL (16.7 mmol/L) o > 350 mg/dL (19.4 mmol/L)",
+          "description": "as recorded by continuous subcutaneous glucose monitoring (CGM)",
+          "timeFrame": "during nights, for 24 hours (12:00am-12:00am) and during the following periods: from 12:00am to 6:00am, from 6:00am to 12:00am throughout the 38-week study"
+        },
+        {
+          "measure": "Evolution of glycosylated hemoglobin between inclusion and end of study",
+          "description": "calculated from CGM data and measured by blood sampling",
+          "timeFrame": "at inclusion, after 12-week period, after 24-week extension period"
+        },
+        {
+          "measure": "Average glycemia level during the entire period",
+          "description": "as measured by the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Average fasting glycemia level at 6:00 am",
+          "description": "as measured by the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Variability of the glycemia level measured by o the glycemic variation coefficient (CV) intra patient: • CV < 36% • CV ≥ 36% o Standard deviation (SD)",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Average dose of insulin used & its daily evolution during the entire study duration",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Evolution over time of the DBLUS system's performance on a day-to-day and determination of the optimization delay of glycemic control",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Percentage of time spent in closed loop mode (i.e. DBLUS System with loop mode operating)",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Percentage of time spent in operating mode for the Dexcom G6 CGM",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Scoring of the Diabetes Treatment Satisfaction Questionnaire (DTSQ) to evaluate the acceptance",
+          "timeFrame": "after baseline period (2-week); after12-week-period; after 24-week extension period"
+        },
+        {
+          "measure": "Scoring of the Diabetes Quality of Life (DQOL) questionnaire to evaluate the acceptance",
+          "timeFrame": "after baseline period (2-week); after12-week-period; after 24-week extension period"
+        },
+        {
+          "measure": "Scoring of the Hypoglycemia Fear Survey (HFS) questionnaire to evaluate the acceptance",
+          "timeFrame": "after baseline period (2-week); after12-week-period; after 24-week extension period"
+        },
+        {
+          "measure": "Evolution of the weekly average number of CHO intake (for patient with closed-loop)",
+          "timeFrame": "36-week period"
+        },
+        {
+          "measure": "Questionnaire of usability (for 50 subjects from Arm 1, including 15 adolescents and 35 adults)",
+          "timeFrame": "after 4 weeks of closed-loop; after 12 weeks of closed-loop"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* age 14 - 75 years at time of screening\n* Type 1 diabetes\n* Subject has a clinical diagnosis of type 1 diabetes for at least 2 years as determined via medical records or source documentation by an individual qualiﬁed to make a medical diagnosis.\n* An insulin pump user for at least 6 months (with or without CGM experience),\n* Living in an area covered by a GSM (Global System for Mobile Communications) network\n* Patient not isolated, does not live alone, or has a person living nearby who has a telephone and a key to his or her home\n* Patient willing to wear the system continuously throughout the study\n* Has TSH in the normal range\n* if subject has celiac disease, it has been adequately treated as determined by the investigator\n* With history of cardiovascular event 1 year or more from the time of screening must have an EKG within 6 months prior to screening and a stress test within 6 months prior to screening or during screening. If subject has an abnormal stress test, he will not be allowed to participate in the study, unless there is clearance from a cardiologist. If subject fails stress test, participation is allowed only if there is clearance from a cardiologist\n* With 3 or more cardiovascular risk factors listed below must have an EKG within 6 months prior to screening or during screening. If subject has an abnormal EKG, participation is allowed if there is clearance from a cardiologist. Cardiovascular risk factors include:\n\n  * Age \\>35 years\n  * Type 1 diabetes of \\>15 years' duration\n  * Presence of any additional risk factor for coronary artery disease\n  * Presence of microvascular disease (proliferative retinopathy or nephropathy, including microalbuminuria)\n  * Presence of peripheral vascular disease\n  * Presence of autonomic neuropathy\n* Must be able to speak and be literate in French\n* For adults (18 - 75 years old): having provided written informed consent\n* For adolescents (14 - 17 years old): having provided written assent \\& parents/guardian having provided written informed consent\n\nExclusion Criteria:\n\n* Patient receiving a total daily dose of insulin lower than 8 U\n* Patient with a daily dose of insulin required greater than 90 units\n* Patient having severe problems of uncorrected hearing and/or visual acuity\n* Patient unable to understand and perform all of the instructions provided by Diabeloop SA\n* Subject is unable to tolerate tape adhesive around the sensor or pump placements\n* Has any unresolved adverse skin condition in the area of sensor placement (e.g., psoriasis, dermatitis herpetiformis, rash, Staphylococcus infection)\n* Has had any of the following cardiovascular events within 1 year of screening: myocardial infarction, unstable angina, coronary artery bypass surgery, coronary artery stenting, transient ischemic attack, cerebrovascular accident, angina, congestive heart failure, ventricular rhythm disturbances or thromboembolic disease\n* Is being treated for hyperthyroidism at time of screening\n* Has diagnosis of adrenal insufficiency\n* Has taken any oral, injectable, or intravenous (IV) steroids within 8 weeks from time of screening visit, or plans to take any oral, injectable, or IV steroids during the study\n* Females who are sexually active and able to conceive will be excluded if they are not using an effective method of contraception and do not agree to continue using an effective method of contraception for the duration of the study as determined by investigator.\n* Actively participating in an investigational study (drug or device) wherein he/she has received treatment from an investigational study drug or investigational study device in the last 2 weeks\n* Currently abusing illicit drugs\n* Currently abusing marijuana\n* Currently abusing prescription drugs\n* Currently abusing alcohol\n* Subject is using pramlintide (Symlin), DDP-4 inhibitor, liraglutide (Victoza or other GLP-1 agonists), metformin, canagliflozin (Invokana or other SGLT2 inhibitors) at time of screening\n* Subject has elective surgery planned that requires general anesthesia during the study\n* Has a sickle cell disease, hemoglobinopathy; or has received red blood cell transfusion or erythropoietin within 3 months prior to time of screening\n* Plans to receive red blood cell transfusion or erythropoietin over study participation\n* Diagnosed with current eating disorder such as anorexia or bulimia\n* Diagnosed with chronic kidney disease that results in chronic anemia\n* Hematocrit that is below the normal reference range of lab used\n* Patient who has had a pancreatectomy or who has pancreatic malfunctions\n* Patient with pancreatic islet transplantation or pancreas transplantation\n* Patient on dialysis\n* Patient with impaired hepatic functions\n* Serum creatinine \\> 176 µmol/L\n* Any other physical or psychological disease, or medication likely to interfere with the conduct of the study and interpretation of the study results as judged by the investigator.\n* Pregnancy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "14 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sylvia FRANC, Dr",
+          "affiliation": "Sud Francilien Hospital, Corbeil-Essonnes",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Caen University Hospital",
+          "city": "Caen",
+          "zip": "14033",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "Sud Francilien Hospital",
+          "city": "Corbeil-Essonnes",
+          "zip": "91058",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.60603,
+            "lon": 2.48757
+          }
+        },
+        {
+          "facility": "Grenoble University Hospital",
+          "city": "Grenoble",
+          "zip": "38043",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "Marseille - La Conception University Hospital",
+          "city": "Marseille",
+          "zip": "13005",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "Necker-Enfants Malades University Hospital",
+          "city": "Paris",
+          "zip": "75015",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Reims University Hospital",
+          "city": "Reims",
+          "zip": "51092",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "Strasbourg University Hospital",
+          "city": "Strasbourg",
+          "zip": "67000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "Toulouse - Purpan University Hospital",
+          "city": "Toulouse",
+          "zip": "31059",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Toulouse - Rangueil University Hospital",
+          "city": "Toulouse",
+          "zip": "31059",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "41452442",
+          "type": "DERIVED",
+          "citation": "Franc S, Reznik Y, Amadou C, Penfornis A, Schaepelynck P, Hanaire H, Delemer B, Le Tallec C, Beltrand J, Jeandidier N, Bensaid S, Orlando L, Hannaert P, Benhamou PY, Charpentier G. Safety and glycemic outcomes of DBLG1 coupled to the DANA-i pump in adults and adolescents with type 1 diabetes mellitus. The SP8 trial. J Endocrinol Invest. 2025 Dec 26. doi: 10.1007/s40618-025-02780-5. Online ahead of print."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003922",
+          "term": "Diabetes Mellitus, Type 1"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

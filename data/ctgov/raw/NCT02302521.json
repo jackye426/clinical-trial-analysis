@@ -1,0 +1,227 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02302521",
+      "orgStudyIdInfo": {
+        "id": "Pro00057343"
+      },
+      "organization": {
+        "fullName": "Duke University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Motion Immune Magnetic Resonance Imaging (MRI)",
+      "officialTitle": "Examining the Clinical Utility of Motion Immune MRI Across Multiple Patient Populations"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-05-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-11-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-11-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-11-25",
+      "studyFirstSubmitQcDate": "2014-11-26",
+      "studyFirstPostDateStruct": {
+        "date": "2014-11-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-08-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-08-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Duke University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": true,
+      "isUnapprovedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate our recently developed MRI reconstruction strategy for producing artifact-free neuro and abdominal MRI data. The new reconstruction strategies, including 1) REKAM and 2) MUSE, are capable of effectively removing motion-related artifacts resulting from global and local motion during neuro and free-breathing abdominal MRI scans, without modifying the MRI pulse sequences and protocols that are currently used in clinical scans. The study team aims to recruit 60 subjects across multiple challenge patient populations: 10 healthy young adults (age 20-30) and 10 healthy older adults (aged 50-70) for abdominal MRI, as well as 20 tremor dominant PD patients and 20 children (age 4-8) for brain MRI scans. There are no known risks in taking MRIs and a unique code will be assigned to each participant to protect their PHI."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Parkinson's Disease"
+      ],
+      "keywords": [
+        "MRI"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Healthy Younger Adults",
+          "description": "Age: 20-30. Gender: male or female. No neurological conditions.",
+          "interventionNames": [
+            "Device: Multiplex Sensitivity Encoding (MUSE)"
+          ]
+        },
+        {
+          "label": "Healthy Older Adults",
+          "description": "Age: 50-70. Gender: male or female. No neurological conditions.",
+          "interventionNames": [
+            "Device: Multiplex Sensitivity Encoding (MUSE)"
+          ]
+        },
+        {
+          "label": "Parkinson's disease",
+          "description": "Gender: male or female. Tremor dominant Parkinson's disease.",
+          "interventionNames": [
+            "Device: Multiplex Sensitivity Encoding (MUSE)"
+          ]
+        },
+        {
+          "label": "Healthy Children",
+          "description": "Age: 4-8. Gender:male or female. No neurological conditions.",
+          "interventionNames": [
+            "Device: Multiplex Sensitivity Encoding (MUSE)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Multiplex Sensitivity Encoding (MUSE)",
+          "description": "It is an algorithm for MRI post-processing/image reconstruction (see reference: Chen).",
+          "armGroupLabels": [
+            "Healthy Children",
+            "Healthy Older Adults",
+            "Healthy Younger Adults",
+            "Parkinson's disease"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rating of image quality (based on 8 criteria) by multiple radiologists (blind to reconstruction method)",
+          "description": "The ratings will be compared to compare the quality of images processed with MUSE versus conventional reconstruction methods",
+          "timeFrame": "1 day (At time of image analysis)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. subject's age is within one of the following age ranges (4-8, 20-30, or 50-70 years old);\n2. male or female;\n3. healthy volunteer or diagnosed with PD ; and\n4. devoid of the following exclusion criteria.\n\nExclusion Criteria:\n\n1. claustrophobia or other MRI contraindications (including pregnancy);\n2. diagnosis for dementia (Alzheimer's, Lewy Body, or Vascular);\n3. symptomatic psychotic disorders;\n4. depression with psychotic symptoms;\n5. other psychotic or schizophrenic disorders;\n6. recent neuroleptic treatment;\n7. history of cardiovascular disease;\n8. history of stroke or Transient Ischemic Attack;\n9. cancer (other than skin cancer) within the last three years;\n10. hospitalization for neurological/psychiatric condition;\n11. significant handicaps (e.g., visual or hearing loss, mental retardation) that would interfere with neuropsychological testing or the ability to follow study procedures; or\n12. any other factor that in the investigators' judgment may affect patient safety or compliance.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "There are 4 separate cohorts of patients. Please see earlier section. 60 subjects will participate in our study.\n\n* 10 healthy younger adult volunteers (ages 20 to 30)\n* 10 healthy older adult volunteers (ages 50 to 70) will be recruited for\n* 20 tremor-dominant patients with clinically diagnosed Parkinson's disease\n* 20 healthy children (4 to 8 y.o.)",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Nan-kuei Chen, PhD",
+          "affiliation": "Duke University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Duke University Medical Center",
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27710",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "23370063",
+          "type": "BACKGROUND",
+          "citation": "Chen NK, Guidon A, Chang HC, Song AW. A robust multi-shot scan strategy for high-resolution diffusion weighted MRI enabled by multiplexed sensitivity-encoding (MUSE). Neuroimage. 2013 May 15;72:41-7. doi: 10.1016/j.neuroimage.2013.01.038. Epub 2013 Jan 28."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010300",
+          "term": "Parkinson Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020734",
+          "term": "Parkinsonian Disorders"
+        },
+        {
+          "id": "D001480",
+          "term": "Basal Ganglia Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D009069",
+          "term": "Movement Disorders"
+        },
+        {
+          "id": "D000080874",
+          "term": "Synucleinopathies"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,985 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04701658",
+      "orgStudyIdInfo": {
+        "id": "18216"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "J2X-MC-PYAJ",
+          "type": "OTHER",
+          "domain": "Eli Lilly and Company"
+        }
+      ],
+      "organization": {
+        "fullName": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Real World Study of Bamlanivimab in Participants With Mild-to-Moderate Coronavirus Disease 2019 (COVID-19)",
+      "officialTitle": "A Prospective Cohort Study to Evaluate the Real-world Effectiveness of Bamlanivimab in Participants With Mild-to-moderate COVID-19 at High Risk for Progressing to Severe Illness, With Matched Controls",
+      "acronym": "BLAZE-5"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-11",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-02-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-06-22",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-06-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-07",
+      "studyFirstSubmitQcDate": "2021-01-07",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-11-11",
+      "resultsFirstSubmitQcDate": "2021-11-11",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-11-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-11-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "AbCellera Biologics Inc.",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to find out whether bamlanivimab is able to stop COVID-19 from getting worse. Participants with mild-to-moderate COVID-19 will receive bamlanivimab via an injection into a vein. These participants will be matched to similar COVID-19 patients who received other treatment at a local medical center. All participants will be followed to learn how their disease responds. Participation could last about 3 months and includes two required visits to the study site, with the remainder of assessments performed by phone or by medical record review."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "COVID-19"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 109,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Bamlanivimab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received 700 milligram single intravenous infusion of Bamlanivimab.",
+          "interventionNames": [
+            "Drug: Bamlanivimab"
+          ]
+        },
+        {
+          "label": "Controls",
+          "type": "NO_INTERVENTION",
+          "description": "Matched controls who received standard of care.\n\n\\[The study was originally designed to include a matched control arm. However, due to low enrollment, it was amended to be a single arm study with Bamlanivimab arm only. No matched controls were utilized.\\]"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bamlanivimab",
+          "description": "Administered intravenously.",
+          "armGroupLabels": [
+            "Bamlanivimab"
+          ],
+          "otherNames": [
+            "LY3819253",
+            "LY-CoV555"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of Participants Who Experience COVID-19 Related Hospitalization or Death From Any Cause",
+          "description": "Percentage of Participants who Experience COVID-19 Related Hospitalization or Death From Any Cause. Hospitalization is defined as ≥24 hours of acute care.",
+          "timeFrame": "Baseline through Days 29, 60, and 90"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage of Participants With a COVID-19-related Hospitalization",
+          "description": "Hospitalization is defined as ≥24 hours of acute care.",
+          "timeFrame": "Baseline through Days 29, 60, and 90"
+        },
+        {
+          "measure": "Percentage of Participants With a COVID-related Emergency Department (ED) Visit",
+          "description": "Percentage of Participants with a COVID-related ED Visit.",
+          "timeFrame": "Baseline through Days 29, 60, and 90"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Are currently not hospitalized.\n* Have one or more mild or moderate COVID-19 symptoms.\n* Must have first positive severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) viral infection determination and as soon as possible within 10 days of symptom onset\n* Are males or non-breastfeeding females.\n* Contraceptive use by males or females should be consistent with local regulations for those participating in clinical studies.\n* Are at high risk for progressing to severe COVID-19 and/or hospitalization.\n\nExclusion Criteria:\n\n* Participants who:\n\n  * are hospitalized due to COVID-19, OR\n  * require oxygen therapy due to COVID-19, OR\n  * require an increase in baseline oxygen flow rate due to COVID-19 in those on chronic oxygen therapy due to underlying non-COVID-19 related comorbidity.\n* Have peripheral capillary oxygen saturation (SpO2) less than or equal to (≤) 90 percent on room air or arterial partial pressure of oxygen/fraction of inspired oxygen (PaO2/FiO2) less than (\\<) 300, respiratory rate greater than or equal to (≥) 30 per minute, heart rate ≥125 per minute.\n* Have body weight \\<40 kilograms.\n* Require mechanical ventilation or anticipated impending need for mechanical ventilation.\n* Have known allergies to any of the components used in the formulation of the interventions.\n* Suspected or proven serious, active bacterial, fungal, viral, or other infection (besides COVID-19) that in the opinion of the investigator could constitute a risk when taking intervention.\n* Have any comorbidity requiring surgery within \\<7 days, or that is considered life-threatening within 29 days.\n* Have any serious concomitant systemic disease, condition, or disorder that, in the opinion of the investigator, should preclude participation in this study.\n* Have a history of a positive SARS-CoV-2 serology test.\n* Have a history of a positive SARS-CoV-2 test prior to the one serving as eligibility for this study.\n* Have received an investigational intervention for SARS-CoV-2 prophylaxis within 30 days before dosing.\n* Have received treatment with a SARS-CoV-2-specific monoclonal antibody, remdesivir, or other treatment for COVID-19.\n* Have received convalescent COVID-19 plasma treatment.\n* Have participated in a previous SARS-CoV-2 vaccine study.\n* Have participated, within the last 30 days, in a clinical study involving an investigational intervention. If the previous investigational intervention has a long half-life, 5 half-lives or 30 days, whichever is longer, should have passed.\n* Are concurrently enrolled in any other type of medical research judged not to be scientifically or medically compatible with this study.\n* Are breast-feeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 9 AM - 5 PM Eastern time (UTC/GMT - 5 hours, EST)",
+          "affiliation": "Eli Lilly and Company",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Presbyterian Medical Center",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34473343",
+          "type": "DERIVED",
+          "citation": "Kreuzberger N, Hirsch C, Chai KL, Tomlinson E, Khosravi Z, Popp M, Neidhardt M, Piechotta V, Salomon S, Valk SJ, Monsef I, Schmaderer C, Wood EM, So-Osman C, Roberts DJ, McQuilten Z, Estcourt LJ, Skoetz N. SARS-CoV-2-neutralising monoclonal antibodies for treatment of COVID-19. Cochrane Database Syst Rev. 2021 Sep 2;9(9):CD013825. doi: 10.1002/14651858.CD013825.pub2."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "A Real World Study of Bamlanivimab in Participants With Mild-to-moderate Coronavirus Disease 2019 (COVID-19) (BLAZE-5)",
+          "url": "https://trials.lillytrialguide.com/en-US/trial/7zjYxdhUwux6y1A18CmrFJ"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Anonymized individual patient level data will be provided in a secure access environment upon approval of a research proposal and a signed data sharing agreement.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR"
+      ],
+      "timeFrame": "Data are available 6 months after the primary publication and approval of the indication studied in the US and European Union (EU), whichever is later. Data will be indefinitely available for requesting.",
+      "accessCriteria": "A research proposal must be approved by an independent review panel and researchers must sign a data sharing agreement.",
+      "url": "http://vivli.org/"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "The study was originally designed to include a matched control arm. However, due to low enrollment, it was amended to be a single arm study with Bamlanivimab arm only. No matched controls were utilized.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Bamlanivimab 700 Milligram (mg)",
+          "description": "Participants received 700 mg single intravenous (IV) infusion of Bamlanivimab."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "109"
+                }
+              ]
+            },
+            {
+              "type": "Received Single Dose of Bamlanivimab",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "109"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "103"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "All participants who received single dose of Bamlanivimab.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Bamlanivimab 700 mg",
+          "description": "Participants received 700 mg single IV infusion of Bamlanivimab."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "109"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55.40",
+                      "spread": "15.34"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "61"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "48"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "50"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "83"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "109"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Percentage of Participants Who Experience COVID-19 Related Hospitalization or Death From Any Cause",
+          "description": "Percentage of Participants who Experience COVID-19 Related Hospitalization or Death From Any Cause. Hospitalization is defined as ≥24 hours of acute care.",
+          "populationDescription": "All participants who received single dose of Bamlanivimab.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Baseline through Days 29, 60, and 90",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bamlanivimab 700 mg",
+              "description": "Participants received 700 mg single IV infusion of Bamlanivimab."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "109"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline through Day 29",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 60",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 90",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With a COVID-19-related Hospitalization",
+          "description": "Hospitalization is defined as ≥24 hours of acute care.",
+          "populationDescription": "All participants who received single dose of Bamlanivimab.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Baseline through Days 29, 60, and 90",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bamlanivimab 700 mg",
+              "description": "Participants received 700 mg single IV infusion of Bamlanivimab."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "109"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline through Day 29",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 60",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 90",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "lowerLimit": "0",
+                      "upperLimit": "2.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With a COVID-related Emergency Department (ED) Visit",
+          "description": "Percentage of Participants with a COVID-related ED Visit.",
+          "populationDescription": "All participants who received single dose of Bamlanivimab.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Baseline through Days 29, 60, and 90",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bamlanivimab 700 mg",
+              "description": "Participants received 700 mg single IV infusion of Bamlanivimab."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "109"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline through Day 29",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.5",
+                      "lowerLimit": "1.2",
+                      "upperLimit": "9.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 60",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.5",
+                      "lowerLimit": "1.2",
+                      "upperLimit": "9.8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline through Day 90",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5.5",
+                      "lowerLimit": "1.2",
+                      "upperLimit": "9.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Baseline through Follow-up (Up to 90 days)",
+      "description": "All participants who received single dose of Bamlanivimab.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Bamlanivimab 700 mg",
+          "description": "Participants received 700 mg single IV infusion of Bamlanivimab.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 109,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 109,
+          "otherNumAffected": 9,
+          "otherNumAtRisk": 109
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Cholelithiasis",
+          "organSystem": "Hepatobiliary disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "End stage renal disease",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Vision blurred",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Infusion site extravasation",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Paranasal sinus hypersecretion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Pharyngeal swelling",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        },
+        {
+          "term": "Rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 109
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "The study was originally designed to include a matched control arm. However, due to low enrollment, it was amended to be a single arm study with Bamlanivimab arm only. No matched controls were utilized. Therefore, no comparative analyses were conducted. All analyses were descriptive in nature and conducted only on Bamlanivimab-treated participants."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "GT60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Chief Medical Officer",
+        "organization": "Eli Lilly and Company",
+        "email": "ClinicalTrials.gov@lilly.com",
+        "phone": "800-545-5979"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2020-12-18",
+          "uploadDate": "2021-10-29T05:02",
+          "filename": "Prot_000.pdf",
+          "size": 581628
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2021-08-13",
+          "uploadDate": "2021-10-29T05:12",
+          "filename": "SAP_001.pdf",
+          "size": 3336950
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000711749",
+          "term": "bamlanivimab"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

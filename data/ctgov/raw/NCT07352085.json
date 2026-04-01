@@ -1,0 +1,302 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07352085",
+      "orgStudyIdInfo": {
+        "id": "IKEB2023/10"
+      },
+      "organization": {
+        "fullName": "Somogy Megyei Kaposi Mór Teaching Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Exoskeleton-assisted Neurorehabilitation",
+      "officialTitle": "Exoskeleton-assisted Neurorehabilitation: Current Perspectives and Future Directions - A Pilot Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-02-28",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-02-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-01-10",
+      "studyFirstSubmitQcDate": "2026-01-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-01-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Tollár József",
+        "investigatorTitle": "Head of Department",
+        "investigatorAffiliation": "Somogy Megyei Kaposi Mór Teaching Hospital"
+      },
+      "leadSponsor": {
+        "name": "Somogy Megyei Kaposi Mór Teaching Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "* Objective assesment of the feasibility of integrating the Ekso Bionics - Ekso NR device into outpatient care\n* Objective assesment of quality of life, functionality and clinical symptomps of patients with stroke, cerebellar ataxia, spinal cord injury, and spastic paraparesis\n* Comparison of measured data and follow-up of changes in relation to themselves and each other\n* Analyzing the effects of the exoskeleton among the patients\n* Assessing the safety, possible side effects and tolerability of the EksoNR"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stroke",
+        "Spinal Cord Injuries (Complete and Incomplete)",
+        "Cerebellar Ataxia",
+        "Spastic Paraplegia"
+      ],
+      "keywords": [
+        "Spinal cord injury",
+        "Ataxia",
+        "Stroke",
+        "Spastic paraplegia",
+        "Altered gait pattern",
+        "Eksobionics",
+        "Robotic therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Ekso Group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Improving gait with the help of the Eksobionics EksoNR device",
+          "interventionNames": [
+            "Device: Gait training with exoskeleton"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Gait training with exoskeleton",
+          "description": "EksoNR is a wearable, battery-powered bionic exoskeleton that enables individuals with neurological or muscular injuries, lower limb weakness, paralysis, or gait disorders to stand and walk on flat surfaces. The hip and knee joints are powered by motors, and all movements are performed either by the patient's specific movements or by using an external controller. The robot's functions can be adjusted to determine the level of assistance the device provides to the patient.",
+          "armGroupLabels": [
+            "Ekso Group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Functional Independence Measure (FIM)",
+          "description": "Functional autonomy, scaling 18-126 points. The lower the score, the less self-sufficient the patient is.",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Barthel Index (BI)",
+          "description": "Everyday activities, scaling 0-100 points. The higher the score, the better the self-sufficiency.",
+          "timeFrame": "4 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Timed Up and Go (TUG)",
+          "description": "Measures functional mobility and fall risk, scaling 0-180 seconds. The less time, the lower the risk of falling.",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Berg Balance Scale (BBS)",
+          "description": "Measures balance, scaling 0-56 points, with lower scores suggesting good balance/indipandance.",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Tinetti",
+          "description": "Balance and walking, scaling 0-28 points, with lower scores indicating higher fall risk.",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "Walking Index for Spinal Cord Injury II. (WISCI II.)",
+          "description": "21 - level ordinal scale scoring walking ability after SCI, from total depenence (0) to independent walking (20).",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "6 minute walk test (6MWT)",
+          "description": "Functional exercise capacity, scaling 0-800 meters. The more meters a patient achieves, the better their cardiopulmonary function.",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "EG-5D-5L",
+          "description": "Health-related quality of life, having 5 dimensions and 5 levels, plus a Visual Analogue Scale (EQ-VAS)",
+          "timeFrame": "4 weeks"
+        },
+        {
+          "measure": "WHO Quality of Life (WHOQOL)",
+          "description": "Measuring quality of life, scoring involves rating items on a 1-5 Likert scale, then tranforming these raw scores into a 0-100 scale for four main domains (Physical Health, Psychological, Social Relationships, Environment). The higher the score, the better the quality of life is.",
+          "timeFrame": "4 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* confirmed diagnosis of spinal cord injury (at or below the C4 level)\n* having cerebellar ataxia diagnosis\n* confirmed spastic paraparesis\n* ischemic stroke\n\nExclusion Criteria:\n\n* height below 150 cm or above 190 cm\n* body weight exceeded 100 kg\n* multiple strokes in medical history\n* systolic blood pressure less than 120 or higher than 160 mmHg\n* orthostatic hypotension\n* arotid artery stenosis\n* severe heart disease\n* hemophilia\n* traumatic brain injury\n* seizure disorder\n* untreated diabetes\n* abnormal electroencephalography\n* abnormal blood panel\n* use of sedatives\n* irregular medication use\n* severe aphasia (Western Aphasia Battery ≤ 25)\n* severe visual or hearing impairment\n* severe sensory dysfunction\n* severe orthopedic problems\n* alcoholism\n* drug use\n* smoking after diagnosis of stroke\n* unable to walk at least 10 m with or without assistance in 6 minutes\n* BBS score ≤ 32\n* BI score ≤ 70\n* current participation in individual or group exercise program outside of standard physical therapy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "József Dr. habil. Tollár",
+          "affiliation": "Somogy County Kaposi Mór Teaching Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Somogy County Kaposi Mór Teaching Hospital",
+          "city": "Kaposvár",
+          "state": "Somogy County",
+          "zip": "7400",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 46.36667,
+            "lon": 17.8
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D013119",
+          "term": "Spinal Cord Injuries"
+        },
+        {
+          "id": "D002524",
+          "term": "Cerebellar Ataxia"
+        },
+        {
+          "id": "D010264",
+          "term": "Paraplegia"
+        },
+        {
+          "id": "D001259",
+          "term": "Ataxia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D013118",
+          "term": "Spinal Cord Diseases"
+        },
+        {
+          "id": "D020196",
+          "term": "Trauma, Nervous System"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        },
+        {
+          "id": "D002526",
+          "term": "Cerebellar Diseases"
+        },
+        {
+          "id": "D020820",
+          "term": "Dyskinesias"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010243",
+          "term": "Paralysis"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

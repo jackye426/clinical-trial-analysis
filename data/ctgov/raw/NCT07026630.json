@@ -1,0 +1,230 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07026630",
+      "orgStudyIdInfo": {
+        "id": "23118"
+      },
+      "organization": {
+        "fullName": "Indiana University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Activities of Daily Living (ADL) Virtual Reality (VR) for Acquired Brain Injury (ABI) Upper-Limb Rehabilitation",
+      "officialTitle": "Validating the Efficacy of Activities of Daily Living (ADL)-Focused Virtual Reality (VR) in Upper-Limb Rehabilitation for Acquired Brain Injury (ABI) Individuals: A Pilot Clinical Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "IRB disapproved the study protocol on 13-Nov-2025",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-05",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-06-05",
+      "studyFirstSubmitQcDate": "2025-06-10",
+      "studyFirstPostDateStruct": {
+        "date": "2025-06-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Hee-Tae Jung",
+        "investigatorTitle": "Assistant Professor, Health Informatics",
+        "investigatorAffiliation": "Indiana University"
+      },
+      "leadSponsor": {
+        "name": "Indiana University",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Indiana University Health",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUnapprovedDevice": true,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Acquired brain injury (ABI) individuals have shown greater engagement and functional recovery when trained in virtual reality (VR)-assisted rehabilitation therapies.\n\nAfter developing an activities of daily living (ADL)-focused VR system in a prior study, this related follow-up study aims to test the efficacy and impact of this VR system on upper-limb rehabilitation outcomes of ABI individuals when routinely integrated into treatment plans.",
+      "detailedDescription": "After completion of informed consent, patients will undergo screening assessments to determine eligibility for study participation.\n\nAll eligible participants integrate VR into rehabilitation treatment plans twice per week for 12 weeks. Graphical complexity increases progressively throughout the study: \"Simple\" in Weeks 1-4, \"Standard\" in Weeks 5-8, and \"Complex\" in Weeks 9-12. Assessments are conducted at pre-intervention and post-intervention."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Upper Limb Rehabilitation",
+        "Stroke"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ADL-Focused Virtual Reality",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive 24 one-hour rehabilitation sessions with a licensed occupational therapist trained in stroke recovery and with the VR system. Each therapy session will include range of motion and general strengthening activities as well as 20-30 minutes of the intervention (ADL-focused upper-limb virtual reality training). The goal is to complete rehabilitative training in 12 weeks, with each participant training two times per week.",
+          "interventionNames": [
+            "Device: Cooking In the Kitchen"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Cooking In the Kitchen",
+          "description": "The virtual reality (VR) training tool simulates cooking, an activity of daily living (ADL). The layout of VR environments intentionally place ingredients, tools, and the recipe book far away from the user to require gross upper-limb physical movements. Successful step completion requires reaching to obtain ingredients or turn book pages, grabbing to hold or release objects, and chopping, scooping, stirring, and pouring motions to prepare food items. The VR tool includes three versions of varying graphical complexity: Simple, Standard, and Complex.\n\nComplexity is controlled by stimuli count and detail level. For example, Simple features an empty room with monotone colors, basic shapes, and no extra features. In contrast, Complex resembles a fully-fledged kitchen with color patterns, textures, background details, and sounds.",
+          "armGroupLabels": [
+            "ADL-Focused Virtual Reality"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Fugl-Meyer Assessment for Upper Extremity",
+          "description": "The Fugl-Meyer Assessment (FMA) is a physical performance impairment index that evaluates motor recovery.\n\nDomains of motor function, sensation, balance, range of motion, and pain are measured on a 3-point ordinal scale.\n\nThe upper extremity (UE) section score ranges from 0 to 66, with higher scores indicating less impairment.",
+          "timeFrame": "Baseline (pre-intervention), Week 6, and End-of-Study (post-intervention, Week 13)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Stroke Impact Scale",
+          "description": "The Stroke Impact Scale (SIS) holistically evaluates quality of life after a stroke. The SIS-16 version is a self-report questionnaire that assesses the ability to perform daily physical activities on a 5-point Likert scale.\n\nScore ranges from 0 to 100, with higher scores indicating better capacity and milder stroke impact.",
+          "timeFrame": "Baseline (pre-intervention) and End-of-Study (post-intervention, Week 13)"
+        },
+        {
+          "measure": "Lawton Instrumental Activities of Daily Living",
+          "description": "The Lawton Instrumental Activities of Daily Living (IADL) Scale uses self-reported information to assess performance during independent living. Topics vary and include tasks such as phone use, shopping, housekeeping, and medication management.\n\nScore ranges from 0 (low function and dependent) to 8 (high function and independent).\n\nScoring differs by gender due to known differences in IADL performance.",
+          "timeFrame": "Baseline (pre-intervention) and End-of-Study (post-intervention, Week 13)"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Mini-Mental State Examination",
+          "description": "The Mini-Mental State Examination (MMSE) is an 11-question cognitive performance assessment that evaluates orientation, understanding, language, attention, and memory.",
+          "timeFrame": "Baseline (pre-intervention)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* acquired brain injury with upper extremity impairment\n* Fugl-Meyer Assessment of Upper Extremity (FMA-UE) score of 20 points or more\n* able to follow commands and instructions\n* least 2 months post-stroke, in the subacute or chronic recovery phase\n\nExclusion Criteria:\n\n\\- contraindications that increase susceptibility to VR-related adverse events and/or prevent completion of training tasks, such as seizures, epilepsy, visual acuity deficits (besides glasses), vertigo, nystagmus, motion sensitivity, or other non-ABI conditions that impede upper limb movement",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Hee-Tae Jung, Ph.D.",
+          "affiliation": "Indiana University, Luddy School of Informatics, Computing, and Engineering",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Peter Altenburger, Ph.D., PT",
+          "affiliation": "Indiana University, School of Health & Human Sciences; Indiana University Health, Center for Advanced Neurorehabilitation",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Indiana University Health, Neurorehabilitation & Robotics",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

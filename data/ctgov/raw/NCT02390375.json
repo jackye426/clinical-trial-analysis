@@ -1,0 +1,284 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02390375",
+      "orgStudyIdInfo": {
+        "id": "DW-0929_P301"
+      },
+      "organization": {
+        "fullName": "Daewon Pharmaceutical Co., Ltd.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase 3 Study to Evaluate the Efficacy and Safety of the DW0929 in Patients With Primary Hypercholesterolemia"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-03-11",
+      "studyFirstSubmitQcDate": "2015-03-16",
+      "studyFirstPostDateStruct": {
+        "date": "2015-03-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-10-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-10-10",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Daewon Pharmaceutical Co., Ltd.",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the efficacy and safety of the DW0929 in patients with primary hypercholesterolemia"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hypercholesterolemia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "FACTORIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 348,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "A",
+          "type": "EXPERIMENTAL",
+          "description": "DW-0929",
+          "interventionNames": [
+            "Drug: DW-0929"
+          ]
+        },
+        {
+          "label": "B",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Rosuvastatin",
+          "interventionNames": [
+            "Drug: DW-0929",
+            "Drug: Rosuvastatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "DW-0929",
+          "description": "5/10mg",
+          "armGroupLabels": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "DW-0929",
+          "description": "10/10mg",
+          "armGroupLabels": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "DW-0929",
+          "description": "20/10mg",
+          "armGroupLabels": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rosuvastatin",
+          "description": "5mg F/U study: DW-0929 5/10mg",
+          "armGroupLabels": [
+            "B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rosuvastatin",
+          "description": "10mg F/U study: DW-0929 10/10mg",
+          "armGroupLabels": [
+            "B"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rosuvastatin",
+          "description": "20mg F/U study: DW-0929 20/10mg",
+          "armGroupLabels": [
+            "B"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "LDL-C level",
+          "timeFrame": "8 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult over 19years\n* Patients with primary hypercholesterolemia whose LDL-C level is below 250mg/dL and TG level is below 350mg/dL\n* Patients whose LDL-C level is under 'Anti- dyslipidemia drug administration considered standard' of NCEP ATP III(2004)\n* Those who voluntarily written consent to participate in this clinical trial\n\nExclusion Criteria:\n\n* Uncontrolled hypertension\n* Severe renal impairment(CrCl\\<30mL/min)\n* Those who have active liver disease and whose ALT, AST levels greater than twice the upper limit of normal\n* Serum creatinine \\> 2.0mg/dL\n* Those who have been geunyukbyeong or rhabdomyolysis caused by using statin or have hypersensitivity to ezetimibe\n* Combined cyclosporine -treated patients\n* HbA1c ≥ 9%\n* TSH ≥ 1.5 X ULN\n* HIV-positive person\n* Congestive heart failure patients classified as NYHA Class III or IV\n* Patients with uncontrolled arrhythmias\n* Patients who have malignant tumors needed chemotherapy, radiation therapy, etc.\n* Blood clotting disorders\n* Patients who had a myocardial infarction within 6 months or cardiovascular bypass surgery, patients who have underwent angioplasty\n* Patients who had a history of anxiety or severe typical peripheral arterial disease within three months\n* Women of childbearing age who don't agree with contraception during this clinical trials\n* Pregnant women or nursing mothers\n* Those who take the drug in combination taboo\n* Who have been treated for another investigational drug within 30 days\n* Unsuitable characters in a clinical trial to test self- determination",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "19 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Boramae Hospital",
+          "city": "Seoul",
+          "state": "Dongjak-gu",
+          "zip": "156-707",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006937",
+          "term": "Hypercholesterolemia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006949",
+          "term": "Hyperlipidemias"
+        },
+        {
+          "id": "D050171",
+          "term": "Dyslipidemias"
+        },
+        {
+          "id": "D052439",
+          "term": "Lipid Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000068718",
+          "term": "Rosuvastatin Calcium"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013449",
+          "term": "Sulfonamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D005464",
+          "term": "Fluorobenzenes"
+        },
+        {
+          "id": "D006845",
+          "term": "Hydrocarbons, Fluorinated"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D013450",
+          "term": "Sulfones"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

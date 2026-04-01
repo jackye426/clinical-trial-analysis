@@ -1,0 +1,454 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01251640",
+      "orgStudyIdInfo": {
+        "id": "14905"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2010-019588-12",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Bayer",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Combination With Gemcitabine in Advanced Pancreatic Cancer",
+      "officialTitle": "A Multi-center, Phase I/II Study of BAY86-9766 in Combination With Gemcitabine in Patients With Locally Advanced Inoperable or Metastatic Pancreatic Cancer",
+      "acronym": "BAGPAC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-02-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-08-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-11-08",
+      "studyFirstSubmitQcDate": "2010-12-01",
+      "studyFirstPostDateStruct": {
+        "date": "2010-12-02",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-04-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-04-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Bayer",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Open-label, uncontrolled, Phase I/II study to evaluate safety and efficacy of BAY86-9766 plus gemcitabine in locally advanced, unresectable or metastatic pancreatic cancer.\n\nPhase I: Dose escalation study investigating 20, 30 and 50 mg BAY86-9766 plus gemcitabine (1000mg/m2); determination of maximum tolerated dose and recommended phase 2 dose.\n\nPhase II: Determination of response (RECIST 1.1; primary endpoint). Secondary endpoints: response duration, disease control rate, time to progression, progression-free survival, overall survival, safety and tolerability.\n\nTumor assessments at Screening and than every 8 weeks.; Safety evaluations at Screening and weekly throughout the study; Safety follow-up visit 30 days after the last dose of study treatment; Survival follow up monthly for up to 8 month after LPFV."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pancreatic Neoplasms"
+      ],
+      "keywords": [
+        "pancreatic cancer,",
+        "MEK-inhibitor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm 1",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: BAY86-9766+Gemcitabine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "BAY86-9766+Gemcitabine",
+          "description": "Phase I: 40 mg/day (20 mg twice daily), 60 mg/day (30 mg twice daily, 100 mg/day (50 mg bid) dependent on safety/tolerability Phase II: Recommended Phase II dose (RP2D) dependent on the results of the Phase I part of this study Route of administration: Oral, twice daily (bid) in combination with gemcitabine 1000 mg/m2 Intravenous infusion over 30 minutes weekly for seven out of eight weeks (Cycle 1); followed by 1000 mg/m2 Intravenous infusion over 30 minutes weekly for three out of four weeks (Cycle 2 and subsequent)",
+          "armGroupLabels": [
+            "Arm 1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Subjects With Dose Limiting Toxicities (DLT): Phase I",
+          "timeFrame": "From randomization up to the first 8 weeks of therapy"
+        },
+        {
+          "measure": "Tumor Response (Adjudicated Blinded Read Assessment): Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Tumor Response: Investigator Assessment: Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Disease Control (DC): Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Disease Control (DC): Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Duration of Response (DOR): Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Duration of Response: Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Time to Progression (TTP): Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Time to Progression (TTP): Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Progression-Free Survival (PFS): Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Progression-Free Survival (PFS): Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Overall Survival (OS): Phase I",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        },
+        {
+          "measure": "Overall Survival (OS): Phase II",
+          "timeFrame": "From start of treatment until 134 weeks assessed every 8 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patients ≥18 years of age\n* Histological or cytologically confirmed locally advanced, inoperable or metastatic pancreatic adenocarcinoma not amenable to curative radiotherapy or surgery\n* Patients must have at least one uni-dimensional measurable lesion by CT or MRI according to RECIST, Version 1.1\n* Resolution of all acute toxic effects of any prior local treatment to Common Terminology Criteria for Adverse Events (CTCAE) Grade \\</= 1\n* Eastern Cooperative Oncology Group performance status (ECOG PS) \\</= 2\n* Patient has cardiac function, within normal range, as measured by an echocardiogram\n\nExclusion Criteria:\n\n* Known history of, or symptomatic metastatic brain or meningeal tumors\n* History of cardiac disease\n* Active clinically serious infections\n* Clinically significant (ie. symptomatic) peripheral vascular disease\n* Pregnant or lactating women; women of childbearing potential not employing adequate contraception\n* Use of strong inhibitors or inducers of CYP3A4\n* Prior systemic therapy for metastatic or locally advanced, unresectable pancreatic cancer, or other malignancy\n* Previous gemcitabine or 5-fluorouracil (5-FU) given concurrently as radiosensitizers to radiation therapy in adjuvant intention if given within 6 months from start of study treatment\n* Thrombotic or embolic events such within 6 months prior to start of study treatment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "99 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bayer Study Director",
+          "affiliation": "Bayer",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "city": "Pittsfield",
+          "state": "Massachusetts",
+          "zip": "01201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.45008,
+            "lon": -73.24538
+          }
+        },
+        {
+          "city": "Bruxelles - Brussel",
+          "zip": "1070",
+          "country": "Belgium"
+        },
+        {
+          "city": "Bruxelles - Brussel",
+          "zip": "1090",
+          "country": "Belgium"
+        },
+        {
+          "city": "Edegem",
+          "zip": "2650",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          }
+        },
+        {
+          "city": "Brno",
+          "zip": "602 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          }
+        },
+        {
+          "city": "Olomouc",
+          "zip": "775 20",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          }
+        },
+        {
+          "city": "Clermont-Ferrand",
+          "zip": "63003",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "city": "Heilbronn",
+          "state": "Baden-Wurttemberg",
+          "zip": "74078",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.13995,
+            "lon": 9.22054
+          }
+        },
+        {
+          "city": "München",
+          "state": "Bavaria",
+          "zip": "81377",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.69668,
+            "lon": 13.46314
+          }
+        },
+        {
+          "city": "Marburg",
+          "state": "Hesse",
+          "zip": "35033",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.80904,
+            "lon": 8.77069
+          }
+        },
+        {
+          "city": "Bochum",
+          "state": "North Rhine-Westphalia",
+          "zip": "44892",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.48165,
+            "lon": 7.21648
+          }
+        },
+        {
+          "city": "Berlin",
+          "zip": "13353",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "city": "Brescia",
+          "state": "Lombardy",
+          "zip": "25124",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.53558,
+            "lon": 10.21472
+          }
+        },
+        {
+          "city": "Ancona",
+          "state": "The Marches",
+          "zip": "60126",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.60717,
+            "lon": 13.5103
+          }
+        },
+        {
+          "city": "Oslo",
+          "zip": "0310",
+          "country": "Norway",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Bialystok",
+          "zip": "15-027",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          }
+        },
+        {
+          "city": "Gdansk",
+          "zip": "80-952",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          }
+        },
+        {
+          "city": "Warsaw",
+          "zip": "02-781",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "city": "London",
+          "zip": "SE1 9RT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "city": "London",
+          "zip": "WC1E 6BT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Click here to find information about studies related to Bayer Healthcare products conducted in Europe",
+          "url": "http://www.clinicaltrialsregister.eu/"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

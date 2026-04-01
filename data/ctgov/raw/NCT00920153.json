@@ -1,0 +1,763 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00920153",
+      "orgStudyIdInfo": {
+        "id": "LH 2007"
+      },
+      "organization": {
+        "fullName": "French Innovative Leukemia Organisation",
+        "class": "OTHER"
+      },
+      "briefTitle": "Three Different Therapy Regimens in Treating Patients With Previously Untreated Hodgkin Lymphoma",
+      "officialTitle": "Study Characterizing the Impact of Different Therapeutic Strategies on Event Occurrence at 2 Years, 5 Years, 10 Years, and 15 Years, According to Prognostic Groups in Patients With Hodgkin Lymphoma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-07",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Other new drugs",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-06-12",
+      "studyFirstSubmitQcDate": "2009-06-12",
+      "studyFirstPostDateStruct": {
+        "date": "2009-06-15",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-09-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-09-16",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "French Innovative Leukemia Organisation",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy work in different ways to stop the growth of cancer cells, either by killing the cells or by stopping them from dividing. Giving drugs in different combinations may kill more cancer cells. It is not yet know which treatment regimen is more effective in treating Hodgkin lymphoma.\n\nPURPOSE: This phase III trial is studying three different therapy regimens to compare how well they work in treating patients with previously untreated Hodgkin lymphoma.",
+      "detailedDescription": "OBJECTIVES:\n\nPrimary\n\n* Evaluate event-free survival.\n\nSecondary\n\n* Evaluate overall survival.\n* Evaluate the prognostic value of FDG-PET scanning.\n* Evaluate progression-free survival.\n* Evaluate tolerability.\n* Evaluate rate of relapse.\n\nOUTLINE: This is a multicenter study. Patients are assigned to 1 of 3 treatment groups according to prognosis.\n\n* Group 1 (favorable prognosis): Patients receive ABVD chemotherapy comprising doxorubicin hydrochloride IV, bleomycin sulfate IV, vincristine sulfate IV, dacarbazine IV, and methylprednisolone IV on days 1 and 14. Treatment repeats every 28 days for 2 courses. Patients then undergo PET scan for evaluation of response. Patients receive additional treatment according to response.\n\n  * Favorable response: Patients with favorable response receive 1 additional course of ABVD chemotherapy.\n  * Unfavorable response: Patients with unfavorable response receive 1 course of VABEM chemotherapy comprising vindesine IV continuously on days 1-5, doxorubicin hydrochloride IV continuously on days 1-3, carmustine IV on day 3, etoposide IV on days 3-5, and methylprednisolone IV on days 1-5.\n* Group 2 (intermediate prognosis): Patients receive 2 courses of ABVD chemotherapy. Patients then undergo PET scan for evaluation of response. Patients receive additional treatment according to response.\n\n  * Favorable response: Patients with favorable response receive 4 additional courses of ABVD chemotherapy.\n  * Unfavorable response: Patients with unfavorable response receive VABEM chemotherapy. Treatment with VABEM chemotherapy repeats every 28 days for 2 courses.\n* Group 3 (poor prognosis): Patients receive 2 courses of VABEM chemotherapy. Patients then undergo PET scan for evaluation of response. Patients receive additional treatment according to response.\n\n  * Favorable response: Patients with favorable response receive 1 additional course of VABEM chemotherapy.\n  * Unfavorable response: Patients with unfavorable response receive CEO chemotherapy comprising cisplatin IV continuously on days 1-3, gemcitabine hydrochloride IV on days 1 and 8, and oral dexamethasone once daily on days 1-4. Treatment repeats every 21 days for 3 courses. Patients then undergo PET scan. Patients receive additional treatment according to response.\n\n    * Favorable response: Patients with favorable response receive BEAM chemotherapy comprising carmustine IV on day -7, etoposide IV and cytarabine IV on days -6 to -3, and melphalan IV on day -2. Patients then undergo autologous stem cell transplantation on day 0.\n    * Unfavorable response: Patients with unfavorable response receive MINE chemotherapy comprising mitoguazone IV, vinorelbine ditartrate IV, and ifosfamide IV on days 1-5 and etoposide IV on days 1-3. Treatment repeats every 28 days for 3 courses. Patients then undergo allogeneic or autologous stem cell transplantation.\n\nPatients with favorable response or a \"bulky\" mass at diagnosis may also undergo radiotherapy.\n\nAfter completion of study treatment, patients are followed periodically for 15 years."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lymphoma"
+      ],
+      "keywords": [
+        "stage I adult Hodgkin lymphoma",
+        "stage II adult Hodgkin lymphoma",
+        "stage III adult Hodgkin lymphoma",
+        "stage IV adult Hodgkin lymphoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 442,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1 (favorable prognosis)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive ABVD and VABEM chemotherapy.",
+          "interventionNames": [
+            "Biological: bleomycin sulfate",
+            "Drug: ABVD regimen",
+            "Drug: carmustine",
+            "Drug: dacarbazine",
+            "Drug: doxorubicin hydrochloride",
+            "Drug: etoposide",
+            "Drug: methylprednisolone",
+            "Drug: vincristine sulfate",
+            "Drug: vindesine"
+          ]
+        },
+        {
+          "label": "Group 2 (intermediate prognosis)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive ABVD and VABEM chemotherapy.",
+          "interventionNames": [
+            "Biological: bleomycin sulfate",
+            "Drug: ABVD regimen",
+            "Drug: carmustine",
+            "Drug: dacarbazine",
+            "Drug: doxorubicin hydrochloride",
+            "Drug: etoposide",
+            "Drug: methylprednisolone",
+            "Drug: vincristine sulfate",
+            "Drug: vindesine"
+          ]
+        },
+        {
+          "label": "Group 3 (poor prognosis)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive VABEM, CEO, BEAM, and MINE chemotherapy. Patients also undergo allogeneic or autologous stem cell transplantation.",
+          "interventionNames": [
+            "Drug: carmustine",
+            "Drug: cisplatin",
+            "Drug: cytarabine",
+            "Drug: dexamethasone",
+            "Drug: doxorubicin hydrochloride",
+            "Drug: etoposide",
+            "Drug: gemcitabine hydrochloride",
+            "Drug: ifosfamide",
+            "Drug: melphalan",
+            "Drug: methylprednisolone",
+            "Drug: mitoguazone",
+            "Drug: vindesine",
+            "Drug: vinorelbine tartrate",
+            "Procedure: allogeneic hematopoietic stem cell transplantation",
+            "Procedure: autologous hematopoietic stem cell transplantation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "bleomycin sulfate",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ABVD regimen",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "carmustine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)",
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "cisplatin",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "cytarabine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dacarbazine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dexamethasone",
+          "description": "Given orally",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "doxorubicin hydrochloride",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)",
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "etoposide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)",
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "gemcitabine hydrochloride",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ifosfamide",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "melphalan",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "methylprednisolone",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)",
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "mitoguazone",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "vincristine sulfate",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "vindesine",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 1 (favorable prognosis)",
+            "Group 2 (intermediate prognosis)",
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "vinorelbine tartrate",
+          "description": "Given IV",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "allogeneic hematopoietic stem cell transplantation",
+          "description": "Patients undergo allogeneic stem cell transplantation",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "autologous hematopoietic stem cell transplantation",
+          "description": "Patients undergo autologous stem cell transplantation",
+          "armGroupLabels": [
+            "Group 3 (poor prognosis)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Event-free survival",
+          "description": "event free survival",
+          "timeFrame": "treatments evaluation"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "INCLUSION CRITERIA\n\n* Life expectancy \\> 3 months\n* LVEF normal\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception\n* Must be able to undergo follow-up for ≥ 15 years\n* No impaired cardiac function that would preclude the administration of an anthracycline\n* No other prior or concurrent malignancy, except for carcinoma in situ of the cervix or basal cell skin cancer\n* No respiratory, kidney, or liver failure or other severe clinical insufficiency that would preclude study treatment\n* No HIV or hepatitis B virus positivity\n* No other disease that would preclude treatment with chemotherapy or radiotherapy\n\nEXCLUSION CRITERIA:\n\n* No concurrent participation in another experimental trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Delphine Senecal",
+          "affiliation": "French Innovative Leukemia Organization",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "FILO French Innovative Leukemia Organization",
+          "city": "Tours",
+          "zip": "37044",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D006689",
+          "term": "Hodgkin Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001761",
+          "term": "Bleomycin"
+        },
+        {
+          "id": "C034632",
+          "term": "ABVD protocol"
+        },
+        {
+          "id": "D002330",
+          "term": "Carmustine"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D003561",
+          "term": "Cytarabine"
+        },
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D003907",
+          "term": "Dexamethasone"
+        },
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D007069",
+          "term": "Ifosfamide"
+        },
+        {
+          "id": "D008558",
+          "term": "Melphalan"
+        },
+        {
+          "id": "D008775",
+          "term": "Methylprednisolone"
+        },
+        {
+          "id": "D008935",
+          "term": "Mitoguazone"
+        },
+        {
+          "id": "D014750",
+          "term": "Vincristine"
+        },
+        {
+          "id": "D014751",
+          "term": "Vindesine"
+        },
+        {
+          "id": "D000077235",
+          "term": "Vinorelbine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006020",
+          "term": "Glycopeptides"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D009607",
+          "term": "Nitrosourea Compounds"
+        },
+        {
+          "id": "D014508",
+          "term": "Urea"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D009603",
+          "term": "Nitroso Compounds"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D001087",
+          "term": "Arabinonucleosides"
+        },
+        {
+          "id": "D009705",
+          "term": "Nucleosides"
+        },
+        {
+          "id": "D009706",
+          "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D013259",
+          "term": "Steroids, Fluorinated"
+        },
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003520",
+          "term": "Cyclophosphamide"
+        },
+        {
+          "id": "D010752",
+          "term": "Phosphoramide Mustards"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D063088",
+          "term": "Phosphoramides"
+        },
+        {
+          "id": "D009943",
+          "term": "Organophosphorus Compounds"
+        },
+        {
+          "id": "D010078",
+          "term": "Oxazines"
+        },
+        {
+          "id": "D010649",
+          "term": "Phenylalanine"
+        },
+        {
+          "id": "D024322",
+          "term": "Amino Acids, Aromatic"
+        },
+        {
+          "id": "D000598",
+          "term": "Amino Acids, Cyclic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D011239",
+          "term": "Prednisolone"
+        },
+        {
+          "id": "D006146",
+          "term": "Guanidines"
+        },
+        {
+          "id": "D000578",
+          "term": "Amidines"
+        },
+        {
+          "id": "D014748",
+          "term": "Vinca Alkaloids"
+        },
+        {
+          "id": "D046948",
+          "term": "Secologanin Tryptamine Alkaloids"
+        },
+        {
+          "id": "D026121",
+          "term": "Indole Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D054836",
+          "term": "Indolizidines"
+        },
+        {
+          "id": "D007212",
+          "term": "Indolizines"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

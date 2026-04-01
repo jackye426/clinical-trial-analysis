@@ -1,0 +1,246 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04667715",
+      "orgStudyIdInfo": {
+        "id": "BT011"
+      },
+      "organization": {
+        "fullName": "InSightec",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Safety and Effectiveness of Blood-Brain Barrier Disruption (BBBD) in Subjects With Suspected Infiltrating Glioma",
+      "officialTitle": "A Pivotal Study to Evaluate the Safety and Effectiveness of Exablate Model 4000 Using Microbubble Resonators to Temporarily Mediate Blood-Brain Barrier Disruption (BBBD) in Subjects With Suspected Infiltrating Glioma",
+      "acronym": "BBBD"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-04",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Company decision to switch to other trials",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-10-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-10-23",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-10-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-08",
+      "studyFirstSubmitQcDate": "2020-12-08",
+      "studyFirstPostDateStruct": {
+        "date": "2020-12-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-04-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-02",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "InSightec",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUnapprovedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety and effectiveness of using the Exablate Type 2 system using microbubble resonators (Exablate Test Arm) to disrupt the Blood-Brain Barrier for the purpose of temporarily transforming, and thereby 'marking', regions of infiltrating gliomas prior to planned surgical resection, for the purpose of improving tumor visualization during the surgery to achieve a greater proportion of subjects who receive a Gross Total Resection (GTR) per plan compared to those not undergoing a BBBD procedure prior to resection (Control Arm).",
+      "detailedDescription": "After being informed about the study and potential risks, all patients giving written informed consent will undergo screening to determine eligibility for study entry. Patients who meet the eligibility requirements will be randomized in a 2:1 ratio to Exablate Test Arm and to Control Arm, respectively. The following assessments will occur:\n\n1. Pre-surgical planning and Post-surgical visit MRI exams with and without contrast will be collected for evaluation by the study core lab; Any return to surgery for additional resection will be captured\n2. All subjects will be seen at \\~Week 2, and \\~4-Weeks post resection for physical and neurological exams and to assess for complications or adverse events. These visits should coincide with standard (Neuro-oncology) care following resection.\n3. Long-term outcomes will be collected during standard of care Neuro-oncology care follow-up visits for up to 2 years post resection; standard of care MRIs and RANO assessments will be collected."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Glioma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Independent Reviewers (neurosurgeon/neuroradiologist), functioning as an Imaging Review Core Lab, will be blinded to the treatment assignment.",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Exablate Test Arm",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects will undergo ExAblate BBBD prior to their standard of care tumor removal",
+          "interventionNames": [
+            "Device: Exablate BBBD"
+          ]
+        },
+        {
+          "label": "Control Test Arm",
+          "type": "NO_INTERVENTION",
+          "description": "Subjects will undergo their standard of care tumor removal"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Exablate BBBD",
+          "description": "Blood brain barrier disruption using ExAblate Type 2 device using microbubble resonators",
+          "armGroupLabels": [
+            "Exablate Test Arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall safety of the Exablate BBBD procedure itself as measured through the collection of adverse events",
+          "description": "Safety of the Exablate BBBD procedure will be evaluated by patient examination and post-procedure MRI exams assessing changes in the treated region. Adverse events will be reported by the Investigator and monitored in both treatment arms.",
+          "timeFrame": "Approximately 2 months"
+        },
+        {
+          "measure": "Effectiveness of BBBD as determined by the proportion of subjects in whom a GTR is acheived",
+          "description": "The proportion of subjects in whom a gross total resection (actual versus planned) is achieved as measured on post-operative imaging compared to pre-resection imaging",
+          "timeFrame": "MRI 72 hours post resection"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Confirmation of accuracy of Exablate BBBD targeting",
+          "description": "Confirmation that new BBBD by contrast enhancement in a previously non-enhancing area overlies the intended target for BBBD. (ExAblate arm only)",
+          "timeFrame": "MRI immediately after the ExAblate procedure"
+        },
+        {
+          "measure": "Return Rate for Second Surgery for Completion of Resection",
+          "description": "Comparison of the Return Rate between the two treatment arms.",
+          "timeFrame": "Approximately 2 months"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Evaluation of circulating tumor biomarkers",
+          "description": "Collection of blood for evaluation of circulating tumor biomarkers (e.g. circulating tumor DNA \\[ctDNA\\])",
+          "timeFrame": "pre- and post-BBBD procedure"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or Female between 21-85 years of age who are able and willing to give informed consent\n2. Subjects with suspected Grade II, III or IV infiltrating glioma (IG) on pre-operative brain imaging scans who have a non-enhancing component and are planned for surgical resection.\n3. Karnofsky Performance Score 70-100\n4. Able to communicate sensations during the Exablate BBBD procedure\n\nExclusion Criteria:\n\n1. Tumor originating from the deep midline, thalamus, midbrain, cerebellum or brainstem.\n2. Multifocal tumors\n3. MRI or clinical findings of:\n\n   1. Active or chronic infection(s) or inflammatory processes\n   2. Acute or chronic hemorrhages, specifically any lobar microbleeds, and no siderosis, amyloid angiopathy, or macro-hemorrhages\n   3. Intracranial thrombosis, vascular malformation, cerebral aneurysm or vasculitis\n4. More than 30% of the skull area traversed by the sonication pathway is covered by scars, scalp disorders (e.g., eczema), or atrophy of the scalp\n5. MR non-compatible metallic implants in the skull or the brain or the presence of unknown MR unsafe devices\n6. Significant cardiac disease or unstable hemodynamic status\n\n   1. Documented myocardial infarction within six months of enrollment\n   2. Unstable angina on medication\n   3. Unstable or worsening congestive heart failure\n   4. Left ventricular ejection fraction below the lower limit of normal\n   5. History of a hemodynamically unstable cardiac arrhythmia\n   6. Cardiac pacemaker\n   7. Patient has right-to-left, bidirectional, or transient right-to-left cardiac shunts\n   8. Subjects with relative contraindications to perflutren including subjects with a family or personal history of QT prolongation or taking concomitant medications known to cause QTc prolongation,\n   9. Perflutren sensitivity or allergy ii. QT prolongation observed on screening ECG (QTc \\> 450 for men and \\>470 for women)\n7. Uncontrolled hypertension (systolic \\> 180 and diastolic BP \\> 120 on medication)\n8. Unable to discontinue use of anti-coagulant/antiplatelet therapy as per local standard.\n9. History of a liver disease, bleeding disorder, coagulopathy or a history of spontaneous hemorrhage or evidence of increased risk of bleeding\n10. Abnormal coagulation profile (Platelets \\< 80,000), PT (\\>14) or PTT (\\>36), and INR \\> 1.3.\n11. Large lacunar lesions that cannot be navigated around\n12. Known cerebral or systemic vasculopathy\n13. Significant depression and at potential risk of suicide\n14. Known sensitivity/allergy to gadolinium, or other intravascular contrast agents\n15. Active seizures despite medication treatment (defined as \\>1 seizure per week) which could be worsened by disruption of the blood brain barrier\n16. History of anaphylactic shock\n17. Active drug or alcohol disorder which have a higher risk for seizures, infection and/or poor executive functioning\n18. Positive HIV status, which can lead to increased entry of HIV into the brain parenchyma leading to HIV encephalitis\n19. Potential blood-borne infections which can lead to increased entry to brain parenchyma leading to meningitis or brain abscess\n20. Any contraindications to MRI scanning,\n21. Impaired renal function with estimated glomerular filtration rate \\<30 mL/min/1.73m2\n22. Severe Respiratory Illness\n23. Currently in a clinical trial involving an investigational product or non-approved use of a drug or device\n24. Pregnancy or Lactation",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Graeme Woodworth, MD",
+          "affiliation": "University of Maryland, Baltimore",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Maryland",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005910",
+          "term": "Glioma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018302",
+          "term": "Neoplasms, Neuroepithelial"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

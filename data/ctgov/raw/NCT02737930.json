@@ -1,0 +1,1486 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02737930",
+      "orgStudyIdInfo": {
+        "id": "RSRB00058133"
+      },
+      "organization": {
+        "fullName": "University of Rochester",
+        "class": "OTHER"
+      },
+      "briefTitle": "Fluoxetine for Visual Recovery After Ischemic Stroke",
+      "officialTitle": "Fluoxetine for Visual Recovery After Ischemic Stroke",
+      "acronym": "FLUORESCE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow recruitment and lack of funding to expand to other sites.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-05"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-04-01",
+      "studyFirstSubmitQcDate": "2016-04-13",
+      "studyFirstPostDateStruct": {
+        "date": "2016-04-14",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2021-08-04",
+      "resultsFirstSubmitQcDate": "2021-09-16",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-10-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-09-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-10-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Bogachan Sahin",
+        "investigatorTitle": "Assistant Professor of Neurology",
+        "investigatorAffiliation": "University of Rochester"
+      },
+      "leadSponsor": {
+        "name": "Bogachan Sahin",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether fluoxetine, a selective serotonin reuptake inhibitor commonly used for depression, enhances visual recovery after an acute ischemic stroke."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Stroke",
+        "Visual Field Loss"
+      ],
+      "keywords": [
+        "Acute ischemic stroke",
+        "Homonymous hemianopia",
+        "Homonymous quadrantanopia",
+        "Visual field loss",
+        "Post-stroke recovery",
+        "Fluoxetine",
+        "Selective serotonin reuptake inhibitor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 17,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Fluoxetine",
+          "type": "EXPERIMENTAL",
+          "description": "20 mg fluoxetine capsule by mouth once daily for 90 days",
+          "interventionNames": [
+            "Drug: Fluoxetine"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Matching placebo",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Fluoxetine",
+          "armGroupLabels": [
+            "Fluoxetine"
+          ],
+          "otherNames": [
+            "Prozac",
+            "Sarafem"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percent Change in the Bionocularly Averaged Perimetric Mean Deviation",
+          "description": "24-2 Humphrey perimetry was completed for each eye (Zeiss HFAIIi, Swedish Interactive Threshold Algorithm (SITA) Standard, size III white target, fixation enforced, corrected for near vision). The cutoff of a sensitivity of 10 dB to define sighted versus blind test locations was chosen. Perimetric mean deviation is a summary statistic calculated by measuring the deviation from the expected threshold value for stimulation at each point in the visual field and taking an average, with possible values ranging from +2 to -32 dB.",
+          "timeFrame": "baseline to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Mean Percent Change in Field Points Tested",
+          "description": "Visual field recovery is defined as an improvement of more than 6 decibels (dB) in the threshold required to elicit a response at each point in the Humphrey visual field. This is based on the unidirectional test-retest variability of less than 3 dB reported in the Humphrey Field Analyzer manual. The endpoint will be an improvement in threshold values at test locations spanning more than 10 degrees horizontally or 15 degrees vertically in the Humphrey visual field in both eyes at 6 months, based on the definition of visual improvement used by Zhang et al. in their natural history study of stroke patients with hemianopia.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Number of Participants With >95% Recovery",
+          "description": "Recovery is an improvement in the blind visual field. Participants were counted if the percentage of visual field that was blind was reduced by 95%.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Functional Field Score",
+          "description": "This is a measure of functional peripheral vision in patients with otherwise normal visual acuity. It is calculated from perimetric data. Scores of 75-110 indicate near-normal to normal vision, 55-70 moderate low vision, 35-50 severe low vision, 15-30 profound low vision, and less than 15 near to total blindness. Hemianopia is considered severe low vision.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Percent Change in Mean Visual Function Questionnaire-25 Score",
+          "description": "The VFQ-25 consists of a base set of 25 vision targeted questions representing 11 vision-related constructs: global vision rating, difficulty with near vision activities, difficulty with distance vision activities, limitations in social functioning due to vision, role limitations due to vision, dependency on others due to vision, mental health symptoms due to vision, driving difficulties, limitations with peripheral and color vision, and ocular pain. The scores range from 0-100 with higher scores indicating better functioning.",
+          "timeFrame": "baseline to 6 months"
+        },
+        {
+          "measure": "Median Change in Patient Health Questionnaire-9 Score",
+          "description": "This is a self-report inventory used as a screening and diagnostic tool for depression (Appendix F). The 9 items are based on the 9 diagnostic criteria for depression included in the Diagnostic and Statistical Manual of Mental Disorders IV. The scales ranges from 0-27 with higher scores indicating worse outcome.",
+          "timeFrame": "baseline to 6 months"
+        },
+        {
+          "measure": "Median Modified Rankin Scale Score",
+          "description": "This is a functional outcome measure widely used in stroke clinical trials, with a score of 0 indicating no disability, 6 indicating death, and scores of 2 or less generally accepted to indicate a favorable functional outcome.",
+          "timeFrame": "90 days"
+        },
+        {
+          "measure": "Post-stroke Changes in Cortical Visual Representation as Measured by Functional Magnetic Resonance Imaging",
+          "description": "Functional magnetic resonance imaging is a high-resolution imaging technique that can be used to measure cortical visual representation and functional activity during visual tasks using blood oxygen level-dependent responses. In stroke patients, this technique can be used to characterize the degree and nature of peri-lesional remapping of regions of the blind visual field during post-stroke visual recovery. Standard retinotopic mapping procedures will be used to determine the number of voxels in the early visual cortex that represent information about stimuli presented in the blind field of each patient.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Mean Percent Change in Post-stroke Retinal Nerve Fiber Layer Thickness",
+          "description": "This will be measured by spectral domain optical coherence tomography. Optical coherence tomography is a method of using low-coherence interferometry to determine the echo time delay and magnitude of backscattered light reflected off an object of interest. This method can be used to scan through the layers of a structured tissue sample such as the retina with very high axial resolution (3 to 15 μm), providing images demonstrating 3D structure.",
+          "timeFrame": "baseline to 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* MRI-confirmed acute ischemic stroke resulting in an isolated homonymous visual field loss.\n\nExclusion Criteria:\n\n* Known hypersensitivity to fluoxetine or other selective serotonin reuptake inhibitors\n* National Institutes of Health Stroke Scale score greater than 5\n* Premorbid modified Rankin Scale score greater than 2\n* Premorbid monocular or binocular visual field deficits\n* Premorbid retinopathy or optic neuropathy\n* Premorbid depression\n* History of cognitive impairment, dementia, or neurodegenerative disorder\n* History of seizure disorder\n* History of mania or hypomania\n* History of hyponatremia\n* History of angle-closure glaucoma or elevated intraocular pressure\n* Current alcohol abuse or impaired liver function\n* Current use of an antidepressant medication\n* Current use of a medication likely to have an adverse interaction with fluoxetine\n* Current use of a medication likely to impair post-stroke recovery\n* Contraindication to MRI\n* Pregnancy or lactation\n* Hemorrhagic transformation of the index stroke, resulting in mass effect\n* Enrollment in another clinical trial at the time of the index stroke",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Strong Memorial Hospital",
+          "city": "Rochester",
+          "state": "New York",
+          "zip": "14642",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.15478,
+            "lon": -77.61556
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "16567709",
+          "type": "BACKGROUND",
+          "citation": "Zhang X, Kedar S, Lynn MJ, Newman NJ, Biousse V. Natural history of homonymous hemianopia. Neurology. 2006 Mar 28;66(6):901-5. doi: 10.1212/01.wnl.0000203338.54323.22."
+        },
+        {
+          "pmid": "36166771",
+          "type": "DERIVED",
+          "citation": "Schneider CL, Prentiss EK, Busza A, Williams ZR, Mahon BZ, Sahin B. FLUORESCE: A Pilot Randomized Clinical Trial of Fluoxetine for Vision Recovery After Acute Ischemic Stroke. J Neuroophthalmol. 2023 Jun 1;43(2):237-242. doi: 10.1097/WNO.0000000000001654. Epub 2022 Jul 8."
+        },
+        {
+          "pmid": "33230035",
+          "type": "DERIVED",
+          "citation": "Saionz EL, Feldon SE, Huxlin KR. Rehabilitation of cortically induced visual field loss. Curr Opin Neurol. 2021 Feb 1;34(1):67-74. doi: 10.1097/WCO.0000000000000884."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "5 participants were consented but 1 screen failed and 4 withdrew from the study before being randomized to an arm, received the intervention and before any data was collected.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Fluoxetine",
+          "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "Matching placebo\n\nPlacebo"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Fluoxetine",
+          "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "Matching placebo\n\nPlacebo"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "5"
+            },
+            {
+              "groupId": "BG001",
+              "value": "7"
+            },
+            {
+              "groupId": "BG002",
+              "value": "12"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "INTER_QUARTILE_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "71",
+                      "lowerLimit": "70",
+                      "upperLimit": "79"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "61",
+                      "lowerLimit": "45",
+                      "upperLimit": "70"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "66",
+                      "lowerLimit": "61",
+                      "upperLimit": "79"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of participants who received tissue plasminogen activator",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of participants with diabetes",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of participants with hypertension",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Percent Change in the Bionocularly Averaged Perimetric Mean Deviation",
+          "description": "24-2 Humphrey perimetry was completed for each eye (Zeiss HFAIIi, Swedish Interactive Threshold Algorithm (SITA) Standard, size III white target, fixation enforced, corrected for near vision). The cutoff of a sensitivity of 10 dB to define sighted versus blind test locations was chosen. Perimetric mean deviation is a summary statistic calculated by measuring the deviation from the expected threshold value for stimulation at each point in the visual field and taking an average, with possible values ranging from +2 to -32 dB.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percent change in dB",
+          "timeFrame": "baseline to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "64.4",
+                      "lowerLimit": "30.2",
+                      "upperLimit": "98.6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "26.0",
+                      "lowerLimit": "0.2",
+                      "upperLimit": "51.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Percent Change in Field Points Tested",
+          "description": "Visual field recovery is defined as an improvement of more than 6 decibels (dB) in the threshold required to elicit a response at each point in the Humphrey visual field. This is based on the unidirectional test-retest variability of less than 3 dB reported in the Humphrey Field Analyzer manual. The endpoint will be an improvement in threshold values at test locations spanning more than 10 degrees horizontally or 15 degrees vertically in the Humphrey visual field in both eyes at 6 months, based on the definition of visual improvement used by Zhang et al. in their natural history study of stroke patients with hemianopia.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percent of visual field points tested",
+          "timeFrame": "6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "72.4",
+                      "lowerLimit": "36.1",
+                      "upperLimit": "108.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "32.1",
+                      "lowerLimit": "6.8",
+                      "upperLimit": "57.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With >95% Recovery",
+          "description": "Recovery is an improvement in the blind visual field. Participants were counted if the percentage of visual field that was blind was reduced by 95%.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Functional Field Score",
+          "description": "This is a measure of functional peripheral vision in patients with otherwise normal visual acuity. It is calculated from perimetric data. Scores of 75-110 indicate near-normal to normal vision, 55-70 moderate low vision, 35-50 severe low vision, 15-30 profound low vision, and less than 15 near to total blindness. Hemianopia is considered severe low vision.",
+          "populationDescription": "Data was not collected for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percent Change in Mean Visual Function Questionnaire-25 Score",
+          "description": "The VFQ-25 consists of a base set of 25 vision targeted questions representing 11 vision-related constructs: global vision rating, difficulty with near vision activities, difficulty with distance vision activities, limitations in social functioning due to vision, role limitations due to vision, dependency on others due to vision, mental health symptoms due to vision, driving difficulties, limitations with peripheral and color vision, and ocular pain. The scores range from 0-100 with higher scores indicating better functioning.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percent change of units on a scale",
+          "timeFrame": "baseline to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-11.2",
+                      "lowerLimit": "-23.2",
+                      "upperLimit": "0.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-14.9",
+                      "lowerLimit": "-27.3",
+                      "upperLimit": "-2.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Change in Patient Health Questionnaire-9 Score",
+          "description": "This is a self-report inventory used as a screening and diagnostic tool for depression (Appendix F). The 9 items are based on the 9 diagnostic criteria for depression included in the Diagnostic and Statistical Manual of Mental Disorders IV. The scales ranges from 0-27 with higher scores indicating worse outcome.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "baseline to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1",
+                      "lowerLimit": "-1",
+                      "upperLimit": "-0.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0",
+                      "lowerLimit": "-1.5",
+                      "upperLimit": "1.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Modified Rankin Scale Score",
+          "description": "This is a functional outcome measure widely used in stroke clinical trials, with a score of 0 indicating no disability, 6 indicating death, and scores of 2 or less generally accepted to indicate a favorable functional outcome.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "90 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1",
+                      "lowerLimit": "1",
+                      "upperLimit": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2",
+                      "lowerLimit": "0.5",
+                      "upperLimit": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Post-stroke Changes in Cortical Visual Representation as Measured by Functional Magnetic Resonance Imaging",
+          "description": "Functional magnetic resonance imaging is a high-resolution imaging technique that can be used to measure cortical visual representation and functional activity during visual tasks using blood oxygen level-dependent responses. In stroke patients, this technique can be used to characterize the degree and nature of peri-lesional remapping of regions of the blind visual field during post-stroke visual recovery. Standard retinotopic mapping procedures will be used to determine the number of voxels in the early visual cortex that represent information about stimuli presented in the blind field of each patient.",
+          "populationDescription": "Data was not collected for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Percent Change in Post-stroke Retinal Nerve Fiber Layer Thickness",
+          "description": "This will be measured by spectral domain optical coherence tomography. Optical coherence tomography is a method of using low-coherence interferometry to determine the echo time delay and magnitude of backscattered light reflected off an object of interest. This method can be used to scan through the layers of a structured tissue sample such as the retina with very high axial resolution (3 to 15 μm), providing images demonstrating 3D structure.",
+          "populationDescription": "One participant in the placebo arm withdrew from the study after month 1 but was included in the analysis.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percent change in microns",
+          "timeFrame": "baseline to 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Fluoxetine",
+              "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Matching placebo\n\nPlacebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.02",
+                      "lowerLimit": "-1.96",
+                      "upperLimit": "1.92"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-1.49",
+                      "lowerLimit": "-3.26",
+                      "upperLimit": "0.28"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "6 months",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Fluoxetine",
+          "description": "20 mg fluoxetine capsule by mouth once daily for 90 days\n\nFluoxetine",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 5,
+          "seriousNumAffected": 3,
+          "seriousNumAtRisk": 5,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 5
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Matching placebo\n\nPlacebo",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 7,
+          "seriousNumAffected": 3,
+          "seriousNumAtRisk": 7,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 7
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "hemorrhagic transformation",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 5
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "stroke",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 5
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "transient ischemic attack",
+          "organSystem": "Vascular disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "seizure",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 5
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Bogachan Sahin",
+        "organization": "University of Rochester",
+        "email": "bogachan_sahin@urmc.rochester.edu",
+        "phone": "(585) 275-2530"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2016-03-15",
+          "uploadDate": "2021-08-03T14:39",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 1009804
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2019-08-27",
+          "uploadDate": "2021-08-03T14:43",
+          "filename": "ICF_001.pdf",
+          "size": 304756
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D000083242",
+          "term": "Ischemic Stroke"
+        },
+        {
+          "id": "D006423",
+          "term": "Hemianopsia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D014786",
+          "term": "Vision Disorders"
+        },
+        {
+          "id": "D012678",
+          "term": "Sensation Disorders"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D001766",
+          "term": "Blindness"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005473",
+          "term": "Fluoxetine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011437",
+          "term": "Propylamines"
+        },
+        {
+          "id": "D000588",
+          "term": "Amines"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

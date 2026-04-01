@@ -1,0 +1,250 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01633632",
+      "orgStudyIdInfo": {
+        "id": "12-16438/13-16721"
+      },
+      "organization": {
+        "fullName": "Creighton University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Hatha Yoga for Smoking Cessation",
+      "officialTitle": "Hatha Yoga as an Adjunct to Cognitive Behavioral Therapy for Smoking Cessation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-07-02",
+      "studyFirstSubmitQcDate": "2012-07-02",
+      "studyFirstPostDateStruct": {
+        "date": "2012-07-04",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-12-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-12-14",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Creighton University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether Hatha Yoga can improve the chances of a successful smoking quit attempt.",
+      "detailedDescription": "While many smoking cessation interventions have been studied, even the most successful interventions result in less than 40% abstinence from smoking at 6 months. Most people attempt to quit multiple times before maintaining long-term abstinence from tobacco. Research into interventions to improve quit rates and decrease smoking prevalence is a high priority for multiple organizations. Yoga is an attractive non-pharmacological option because it can be used safely during pregnancy and lactation, can be combined with other pharmacologic and non-pharmacologic treatments, and can be continued well past the smoking cessation date to combat withdrawal symptoms and cravings. There is a critical need for innovative and effective methods for tobacco control that focus on both prevention and cessation.\n\nThis project will be broken into two stages. The first stage will aim to pilot test yoga techniques for feasibility and acceptability. Recruitment and retention strategies will be tested and participant satisfaction will be evaluated. Preliminary measures of smoking abstinence and withdrawal symptoms will be conducted.\n\nThe second stage of this study will be a randomized trial to compare smoking abstinence with cognitive behavioral therapy (CBT), CBT + yoga, or yoga alone."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Smoking Cessation"
+      ],
+      "keywords": [
+        "Smoking cessation",
+        "Yoga",
+        "Cognitive behavioral therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 67,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cognitive behavioral therapy",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "This group will receive a standardized, 8-session cognitive behavioral therapy course that is offered to the public at our practice.",
+          "interventionNames": [
+            "Behavioral: Cognitive behavioral therapy"
+          ]
+        },
+        {
+          "label": "Cognitive behavioral therapy + yoga",
+          "type": "EXPERIMENTAL",
+          "description": "This group will receive the standardized, 8-session cognitive behavioral therapy course + 8 sessions of Hatha yoga.",
+          "interventionNames": [
+            "Behavioral: Hatha yoga",
+            "Behavioral: Cognitive behavioral therapy"
+          ]
+        },
+        {
+          "label": "Hatha yoga",
+          "type": "EXPERIMENTAL",
+          "description": "This group will receive 8 sessions of Hatha yoga and printed materials to assist with their quit attempt",
+          "interventionNames": [
+            "Behavioral: Hatha yoga"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Hatha yoga",
+          "description": "30 minutes of instruction in Hatha yoga will be provided for 8 sessions.",
+          "armGroupLabels": [
+            "Cognitive behavioral therapy + yoga",
+            "Hatha yoga"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Cognitive behavioral therapy",
+          "description": "8-sessions of cognitive behavioral therapy will be provided following a standardized curriculum.",
+          "armGroupLabels": [
+            "Cognitive behavioral therapy",
+            "Cognitive behavioral therapy + yoga"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Point prevalence abstinence from smoking",
+          "description": "Abstinence from smoking as measured by expired carbon monoxide at the end of the 7-week intervention.",
+          "timeFrame": "End of intervention (week 7)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Abstinence from smoking",
+          "description": "Prolonged abstinence defined as no smoking after the identified \"quit date\" and point prevalence abstinence (no smoking in the past 7 days) will be measured. Measured by self-report.",
+          "timeFrame": "3 and 6 months"
+        },
+        {
+          "measure": "Change in weight",
+          "description": "Change in weight from baseline to week 7",
+          "timeFrame": "End of intervention (week 7)"
+        },
+        {
+          "measure": "Signs and symptoms of nicotine withdrawal",
+          "description": "Survey will be administered weekly during class sessions",
+          "timeFrame": "Weeks 1-7 during intervention period"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 19 years or older\n* Smoker of 5 or more cigarettes per day\n* Willing and physically able to participate in yoga\n* Not currently practicing Hatha yoga.\n\nExclusion Criteria:\n\n* Use of smokeless tobacco",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "19 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Amy Mayer, OTD, OTR/L",
+          "affiliation": "Creighton University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Creighton University",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68178",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "type": "RESULT",
+          "citation": "Burns TL, Mayer AE, Washington-Krauth SM, Walters RW, Arouni AJ. Design and Feasibility of a Hatha Yoga Intervention for Smoking Cessation. Journal of Smoking Cessation 2014; doi:10.1017/jsc.2014.21."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016540",
+          "term": "Smoking Cessation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015438",
+          "term": "Health Behavior"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015928",
+          "term": "Cognitive Behavioral Therapy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001521",
+          "term": "Behavior Therapy"
+        },
+        {
+          "id": "D011613",
+          "term": "Psychotherapy"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

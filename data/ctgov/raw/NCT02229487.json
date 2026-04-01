@@ -1,0 +1,637 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02229487",
+      "orgStudyIdInfo": {
+        "id": "08-57-16"
+      },
+      "organization": {
+        "fullName": "Ramathibodi Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Relationship Between Sleep and Glucose Tolerance in Prediabetes: the Role of GLP-1 in Short Sleepers",
+      "officialTitle": "The Relationship Between Sleep and Glucose Tolerance in Prediabetes: the Role of GLP-1 in Short Sleepers",
+      "acronym": "Sleep GLP-1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-10"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-03-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-08-28",
+      "studyFirstSubmitQcDate": "2014-08-28",
+      "studyFirstPostDateStruct": {
+        "date": "2014-09-01",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2017-05-01",
+      "resultsFirstSubmitQcDate": "2017-05-01",
+      "resultsFirstPostDateStruct": {
+        "date": "2017-08-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-09-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-10-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Sirimon Reutrakul",
+        "investigatorTitle": "Associate Professor",
+        "investigatorAffiliation": "Ramathibodi Hospital"
+      },
+      "leadSponsor": {
+        "name": "Ramathibodi Hospital",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Hypothesis\n\n1. Prediabetes patients who have insufficient sleep will have worse glucose tolerance than those with normal sleep duration.\n2. Prediabetes patients with short sleep will have a delayed or reduced GLP-1 response to a standardized meal"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Prediabetes"
+      ],
+      "keywords": [
+        "Prediabetes",
+        "Short sleepers",
+        "GLP-1"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 51,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Normal Sleepers",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Prediabetes patients with normal sleep duration (7-8 hours/ night) as measured objectively",
+          "interventionNames": [
+            "Other: Oral glucose tolerance"
+          ]
+        },
+        {
+          "label": "Short Sleepers",
+          "type": "EXPERIMENTAL",
+          "description": "Prediabetes patients with short sleep duration (\\<6 hours/night) as measured objectively",
+          "interventionNames": [
+            "Other: Oral glucose tolerance"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Oral glucose tolerance",
+          "armGroupLabels": [
+            "Normal Sleepers",
+            "Short Sleepers"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "GLP-1 Levels in Response to Oral Glucose Tolerance Test",
+          "description": "Prediabetes patients with and without short sleep will undergo an oral glucose tolerance test with measurement of GLP-1 levels",
+          "timeFrame": "2 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with prediabetes (HbA1c 5.7-6.4% or history of fasting plasma glucose 100-125 mg/dl) who receive medical care at Ramathibodi Hospital\n2. Age 18 or older\n3. Can understand Thai (speaking, listening and reading)\n4. Agree to participate by written informed consent\n\nExclusion Criteria:\n\n1. Those who depend on others for feeding (such as stroke patients)\n2. Shift workers\n3. History of congestive heart failure or low ejection fraction\n4. Chronic obstructive pulmonary disease, end stage renal disease or chronic liver disease (AST or ALT \\> 3 times the upper limit of normal)\n5. Use of medications: opioids/ narcotics , alpha blockers (prazosin, doxazosin, terazosin), clonidine, methyldopa, nitroglycerin\n6. Patients with permanent pacemaker\n7. History of previous stroke",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Faculty of Medicine Ramathibodi Hospital",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "geoPoint": {
+            "lat": 13.75398,
+            "lon": 100.50144
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Normal Sleepers",
+          "description": "Prediabetes patients with normal sleep duration (\\>=6.5 hours/ night) as measured objectively\n\nOral glucose tolerance"
+        },
+        {
+          "id": "FG001",
+          "title": "Short Sleepers",
+          "description": "Prediabetes patients with short sleep duration (=\\<5.75 hours/night) as measured objectively\n\nOral glucose tolerance"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "27"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "27"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Normal Sleeper",
+          "description": "Sleep duration as measured by actigraphy \\>=6.5 h/night"
+        },
+        {
+          "id": "BG001",
+          "title": "Short Sleeper",
+          "description": "Sleep duration as measured by actigraphy =\\<5.75 h/night"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            },
+            {
+              "groupId": "BG001",
+              "value": "27"
+            },
+            {
+              "groupId": "BG002",
+              "value": "51"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55.5",
+                      "spread": "9.8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "55.8",
+                      "spread": "6.7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "55.7",
+                      "spread": "8.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "39"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Thai",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "51"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Thailand",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "51"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "BMI",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m^2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "26.7",
+                      "spread": "3.2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "26.8",
+                      "spread": "3.8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "26.8",
+                      "spread": "3.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "GLP-1 Levels in Response to Oral Glucose Tolerance Test",
+          "description": "Prediabetes patients with and without short sleep will undergo an oral glucose tolerance test with measurement of GLP-1 levels",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "pmol/l.h",
+          "timeFrame": "2 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Short Sleepers",
+              "description": "Sleep duration as measured by actigraphy =\\<5.75 h/night"
+            },
+            {
+              "id": "OG001",
+              "title": "Normal Sleepers",
+              "description": "Sleep duration as measured by actigraphy \\>=6.5h/night"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "27"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16.66",
+                      "lowerLimit": "12.21",
+                      "upperLimit": "21.10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18.57",
+                      "lowerLimit": "13.42",
+                      "upperLimit": "39.15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "pValue": "0.209",
+              "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "18 month",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Normal Sleeper",
+          "description": "Sleep duration as measured by actigraphy \\>=6.5 h/night",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Short Sleeper",
+          "description": "Sleep duration as measured by actigraphy =\\<5.7 h/night",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 27,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 27,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 27
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Sirimon Reutrakul",
+        "organization": "Ramathibodii Hospital, Mahidol University",
+        "email": "sreutrakul@yahoo.com",
+        "phone": "66922011647",
+        "phoneExt": "708"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2014-09-05",
+          "uploadDate": "2017-09-11T23:00",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 275118
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011236",
+          "term": "Prediabetic State"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005951",
+          "term": "Glucose Tolerance Test"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001774",
+          "term": "Blood Chemical Analysis"
+        },
+        {
+          "id": "D019963",
+          "term": "Clinical Chemistry Tests"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D003940",
+          "term": "Diagnostic Techniques, Endocrine"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

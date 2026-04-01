@@ -1,0 +1,853 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01568918",
+      "orgStudyIdInfo": {
+        "id": "11-006704"
+      },
+      "organization": {
+        "fullName": "Mayo Clinic",
+        "class": "OTHER"
+      },
+      "briefTitle": "Use of Tamsulosin to Reduce the Incidence and Duration of Postoperative Urinary Retention Following Spine Surgery",
+      "officialTitle": "The Use of an Uroselective Alpha-1-antagonist to Reduce the Incidence and Duration of Postoperative Urinary Retention Following Spine Surgery"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow recruitment and enrollment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-11-21",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-11-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-03-13",
+      "studyFirstSubmitQcDate": "2012-03-29",
+      "studyFirstPostDateStruct": {
+        "date": "2012-04-02",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2024-05-02",
+      "resultsFirstSubmitQcDate": "2024-05-02",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-05-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-05-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-05-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Michelle J. Clarke",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Mayo Clinic"
+      },
+      "leadSponsor": {
+        "name": "Mayo Clinic",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Postoperative urinary retention is a frequent complication of spinal surgeries and impacts a large portion of this population which results in increased morbidity as a result of increased number of catheterizations, urinary tract infections (UTIs) and prolonged hospital stays. With the addition of Tamsulosin, the investigators would anticipate a reduction in the incidence and duration of postoperative urinary retention and therefore a reduction in morbidity related to treatment of urinary retention as well as shortened hospital stays.",
+      "detailedDescription": "Decompressive laminectomy and spinal fusion procedures are among the most common neurosurgical procedures performed. Postoperative urinary retention (POUR) is a frequent complication of such surgeries and impacts a large proportion of this population resulting in multiple intermittent bladder catheterizations for bladder decompression, increased incidence of bacteremia, increased incidence of UTIs, and prolonged hospital stays. Use of a uroselective alpha-1-adrenergic receptor antagonist, such as tamsulosin, in the perioperative period (medication started five days prior to surgery and taken until hospital discharge) could reduce both the incidence and duration of postoperative urinary retention, resulting in shorter hospital stays and decreased healthcare costs."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Postoperative Urinary Retention"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Tamsulosin",
+          "type": "EXPERIMENTAL",
+          "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.",
+          "interventionNames": [
+            "Drug: Tamsulosin hydrochloride"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.",
+          "interventionNames": [
+            "Other: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Tamsulosin hydrochloride",
+          "description": "Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.",
+          "armGroupLabels": [
+            "Tamsulosin"
+          ],
+          "otherNames": [
+            "Flomax",
+            "Flomaxtra",
+            "Contiflo XL",
+            "Urimax"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of Postoperative Urinary Retention",
+          "description": "Post operative urinary retention (POUR) will be defined as any of the following:\n\n1\\) Estimated post-void residual (PVR) volume of urine greater than or equal to 300 mL; 2) Estimated retention urine volume of greater than or equal to 500 mL in patients unable to void; 3) Patients experiencing discomfort or distension and unable to void with lesser residual urine volume than 500 ml.",
+          "timeFrame": "participants will be followed for the duration of the hospital stay, an expected average of 5 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Duration of Postoperative Urinary Retention",
+          "description": "The neurosurgical team will decide if an indwelling urinary catheter will be used. Time of indwelling catheter removal after surgery will serve as time zero for beginning calculation of postoperative urinary retention duration if the patient later requires in and out straight catheterization. For patients without an indwelling catheter, the time patients leave the operating room will serve as time zero. Urinary retention will be considered resolved after two consecutive post-void residual urine scans have demonstrated less than 300 ml residual urine volume in a patient spontaneously voiding.",
+          "timeFrame": "participants will be followed for the duration of the hospital stay, an expected average of 5 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* ≥ 35 years (Males \\& Females)\n* Cervical Laminectomy\n* Cervical Posterior Fusion\n* Cervical Anterior/Posterior Fusion\n* Lumbar Laminectomy\n* Lumbar Posterolateral Fusion\n* Lumbar Interbody Fusion\n\nExclusion Criteria\n\n* \\< 35 years\n* Cervical Anterior Discectomy and Fusion\n* Cervical Anterior Corpectomy\n* Cervical Posterior Discectomy\n* Cervical Foraminotomy\n* Lumbar Discectomy (METRx or Open)\n* Lumbar Foraminotomy\n* Lumbar Anterior Fusion\n* Myelopathy with bladder dysfunction\n* Patients currently taking an alpha-antagonist\n* Patients with history of allergy or sensitivity to tamsulosin or other alpha-antagonist (alfuzosin, doxazosin, prazosin, terazosin, tamsulosin, and phenoxybenzamine)\n* History of prostatectomy or urologic surgery involving the bladder or urethra\n* Severe liver disease or end-stage renal disease\n* Patients taking strong inhibitors of CYP3A4 (ketoconazole, itraconazole, clarithromycin, ritonavir, indinavir/ritonavir, lopinavir/ritonavir, and conivaptan)\n* Patients with a mental disability\n* Prisoners",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "35 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michelle Clarke, MD",
+          "affiliation": "Mayo Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Mayo Clinic in Rochester",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Clinical Trials website",
+          "url": "https://clinicaltrials.gov"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Tamsulosin",
+          "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.\n\nTamsulosin hydrochloride: Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.\n\nPlacebo: The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "39"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "51"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "39"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "51"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Tamsulosin",
+          "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.\n\nTamsulosin hydrochloride: Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.\n\nPlacebo: The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "39"
+            },
+            {
+              "groupId": "BG001",
+              "value": "51"
+            },
+            {
+              "groupId": "BG002",
+              "value": "90"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "61.04",
+                      "spread": "10.36"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63.59",
+                      "spread": "9.91"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "62.47",
+                      "spread": "10.12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "55"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "90"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "90"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "90"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Incidence of Postoperative Urinary Retention",
+          "description": "Post operative urinary retention (POUR) will be defined as any of the following:\n\n1\\) Estimated post-void residual (PVR) volume of urine greater than or equal to 300 mL; 2) Estimated retention urine volume of greater than or equal to 500 mL in patients unable to void; 3) Patients experiencing discomfort or distension and unable to void with lesser residual urine volume than 500 ml.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "participants will be followed for the duration of the hospital stay, an expected average of 5 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tamsulosin",
+              "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.\n\nTamsulosin hydrochloride: Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.\n\nPlacebo: The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "51"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Duration of Postoperative Urinary Retention",
+          "description": "The neurosurgical team will decide if an indwelling urinary catheter will be used. Time of indwelling catheter removal after surgery will serve as time zero for beginning calculation of postoperative urinary retention duration if the patient later requires in and out straight catheterization. For patients without an indwelling catheter, the time patients leave the operating room will serve as time zero. Urinary retention will be considered resolved after two consecutive post-void residual urine scans have demonstrated less than 300 ml residual urine volume in a patient spontaneously voiding.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "days",
+          "timeFrame": "participants will be followed for the duration of the hospital stay, an expected average of 5 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Tamsulosin",
+              "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.\n\nTamsulosin hydrochloride: Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.\n\nPlacebo: The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "51"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.42",
+                      "spread": "0.932"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.52",
+                      "spread": "1.210"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse events were collected from baseline to first follow-up postop (approximately 3 months) on all participants.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Tamsulosin",
+          "description": "Participants randomized to this arm will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.\n\nTamsulosin hydrochloride: Participants will receive 0.4 mg/day tamsulosin hydrochloride from 5 days prior to the operation until hospital discharge.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 39,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 39,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 39
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "Participants randomized to this arm will receive a daily placebo capsule matching the active study drug from 5 days prior to the operation until hospital discharge.\n\nPlacebo: The placebo capsule matching the active study drug will be given daily from 5 days prior to the operation until hospital discharge.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 51,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 51,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 51
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Lower Extremity Edema",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 39
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 51
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Terminated study due to slow recruitment and enrollment."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Michelle Clarke, M.D.",
+        "organization": "Mayo Clinic",
+        "email": "Clarke.Michelle@mayo.edu",
+        "phone": "(507) 284-5317"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2012-02-01",
+          "uploadDate": "2024-04-26T11:13",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 304101
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077409",
+          "term": "Tamsulosin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000096926",
+          "term": "Benzenesulfonamides"
+        },
+        {
+          "id": "D013449",
+          "term": "Sulfonamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D013450",
+          "term": "Sulfones"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

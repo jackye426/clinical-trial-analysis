@@ -1,0 +1,671 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00775658",
+      "orgStudyIdInfo": {
+        "id": "071260"
+      },
+      "organization": {
+        "fullName": "Vanderbilt University Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Olopatadine Eye Drops and Allergy Skin Testing",
+      "officialTitle": "Effect of Olopatadine Hydrochloride 0.2% Ophthalmic Solution on Epicutaneous Skin Prick Testing With Histamine and Saline"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-06",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-10-17",
+      "studyFirstSubmitQcDate": "2008-10-17",
+      "studyFirstPostDateStruct": {
+        "date": "2008-10-20",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2017-02-21",
+      "resultsFirstSubmitQcDate": "2017-06-12",
+      "resultsFirstPostDateStruct": {
+        "date": "2017-07-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-06-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-07-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "John Michael Fahrenholz",
+        "investigatorTitle": "MD",
+        "investigatorAffiliation": "Vanderbilt University Medical Center"
+      },
+      "leadSponsor": {
+        "name": "Vanderbilt University Medical Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Use of olopatadine ophthalmic solution (eye drops) will decrease allergy skin test reactivity."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Allergic Rhinitis",
+        "Allergic Conjunctivitis"
+      ],
+      "keywords": [
+        "allergy",
+        "skin testing",
+        "eye drops",
+        "antihistamines"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "olopatadine then placebo",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "participants received olopatadine 0.2% opthalmic solution 1 drop into each eye at the same time each day for 7 to 10 days followed by 7-10 day washout period. They then received a placebo, normal saline opthalmic solution 1 drop into each eye at the same time each day for 7-10 days",
+          "interventionNames": [
+            "Drug: olopatadine",
+            "Drug: placebo"
+          ]
+        },
+        {
+          "label": "placebo then olopatadine",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "participants received olopatadine 0.2% opthalmic solution 1 drop into each eye at the same time each day for 7 to 10 days followed by 7-10 day washout period. They then received a placebo, normal saline opthalmic solution 1 drop into each eye at the same time each day for 7-10 days",
+          "interventionNames": [
+            "Drug: olopatadine",
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "olopatadine",
+          "description": "olopatadine 0.2% opthalmic solution 1 drop into each eye at the same time each day",
+          "armGroupLabels": [
+            "olopatadine then placebo",
+            "placebo then olopatadine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "placebo, normal saline opthalmic solution 1 drop into each eye at the same time each day",
+          "armGroupLabels": [
+            "olopatadine then placebo",
+            "placebo then olopatadine"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The Difference in Area (cm2) of the Wheal Size in Histamine Skin Test Response During Treatment With Olopatadine Compared to Placebo.",
+          "timeFrame": "at baseline and at return visit (between study day 7-10)"
+        },
+        {
+          "measure": "The Difference in Area (cm2) of the Flare Size in Histamine Skin Test Response During Treatment With Olopatadine Compared to Placebo.",
+          "timeFrame": "at baseline and at return visit (between study day 7-10)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults aged 18 to 75 years\n* Healthy volunteers (no major illnesses or active symptoms)\n\nExclusion Criteria:\n\n* Known allergy or hypersensitivity to the drugs or components\n* Pregnant or nursing women\n* Women wishing to become pregnant during the study's duration\n* Use of topical or oral medications with antihistaminic activity for 14 days proceeding randomization\n* Dermatographism as evidenced on skin testing on visit 1\n* Chronic urticaria active within the past 6 months\n* Severe hypertension\n* Psychiatric diagnoses which could potentially affect medication compliance, such as schizophrenia or delusional disorders, as determined by the investigator obtaining informed consent and based on the subject's past medical history\n* Inability to provide informed consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Vanderbilt Asthma, Sinus and Allergy Program Research",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Three participants withdrew prior to any study procedure: 1 had and upper respiratory infection, 1 required use of oral anti histamine and 1 was lost to follow up",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Olopatadine Then Placebo",
+          "description": "participants received olopatadine 0.2% opthalmic solution 1 drop into each eye at the same time each day for 7 to 10 days followed by 7-10 day washout period. They then received a placebo, normal saline opthalmic solution 1 drop into each eye at the same time each day for 7-10 days"
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo Then Olopatadine",
+          "description": "participants received olopatadine 0.2% opthalmic solution 1 drop into each eye at the same time each day for 7 to 10 days followed by 7-10 day washout period. They then received a placebo, normal saline opthalmic solution 1 drop into each eye at the same time each day for 7-10 days"
+        }
+      ],
+      "periods": [
+        {
+          "title": "First Intervention",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second Intervention",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "All Participants",
+          "description": "Includes both groups of participants"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "21"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "The Difference in Area (cm2) of the Wheal Size in Histamine Skin Test Response During Treatment With Olopatadine Compared to Placebo.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "cm2",
+          "timeFrame": "at baseline and at return visit (between study day 7-10)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olopatadine",
+              "description": "double blind crossover"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.461",
+                      "spread": "0.279"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.464",
+                      "spread": "0.254"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Before the study, we determined that a sample size of 18 would be adequate to detect a 20% difference in wheal and flare areas with 80% power and a significance level of 0.05.",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+              "pValue": "0.57",
+              "statisticalMethod": "Wilcoxon (Mann-Whitney)",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED"
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "The Difference in Area (cm2) of the Flare Size in Histamine Skin Test Response During Treatment With Olopatadine Compared to Placebo.",
+          "populationDescription": "Sample size determined that 18 participants would provide 80% power to detect a 20% difference with a significance level of 0.05.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "cm2",
+          "timeFrame": "at baseline and at return visit (between study day 7-10)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olopatadine",
+              "description": "double blind crossover"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6.95",
+                      "spread": "4.68"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8.31",
+                      "spread": "3.98"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "nonInferiorityComment": "Sample size determined that 18 participants would provide 80% power to detect a 20% difference with a significance level of 0.05.",
+              "pValue": "0.09",
+              "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "description": "Adverse Events Data was lost and is not reported",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Olopatadine",
+          "description": "double blind crossover",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Small sample size and majority female patients."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "John Fahrenholz, M.D.",
+        "organization": "Vanderbilt Medical Center",
+        "email": "john.m.fahrenholz@vanderbilt.edu",
+        "phone": "615-936-2727"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D065631",
+          "term": "Rhinitis, Allergic"
+        },
+        {
+          "id": "D003233",
+          "term": "Conjunctivitis, Allergic"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012220",
+          "term": "Rhinitis"
+        },
+        {
+          "id": "D009668",
+          "term": "Nose Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D003231",
+          "term": "Conjunctivitis"
+        },
+        {
+          "id": "D003229",
+          "term": "Conjunctival Diseases"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069605",
+          "term": "Olopatadine Hydrochloride"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003990",
+          "term": "Dibenzoxepins"
+        },
+        {
+          "id": "D006575",
+          "term": "Heterocyclic Compounds, 3-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

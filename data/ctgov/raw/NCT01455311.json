@@ -1,0 +1,308 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01455311",
+      "orgStudyIdInfo": {
+        "id": "MCC-15973"
+      },
+      "organization": {
+        "fullName": "H. Lee Moffitt Cancer Center and Research Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Evaluation of Image-guided Brushing of Pancreatic Cyst Wall in Diagnosis of Cystic Pancreatic Tumors",
+      "officialTitle": "Evaluation of Image-guided Brushing of Pancreatic Cyst Wall in the Diagnosis of Cystic Pancreatic Tumors"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-02",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "funding unavailable",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-10-17",
+      "studyFirstSubmitQcDate": "2011-10-17",
+      "studyFirstPostDateStruct": {
+        "date": "2011-10-19",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-02-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-02-15",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "H. Lee Moffitt Cancer Center and Research Institute",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "American Cancer Society, Inc.",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this study is to compare a sample of the cyst taken by a standard method (fine needle aspiration) to the sample taken by a new method using a device called the EchoBrush to see which method is more accurate at diagnosing cancer. We will also look at proteins (also called biomarkers) in the samples to see if they predict whether or not the cyst is cancerous.",
+      "detailedDescription": "Patients who meet the inclusion and exclusion criteria will be offered the study and those who consent will undergo Endoscopic Ultrasound (EUS) evaluation. All patients who consent to the study will undergo Endoscopic Ultrasound guided fine needle aspiration (EUS-FNA) and EUS guided EchoBrush. All patients will receive the recommended standard antibiotic prophylaxis (Ciprofloxacin 400 mg IV given 30 minutes prior to EUS) that is used prior to EUS-FNA of cystic pancreatic lesions and a prescription for oral Ciprofloxacin for 5 days post procedure (standard of care).\n\nParticipants with pancreatic cysts that are \\>10 mm but under 25 mm: These patients will undergo standard EUS-FNA of cyst fluid. From the first 19 participants, 0.5cc of aspirated cyst fluid will be sent for Proteomic analysis and the rest for cytology. EUS guided EchoBrush of the cyst wall will not be performed in this group of patients.\n\nParticipants with pancreatic cysts that are \\> 25 mm will undergo EUS guided Echobrush sampling of the cyst wall at the same time they undergo EUS-FNA. This will be done using the standard technique that is described below.\n\nEUS guided cyst wall brushing and residual fluid aspirated after lavage with 2 cc of sterile normal saline The tip of the Echobrush and the saline used to lavage the cyst will be placed in the same specimen jar (Specimen 2) based on the discussion with published experts on the EchoBrush technique. It should be noted that the pancreatic cyst will be punctured with the 19G FNA needle only once to obtain the specimens mentioned above. A single pass with EUS-FNA is the standard of care for pancreatic cysts and this study does not alter standard of care. It should be noted that the two groups represent two samples from the same patient and same cystic lesion. Therefore each patient will serve as their own internal control. All patients will be considered for surgical resection. Patients who do not undergo surgical resection will be followed up per standard of care."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pancreatic Tumors"
+      ],
+      "keywords": [
+        "cystic pancreatic tumors",
+        "cystic pancreatic lesions",
+        "gastrointestinal",
+        "GI",
+        "EUS-FNA",
+        "EchoBrush®",
+        "cytology brush",
+        "endoscopic"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "CROSS_SECTIONAL"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Cataloguing the proteins that are expressed in pancreatic cyst fluid will provide preliminary data that will be used for identification of candidate biomarkers to predict malignant transformation."
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cystic Pancreatic Tumor Specimens",
+          "description": "Specimen collection via EUS Guided Fine Needle Aspiration EchoBrush Sampling",
+          "interventionNames": [
+            "Procedure: EUS Guided Fine Needle Aspiration",
+            "Procedure: EUS Guided EchoBrush Sampling"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "EUS Guided Fine Needle Aspiration",
+          "description": "EUS-guided fine needle aspiration of the cyst fluid",
+          "armGroupLabels": [
+            "Cystic Pancreatic Tumor Specimens"
+          ],
+          "otherNames": [
+            "EUS-FNA"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "EUS Guided EchoBrush Sampling",
+          "description": "EUS-guided brushing of the cyst wall",
+          "armGroupLabels": [
+            "Cystic Pancreatic Tumor Specimens"
+          ],
+          "otherNames": [
+            "EchoBrush®",
+            "Endoscopic Ultrasound Cytology Brush"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rank The Diagnostic Accuracy of Specimen",
+          "description": "The difference in diagnostic accuracy between the cytological grade of dysplasia on aspirated cyst fluid cytology (Specimen/ Group 1) and Echo Brush cytology (Specimen/ Group 2) when compared to surgical histology (Specimen 3).\n\nSpecifically, the cellularity (scored 0 to 3) of specimen 1 will be compared to specimen 2 using the two-sample proportion test. In addition, the Spearman's rank correlation will be used to calculate the correlation between cytological grade of dysplasia of specimen 1 to specimen 3, and the correlation between specimen 2 to specimen 3.",
+          "timeFrame": "12 Months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Cataloging Proteins",
+          "description": "Cataloging proteins that are expressed in the cyst fluid collected from Pancreatic cystic tumors using Proteomic analysis.",
+          "timeFrame": "12 Months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* All patients must meet clinical criteria to undergo an Endoscopic Ultrasound (EUS) with fine needle aspiration (FNA).\n* Pancreatic cystic lesion with a minimum diameter of 10 mm noted on a previous cross-sectional imaging modality\n* All races will be eligible\n\nExclusion Criteria:\n\n* Coagulopathy defined as an prothrombin time (PT) \\> 13.5 seconds or partial thromboplastin time (PTT) \\> 35 seconds\n* Thrombocytopenia defined as a platelet count \\< 50, 000\n* Known pancreatic cancer\n* Recent pancreatitis defined as an episode of pancreatitis within 4 weeks of study enrollment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "85 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "The study design will be prospective, and will include 48 consecutive adult patients between the ages of 18 and 85 years, with pancreatic cystic tumors identified on crosssectional imaging and referred for EUS evaluation per the following inclusion and exclusion criteria.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Shivakumar Vignesh, M.D.",
+          "affiliation": "H. Lee Moffitt Cancer Center and Research Institute",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "H. Lee Moffitt Cancer Center and Research Institute",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D061765",
+          "term": "Endoscopic Ultrasound-Guided Fine Needle Aspiration"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D044963",
+          "term": "Biopsy, Fine-Needle"
+        },
+        {
+          "id": "D001707",
+          "term": "Biopsy, Needle"
+        },
+        {
+          "id": "D001706",
+          "term": "Biopsy"
+        },
+        {
+          "id": "D003581",
+          "term": "Cytodiagnosis"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D061705",
+          "term": "Image-Guided Biopsy"
+        },
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D018084",
+          "term": "Ultrasonography, Interventional"
+        },
+        {
+          "id": "D014463",
+          "term": "Ultrasonography"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D003949",
+          "term": "Diagnostic Techniques, Surgical"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D019060",
+          "term": "Minimally Invasive Surgical Procedures"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

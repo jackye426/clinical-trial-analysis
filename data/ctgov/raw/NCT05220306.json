@@ -1,0 +1,247 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05220306",
+      "orgStudyIdInfo": {
+        "id": "ADR04-AIDI-C-21"
+      },
+      "organization": {
+        "fullName": "AIDAR Health, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "AIDI - Research & Development of a Multisensor-Based Machine Learning Technology for Real-Time Automated Detection of COVID-19 Decompensation",
+      "officialTitle": "AIDI - Research & Development of a Multisensor-Based Machine Learning Technology for Real-Time Automated Detection of COVID-19 Decompensation",
+      "acronym": "AIDI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-02",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "No eligible patients could be found and funding was lost",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-01-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-07-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2022-02-01",
+      "studyFirstSubmitQcDate": "2022-02-01",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-02-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-02-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "AIDAR Health, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Avania",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The AIDI study has to phases. It's purpose is to capture vital signs using a non-invasive, hand-held, home monitoring device (MouthLab Device) from individuals with COVID-19 or who test positive for SARS-CoV-2 (Phase I) and use an algorithm-based approach to identify individuals at risk of clinical decompensation (Phase II). Up to 500 unvaccinated and partially vaccinated subjects will be included (up to 100 in Phase I and up to 400 in Phase II)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Sars-CoV-2 Infection"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Phase I/Derivation Cohort (100 patients):\n\nThis phase will use the MouthLab to capture vital signs. This data will help create Aidar's algorithm-based decompensation index (AIDI) that utilizes changes in vital signs to identify individuals who test positive for SARS-CoV-2 or with COVID-19 infection and are at risk of developing clinical decompensation.\n\nPhase II/Validation Cohort (400 patients):\n\nThis phase will use the MouthLab to capture vital signs and use Aidar's algorithm-based decompensation index (AIDI) to identify individuals at risk of clinical decompensation.",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Device Arm",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will use the MouthLab device for monitoring their vital signs",
+          "interventionNames": [
+            "Device: Monitoring of vital signs"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Monitoring of vital signs",
+          "description": "The MouthLab is a hand-held device. The user holds the unit in their left hand with the Mouthpiece between the teeth and lips and breathes normally into the device for 30 seconds.",
+          "armGroupLabels": [
+            "Device Arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Collect trends in physiological vital signs and symptom burden to identify individuals who are at risk of clinical decompensation",
+          "description": "Accurately collect trends in physiological vital signs and symptom burden of individuals with COVID-19 infection or who test positive for SARS-CoV-2 captured with the MouthLab to identify individuals who are at risk of clinical decompensation. (Phase 1)",
+          "timeFrame": "Daily for 60 days"
+        },
+        {
+          "measure": "AIDI evaluation",
+          "description": "Evaluate trends in physiological vital signs and symptom burden of individuals with COVID-19 infection or who test positive for SARS-CoV-2 which are captured with the MouthLab device to evaluate the ability of the Aidar COVID-19 Decompensation Index (AIDI) to accurately identify individuals at risk of clinical decompensation. (Phase 2)",
+          "timeFrame": "Daily for 60 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Usability of MouthLab device",
+          "description": "Usability of the MouthLab device will be assessed via a questionnaire at study exit",
+          "timeFrame": "At 60 days"
+        },
+        {
+          "measure": "Evaluate any short-term changes in vital signs among patients with underlying comorbid conditions",
+          "description": "Evaluate any short-term changes in vital signs among patients with underlying comorbid conditions",
+          "timeFrame": "Day 0 to Day 60"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female 18 years of age or older\n* Unvaccinated individuals, or individuals who have received only 1 dose of an mRNA vaccine\n* Individuals who have received a positive SARS-CoV-2 result within 24-48 hours (lab-based PCR or antigen test)\n* Willing and able to provide informed consent\n* Ability to read, write, and comprehend English\n* Have no functional limitation that would impede the use of the MouthLab device\n* Willing to provide access to health information via electronic health records (EHR)\n\nExclusion Criteria:\n\n* Currently receiving hospice care\n* Have a left ventricular assist device\n* Left-sided hemiplegia or any other motor deficits that may restrict the use of the device.\n* individuals with cognitive deficits that impede their ability to comprehend and give informed consent.\n* Individuals who are enrolled in any other investigational research studies of SARS-CoV2 or COVID-19\n* Individuals who are treated with monoclonal antibody therapy prior to diagnosis\n* Individuals who are admitted to a hospital or acute care facility at the time of diagnosis\n* Individuals with pacemakers or implanted cardio-defibrillators (ICDs)\n* History of hemoptysis, pneumothorax, thoracic or abdominal aneurysm, pulmonary embolism, or stroke\n* History of unstable cardiovascular status, including recent myocardial infarction (MI within 30 days), unstable angina, or uncontrolled hypertension Color blindness\n* Chest, abdominal or eye surgery within the preceding 14 days\n* Any condition that in the judgment of the investigators would interfere with the subject's ability to provide informed consent, comply with study instructions, place the subject at increased risk, or which might confound interpretation of study results.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sujith Shetty, MD",
+          "affiliation": "Avania",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Maxis Llc",
+          "city": "San Jose",
+          "state": "California",
+          "zip": "95120",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.33939,
+            "lon": -121.89496
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40146983",
+          "type": "DERIVED",
+          "citation": "Mathew J, Pagliaro JA, Elumalai S, Wash LK, Ly K, Leibowitz AJ, Vimalananda VG. Developing a Multisensor-Based Machine Learning Technology (Aidar Decompensation Index) for Real-Time Automated Detection of Post-COVID-19 Condition: Protocol for an Observational Study. JMIR Res Protoc. 2025 Mar 27;14:e54993. doi: 10.2196/54993."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

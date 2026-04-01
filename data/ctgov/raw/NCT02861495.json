@@ -1,0 +1,206 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02861495",
+      "orgStudyIdInfo": {
+        "id": "2001"
+      },
+      "organization": {
+        "fullName": "Florida Orthopaedic Institute",
+        "class": "NETWORK"
+      },
+      "briefTitle": "Humeral Compression/Distraction Device",
+      "officialTitle": "Humeral Compression/Distraction (CD) Device Used for Fixation of Humeral Fractures"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Study stopped due to low enrollment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-09-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-08-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-08-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-08-03",
+      "studyFirstSubmitQcDate": "2016-08-09",
+      "studyFirstPostDateStruct": {
+        "date": "2016-08-10",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-09-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-09-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Florida Orthopaedic Institute",
+        "class": "NETWORK"
+      },
+      "collaborators": [
+        {
+          "name": "NuVasive",
+          "class": "INDUSTRY"
+        },
+        {
+          "name": "St. Louis University",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The proposed study of humeral shaft fractures in adults will examine outcomes in patients treated with the Humeral Trauma Nail System to treat displaced humeral shaft fractures (displaced OTA code 12A, B, or C), nonunions, or malunions. The device to be studied uses an internal gear system controlled wirelessly by rare earth magnets, which typically offers distraction for lengthening. In the humerus however, during the treatment of acute fractures, this percutaneously inserted nail can also offer compression during the healing process, thereby negating the effect of gravity, which may in turn lead to a faster and more consistent rate of union. Furthermore, in cases of slower healing the dynamic properties of the nail may employ an \"accordion technique\" (alternating compression-distraction, a feature unique to this implant.",
+      "detailedDescription": "The primary end point will be the union rate without secondary procedures. The hypothesis is that with the compression and distraction that this device makes possible, the investigators can achieve a higher union rate than with other forms of treatment, using a percutaneous approach, with a decreased complication rate, and can dynamically modulate the healing response when needed. The primary safety endpoint is the occurrence of adverse events from the time of treatment.\n\nDuring the healing process an external remote controller (ERC) will be used to continually compress or distract the fracture as needed. The surgeon will monitor healing and decide, clinically based on sequential radiographs during subsequent office visits, whether the fracture needs additional compression or distraction, an accordion technique, or no additional external manipulation via the ERC. Participants will be followed for 12 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Humeral Fractures"
+      ],
+      "keywords": [
+        "upper extremity fracture"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "humeral nail",
+          "type": "EXPERIMENTAL",
+          "description": "Surgical fixation with a humeral compression/distraction nail.",
+          "interventionNames": [
+            "Device: Humeral Compression/Distraction (CD) Nail"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Humeral Compression/Distraction (CD) Nail",
+          "description": "Surgical fixation of humeral shaft fractures with Humeral Compression/Distraction (CD) Nail implant",
+          "armGroupLabels": [
+            "humeral nail"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Union rate",
+          "description": "Union rate for compression/distraction nail will be compared to retrospective cohort of surgical fixation with humeral plates.",
+          "timeFrame": "3 months post operatively"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Complication rate",
+          "description": "Complication rate for compression/distraction nail will be compared to retrospective cohort of surgical fixation with humeral plates.",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Adverse Events",
+          "description": "Adverse event rate for compression/distraction nail will be compared to retrospective cohort of surgical fixation with humeral plates.",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult skeletally mature patients 18 years or older, treated by the Orthopaedic Trauma Service at Tampa General Hospital, and the Trauma Service at St. Louis University Hospital\n\n  * Open or closed displaced humeral shaft fractures (displaced OTA code 12A, B, or C), nonunions or malunions\n  * amenable to treatment with an intramedullary nail\n\nExclusion Criteria:\n\n* Intra-articular extension of the fracture, prohibiting treatment with an intramedullary nail;\n* Pathologic fracture\n* Retained hardware\n* Patients with pacemakers\n* Age under 18 years.\n* Patients who are prisoners or likely to become prisoners\n* Homeless, or those likely to have difficulty making follow-up appointments\n* Pregnancy\n* Ipsilateral nerve or vascular injuries\n* Immunocompromised patients",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Roy W Sanders, MD",
+          "affiliation": "Florida Orthopaedic Institute",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Tampa General Hospital",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33606",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "There is no plan to share data at this time."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006810",
+          "term": "Humeral Fractures"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001134",
+          "term": "Arm Injuries"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        },
+        {
+          "id": "D050723",
+          "term": "Fractures, Bone"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

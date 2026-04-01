@@ -1,0 +1,844 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01434745",
+      "orgStudyIdInfo": {
+        "id": "R01HL073980",
+        "type": "NIH",
+        "link": "https://reporter.nih.gov/quickSearch/R01HL073980"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "R01HL073980",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/R01HL073980"
+        }
+      ],
+      "organization": {
+        "fullName": "Oregon Health and Science University",
+        "class": "OTHER"
+      },
+      "briefTitle": "SLOS: The Effect of Simvastatin in Patients Receiving Cholesterol Supplementation",
+      "officialTitle": "Smith-Lemli Opitz Syndrome: A Clinical Investigation of the Effect of Simvastatin in Patients Receiving Cholesterol Supplementation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "poor enrollment (only one subject enrolled)",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-09-07",
+      "studyFirstSubmitQcDate": "2011-09-13",
+      "studyFirstPostDateStruct": {
+        "date": "2011-09-15",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2019-09-12",
+      "resultsFirstSubmitQcDate": "2019-09-12",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-10-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-09-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-10-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Jean-Baptiste Roullet",
+        "investigatorTitle": "Clinical Professor",
+        "investigatorAffiliation": "Oregon Health and Science University"
+      },
+      "leadSponsor": {
+        "name": "Oregon Health and Science University",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine if simvastatin improves development and behavior in patients with Smith Lemli-Opitz syndrome (SLOS) receiving dietary cholesterol supplementation.",
+      "detailedDescription": "Patients with SLOS receiving dietary cholesterol supplementation are given simvastatin, a drug that decreases the activity/expression of HMG-CoA reductase, an enzyme that controls the first step of the cholesterol synthesis pathway, reduces the accumulation of toxic 7-dehydrocholesterol (immediate metabolic precursor of cholesterol) and improve neurocognitive and behavioral outcomes."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Smith-Lemli-Opitz Syndrome"
+      ],
+      "keywords": [
+        "SLOS",
+        "Cholesterol Supplementation",
+        "Simvastatin"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "placebo",
+          "interventionNames": [
+            "Dietary Supplement: Lactose"
+          ]
+        },
+        {
+          "label": "Simvastatin",
+          "type": "EXPERIMENTAL",
+          "description": "0.5 mg/kg body weight/day",
+          "interventionNames": [
+            "Drug: Simvastatin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Simvastatin",
+          "description": "Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day",
+          "armGroupLabels": [
+            "Simvastatin"
+          ],
+          "otherNames": [
+            "Zocor, Flolipid"
+          ]
+        },
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Lactose",
+          "description": "Lactose will be administered in a capsule formula.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Development Quotient (DQ)",
+          "description": "neurocognitive assessment measured with Mullen Scales of Learning",
+          "timeFrame": "through study completion, an average of 2 per year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Whole Body Cholesterol Pool Size, Synthesis & Absorption Using Stable Isotope Testing",
+          "description": "administration of cholesterol and water labeled with stable isotope followed by measurement overtime in blood concentrations",
+          "timeFrame": "end of treatment, an average of 1 per year"
+        },
+        {
+          "measure": "Plasma Marker of Sterol Metabolism",
+          "description": "Blood cholesterol to 7-dehydrocholesterol ratio",
+          "timeFrame": "through study completion, an average of 2 per year"
+        },
+        {
+          "measure": "ADC",
+          "description": "Apparent diffusion coefficient measured by brain diffusion tensor imaging (DTI)",
+          "timeFrame": "end of treatment, an average of 1 per year"
+        },
+        {
+          "measure": "MVA",
+          "description": "urinary mevalonate excretion",
+          "timeFrame": "through study completion, an average of 2 per year"
+        },
+        {
+          "measure": "MRS Lipids",
+          "description": "Brain magnetic resonance spectroscopy",
+          "timeFrame": "end of treatment, an average of 1 per year"
+        },
+        {
+          "measure": "FA",
+          "description": "Fractional anisotropy as measured by brain diffusion tensor imaging (DTI)",
+          "timeFrame": "end of treatment, an average of 1 per year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female over 1 years old\n* Subject has confirmed diagnosis of Smith-Lemli-Opitz Syndrome\n* Subject is currently receiving cholesterol supplementation\n\nExclusion Criteria:\n\n* Subjects too ill to travel to the study site\n* Subjects who are unable to safely undergo study procedures\n* Pregnant women",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "1 Year",
+      "maximumAge": "89 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jean-Baptiste Roullet, PhD",
+          "affiliation": "Washington State University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Oregon Health and Science University",
+          "city": "Portland",
+          "state": "Oregon",
+          "zip": "97239",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Only one participant enrolled",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Placebo - Lactose",
+          "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+        },
+        {
+          "id": "FG001",
+          "title": "Simvastatin",
+          "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Placebo - Lactose",
+          "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+        },
+        {
+          "id": "BG001",
+          "title": "Simvastatin",
+          "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "0"
+            },
+            {
+              "groupId": "BG001",
+              "value": "0"
+            },
+            {
+              "groupId": "BG002",
+              "value": "0"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years"
+                },
+                {
+                  "title": "Between 18 and 65 years"
+                },
+                {
+                  "title": ">=65 years"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous"
+        },
+        {
+          "title": "Sex: Female, Male",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female"
+                },
+                {
+                  "title": "Male"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino"
+                },
+                {
+                  "title": "Not Hispanic or Latino"
+                },
+                {
+                  "title": "Unknown or Not Reported"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native"
+                },
+                {
+                  "title": "Asian"
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander"
+                },
+                {
+                  "title": "Black or African American"
+                },
+                {
+                  "title": "White"
+                },
+                {
+                  "title": "More than one race"
+                },
+                {
+                  "title": "Unknown or Not Reported"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States"
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Development Quotient (DQ)",
+          "description": "neurocognitive assessment measured with Mullen Scales of Learning",
+          "populationDescription": "No funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "through study completion, an average of 2 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Whole Body Cholesterol Pool Size, Synthesis & Absorption Using Stable Isotope Testing",
+          "description": "administration of cholesterol and water labeled with stable isotope followed by measurement overtime in blood concentrations",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "end of treatment, an average of 1 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Plasma Marker of Sterol Metabolism",
+          "description": "Blood cholesterol to 7-dehydrocholesterol ratio",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "through study completion, an average of 2 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "ADC",
+          "description": "Apparent diffusion coefficient measured by brain diffusion tensor imaging (DTI)",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "end of treatment, an average of 1 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "MVA",
+          "description": "urinary mevalonate excretion",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "through study completion, an average of 2 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "MRS Lipids",
+          "description": "Brain magnetic resonance spectroscopy",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "end of treatment, an average of 1 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "FA",
+          "description": "Fractional anisotropy as measured by brain diffusion tensor imaging (DTI)",
+          "populationDescription": "Analyses were not completed and will never be completed due to insufficient funding",
+          "reportingStatus": "POSTED",
+          "timeFrame": "end of treatment, an average of 1 per year",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Lactose",
+              "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula."
+            },
+            {
+              "id": "OG001",
+              "title": "Simvastatin",
+              "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "1",
+      "timeFrame": "3 years",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Placebo - Lactose",
+          "description": "Placebo-Lactose\n\nLactose: Lactose will be administered in a capsule formula.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1
+        },
+        {
+          "id": "EG001",
+          "title": "Simvastatin",
+          "description": "0.5 mg/kg body weight/day\n\nSimvastatin: Simvastatin will be administered as a powder mixed with lactose at the dose of 0.5 mg/kg/day",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 1,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 1
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Analyses were not completed and will never be completed due to insufficient funding"
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. jean-Baptiste Roullet",
+        "organization": "Washington State University",
+        "email": "j.roullet@wsu.edu",
+        "phone": "5093587666"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019082",
+          "term": "Smith-Lemli-Opitz Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000015",
+          "term": "Abnormalities, Multiple"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D008052",
+          "term": "Lipid Metabolism, Inborn Errors"
+        },
+        {
+          "id": "D008661",
+          "term": "Metabolism, Inborn Errors"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D043202",
+          "term": "Steroid Metabolism, Inborn Errors"
+        },
+        {
+          "id": "D050171",
+          "term": "Dyslipidemias"
+        },
+        {
+          "id": "D052439",
+          "term": "Lipid Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019821",
+          "term": "Simvastatin"
+        },
+        {
+          "id": "D007785",
+          "term": "Lactose"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008148",
+          "term": "Lovastatin"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D004187",
+          "term": "Disaccharides"
+        },
+        {
+          "id": "D009844",
+          "term": "Oligosaccharides"
+        },
+        {
+          "id": "D011134",
+          "term": "Polysaccharides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D000073893",
+          "term": "Sugars"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

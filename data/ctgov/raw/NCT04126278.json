@@ -1,0 +1,1299 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04126278",
+      "orgStudyIdInfo": {
+        "id": "19-01299"
+      },
+      "organization": {
+        "fullName": "NYU Langone Health",
+        "class": "OTHER"
+      },
+      "briefTitle": "Calcific Tendonitis Treatment: Barbotage vs. Barbotage With Cortisone Injection",
+      "officialTitle": "Calcific Tendonitis Treatment: Barbotage vs. Barbotage With Cortisone Injection: A Randomized Controlled Double-Blind Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Enrollment difficulty.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-12-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-08-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-08-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-10-11",
+      "studyFirstSubmitQcDate": "2019-10-11",
+      "studyFirstPostDateStruct": {
+        "date": "2019-10-15",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-10-16",
+      "resultsFirstSubmitQcDate": "2023-12-13",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-01-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-12-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-01-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "NYU Langone Health",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine the efficacy of barbotage therapy by comparing the clinical and sonographic changes in patients that solely receive barbotage to patients receiving the standard of care, barbotage with cortisone injection.",
+      "detailedDescription": "Calcific tendonitis is a condition caused by calcium deposits building up in a person's muscles or tendons. If calcium builds up in an area, a person may feel pain and discomfort there. The purpose of this study is to determine the efficacy of barbotage therapy (injecting and washing the shoulder joint with saline) by comparing the amount of pain, shoulder function, and X-Rays in patients with calcific tendonitis that receive the standard of care, barbotage with cortisone injection, against barbotage with saline injection. Receiving barbotage without cortisone is therefore considered experimental."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Calcific Tendinitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Barbotage Injection",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects receiving barbotage with saline injection",
+          "interventionNames": [
+            "Drug: Barbotage"
+          ]
+        },
+        {
+          "label": "Barbotage with Cortisone Injection",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects receiving barbotage with cortisone injection",
+          "interventionNames": [
+            "Drug: Barbotage",
+            "Drug: Dexamethasone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Barbotage",
+          "description": "Administered as per standard of care",
+          "armGroupLabels": [
+            "Barbotage Injection",
+            "Barbotage with Cortisone Injection"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dexamethasone",
+          "description": "4 mg of dexamethasone",
+          "armGroupLabels": [
+            "Barbotage with Cortisone Injection"
+          ],
+          "otherNames": [
+            "cortisone"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Visual Analog Scale (VAS) Score at Visit 1",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in terms of no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "timeFrame": "Visit 1 (Day 0)"
+        },
+        {
+          "measure": "VAS Score at Visit 2",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in in terms of no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "timeFrame": "Visit 2 (Week 6)"
+        },
+        {
+          "measure": "VAS Score at Visit 3",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in terms or sdlk no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "timeFrame": "Visit 3 (Month 3)"
+        },
+        {
+          "measure": "VAS Score at Visit 4",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "timeFrame": "Visit 4 (Month 6)"
+        },
+        {
+          "measure": "QuickDASH Score at Visit 1",
+          "description": "Individual's ability to complete tasks, absorb forces, and severity of symptoms are measured by a 11-item QuickDash questionnaire using a 5 point Likert scale. The raw score is the sum of responses and is rescaled into a total score ranging from 0-100; lower scores indicate greater abilities.",
+          "timeFrame": "Visit 1 (Day 0)"
+        },
+        {
+          "measure": "QuickDASH Score at Visit 4",
+          "description": "Individual's ability to complete tasks, absorb forces, and severity of symptoms are measured by a 11-item QuickDash questionnaire using a 5 point Likert scale. The raw score is the sum of responses and is rescaled into a total score ranging from 0-100; lower scores indicate greater abilities.",
+          "timeFrame": "Visit 4 (Month 6)"
+        },
+        {
+          "measure": "American Shoulder and Elbow Surgeons (ASES) Index Score at Visit 1",
+          "description": "24-item assessment of pain and daily living related to shoulder conditions. Items are rated on various Likert scales. The raw score is the sum of responses and is converted to a total score. Total scores range from 0 to 100; higher scores indicate a better shoulder condition.",
+          "timeFrame": "Visit 1 (Day 0)"
+        },
+        {
+          "measure": "ASES Index Score at Visit 4",
+          "description": "24-item assessment of pain and daily living related to shoulder conditions. Items are rated on various Likert scales. The raw score is the sum of responses and is converted to a total score. Total scores range from 0 to 100; higher scores indicate a better shoulder condition.",
+          "timeFrame": "Visit 4 (Month 6)"
+        },
+        {
+          "measure": "Radiographic Size of Calcium Deposit at Visit 1",
+          "description": "Size of calcium deposit will be assessed with Shoulder X-rays.",
+          "timeFrame": "Visit 1 (Day 0)"
+        },
+        {
+          "measure": "Radiographic Size of Calcium Deposit at Visit 4",
+          "description": "Size of calcium deposit will be assessed with Shoulder X-rays.",
+          "timeFrame": "Visit 4 (Month 6)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must be at least 18 years of age and younger than 90 years of age\n* Diagnosed with calcific tendonitis and ruled out other shoulder-related pathologies\n* Failed 1st line therapy (physical therapy and cortisone injection)\n\n  * Intention to receive barbotage with cortisone as standard of care\n  * 3 or more months of shoulder pain\n  * Finding of one or more calcifications ≥5 mm in size on either sonogram or radiograph, located on the supraspinatus tendon\n  * Positive Hawkin's test or Neer's sign for impingement\n\nExclusion Criteria:\n\n* Legally incompetent or mentally impaired (e.g. minors, Alzheimer's subjects, dementia, etc.)\n* Osteoarthritis of the glenohumeral joint of the affected shoulder\n* Previous surgery or barbotage to the affected shoulder\n* History of prior allergic/hypersensitivity reactions related to the study medication\n* Shoulder instability, glenohumeral arthritis, AC pathology, inflammatory arthropathy, fibromyalgia, frozen shoulder or cervical radiculopathy\n* Sub-acromial injection with a corticosteroid or treatment by ESWT during the last 3 months before inclusion\n* Younger than 18 years of age or older than 90\n* Any patient considered a vulnerable subject",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mehul Shah",
+          "affiliation": "NYU Langone",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "NYU Langone Health",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Individual participant data that underlie the results reported in this article, after deidentification (text, tables, figures, and appendices).",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP"
+      ],
+      "timeFrame": "Beginning 9 months and ending 36 months following article publication or as required by a condition of awards and agreements supporting the research.",
+      "accessCriteria": "Upon reasonable request. Requests should be directed to Mehul.Shah@nyulangone.org. To gain access, data requester will need to sign a data access agreement."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "This study was terminated early; no participants were enrolled in the Barbotage Injection arm.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Barbotage Injection",
+          "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+        },
+        {
+          "id": "FG001",
+          "title": "Barbotage With Cortisone Injection",
+          "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Barbotage Injection",
+          "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+        },
+        {
+          "id": "BG001",
+          "title": "Barbotage With Cortisone Injection",
+          "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "0"
+            },
+            {
+              "groupId": "BG001",
+              "value": "4"
+            },
+            {
+              "groupId": "BG002",
+              "value": "4"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Customized",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "title": "Age",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "65",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "65",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex/Gender, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Male",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Female",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Unknown/Not Specified",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Visual Analog Scale (VAS) Score at Visit 1",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in terms of no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 1 (Day 0)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "80",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "VAS Score at Visit 2",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in in terms of no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 2 (Week 6)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "75",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "VAS Score at Visit 3",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in terms or sdlk no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 3 (Month 3)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "50",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "VAS Score at Visit 4",
+          "description": "Pain will be assessed by the Visual Analog Scale which describes pain in no pain (0-4 mm), mild pain(5-44 mm), moderate pain (45-74 mm), and severe pain (75-100 mm).",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 4 (Month 6)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "60",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "QuickDASH Score at Visit 1",
+          "description": "Individual's ability to complete tasks, absorb forces, and severity of symptoms are measured by a 11-item QuickDash questionnaire using a 5 point Likert scale. The raw score is the sum of responses and is rescaled into a total score ranging from 0-100; lower scores indicate greater abilities.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 1 (Day 0)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "31",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "QuickDASH Score at Visit 4",
+          "description": "Individual's ability to complete tasks, absorb forces, and severity of symptoms are measured by a 11-item QuickDash questionnaire using a 5 point Likert scale. The raw score is the sum of responses and is rescaled into a total score ranging from 0-100; lower scores indicate greater abilities.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 4 (Month 6)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "25",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "American Shoulder and Elbow Surgeons (ASES) Index Score at Visit 1",
+          "description": "24-item assessment of pain and daily living related to shoulder conditions. Items are rated on various Likert scales. The raw score is the sum of responses and is converted to a total score. Total scores range from 0 to 100; higher scores indicate a better shoulder condition.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 1 (Day 0)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "25",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "ASES Index Score at Visit 4",
+          "description": "24-item assessment of pain and daily living related to shoulder conditions. Items are rated on various Likert scales. The raw score is the sum of responses and is converted to a total score. Total scores range from 0 to 100; higher scores indicate a better shoulder condition.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Visit 4 (Month 6)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "25",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Radiographic Size of Calcium Deposit at Visit 1",
+          "description": "Size of calcium deposit will be assessed with Shoulder X-rays.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "centimeters (cm)",
+          "timeFrame": "Visit 1 (Day 0)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "43",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Radiographic Size of Calcium Deposit at Visit 4",
+          "description": "Size of calcium deposit will be assessed with Shoulder X-rays.",
+          "populationDescription": "No patients enrolled in the Barbotage Injection arm (see participant flow).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "centimeters (cm)",
+          "timeFrame": "Visit 4 (Month 6)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Barbotage Injection",
+              "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care"
+            },
+            {
+              "id": "OG001",
+              "title": "Barbotage With Cortisone Injection",
+              "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG001",
+                      "value": "43",
+                      "spread": "NA",
+                      "comment": "According to the study team, there was no difference between the data collected, thus there is no standard deviation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "6 months",
+      "description": "The total number at risk in the Barbotage Injection arm for Serious Adverse Events, All-Cause Mortality, and Other Adverse events is zero because no participants were enrolled into this arm.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Barbotage Injection",
+          "description": "Subjects receiving barbotage with saline injection\n\nBarbotage: Administered as per standard of care",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        },
+        {
+          "id": "EG001",
+          "title": "Barbotage With Cortisone Injection",
+          "description": "Subjects receiving barbotage with cortisone injection\n\nBarbotage: Administered as per standard of care\n\nDexamethasone: 4 mg of dexamethasone",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 4,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 4,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 4
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Mehul Shah",
+        "organization": "NYU Langone Health",
+        "email": "Mehul.Shah@nyulangone.org",
+        "phone": "616-501-7223"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2019-09-24",
+          "uploadDate": "2023-09-28T15:04",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 667121
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2023-11-08",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003907",
+          "term": "Dexamethasone"
+        },
+        {
+          "id": "D003348",
+          "term": "Cortisone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D013259",
+          "term": "Steroids, Fluorinated"
+        },
+        {
+          "id": "D011283",
+          "term": "Pregnenes"
+        },
+        {
+          "id": "D015065",
+          "term": "17-Hydroxycorticosteroids"
+        },
+        {
+          "id": "D006889",
+          "term": "Hydroxycorticosteroids"
+        },
+        {
+          "id": "D000305",
+          "term": "Adrenal Cortex Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

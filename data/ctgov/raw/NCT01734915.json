@@ -1,0 +1,259 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01734915",
+      "orgStudyIdInfo": {
+        "id": "12-353"
+      },
+      "organization": {
+        "fullName": "Massachusetts General Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Detecting EGFR T790M Mutations From Circulating Tumor Cells",
+      "officialTitle": "Detecting EGFR T790M Mutations From Circulating Tumor Cells"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2016-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-11-04",
+      "studyFirstSubmitQcDate": "2012-11-25",
+      "studyFirstPostDateStruct": {
+        "date": "2012-11-28",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-09-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-09-26",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Lecia V. Sequist",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Massachusetts General Hospital"
+      },
+      "leadSponsor": {
+        "name": "Massachusetts General Hospital",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Dana-Farber Cancer Institute",
+          "class": "OTHER"
+        },
+        {
+          "name": "Memorial Sloan Kettering Cancer Center",
+          "class": "OTHER"
+        },
+        {
+          "name": "M.D. Anderson Cancer Center",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this research study is to determine if the EGFR mutation can be detected in CTCs. CTCs are cancer cells that are shed from solid tumors and float freely in the bloodstream. A device called the CTC-chip has been developed to find CTCs in the blood of patients with cancer. This is an experimental device. Using this device, the investigators will test participants' blood to try and find CTCs with the EGFR mutation and compare them with the results from the biopsy your doctor has recommended. The long-term goal of this research is to develop a way to test for the EGFR mutation that is less invasive than a tumor biopsy.",
+      "detailedDescription": "In order to participate in this study you need to have a diagnosis of NSCLC that has spread or is unable to be surgically removed. In addition, your cancer must have an EGFR mutation and you must have a scheduled (or recently performed) biopsy to check on the presence of any other mutations related to targeted drug resistance.\n\nAfter you sign consent to participate in this study we will draw a blood sample (three tubes of blood). This is about 6 teaspoons of blood.\n\nThe number of CTCs in your blood will not be reported to you since it is not known if this number has any meaning or if it impacts your medical care in any way. These results will not become part of your medical record. They will be kept in a separate, secure location.\n\nWe will collect information from your medical records and store it in a research record that we create about you. The study team will use this information to compare details about your medical history with the results of the experiments done on your blood.\n\nGenetic material (DNA) will be removed from the CTCs found in your blood. This genetic material will be stored at the Massachusetts General Hospital and studied along with samples from other participants on this research study. Your samples will not be labeled with your name or any information that identifies you. Your samples will have a study-specific code number on them. The code linking your name to the sample will be kept in a secure location, available only to the investigators of the study and select study team members.\n\nAfter the blood draw we will follow your status every 6 months by reviewing your medical records."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Advanced",
+        "EGFR mutation"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Circulating Tumor Cells (CTCs)"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "NSCLC",
+          "description": "Subjects with advanced NSCLC, will undergo blood draw",
+          "interventionNames": [
+            "Device: Circulating tumor cell chip"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Circulating tumor cell chip",
+          "description": "three tubes (6 teaspoons) of peripheral blood are drawn and are analyzed using the CTC chip",
+          "armGroupLabels": [
+            "NSCLC"
+          ],
+          "otherNames": [
+            "Herringbone circulating tumor cell chip, herringbone CTC chip, HBCTC chip"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of patients with detectable EGFR mutations in their CTCs",
+          "description": "Calculate the number of patients in the study population with detectable EGFR mutations in the CTCs in order to demonstrate the feasibility of testing for EGFR mutations from captured CTCs",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Number of patients with CTC-derived EGFR genotyping matching their tumor-derived EGFR genotyping",
+          "description": "Determine the concordance of EGFR genotyping from CTCs compared to tumor tissue",
+          "timeFrame": "2 yearss"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of patients with EGFR gentoype results detectable from plasma cfDNA",
+          "description": "Explore the feasibility of EGFR genotyping from plasma circulating free DNA (cfDNA)",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed NSCLC that is metastatic or unresectable\n* Have agreed to undergo a clinically recommended invasive repeat tumor itssue biopsy\n\nExclusion Criteria:\n\n\\-",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Receiving treatment for NSCLC at one of the participating cancer centers",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Massachusetts General Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10065",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

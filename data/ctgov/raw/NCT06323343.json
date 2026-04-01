@@ -1,0 +1,781 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06323343",
+      "orgStudyIdInfo": {
+        "id": "00040976"
+      },
+      "organization": {
+        "fullName": "Medical College of Wisconsin",
+        "class": "OTHER"
+      },
+      "briefTitle": "Mobile Video Education to Improve Patient Clinician Communication During Prenatal Clinic Visits",
+      "officialTitle": "Mobile Video Education to Improve Patient Clinician Communication During Prenatal Clinic Visits"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-12-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-03-14",
+      "studyFirstSubmitQcDate": "2024-03-20",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-21",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2026-02-11",
+      "resultsFirstSubmitQcDate": "2026-03-03",
+      "resultsFirstPostDateStruct": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Mir A Basir",
+        "investigatorTitle": "Professor",
+        "investigatorAffiliation": "Medical College of Wisconsin"
+      },
+      "leadSponsor": {
+        "name": "Medical College of Wisconsin",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to test an animated video delivered by text message in patients whose pregnancies are complicated with fetal anomalies. The main question it aims to answer is: Does the video intervention prepare parents to talk to the doctors during prenatal appointments?\n\nParticipants will be randomized to receive either the video intervention or links to the clinic's webpages. They will complete an enrollment survey before their appointment and a follow up survey after their appointment.\n\nThe researchers will compare the video and webpage groups to see which group reports engaging in more of the identified best-practices of communication."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Patient Empowerment"
+      ],
+      "keywords": [
+        "Prenatal care",
+        "Congenital abnormalities",
+        "Communication",
+        "Mobile health"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "CARE_PROVIDER",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Video Intervention",
+          "type": "EXPERIMENTAL",
+          "description": "Participants assigned to the video intervention group receive a text message prior to their prenatal fetal anomaly appointment. Embedded in that text message is a link to an animated video which provides education on best practices of communicating with providers.",
+          "interventionNames": [
+            "Other: Video Intervention"
+          ]
+        },
+        {
+          "label": "Webpage links",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants assigned to the webpage links group receive links to the clinic's publicly available webpages prior to their prenatal fetal anomaly appointment. The webpages provide background about the providers and services available as well as a tour of the clinic.",
+          "interventionNames": [
+            "Other: Webpage links"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Video Intervention",
+          "description": "Animated video delivered by text message to prepare parents to communicate with physicians at their upcoming appointment for a fetal anomaly concern.",
+          "armGroupLabels": [
+            "Video Intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Webpage links",
+          "description": "Links to publicly available webpages about the fetal concerns clinic where the participants' appointments are scheduled.",
+          "armGroupLabels": [
+            "Webpage links"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Parents' Communication Behaviors Measure",
+          "description": "Participants' self-reported behaviors during the prenatal fetal anomaly appointment; of the 13 behavioral items, scored as percentage of behaviors reported, with higher scores indicating a higher rate of best-practice communication behaviors.",
+          "timeFrame": "Administered 1 day after appointment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pregnant patient scheduled for an appointment at the Children's Wisconsin Fetal Concerns Center for a fetal anomaly.\n* Able to speak and understand English (intervention videos are only currently available in English).\n* Age of 18 years or older.\n\nExclusion Criteria:\n\n* Pregnant patient's appointment at Children's Wisconsin Fetal Concerns center is not for a fetal anomaly (e.g., screening only, past pregnancy with anomaly only cause of appointment)\n* Pregnant patient is considering termination of pregnancy.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Fetal Concerns Center Children's Wisconsin",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Video Intervention",
+          "description": "Participants assigned to the video intervention group receive a text message prior to their prenatal fetal anomaly appointment. Embedded in that text message is a link to an animated video which provides education on best practices of communicating with providers."
+        },
+        {
+          "id": "FG001",
+          "title": "Webpage Links",
+          "description": "Participants assigned to the webpage links group receive links to the clinic's publicly available webpages prior to their prenatal fetal anomaly appointment. The webpages provide background about the providers and services available as well as a tour of the clinic."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "24"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "18"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "8"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Video Intervention",
+          "description": "Participants assigned to the video intervention group receive a text message prior to their prenatal fetal anomaly appointment. Embedded in that text message is a link to an animated video which provides education on best practices of communicating with providers."
+        },
+        {
+          "id": "BG001",
+          "title": "Webpage Links",
+          "description": "Participants assigned to the webpage links group receive links to the clinic's publicly available webpages prior to their prenatal fetal anomaly appointment. The webpages provide background about the providers and services available as well as a tour of the clinic."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            },
+            {
+              "groupId": "BG001",
+              "value": "24"
+            },
+            {
+              "groupId": "BG002",
+              "value": "48"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Customized",
+          "description": "Maternal age at the time of consult appointment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "20-24 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "25-29 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "30-34 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "35 years or greater",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "description": "Biological sex of participants",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "48"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "description": "Self-reported maternal race",
+          "populationDescription": "Participants could select more than one race that they identified.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "38"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "description": "Self-reported ethnicity",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "44"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Parents' Communication Behaviors Measure",
+          "description": "Participants' self-reported behaviors during the prenatal fetal anomaly appointment; of the 13 behavioral items, scored as percentage of behaviors reported, with higher scores indicating a higher rate of best-practice communication behaviors.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "Percentage of behavior items reported",
+          "timeFrame": "Administered 1 day after appointment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Video Intervention",
+              "description": "Participants assigned to the video intervention group receive a text message prior to their prenatal fetal anomaly appointment. Embedded in that text message is a link to an animated video which provides education on best practices of communicating with providers."
+            },
+            {
+              "id": "OG001",
+              "title": "Webpage Links",
+              "description": "Participants assigned to the webpage links group receive links to the clinic's publicly available webpages prior to their prenatal fetal anomaly appointment. The webpages provide background about the providers and services available as well as a tour of the clinic."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "16"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "18"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "58",
+                      "lowerLimit": "39",
+                      "upperLimit": "73"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "55",
+                      "lowerLimit": "44",
+                      "upperLimit": "64"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "From enrollment until 72 hours after their fetal anomaly appointment, i.e., the time window in which the follow up assessment was completed.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Video Intervention",
+          "description": "Participants assigned to the video intervention group receive a text message prior to their prenatal fetal anomaly appointment. Embedded in that text message is a link to an animated video which provides education on best practices of communicating with providers.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Webpage Links",
+          "description": "Participants assigned to the webpage links group receive links to the clinic's publicly available webpages prior to their prenatal fetal anomaly appointment. The webpages provide background about the providers and services available as well as a tour of the clinic.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 24
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "After five months of enrollment, an interim analysis was conducted by the principal investigator and study biostatisticians. Given the low likelihood of detecting a statistically significant difference with continued enrollment, the trial was stopped early for futility."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Mir A Basir",
+        "organization": "Medical College of Wisconsin",
+        "email": "mbasir@mcw.edu",
+        "phone": "(414) 266-6820"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2024-06-28",
+          "uploadDate": "2026-03-03T11:53",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 93648
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010358",
+          "term": "Patient Participation"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D003142",
+          "term": "Communication"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010342",
+          "term": "Patient Acceptance of Health Care"
+        },
+        {
+          "id": "D000074822",
+          "term": "Treatment Adherence and Compliance"
+        },
+        {
+          "id": "D015438",
+          "term": "Health Behavior"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

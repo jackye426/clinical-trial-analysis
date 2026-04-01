@@ -1,0 +1,369 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05391958",
+      "orgStudyIdInfo": {
+        "id": "070733"
+      },
+      "organization": {
+        "fullName": "The First Hospital of Qinhuangdao",
+        "class": "OTHER_GOV"
+      },
+      "briefTitle": "Pharmacodynamics of Injection of Cisatracurium Base on Lean Body Mass Pattern to Maintain Deep Neuromuscular Blockade in Obese Patients",
+      "officialTitle": "Pharmacodynamics of Injection of Cisatracurium Base on Lean Body Mass Pattern to Maintain Deep Neuromuscular Blockade in Obese Patients"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-03-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-07-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-05-07",
+      "studyFirstSubmitQcDate": "2022-05-22",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-01-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-01-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "The First Hospital of Qinhuangdao",
+        "class": "OTHER_GOV"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To observe the pharmacodynamics of intravenous injection of cisatracurium to maintain deep neuromuscular blockade in obese patients with lean body mass in laparoscopic colorectal surgery",
+      "detailedDescription": "According to the random number table method, one hundred and twenty patients who underwent elective laparoscopic colorectal surgery were divided into four groups (n=30): Normal weight patients according to lean body weight group(NL group), normal weight patients according to real weight group (NR group), obese patients according to lean body weight group(OL group), and obese patients according to real weight group(OR group).Intraoperative deep neuromuscular blockade (PTC≤2)was maintained in all four groups.The dosage of cisatracurium, the number of injections,time to effect,time to recovery from TOFr,time to recover TOFr（train-of-four rate） to 0.7 and 0.9,and time to stay in PCAU were recorded.The surgeon's satisfaction with the operative field and the average intraoperative pneumoperitoneum pressure were recorded at the time of pneumoperitoneum establishment,1 hour and 2 hours after pneumoperitoneum establishment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Obese Patients",
+        "Laparoscopic Colorectal Surgery"
+      ],
+      "keywords": [
+        "Laparoscopy",
+        "Cisatracurium",
+        "Obesity",
+        "Neuromuscular Blockade",
+        "Pneumoperitoneum",
+        "Pharmacology"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Normal Real group",
+          "type": "SHAM_COMPARATOR",
+          "description": "the medication group was given according to the actual weight of normal weight patients",
+          "interventionNames": [
+            "Behavioral: base on Actual Body Weight",
+            "Genetic: normal patients"
+          ]
+        },
+        {
+          "label": "Normal Lean group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "For normal weight patients, the medication group was given according to the lean body mass",
+          "interventionNames": [
+            "Behavioral: base on Lean Body Mass Pattern",
+            "Genetic: normal patients"
+          ]
+        },
+        {
+          "label": "Obese Real group",
+          "type": "SHAM_COMPARATOR",
+          "description": "the medication group was given according to the actual weight of obese weight patients",
+          "interventionNames": [
+            "Behavioral: base on Actual Body Weight",
+            "Genetic: obese patients"
+          ]
+        },
+        {
+          "label": "Obese Lean group",
+          "type": "EXPERIMENTAL",
+          "description": "the medication group was given according to the lean body mass of obese weight patients",
+          "interventionNames": [
+            "Behavioral: base on Lean Body Mass Pattern",
+            "Genetic: obese patients"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "base on Lean Body Mass Pattern",
+          "description": "PTC(post-tetanic count) was measured every 6min during the operation, and single injection of 0.05 (1ED95) mg/kg cisatracurium that was calculated based on lean body weight mass pattern once when PTC \\> 2.",
+          "armGroupLabels": [
+            "Normal Lean group",
+            "Obese Lean group"
+          ],
+          "otherNames": [
+            "general anesthesia"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "base on Actual Body Weight",
+          "description": "PTC was measured every 6min during the operation, and single injection of 0.05 (1ED95) mg/kg cisatracurium that was calculated based on actual body weight once when PTC \\> 2.",
+          "armGroupLabels": [
+            "Normal Real group",
+            "Obese Real group"
+          ],
+          "otherNames": [
+            "base on Actual Body Mass Pattern"
+          ]
+        },
+        {
+          "type": "GENETIC",
+          "name": "obese patients",
+          "description": "obese patients with elective laparoscopic colorectal surgery were selected，and the inclusion criteria were as follows: age 18-65, body mass index (BMI) 30-35, waist circumference (WC) : female ≥80cm, male ≥90cm, and American Society of Anesthesiologists (ASA) grade Ⅰ \\~ Ⅲ.",
+          "armGroupLabels": [
+            "Obese Lean group",
+            "Obese Real group"
+          ],
+          "otherNames": [
+            "laparoscopic colorectal surgery"
+          ]
+        },
+        {
+          "type": "GENETIC",
+          "name": "normal patients",
+          "description": "normal patients with elective laparoscopic colorectal surgery whose body mass index (BMI) 18-24 were selected,and American Society of Anesthesiologists (ASA) grade Ⅰ \\~ Ⅲ.",
+          "armGroupLabels": [
+            "Normal Lean group",
+            "Normal Real group"
+          ],
+          "otherNames": [
+            "laparoscopic colorectal surgery"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in average dosing interval time",
+          "description": "PTC(post-tetanic count)was measured every 6min during the operation, and cisatracurium was injected once when PTC \\> 2,average dosing interval time was recorded",
+          "timeFrame": "during the surgery"
+        },
+        {
+          "measure": "Change in Times of adding cisatracurium",
+          "description": "PTC was measured every 6min during the operation, and cisatracurium was injected once when PTC \\> 2,and recording the total times of injection.",
+          "timeFrame": "during the surgery"
+        },
+        {
+          "measure": "Change in total dosage of cisatracurium",
+          "description": "PTC(post-tetanic count) was measured every 6min during the operation, and cisatracurium was injected once when PTC \\> 2,and recording the total dosage of total dosage of cisatracurium",
+          "timeFrame": "during the surgery"
+        },
+        {
+          "measure": "Change in time of onset",
+          "description": "0.15mg/kg (3ED95) cisatracurium was given to all groups according to actual body weight as induction dose. Tracheal intubation was performed in all groups when TOFr(train of four ratio)=0.recording the time during this process.",
+          "timeFrame": "through study completion, an average of 3 minute after induction"
+        },
+        {
+          "measure": "Change in TOF(train of four) recovered to 0.7 and 0.9 from the last injection",
+          "description": "The recovery of TOF(train of four) was continue observed after surgery.Recording the time both when TOF(train of four) recovered to 0.7 and 0.9",
+          "timeFrame": "up to 1 hour after the surgery"
+        },
+        {
+          "measure": "Change in time during PACU(postanesthesia care unit)",
+          "description": "recoding the duration of stay in PACU(postanesthesia care unit)",
+          "timeFrame": "up to 2 hour after the surgery"
+        },
+        {
+          "measure": "surgical rating scale(SRS)",
+          "description": "Surgical rating Scale (SRS) was evaluated by surgical surgeons at the beginning, 1h and 2h of surgery, with a range of 1 to 5, corresponding to \"extremely poor\", \"poor\", \"adequate\", \"good\" and \"best\".",
+          "timeFrame": "during the surgery"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The change of MAP (mean arterial pressure)",
+          "description": "Mean arterial pressure were recorded immediately , 10 minutes , 20 minutes , 30 minutes , and 40 minutes later after the first injection",
+          "timeFrame": "immediately , 10 minutes , 20 minutes , 30 minutes and 40 min later after the first injection"
+        },
+        {
+          "measure": "The change of HR(heart rate)",
+          "description": "the heart rate were recorded immediately , 10 minutes , 20 minutes , 30 minutes , and 40 minutes later after the first injection",
+          "timeFrame": "immediately , 10 minutes , 20 minutes , 30 minutes and 40 min later after the first injection"
+        },
+        {
+          "measure": "Change in PaCO2 before and after pneumoperitoneum",
+          "description": "arterial blood gas(ABG) was measured before and after pneumoperitoneum.Recording PaCO2 before and after pneumoperitoneum",
+          "timeFrame": "before and after pneumoperitoneum during the surgery"
+        },
+        {
+          "measure": "Incidence of postoperative pain",
+          "description": "Incidence of postoperative pain (shoulder, lumbar abdomen, arm)",
+          "timeFrame": "Immediately after surgery and One day after surgery"
+        },
+        {
+          "measure": "Whether hypoxemia occurs after extubation",
+          "description": "Observe the occurrence of hypoxemia after extubation",
+          "timeFrame": "within 10 minutes after extubation"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Laparoscopic Colorectal Surgery\n* American Society of Anesthesiologists (ASA) grades I-III\n\nExclusion Criteria:\n\n* Patients with heart, lung and other vital organ disorders\n* Preoperative fluid and electrolyte disturbance\n* Preoperative water and electrolyte disorders have a history of neuromuscular disease or take medications that have an impact on neuromuscular function\n* There is a significant airway difficulty\n* Refuse to sign informed consent",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "PI qinshuang liu, master",
+          "affiliation": "The First hosptial of Qinhuangdao",
+          "role": "STUDY_DIRECTOR"
+        },
+        {
+          "name": "yuli guo, master",
+          "affiliation": "The First hosptial of Qinhuangdao",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "The First hosptial of Qinhuangdao",
+          "city": "Qinhuangdao",
+          "country": "China",
+          "geoPoint": {
+            "lat": 39.94104,
+            "lon": 119.58936
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009765",
+          "term": "Obesity"
+        },
+        {
+          "id": "D011027",
+          "term": "Pneumoperitoneum"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D050177",
+          "term": "Overweight"
+        },
+        {
+          "id": "D044343",
+          "term": "Overnutrition"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D001835",
+          "term": "Body Weight"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010532",
+          "term": "Peritoneal Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000768",
+          "term": "Anesthesia, General"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000758",
+          "term": "Anesthesia"
+        },
+        {
+          "id": "D000760",
+          "term": "Anesthesia and Analgesia"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

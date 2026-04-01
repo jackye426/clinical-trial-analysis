@@ -1,0 +1,718 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03053960",
+      "orgStudyIdInfo": {
+        "id": "15D.468"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "JT 6307",
+          "type": "OTHER",
+          "domain": "JeffTrial Number"
+        }
+      ],
+      "organization": {
+        "fullName": "Thomas Jefferson University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Helical CT, PET/CT, MRI, and CBCT Alone or in Combination in Predicting Jaw Invasion in Patients With Oral Cancer",
+      "officialTitle": "Predictability of Carcinomatous Invasion of the Maxilla or Mandible: An Assessment of Radiologic Modalities With Histologic Correlation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated by IRB",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-11-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-11-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-11-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-01-31",
+      "studyFirstSubmitQcDate": "2017-02-10",
+      "studyFirstPostDateStruct": {
+        "date": "2017-02-15",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2019-10-29",
+      "resultsFirstSubmitQcDate": "2019-12-17",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-12-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-04-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-04-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies how well helical computed tomography (CT), positron emission tomography (PET)/CT, magnetic resonance imaging (MRI), and cone beam computed tomography (CBCT) work alone or in combination in predicting whether tumor cells have spread to the jaw bone (jaw invasion) in patients with oral cancer. Imaging, such as helical CT, PET/CT, MRI, and CBCT, may help find out how far cancer has spread. Accurate prediction of the presence or absence of jaw invasion may help create a better surgical treatment plan for patients with oral cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To determine which imaging modality or combination of imaging methods, in conjunction with clinical and histological examination, will most accurately predict the presence or absence of invasion of the mandible or maxilla by intraoral squamous cell carcinoma (SCC).\n\nSECONDARY OBJECTIVES:\n\nI. To compare the histopathologic findings to the radiologic findings."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Oral Cavity Squamous Cell Carcinoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Diagnostic (helical CT, PET/CT, MRI, CBCT)",
+          "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.",
+          "interventionNames": [
+            "Device: Computed Tomography",
+            "Device: Positron Emission Tomography and Computed Tomography Scan",
+            "Device: Cone-Beam Computed Tomography",
+            "Device: Magnetic Resonance Imaging",
+            "Procedure: Therapeutic Conventional Surgery",
+            "Procedure: Histopathologic Examination"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Computed Tomography",
+          "description": "Undergo helical CT scan",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ],
+          "otherNames": [
+            "CAT Scan",
+            "Computerized Axial Tomography",
+            "CAT"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Positron Emission Tomography and Computed Tomography Scan",
+          "description": "Undergo PET/CT scan",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ],
+          "otherNames": [
+            "PET-CT Scan",
+            "PET/CT SCAN"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Cone-Beam Computed Tomography",
+          "description": "Undergo CBCT scan",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Magnetic Resonance Imaging",
+          "description": "Undergo MRI scan",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ],
+          "otherNames": [
+            "MRI",
+            "MRI Scan"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Therapeutic Conventional Surgery",
+          "description": "Undergo resection of tumor",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Histopathologic Examination",
+          "description": "Correlative studies",
+          "armGroupLabels": [
+            "Diagnostic (helical CT, PET/CT, MRI, CBCT)"
+          ],
+          "otherNames": [
+            "Histopathologic Study"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Accurate Predication of the Presence or Absence of Bone Invasion by Oral Squamous Cell Carcinoma by Helical CT, PET/CT, MRI and CBCT",
+          "description": "Sensitivity and specificity of the clinical exam, CBCT, helical CT, PET/CT, MRI and any other imaging modality used in detection of bone invasion will be calculated, as compared to the histological examination of the specimens. The positive and negative predictive value will be calculated for each modality using the true positive and negatives as well as false positive and negative values",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Incidence of Sparing Resection",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of squamous cell carcinoma of the oral cavity\n* Able to read and sign and informed consent\n\nExclusion Criteria:\n\n* Prior mandibular surgery\n* Primary intraosseous carcinoma\n* Prior history of radiation to the mandible\n* Obvious finding of clinical invasion of the mandible",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "The data from all of the subjects that are enrolled and have consented to be a part of the study will be analyzed",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Lionel Gold, MD",
+          "affiliation": "Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Sidney Kimmel Cancer Center",
+          "url": "http://www.kimmelcancercenter.org"
+        },
+        {
+          "label": "Thomas Jefferson University Hospital",
+          "url": "http://hospitals.jefferson.edu/"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Diagnostic (Helical CT, PET/CT, MRI, CBCT)",
+          "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.\n\nComputed Tomography: Undergo helical CT scan\n\nPositron Emission Tomography and Computed Tomography Scan: Undergo PET/CT scan\n\nCone-Beam Computed Tomography: Undergo CBCT scan\n\nMagnetic Resonance Imaging: Undergo MRI scan\n\nTherapeutic Conventional Surgery: Undergo resection of tumor\n\nHistopathologic Examination: Correlative studies"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "8"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "8"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Diagnostic (Helical CT, PET/CT, MRI, CBCT)",
+          "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.\n\nComputed Tomography: Undergo helical CT scan\n\nPositron Emission Tomography and Computed Tomography Scan: Undergo PET/CT scan\n\nCone-Beam Computed Tomography: Undergo CBCT scan\n\nMagnetic Resonance Imaging: Undergo MRI scan\n\nTherapeutic Conventional Surgery: Undergo resection of tumor\n\nHistopathologic Examination: Correlative studies"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "8"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Accurate Predication of the Presence or Absence of Bone Invasion by Oral Squamous Cell Carcinoma by Helical CT, PET/CT, MRI and CBCT",
+          "description": "Sensitivity and specificity of the clinical exam, CBCT, helical CT, PET/CT, MRI and any other imaging modality used in detection of bone invasion will be calculated, as compared to the histological examination of the specimens. The positive and negative predictive value will be calculated for each modality using the true positive and negatives as well as false positive and negative values",
+          "populationDescription": "The study was terminated by the IRB. Sincere efforts were made to gather and report the data, however, no data is available for the study.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Diagnostic (Helical CT, PET/CT, MRI, CBCT)",
+              "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.\n\nComputed Tomography: Undergo helical CT scan\n\nPositron Emission Tomography and Computed Tomography Scan: Undergo PET/CT scan\n\nCone-Beam Computed Tomography: Undergo CBCT scan\n\nMagnetic Resonance Imaging: Undergo MRI scan\n\nTherapeutic Conventional Surgery: Undergo resection of tumor\n\nHistopathologic Examination: Correlative studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Incidence of Sparing Resection",
+          "populationDescription": "The study was terminated by the IRB. Sincere efforts were made to gather and report the data, however, no data is available for the study.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Diagnostic (Helical CT, PET/CT, MRI, CBCT)",
+              "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.\n\nComputed Tomography: Undergo helical CT scan\n\nPositron Emission Tomography and Computed Tomography Scan: Undergo PET/CT scan\n\nCone-Beam Computed Tomography: Undergo CBCT scan\n\nMagnetic Resonance Imaging: Undergo MRI scan\n\nTherapeutic Conventional Surgery: Undergo resection of tumor\n\nHistopathologic Examination: Correlative studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "baseline to 30 days after completion of study treatment",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Diagnostic (Helical CT, PET/CT, MRI, CBCT)",
+          "description": "Patients undergo helical (Computed Tomography) CT,(Positron Emission Tomography and Computed Tomography) PET/CT, (Magnetic Resonance Imaging) MRI, and (Cone-Beam Computed Tomography) CBCT scans. Patients also undergo therapeutic conventional surgical resection of tumor.\n\nComputed Tomography: Undergo helical CT scan\n\nPositron Emission Tomography and Computed Tomography Scan: Undergo PET/CT scan\n\nCone-Beam Computed Tomography: Undergo CBCT scan\n\nMagnetic Resonance Imaging: Undergo MRI scan\n\nTherapeutic Conventional Surgery: Undergo resection of tumor\n\nHistopathologic Examination: Correlative studies",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 8,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 8,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 8
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Lionel Gold",
+        "organization": "Sidney Kimmel Cancer Center at Thomas Jefferson University",
+        "email": "Lionel.Gold@jefferson.edu",
+        "phone": "215-955-6215"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2016-03-23",
+          "uploadDate": "2019-11-21T12:53",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 623102
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D014057",
+          "term": "Tomography, X-Ray Computed"
+        },
+        {
+          "id": "D000072078",
+          "term": "Positron Emission Tomography Computed Tomography"
+        },
+        {
+          "id": "D054893",
+          "term": "Cone-Beam Computed Tomography"
+        },
+        {
+          "id": "D008279",
+          "term": "Magnetic Resonance Imaging"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007090",
+          "term": "Image Interpretation, Computer-Assisted"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011856",
+          "term": "Radiographic Image Enhancement"
+        },
+        {
+          "id": "D007089",
+          "term": "Image Enhancement"
+        },
+        {
+          "id": "D010781",
+          "term": "Photography"
+        },
+        {
+          "id": "D011859",
+          "term": "Radiography"
+        },
+        {
+          "id": "D014056",
+          "term": "Tomography, X-Ray"
+        },
+        {
+          "id": "D014054",
+          "term": "Tomography"
+        },
+        {
+          "id": "D049268",
+          "term": "Positron-Emission Tomography"
+        },
+        {
+          "id": "D014055",
+          "term": "Tomography, Emission-Computed"
+        },
+        {
+          "id": "D064847",
+          "term": "Multimodal Imaging"
+        },
+        {
+          "id": "D011877",
+          "term": "Radionuclide Imaging"
+        },
+        {
+          "id": "D003947",
+          "term": "Diagnostic Techniques, Radioisotope"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

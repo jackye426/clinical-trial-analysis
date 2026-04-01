@@ -1,0 +1,824 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03352609",
+      "orgStudyIdInfo": {
+        "id": "00070449"
+      },
+      "organization": {
+        "fullName": "Medical University of South Carolina",
+        "class": "OTHER"
+      },
+      "briefTitle": "Accelerated rTMS for the Reduction of Nicotine Craving",
+      "officialTitle": "Accelerated Repetitive Transcranial Magnetic Stimulation (rTMS) of the Dorsolateral Prefrontal Cortex for the Reduction of Craving in Nicotine Dependent Individuals"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Investigator completing residency program and leaving for a new job",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-12-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-12-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-11-08",
+      "studyFirstSubmitQcDate": "2017-11-20",
+      "studyFirstPostDateStruct": {
+        "date": "2017-11-24",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2019-09-20",
+      "resultsFirstSubmitQcDate": "2019-09-20",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-10-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-10-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-10-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "David Friedrich",
+        "investigatorTitle": "Resident Physician",
+        "investigatorAffiliation": "Medical University of South Carolina"
+      },
+      "leadSponsor": {
+        "name": "Medical University of South Carolina",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose if this study is to determine if five treatments of repetitive transcranial magnetic stimulation (rTMS) can reduce craving for cigarettes in smokers. rTMS uses magnetic pulses to stimulate the brain and is currently approved for the treatment of major depressive disorder."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Nicotine Use Disorder",
+        "Nicotine Dependence"
+      ],
+      "keywords": [
+        "TMS",
+        "rTMS",
+        "Transcranial Magnetic Stimulation",
+        "Smoking",
+        "Nicotine"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Randomized, double blind, control",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "Randomized double blind control using a sham rTMS system",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Active rTMS",
+          "type": "EXPERIMENTAL",
+          "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.",
+          "interventionNames": [
+            "Device: Active rTMS with MagVenture MagPro double blind rTMS system"
+          ]
+        },
+        {
+          "label": "Sham",
+          "type": "SHAM_COMPARATOR",
+          "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.",
+          "interventionNames": [
+            "Device: Sham rTMS"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Active rTMS with MagVenture MagPro double blind rTMS system",
+          "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.",
+          "armGroupLabels": [
+            "Active rTMS"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Sham rTMS",
+          "description": "Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads",
+          "armGroupLabels": [
+            "Sham"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Tolerability Measured by Percent of Participants Completing the rTMS Course",
+          "description": "Percent of participants completing the 5 session rTMS course. Hypothesize \\>75% of participants will complete the 5 treatments.",
+          "timeFrame": "1 day (single visit)"
+        },
+        {
+          "measure": "Decrease in Cue Induced Nicotine Craving",
+          "description": "Nicotine craving evaluated using Questionnaire on Smoking Urges- Brief (QSU-B) questions modified to a 0-100 analog rating. Higher scores meaning a higher level of craving.",
+          "timeFrame": "During the one day visit"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Reduce in Self Reported Smoking",
+          "description": "An exploratory outcome will be the determination if participants receiving active rTMS report decreased levels of smoking 1 week and 2 weeks after rTMS course.",
+          "timeFrame": "1 week and 2 weeks after rTMS"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Outpatient Adults aged 18-70\n* Cigarette Smokers smoking at least 1 pack (20 cigarettes a day) with current smoking status confirmed by exhaled CO reading of \\>10ppm day of visit.\n* Ability to provide informed consent\n\nExclusion Criteria\n\n* Current treatment with varenicline or bupropion\n* Currently making a smoking quit attempt (not currently smoking).\n* Current treatment with an antidepressant, anti-convulsant, anxiolytic, antipsychotic or mood stabilizer.\n* Current episode of major depression determined by MINI interview.\n* Current or past history of schizophrenia, schizoaffective disorder, anorexia nervosa, bulimia or bipolar disorder as determined by MINI.\n* Current daily consumption of alcohol or current alcohol use disorder.\n* Current substance use disorder except for nicotine or cannabis use disorder.\n* Currently pregnant or lactating.\n* Contraindications to rTMS including history of seizure, metal implanted above the neck, pacemaker or any brain lesion.\n* Unstable medical conditions\n* Suicidal ideation or history of suicide attempt within the last six months.\n* Inability or unwillingness of subject or legal guardian/representative to give informed consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "David Friedrich, MD",
+          "affiliation": "Medical University of South Carolina",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "MUSC Institute of Psychiatry",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "zip": "29425",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Active rTMS",
+          "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session."
+        },
+        {
+          "id": "FG001",
+          "title": "Sham",
+          "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Active rTMS",
+          "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session."
+        },
+        {
+          "id": "BG001",
+          "title": "Sham",
+          "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "2"
+            },
+            {
+              "groupId": "BG001",
+              "value": "3"
+            },
+            {
+              "groupId": "BG002",
+              "value": "5"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Tolerability Measured by Percent of Participants Completing the rTMS Course",
+          "description": "Percent of participants completing the 5 session rTMS course. Hypothesize \\>75% of participants will complete the 5 treatments.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "1 day (single visit)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active rTMS",
+              "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session."
+            },
+            {
+              "id": "OG001",
+              "title": "Sham",
+              "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Decrease in Cue Induced Nicotine Craving",
+          "description": "Nicotine craving evaluated using Questionnaire on Smoking Urges- Brief (QSU-B) questions modified to a 0-100 analog rating. Higher scores meaning a higher level of craving.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Percent change on craving scale",
+          "timeFrame": "During the one day visit",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active rTMS",
+              "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session."
+            },
+            {
+              "id": "OG001",
+              "title": "Sham",
+              "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "2"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-4.65",
+                      "lowerLimit": "-10",
+                      "upperLimit": "0.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-7.6",
+                      "lowerLimit": "-21.3",
+                      "upperLimit": "3.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Reduce in Self Reported Smoking",
+          "description": "An exploratory outcome will be the determination if participants receiving active rTMS report decreased levels of smoking 1 week and 2 weeks after rTMS course.",
+          "populationDescription": "Participants did not return follow up phone call",
+          "reportingStatus": "POSTED",
+          "timeFrame": "1 week and 2 weeks after rTMS",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active rTMS",
+              "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session."
+            },
+            {
+              "id": "OG001",
+              "title": "Sham",
+              "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Single visit of approximately 6 hours",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Active rTMS",
+          "description": "5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.\n\nActive rTMS with MagVenture MagPro double blind rTMS system: 5 sessions of rTMS delivered with MagPro (MagVenture) double blind rTMS system delivered at 110% of resting motor threshold with 3000 pulses of 10hz stimulation (5s on, 10s off) per session.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 2,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 2,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 2
+        },
+        {
+          "id": "EG001",
+          "title": "Sham",
+          "description": "5 session of sham rTMS delivered with Magpro (MagVenture) double blind rTMS system to mimic active intervention.\n\nSham rTMS: Double blind MagPro system delivers sham condition by mimicking rTMS sound and delivering skin stimulus via TENS pads",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 3,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 3
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Slight scalp discomfort",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Immediately resolved",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 2
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Mild Nausea",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "transient, self resolved",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 2
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr Friedrich",
+        "organization": "MUSC",
+        "email": "friedric@musc.edu",
+        "phone": "843-792-9888"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2018-01-30",
+          "uploadDate": "2019-09-20T17:34",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 285947
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D014029",
+          "term": "Tobacco Use Disorder"
+        },
+        {
+          "id": "D012907",
+          "term": "Smoking"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019966",
+          "term": "Substance-Related Disorders"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

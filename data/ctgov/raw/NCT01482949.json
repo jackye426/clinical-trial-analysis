@@ -1,0 +1,296 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01482949",
+      "orgStudyIdInfo": {
+        "id": "AGS-003-005"
+      },
+      "organization": {
+        "fullName": "Argos Therapeutics",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Rollover Protocol for Subjects Previously Treated With AGS-003",
+      "officialTitle": "A Rollover Phase II Study Testing the Biologic Activity and Safety of AGS-003 in Renal Cell Carcinoma Subjects With Prolonged Response or Stable Disease and Ongoing AGS-003 Treatment in Protocol AGS-003-004 or AGS-003-006"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Lack of efficacy",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2011-11-17",
+      "studyFirstSubmitQcDate": "2011-11-29",
+      "studyFirstPostDateStruct": {
+        "date": "2011-12-01",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-06-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-06-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Argos Therapeutics",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate clinical response to AGS-003 alone or in combination with sunitinib therapy.",
+      "detailedDescription": "AGS-003-005 is a rollover, open label, Phase II clinical study testing the biologic activity and safety of AGS-003 in subjects who have experienced either partial responses or prolonged stable disease and continue to benefit from ongoing treatment with AGS-003 in protocols AGS-003-004 or AGS-003-006.\n\nRollover subjects from AGS-003-004 will continue with AGS-003 monotherapy booster dosing until disease progression or until a discontinuation criterion is reached.\n\nSubjects that progress on AGS-003 monotherapy (from the AGS-003-004 protocol) may start sunitinib treatment and re-initiate AGS-003 therapy beginning with the induction phase dosing schedule.\n\nRollover subjects from AGS-003-006 will continue sunitinib dosing in combination with booster dosing of AGS-003 until disease progression or until a discontinuation criterion is reached.\n\nIf a subject has disease progression due to a new tumor lesion, upon consultation between the investigator, Argos representatives and the Argos medical monitor, the subject may be considered for re-manufacture of study product (from the new metastatic lesion) and dosing with this new product in combination with sunitinib beginning with the induction phase dosing schedule.\n\nFor those subjects initiating treatment with the induction phase as described above, restaging imaging occurs at screening (baseline), prior to the fifth dose in the induction phase (as applicable) and every 12 weeks during the booster phase (at the start of the sunitinib holiday, 2 weeks prior to the next AGS-003 dose).\n\nFor subjects on combination therapy, if dosing with sunitinib is stopped due to sunitinib-related issues, treatment with AGS-003 may continue.\n\nClose-out visits will occur upon disease progression (other than circumstances discussed above which are eligible for re-induction) or upon decision to terminate the study by the sponsor.\n\nQuarterly follow-up for survival for each subject will occur by telephone interview for 1 year following the last AGS-003 administration or study termination."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Renal Cell Carcinoma"
+      ],
+      "keywords": [
+        "RCC",
+        "Kidney Cancer",
+        "Renal Cancer",
+        "Arcelis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "AGS-003 in combination with sunitinib",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will undergo Induction (AGS-003 every 3 weeks until 5 doses are administered) followed by Booster (AGS-003 at 3 month intervals). Subjects that will begin sunitinib therapy will be on this arm.",
+          "interventionNames": [
+            "Drug: AGS-003"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AGS-003",
+          "description": "Autologous Dendritic Cell Immunotherapy",
+          "armGroupLabels": [
+            "AGS-003 in combination with sunitinib"
+          ],
+          "otherNames": [
+            "Arcelis"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Tumor response",
+          "description": "Clinical antitumor activity of AGS-003 will be assessed as an objective tumor response by Response Evaluation Criteria in Solid Tumors (RECIST).",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Clinical benefit (stable disease or response)",
+          "description": "Clinical benefit measured as Stable Disease (SD), Partial Response (PR), and Complete Response (CR) rate to the treatment regimen. Tumor response is verified using standard definitions of RECIST",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Immune function",
+          "description": "Analyses of immune function will be performed. This will include, but not limited to, assessment of T cell and antigen presenting cell populations, including effector memory, cytotoxic lymphocytes (CTLs), and regulatory T cells. Blood and plasma specimens for these analyses will be collected at specified time points and is optional for subjects continuing with booster treatments.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "description": "Evaluate PFS from the date of registration until PFS is reached per RECIST",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "Evaluate OS from date of registration until date of death.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Treatment-emergent Adverse Events",
+          "description": "Monitor incidence of treatment-emergent Adverse Events.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Monitor clinical chemistry, hematology, and urinalysis for treatment-emergent changes from baseline",
+          "description": "Clinical laboratory values will be monitored for changes from baseline.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Physical Examinations",
+          "description": "Monitor changes from baseline in physical examinations",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Vital Signs",
+          "description": "Monitor changes from baseline in vital signs",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Monitor signs and symptoms indicating treatment-emergent autoimmunity",
+          "description": "Autoimmunity evaluations will be measured by clinical signs and symptoms (e.g., rash, cytopenias, and arthralgias) and by laboratory assessments. These assessments will be monitored as long as the subject is receiving AGS-003.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Monitor for lymph node adenopathy",
+          "description": "The draining lymph nodes (axillary and inguinal) will be evaluated for changes from baseline in size, tenderness, or inflammation. These assessments will be monitored as long as the subject is receiving AGS-003.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        },
+        {
+          "measure": "Injection Site Reaction",
+          "description": "Monitor changes from baseline in injection site reactions.",
+          "timeFrame": "From date of registration until either disease progression, meeting a discontinuation criterion, or death; assessed up to 36 months."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Subjects are receiving ongoing treatment with AGS-003 in protocol AGS- 003-004 or AGS-003-006.\n* Measurable disease that can be monitored per RECIST throughout the course of study participation.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Adequate hematologic function, as defined by the following criteria:\n\n  1. White blood cell (WBC) ≥ 4000/µL (≥ 4.0 x 103/µL)\n  2. Absolute neutrophil count (ANC) ≥ 1500/µL (≥ 1.5 x 103/µL)\n  3. Platelets ≥ 100,000/µL (≥ 100 x 103/µL)\n  4. Hemoglobin (Hgb) ≥ 9.0 g/dL\n* Adequate renal and hepatic function, as defined by the following criteria:\n\n  1. Serum creatinine ≤ 1.5 x upper limit of normal (ULN) or, if serum creatinine \\> 1.5 x ULN, estimated glomerular filtration rate (eGFR) ≥ 30 mL/min\n  2. Total serum bilirubin ≤ 1.5 x ULN\n  3. Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) ≤ 2.5 x ULN, or AST and ALT ≤ 5 x ULN if liver function abnormalities are due to underlying malignancy\n* Adequate coagulation function as defined by the following criteria:\n\n  1. Prothrombin time (PT) ≤ 1.5 x ULN\n  2. Activated partial thromboplastin time (PTT) \\< 1.5 x ULN\n  3. Corrected calcium ≤ 11.5 mg/dL\n* Negative serum pregnancy test for female subjects with reproductive potential, and agreement of all male and female subjects of reproductive potential to use a reliable form of contraception during the study and for 12 weeks after the last dose of study drug\n* Able to abstain from taking prohibited drugs, either prescription or non- prescription, during the treatment phase of the study\n* Willingness and ability to comply with scheduled visits, treatment plans, laboratory tests, and other study procedures\n* Signed and dated informed consent document indicating that the subject (or legally acceptable representative) has been informed of all pertinent aspects of the trial prior to enrollment\n* No brain metastases detected by magnetic resonance imaging (MRI).\n\nExclusion Criteria:\n\n* Any serious medical condition considered by the investigator to constitute an unwarranted high risk for investigational treatment\n* History of or known brain metastases, spinal cord compression, or carcinomatous meningitis, or evidence of brain or leptomeningeal disease on screening computed tomography (CT) scan or MRI\n* Pregnancy or breastfeeding\n* Active autoimmune disease or condition requiring chronic immunosuppressive therapy\n\nNOTE: Abnormal laboratory values for autoimmunity markers in the absence of other signs/symptoms of autoimmune disease are not exclusionary.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Lee F Allen, M.D., Ph.D.",
+          "affiliation": "Argos Therapeutics",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Minnesota Cancer Center",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Canada"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002292",
+          "term": "Carcinoma, Renal Cell"
+        },
+        {
+          "id": "D007680",
+          "term": "Kidney Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

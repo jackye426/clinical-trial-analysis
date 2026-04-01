@@ -1,0 +1,324 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00747708",
+      "orgStudyIdInfo": {
+        "id": "04/Q0603/13"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2005-002706-27 (EudraCT)"
+        }
+      ],
+      "organization": {
+        "fullName": "Barts & The London NHS Trust",
+        "class": "OTHER"
+      },
+      "briefTitle": "Bone Marrow Derived Adult Stem Cells for Chronic Heart Failure",
+      "officialTitle": "Randomised Control Trial to Compare the Effects of G-CSF and Autologous Bone Marrow Progenitor Cells Infusion on the Quality of Life and Left Ventricular Function in Patients With Heart Failure Secondary to Ischaemic Heart Disease",
+      "acronym": "REGEN-IHD"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2005-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2012-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-09-04",
+      "studyFirstSubmitQcDate": "2008-09-04",
+      "studyFirstPostDateStruct": {
+        "date": "2008-09-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-10-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-10-09",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Anthony Mathur",
+        "investigatorTitle": "Lead Cardiologist",
+        "investigatorAffiliation": "Barts & The London NHS Trust"
+      },
+      "leadSponsor": {
+        "name": "Barts & The London NHS Trust",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether adult bone marrow derived stem/progenitor cells improve cardiac function and symptoms in patients with heart failure and to establish the optimal method of delivery of these cells.\n\nStudy hypotheses:\n\n* Administration of G-CSF to patients with heart failure secondary to ischaemic heart disease will lead to an increase in circulating progenitor cells as measured by peripheral CD34+ positive cell counts\n* Cardiac function and symptoms will improve in patients in whom the peripheral CD34+ counts increase in response to G-CSF administration\n* Direct coronary injection of autologous bone marrow derived stem cells will confer an additional improvement in cardiac function and symptoms above that derived from G-CSF infusion alone\n* Direct intramyocardial injection of autologous bone marrow derived stem cells will lead to an improvement in cardiac function and symptoms above that derived from G-CSF infusion alone",
+      "detailedDescription": "The study involves three arms that compare the method of autologous bone marrow cel administration in patients with chronic heart failure. Each arm has a comparative group that contains either saline injection (peripheral arm that injects GCSF alone) or serum (the two interventional arms-intracoronary and intramyocardial injection).\n\nThe protocol (on the advice of the ethics committee) is divided into a 58 patients pilot study followed by recruitment into the intramyocardial arm (30 patients randomised 1:1 cells in serum vs serum alone) and then recruitment into the intracoronary and peripheral arms (30 patients randomised 1:1 cells in serum vs serum alone in each arm).\n\nThe study has been powered around the use of advanced imaging to measure within group changes in ejection fraction at 12 months as the primary end point."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Chronic Ischaemic Heart Failure"
+      ],
+      "keywords": [
+        "heart failure",
+        "coronary heart disease",
+        "adult stem cells",
+        "bone marrow progenitor cells",
+        "bone marrow stem cells",
+        "autologous",
+        "granulocyte-colony stimulating factor",
+        "left ventricular function",
+        "intracoronary injection",
+        "intramyocardial injection"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 148,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Peripheral",
+          "type": "EXPERIMENTAL",
+          "description": "Patients are randomised in a 1:1 ratio to receive granulocyte-colony stimulating factor (G-CSF) or placebo injection",
+          "interventionNames": [
+            "Drug: Granulocyte-colony stimulating factor"
+          ]
+        },
+        {
+          "label": "Percutaneous intracoronary injection",
+          "type": "EXPERIMENTAL",
+          "description": "All patients will receive granulocyte-colony stimulating factor injections followed by a bone marrow aspiration. Patients will be randomised in a 1:1 ratio to receive intracoronary injections of bone marrow derived stem/progenitor cells or placebo infusion through a percutaneous route",
+          "interventionNames": [
+            "Drug: Granulocyte-colony stimulating factor",
+            "Procedure: Percutaneous intracoronary injection"
+          ]
+        },
+        {
+          "label": "Percutaneous intramyocardial injection",
+          "type": "EXPERIMENTAL",
+          "description": "All patients will receive granulocyte-colony stimulating factor injections followed by a bone marrow aspiration. Patients will be randomised in a 1:1 ratio to receive intramyocardial injections of bone marrow derived stem/progenitor cells or placebo infusion through a percutaneous route",
+          "interventionNames": [
+            "Drug: Granulocyte-colony stimulating factor",
+            "Procedure: Percutaneous intramyocardial injection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Granulocyte-colony stimulating factor",
+          "description": "5 days subcutaneous injection",
+          "armGroupLabels": [
+            "Percutaneous intracoronary injection",
+            "Percutaneous intramyocardial injection",
+            "Peripheral"
+          ],
+          "otherNames": [
+            "G-CSF"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Percutaneous intracoronary injection",
+          "description": "Bone marrow derived stem/progenitor cells or placebo infusion is delivered through an over-the-wire balloon catheter into the target coronary vessels using a stop-flow technique.",
+          "armGroupLabels": [
+            "Percutaneous intracoronary injection"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Percutaneous intramyocardial injection",
+          "description": "Direct intramyocardial injections of bone marrow derived stem/progenitor cells or placebo will be delivered using the electromechanical NOGA mapping and injection system",
+          "armGroupLabels": [
+            "Percutaneous intramyocardial injection"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in global left ventricular ejection fraction",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in quality of life",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Occurence of major adverse cardiac event",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Change in quality of life",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "Change in NT-proBNP",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "change in NYHA class",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Symptomatic patients with a diagnosis of heart failure secondary to ischaemic heart disease who are on optimal heart failure treatment and no further treatment options available\n* Patient has been considered for an implantable defibrillator in keeping with NICE guidelines\n\nExclusion Criteria:\n\n* Recent acute coronary syndrome as judged by a rise of Troponin above normal values in the last 6 months\n* The presence of cardiogenic shock\n* The presence of acute left and/or right-sided pump failure as judged by the presence of pulmonary oedema and/or new peripheral oedema\n* Known severe pre-existent left ventricular dysfunction (ejection fraction \\< 10% prior to randomisation)\n* Congenital cardiac disease\n* Cardiomyopathy secondary to a reversible cause e.g. thyroid disease, alcohol abuse, hypophosphataemia, hypocalcaemia, cocaine abuse, selenium toxicity \\& chronic uncontrolled tachycardia\n* Cardiomyopathy in association with a neuromuscular disorder e.g. Duchenne's progressive muscular dystrophy\n* Contra-indication for bone marrow aspiration\n* Known active infection\n* Known infection with human immunodeficiency virus (HIV), hepatitis B virus (HBV), or hepatitis C virus (HCV) syphilis or HTLV\n* Lifestyle with high risk for infection with HIV, HBV or HCV syphilis or HTLV\n* Serum creatinine \\>200 umol/L\n* Chronic inflammatory disease\n* Serious known concomitant disease with a life expectancy of less than one year\n* Follow-up impossible (no fixed abode, etc)\n* Previous participation in this study\n* Female subjects of childbearing potential\n* Atrial fibrillation\n* Patients who have responded to the implantation of a biventricular pacemaker\n* Weight \\>140kg",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Anthony Mathur, FRCP FESC Ph",
+          "affiliation": "Barts and the London NHS Trust",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "London Chest Hospital, Barts and the London NHS Trust",
+          "city": "London",
+          "state": "London",
+          "zip": "E2 9JX",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006333",
+          "term": "Heart Failure"
+        },
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016179",
+          "term": "Granulocyte Colony-Stimulating Factor"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003115",
+          "term": "Colony-Stimulating Factors"
+        },
+        {
+          "id": "D006023",
+          "term": "Glycoproteins"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D016298",
+          "term": "Hematopoietic Cell Growth Factors"
+        },
+        {
+          "id": "D016207",
+          "term": "Cytokines"
+        },
+        {
+          "id": "D036341",
+          "term": "Intercellular Signaling Peptides and Proteins"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

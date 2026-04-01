@@ -1,0 +1,629 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00767572",
+      "orgStudyIdInfo": {
+        "id": "H7151-32792-01"
+      },
+      "organization": {
+        "fullName": "University of California, San Francisco",
+        "class": "OTHER"
+      },
+      "briefTitle": "Statins and Endothelial Function in Patients With Coarctation of the Aorta",
+      "officialTitle": "Effects of Statins on Endothelial Function in Patients With Coarctation of the Aorta"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "low enrollment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-09-24",
+      "studyFirstSubmitQcDate": "2008-10-06",
+      "studyFirstPostDateStruct": {
+        "date": "2008-10-07",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-11-09",
+      "resultsFirstSubmitQcDate": "2013-10-11",
+      "resultsFirstPostDateStruct": {
+        "date": "2013-10-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-10-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-10-14",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of California, San Francisco",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "American Heart Association",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Coarctation of the aorta (CoA) accounts for approximately 8% of all congenital heart problems. Patients with CoA are well known to have an increased rates of early heart disease, high blood pressure, heart failure and stroke. Abnormal arterial function (dilation and constriction of the blood vessels) has been observed in these patients and likely contributes to the increased risk of cardiovascular problems. However, therapies targeted at improving arterial function have not been investigated in this population. Statin therapy (cholesterol medicines like Lipitor) have been studied in other subgroups of patients with abnormal arterial function and has shown benefit in improving arterial function and reducing risk of cardiovascular problems.\n\nThe investigators hypothesize that patients with CoA have abnormal arterial function leading to increased cardiovascular risk. We further hypothesize that statin therapy may improve this problem. We plan to compile a complete database of information regarding these patients cardiovascular health and propose to then examine the effect of atorvastatin (Lipitor) on arterial function as measured by changes in arm arterial function tests.",
+      "detailedDescription": "The study design is a randomized double-blind cross over clinical trial. Patients who meet inclusion criteria and no exclusion criteria will be enrolled. They will undergo a baseline cardiovascular assessment including echocardiography, magnetic resonance imaging or magnetic resonance angiography (MRI/MRA), serum blood samples, brachial artery reactivity testing, and carotid intimal media thickness testing. Once they have completed their baseline testing, they will be randomized to either atorvastatin 80mg or placebo. They will complete 12 weeks of therapy and return at the end of 12 weeks to have a repeat brachial artery study and serum studies. There will then be a four week washout period where they take no medication. They will return for a follow up visit at the end of that four week period for repeat baseline brachial artery testing and serum studies. They then will be assigned to the opposite agent they were on previously (so if they originally were on placebo they switch to atorvastatin and vice versa). They will complete another 12 weeks of therapy and return at the end for a final brachial artery study and blood testing."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coarctation of the Aorta"
+      ],
+      "keywords": [
+        "Coarctation of the aorta",
+        "cross over design",
+        "atorvastatin",
+        "endothelial function"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "atorvastatin",
+          "type": "EXPERIMENTAL",
+          "description": "Patients are randomized to either atorvastatin or placebo once daily for 12 weeks. There is a 4 week washout, and then the groups are switched for 12 weeks. Brachial artery assessment will be performed before and after each 12 week period on therapy.",
+          "interventionNames": [
+            "Drug: atorvastatin"
+          ]
+        },
+        {
+          "label": "sugar pill",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "See above. Patients will be randomized to atorvastatin vs. placebo for 12 weeks and after a 4 week washout period the groups will be switched.",
+          "interventionNames": [
+            "Drug: Sugar pill"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "atorvastatin",
+          "description": "Atorvastatin 80mg daily vs. placebo daily X 12 weeks, then 4 week washout period, then cross over groups to complete another 12 weeks. (Total study time is 28 weeks (12+4+12)",
+          "armGroupLabels": [
+            "atorvastatin"
+          ],
+          "otherNames": [
+            "Lipitor"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Sugar pill",
+          "description": "atorvastatin 80mg daily vs. placebo daily X 12 weeks, then 4 week washout, then cross over groups X 12 weeks. Total study time is 28weeks (12+4+12).",
+          "armGroupLabels": [
+            "sugar pill"
+          ],
+          "otherNames": [
+            "placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pre-post Change in Brachial Artery Reactivity",
+          "description": "Brachial artery reactivity was assessed by Flow-mediated dilatation (FMD), performed before and after the 12 week period on therapy. FMD uses high-frequency ultrasound measurement of changes in brachial artery diameter after a 5-minute blood pressure cuff arterial occlusion. Brachial artery reactivity has been shown to predict long-term cardiovascular events.",
+          "timeFrame": "Baseline, 12 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* patients over the age of 18 years with repaired coarctation of the aorta (CoA) and willing to participate in all portions of the study including follow up, blood draws, urine sample, echocardiogram, MRI, brachial artery flow-mediated dilatation (FMD) testing, Carotid Intima Media Thickness (CIMT) testing and statin administration.\n\nExclusion Criteria:\n\n* patients who are pregnant, nursing, or planning on becoming pregnant in the subsequent year\n* current smokers\n* patients with documented coronary artery disease (CAD), other systemic inflammatory disorder such as systemic lupus erythematosis or rheumatoid arthritis\n* patients already on statin therapy or who have had previous adverse effects to statin therapy\n* patients with hepatic transaminases \\>2X the upper limit of normal\n* patients with creatinine clearance \\<60mg/dL\n* patients who have implanted devices such as pacemakers or defibrillators that preclude MRI testing\n* patients with low blood pressure at baseline (\\< 90/50)\n* patients who are unwilling or unable to comply with the aforementioned portions of the study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "UCSF Medical Center, 505 Parnassus Ave",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94143",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Patients were excluded if they did not have prior repair of aortic coarctation or could not participate in all 4 study visits.",
+      "recruitmentDetails": "Patients were recruited from the UCSF Adult Congenital Heart Disease Clinic between July 2008 and July 2009. All reviewed the study protocol and agreed to participate. There was no compensation for study participants.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Atorvastatin Then Sugar Pill, or Sugar Pill Then Atorvastatin",
+          "description": "Patients were randomized to atorvastatin or placebo once daily for 12 weeks. After a 4 week washout, each participant received the other intervention for 12 weeks. Brachial artery assessment was performed before and after each 12 week intervention."
+        }
+      ],
+      "periods": [
+        {
+          "title": "First Intervention (12 Weeks)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Washout (4 Weeks)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second Intervention (12 Weeks)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Atorvastatin Then Sugar Pill, or Sugar Pill Then Atorvastatin",
+          "description": "Patients were randomly assigned to receive atorvastatin or placebo once daily for 12 weeks. After a 4 week washout, each participant received the other intervention for 12 weeks. Brachial artery assessment were performed before and after each 12 week intervention."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "12"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "35",
+                      "spread": "8.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Pre-post Change in Brachial Artery Reactivity",
+          "description": "Brachial artery reactivity was assessed by Flow-mediated dilatation (FMD), performed before and after the 12 week period on therapy. FMD uses high-frequency ultrasound measurement of changes in brachial artery diameter after a 5-minute blood pressure cuff arterial occlusion. Brachial artery reactivity has been shown to predict long-term cardiovascular events.",
+          "populationDescription": "12 enrolled participants were randomly assigned to receive a 12-week course of either atorvastatin or placebo, followed by a 4-week washout, then 12 weeks on the alternate intervention.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "mm",
+          "timeFrame": "Baseline, 12 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Atorvastatin",
+              "description": "Patients are randomized to either atorvastatin or placebo once daily for 12 weeks. There is a 4 week washout, and then the groups are switched for 12 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Sugar Pill",
+              "description": "See above. Patients will be randomized to atorvastatin vs. placebo for 12 weeks and after a 4 week washout period the groups will be switched."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "12"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "12"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3",
+                      "spread": "1.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3",
+                      "spread": "1.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Null hypothesis: pre-post brachial artery diameter changes do not differ between placebo and atorvastatin",
+              "testedNonInferiority": false,
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER",
+              "pValue": ">0.05",
+              "pValueComment": "Significance threshold p\\<0.05",
+              "statisticalMethod": "t-test, 2 sided",
+              "ciPctValue": "95"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Atorvastatin",
+          "description": "Patients are randomized to either atorvastatin or placebo once daily for 12 weeks. There is a 4 week washout, and then the groups are switched for 12 weeks. Brachial artery assessment will be performed before and after each 12 week period on therapy.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 12,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 12
+        },
+        {
+          "id": "EG001",
+          "title": "Sugar Pill",
+          "description": "See above. Patients will be randomized to atorvastatin vs. placebo for 12 weeks and after a 4 week washout period the groups will be switched.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 12,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 12
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "All patients were enrolled and completed the study interventions and assessments. Technical problems with measurements may have led to some unreliable data."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Doreen DeFaria Yeh",
+        "organization": "UCSF",
+        "email": "ddefariayeh@partners.org",
+        "phone": "617-643-7024"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001017",
+          "term": "Aortic Coarctation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006330",
+          "term": "Heart Defects, Congenital"
+        },
+        {
+          "id": "D018376",
+          "term": "Cardiovascular Abnormalities"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069059",
+          "term": "Atorvastatin"
+        },
+        {
+          "id": "D000073893",
+          "term": "Sugars"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011758",
+          "term": "Pyrroles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D006538",
+          "term": "Heptanoic Acids"
+        },
+        {
+          "id": "D005227",
+          "term": "Fatty Acids"
+        },
+        {
+          "id": "D008055",
+          "term": "Lipids"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

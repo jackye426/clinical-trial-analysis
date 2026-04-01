@@ -1,0 +1,338 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03436771",
+      "orgStudyIdInfo": {
+        "id": "LTFU001"
+      },
+      "organization": {
+        "fullName": "Juno Therapeutics, a Subsidiary of Celgene",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Long-term Follow-up Study for Patients Previously Treated With a Juno CAR T-Cell Product",
+      "officialTitle": "Long-Term Follow-up Protocol for Subjects Treated With a CAR T-Cell Product on a Juno-Sponsored Clinical Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Eligible subjects will be enrolled in Celgene's long-term follow-up protocol for subjects previously treated with a CAR T-cell product.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-02-19",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-07-20",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-07-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-02-12",
+      "studyFirstSubmitQcDate": "2018-02-12",
+      "studyFirstPostDateStruct": {
+        "date": "2018-02-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-04-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-05-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Juno Therapeutics, a Subsidiary of Celgene",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will provide long-term follow-up for patients who have received treatment with a Juno CAR T-cell product in a Juno-sponsored clinical trial. In this study, patients will be followed for up to 15 years after their last dose of Juno CAR T cells for evaluation of delayed adverse events, presence of persisting CAR T-cell vector sequences, presence of replication-competent retrovirus (RCR) or lentivirus (RCL), and survival."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non Hodgkin Lymphoma",
+        "Multiple Myeloma",
+        "Chronic Lymphocytic Leukemia",
+        "Diffuse Large B Cell Lymphoma",
+        "Mantle Cell Lymphoma",
+        "Follicular Lymphoma"
+      ],
+      "keywords": [
+        "long-term follow-up",
+        "chimeric antigen receptor (CAR) T cells",
+        "JCAR017",
+        "JCARH125"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Genomic DNA prepared from peripheral blood mononuclear cells"
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "JCAR017-treated",
+          "description": "Patients who received previous treatment with JCAR017",
+          "interventionNames": [
+            "Genetic: JCAR017"
+          ]
+        },
+        {
+          "label": "JCARH125-treated",
+          "description": "Patients who received previous treatment with JCARH125",
+          "interventionNames": [
+            "Genetic: JCARH125"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "JCAR017",
+          "description": "No drug is administered in this study. Patients who received JCAR017 in a previous trial will be evaluated in this trial for long-term safety and survival.",
+          "armGroupLabels": [
+            "JCAR017-treated"
+          ]
+        },
+        {
+          "type": "GENETIC",
+          "name": "JCARH125",
+          "description": "No drug is administered in this study. Patients who received JCARH125 in a previous trial will be evaluated in this trial for long-term safety and survival.",
+          "armGroupLabels": [
+            "JCARH125-treated"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of patients with adverse events",
+          "timeFrame": "15 years from last treatment"
+        },
+        {
+          "measure": "Proportion of patients with detectable viral vector sequences",
+          "timeFrame": "15 years from last treatment"
+        },
+        {
+          "measure": "Proportion of patients with detectable RCR or RCL",
+          "timeFrame": "15 years from last treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "15 years from last treatment"
+        },
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "15 years from last treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who have received at least one dose of a Juno CAR T-cell product (listed above) in a Juno-sponsored clinical trial\n* Patients who have provided informed consent for the long-term follow-up study\n\nExclusion Criteria:\n\n* None. All patients who have previously received treatment with a Juno CAR T-cell product are eligible for this long-term follow-up study.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients previously treated with a Juno CAR T-cell product on a Juno-sponsored clinical trial",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jacob Garcia, MD",
+          "affiliation": "Sponsor GmbH",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "City of Hope",
+          "city": "Duarte",
+          "state": "California",
+          "zip": "91010",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          }
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        },
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D016403",
+          "term": "Lymphoma, Large B-Cell, Diffuse"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D016393",
+          "term": "Lymphoma, B-Cell"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,187 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05029219",
+      "orgStudyIdInfo": {
+        "id": "3-2021-0237"
+      },
+      "organization": {
+        "fullName": "Gangnam Severance Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Virtual Reality Intervention Procedure Simulator",
+      "officialTitle": "A Prospective Randomized Controlled Study for the Efficacy of Virtual Reality Intervention Procedure Simulator on the Training of Pain Procedures"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-08-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-11-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-11-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-08-11",
+      "studyFirstSubmitQcDate": "2021-08-30",
+      "studyFirstPostDateStruct": {
+        "date": "2021-08-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-01-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-01-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Ji Yeong Kim",
+        "investigatorTitle": "Assistant Professor",
+        "investigatorAffiliation": "Gangnam Severance Hospital"
+      },
+      "leadSponsor": {
+        "name": "Gangnam Severance Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to prove the effectiveness of the virtual reality program in educating lumbar transforaminal epidural blocks to novice doctors."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Novice Doctor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Virtual reality group",
+          "type": "EXPERIMENTAL",
+          "description": "To become proficient in lumbar transforaminal epidural blocks, participants receive additional training using virtual reality programs after audiovisual education.",
+          "interventionNames": [
+            "Device: Arm I (Virtual reality group)"
+          ]
+        },
+        {
+          "label": "Self study group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "In order to become proficient in lumbar transforaminal epidural block, participants have self-study time using books and videos after audiovisual education.",
+          "interventionNames": [
+            "Device: Arm II (Self study group)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Arm I (Virtual reality group)",
+          "description": "In the preparatory session, the participant is given a survey. It is about demographic information such as gender, age, and age, as well as prior experience with the procedure. The primary test is performed with a fluoroscopy guided lumbar transforaminal epidural block with a human-shaped phantom.\n\nAfter that, the test group and the control group receive the same audiovisual education for about 5 minutes. The test group receives about 60 minutes of training using a virtual reality program.",
+          "armGroupLabels": [
+            "Virtual reality group"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Arm II (Self study group)",
+          "description": "In the preparatory session, the participant is given a survey. It is about demographic information such as gender, age, and age, as well as prior experience with the procedure. The primary test is performed with a fluoroscopy guided lumbar transforaminal epidural block with a human-shaped phantom.\n\nAfter that, the test group and the control group receive the same audiovisual education for about 5 minutes. The control group have provided with video materials and books provided during audiovisual education and have given time for self-study for 60 minutes. Subsequently, a second test is performed with a fluroscopy-guided lumbar transforaminal epidural block with a human-shaped phantom.",
+          "armGroupLabels": [
+            "Self study group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Checklist score",
+          "description": "When all training courses are completed and a post-test is performed on the phantom, it is determined how much the checklist score has changed compared to the screening time.\n\nRange from 0 to 7. Minimum score means worst and maximum score means good performance.",
+          "timeFrame": "60 min of education programs"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Global rating score",
+          "description": "When all training courses are completed and a post-test is performed on the phantom, it is determined how much the global rating score has changed compared to the screening time.\n\nRange from 7 to 35. Minimum score means worst and maximum score means good performance.",
+          "timeFrame": "60 min of education programs"
+        },
+        {
+          "measure": "Time taken to perform lumbar transforaminal epidural injection",
+          "description": "During the pre-test and post-test, how long it takes to perform the procedure is compared.",
+          "timeFrame": "Procedure duration"
+        },
+        {
+          "measure": "Number of fluroscopy shots when performing lumbar transforaminal epidural injection under a fluoroscopy guide",
+          "description": "It is determined by comparing the number of fluroscopy pictures",
+          "timeFrame": "Procedure duration"
+        },
+        {
+          "measure": "Participants' satisfaction with the curriculum",
+          "description": "After the completion of all training and testing sessions, have participants rate their satisfaction with the training on a 100-point scale.\n\nRange from 0 to 100. Minimum score means less satisfaction and maximum score means better satisfaction.",
+          "timeFrame": "60 min of education programs"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Residents in department of anesthesiology and pain medicine unfamiliar with fluoroscopy guided epidural block\n\nExclusion Criteria:\n\n* Residents in department of anesthesiology and pain medicine familiar with fluoroscopy guided epidural block",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Gangnam Severance Hospital",
+          "city": "Seoul",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,273 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00728091",
+      "orgStudyIdInfo": {
+        "id": "EFC10102"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "EudraCT:2007-007941-10"
+        }
+      ],
+      "organization": {
+        "fullName": "Sanofi",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Phase III Study Evaluating the Efficacy and Safety of Satavaptan Versus Placebo in Patients With Dilutional Hyponatremia",
+      "officialTitle": "A Double-Blind, Randomized, Placebo-Controlled Multicenter Study Evaluating the Efficacy and Safety of Two Doses of Satavaptan (SR121463B) Versus Placebo in Patients With Dilutional Hyponatremia Due to the Syndrome of Inappropriate Antidiuretic Hormone Secretion (SIADH)",
+      "acronym": "AQUARIST1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-04",
+      "overallStatus": "TERMINATED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-07"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-07-31",
+      "studyFirstSubmitQcDate": "2008-08-04",
+      "studyFirstPostDateStruct": {
+        "date": "2008-08-05",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2016-04-26",
+      "dispFirstSubmitQcDate": "2016-04-26",
+      "dispFirstPostDateStruct": {
+        "date": "2016-05-26",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-04-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-05-26",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sanofi",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of this study is to assess the efficacy of satavaptan versus placebo in participants with dilutional hyponatremia due to SIADH.\n\nSecondary objectives are to assess the safety of satavaptan, the maintenance of effect, and the clinical benefit in these participants."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hyponatremia",
+        "Inappropriate ADH Syndrome"
+      ],
+      "keywords": [
+        "aquaretic",
+        "SIADH"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Satavaptan Dose 1",
+          "type": "EXPERIMENTAL",
+          "description": "Fixed Low dose up to day 4, followed by optional titration up to day 30",
+          "interventionNames": [
+            "Drug: Satavaptan"
+          ]
+        },
+        {
+          "label": "Satavaptan Dose 2",
+          "type": "EXPERIMENTAL",
+          "description": "Fixed High dose up to day 4, followed by optional titration up to day 30",
+          "interventionNames": [
+            "Drug: Satavaptan"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Drug: placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Satavaptan",
+          "description": "tablets",
+          "armGroupLabels": [
+            "Satavaptan Dose 1",
+            "Satavaptan Dose 2"
+          ],
+          "otherNames": [
+            "SR121463"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "placebo",
+          "description": "tablets",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "serum sodium change from baseline",
+          "timeFrame": "At Day 5 pre-dose"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "responder rate",
+          "timeFrame": "At Day 5 pre-dose"
+        },
+        {
+          "measure": "presence and intensity of clinical symptoms related to hyponatremia",
+          "timeFrame": "At each scheduled visit"
+        },
+        {
+          "measure": "change from baseline in cognitive function",
+          "timeFrame": "At Day 5 and 30"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants with symptomatic syndrome of inappropriate antidiuretic hormone secretion (SIADH) with chronic hyponatremia\n\nExclusion Criteria:\n\n* Presence of clinical signs of hypovolemia (e.g. orthostatic decreases in blood pressure and increase in pulse rate, dry mucus membranes, decreased skin turgor)\n* Presence of clinical signs of hypervolemia (e.g. generalized edema, jugular venous extension)\n* Participants with adrenocortical insufficiency\n* Participants with hypothyroidism\n* Participants with known causes of transient SIADH\n* Participants with psychogenic polydipsia or beer potomania\n* Concomitant use of thiazide diuretics during the study\n* Presence of uncontrolled diabetes with fasting blood glucose ≥200 mg/dL (≥11.09 mmol/L) at time of screening\n* Participants with impaired hepatic function or liver cirrhosis (Child-Pugh A-C)\n* Pregnant or breast-feeding women\n\nThe above information is not intended to contain all considerations relevant to a participant's potential participation in a clinical trial.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "ICD CSD",
+          "affiliation": "Sanofi",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Sanofi-Aventis Administrative Office",
+          "city": "Bridgewater",
+          "state": "New Jersey",
+          "zip": "08807",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.60079,
+            "lon": -74.64815
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007010",
+          "term": "Hyponatremia"
+        },
+        {
+          "id": "D007177",
+          "term": "Inappropriate ADH Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014883",
+          "term": "Water-Electrolyte Imbalance"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D010900",
+          "term": "Pituitary Diseases"
+        },
+        {
+          "id": "D007027",
+          "term": "Hypothalamic Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C103281",
+          "term": "satavaptan"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

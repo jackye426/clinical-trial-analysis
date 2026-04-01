@@ -1,0 +1,4867 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05280717",
+      "orgStudyIdInfo": {
+        "id": "VIR-7831-5012"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "GSK Study 218128",
+          "type": "OTHER",
+          "domain": "GlaxoSmithKline"
+        }
+      ],
+      "organization": {
+        "fullName": "Vir Biotechnology, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Relative Bioavailability, Safety, and Tolerability of Single-dose Sotrovimab Injection in Adults (COSMIC)",
+      "officialTitle": "A Phase 1, Open-label, Randomized, Parallel Group, Single-dose Clinical Pharmacology Study to Investigate the Relative Bioavailability, Safety, and Tolerability of Two Different Concentrations of Sotrovimab Administered at Different Injection Sites, in Male or Female Healthy Participants Aged 18 to 65 Years",
+      "acronym": "COSMIC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-04",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Part C cohort 1 was discontinued early in the context of evolving variants with increased fold changes in the in vitro half maximal inhibitory concentration (IC50) and uncertainty in the clinical relevance of these changes.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-03-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-04-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-11-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-04",
+      "studyFirstSubmitQcDate": "2022-03-04",
+      "studyFirstPostDateStruct": {
+        "date": "2022-03-15",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-04",
+      "resultsFirstSubmitQcDate": "2024-04-04",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-09-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-04-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-09-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Vir Biotechnology, Inc.",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "GlaxoSmithKline",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical pharmacology study will evaluate the relative bioavailability, safety, and tolerability of two different concentrations of sotrovimab injections administered at different injection sites in male or female healthy participants aged 18 to 65 years. The study will be conducted in three parts (Part A, an optional Part B and Part C). Part B and Part C (cohort 2) were optional so they were not initiated. Part C cohort 1 was discontinued early in the context of evolving variants with increased fold changes in the in vitro half maximal inhibitory concentration (IC50) and uncertainty in the clinical relevance of these changes."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Covid19"
+      ],
+      "keywords": [
+        "COVID-19",
+        "Pharmacokinetics",
+        "Safety",
+        "Sotrovimab",
+        "Relative bioavailability",
+        "Healthy participants"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 316,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Part A: Treatment arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered via two injections intramuscularly into the dorsogluteal muscle on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part A: Treatment arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part A: Treatment arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part A: Treatment arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part B: Sotrovimab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part C: Cohort 1-Sotrovimab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        },
+        {
+          "label": "Part C: Cohort 2-Sotrovimab",
+          "type": "EXPERIMENTAL",
+          "description": "Participants are planned to receive up to 3000 mg of sotrovimab intravenously on Day 1.",
+          "interventionNames": [
+            "Biological: sotrovimab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IM injection",
+          "armGroupLabels": [
+            "Part A: Treatment arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IM injection",
+          "armGroupLabels": [
+            "Part A: Treatment arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IM injection",
+          "armGroupLabels": [
+            "Part A: Treatment arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IM injection",
+          "armGroupLabels": [
+            "Part A: Treatment arm 4- Sotrovimab 100 mg/mL (Deltoid)"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IM injection",
+          "armGroupLabels": [
+            "Part B: Sotrovimab"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IV injection",
+          "armGroupLabels": [
+            "Part C: Cohort 1-Sotrovimab"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "sotrovimab",
+          "description": "via IV infusion",
+          "armGroupLabels": [
+            "Part C: Cohort 2-Sotrovimab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part A (Treatment Arms 1 and 2): Area Under the Serum Concentration-time Curve (AUC) From Day 1 to Day 29 (AUC[D1 to 29]) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. Pharmacokinetic (PK) parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1 and 2): Maximum Observed Concentration (Cmax) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1 and 2): Number of Participants With Serious Adverse Events (SAEs), Adverse Events of Special Interest (AESI) and Common (>=5%) Non-serious Adverse Events (Non-SAEs) Through Day 29",
+          "description": "An adverse event (AE) is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life- threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "timeFrame": "Up to Day 29"
+        },
+        {
+          "measure": "Part C (Cohorts 1 and 2): Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Day 29",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESI included hypersensitivity reaction based on a predefined list of terms.",
+          "timeFrame": "Up to Day 29"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Part A (Treatment Arms 1, 3 and 4): AUC(D1 to 29) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1, 3 and 4): Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part B: AUC(D1-29) Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part B: Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part C (Cohorts 1 and 2): AUC(D1-29) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part C (Cohorts 1 and 2): Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1, 2, 3 and 4): Area Under the Serum Concentration-time Curve From Time Zero to Infinity (AUCinf) Following Administration of Sotrovimab at 3 Injection Sites",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 (Week 24) post-dose"
+        },
+        {
+          "measure": "Part B: AUCinf Following Administration of Sotrovimab at up to 2 Injection Sites",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 (Week 24) post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1, 2, 3 and 4): Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose"
+        },
+        {
+          "measure": "Part B: Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose"
+        },
+        {
+          "measure": "Part C: Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1.",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose"
+        },
+        {
+          "measure": "Part A (Treatment Arms 1, 2, 3 and 4): Number of Participants With SAEs, AESI and Common (>=5%) Non-SAEs Through Day 29 and Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "timeFrame": "Up to Day 29 and Up to Week 35"
+        },
+        {
+          "measure": "Part B: Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Day 29 and Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "timeFrame": "Up to Day 29 and Up to Week 35"
+        },
+        {
+          "measure": "Part C: Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "timeFrame": "Up to Week 35"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female participants, aged 18 to 65 years, inclusive.\n* Participants who are healthy as determined by medical evaluation including medical history, physical examination, laboratory tests, and cardiac monitoring.\n* For Part C, inclusion in the Japanese subgroup analysis, a participant must meet all of the following criteria: Japanese ancestry, defined as being a descendant of 4 ethnic Japanese grandparents and 2 ethnic Japanese parents.\n* Body Mass Index (BMI) within the range of 18 to 30 kilogram per square meter (kg/m\\^2).\n* Capable of giving signed informed consent\n\nExclusion Criteria:\n\n* History or presence of cardiovascular, respiratory, hepatic, renal, gastrointestinal, endocrine, hematological, or neurological disorders capable of significantly altering the absorption, metabolism, or elimination of drugs\n* Lymphoma, leukemia, or any malignancy within the past 5 years except for basal cell or squamous epithelial carcinomas of the skin that have been resected with no evidence of metastatic disease for 3 years\n* Breast cancer within the past 10 years\n* Abnormal blood pressure at Screening.\n* Known hypersensitivity to any constituent present in the investigational product or history of severe hypersensitivity or anaphylaxis after receiving a COVID-19 vaccine\n* Clinically significant multiple or severe drug allergies, intolerance to topical corticosteroids, or severe post-treatment hypersensitivity reactions\n* Current or chronic history of liver disease or known hepatic or biliary abnormalities (with the exception of Gilbert's syndrome or asymptomatic gallstones).\n* Use of any over the counter or prescription medications unless permitted by the protocol or approved by the Investigator in conjunction with the GSK medical monitor.\n* For Part A and Part B, any condition that would prohibit receipt of injections in the investigator's opinion, such as coagulation disorder, bleeding diathesis, or thrombocytopenia.\n* Treatment with biologic agents (such as) within 3 months or 5 half-lives\n* Receipt of convalescent plasma from a recovered COVID-19 participant or anti- severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) monoclonal antibody (mAb) within the last 3 months.\n* Receipt of any vaccine within 48 hours prior to enrollment.\n* Has received a SARS-CoV-2 vaccine but has not completed all doses in the series more than 28 days prior to Screening.\n* Exposure to more than 4 new chemical entities (e.g., investigational pharmaceuticals) within 12 months prior to the first dosing day.\n* Enrolment in any investigational vaccine study within the last 180 days or enrollment in any other investigational drug study within 30 days prior to Day 1 or within 5 half-lives\n* Current enrolment or past participation in this clinical study.\n* A positive pre-study hepatitis B surface antigen or positive hepatitis C antibody test result at Screening or within 3 months prior to dosing.\n* Positive pre-study drug/alcohol screen.\n* Positive human immunodeficiency virus (HIV) antibody test.\n* History of regular alcohol consumption within 6 months prior to the study.\n* Regular use of known drugs of abuse.\n* Sensitivity to any of the study interventions, or components thereof, or drug or other allergy that, in the opinion of the investigator or medical monitor, contraindicates participation in the study.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Investigative Site",
+          "city": "Riverside",
+          "state": "California",
+          "zip": "92503",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.95335,
+            "lon": -117.39616
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Atlantis",
+          "state": "Florida",
+          "zip": "33462",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.5909,
+            "lon": -80.10088
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Edgewater",
+          "state": "Florida",
+          "zip": "32132",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.98888,
+            "lon": -80.90228
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63141",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Binghamton",
+          "state": "New York",
+          "zip": "13901",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.09869,
+            "lon": -75.91797
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Yukon",
+          "state": "Oklahoma",
+          "zip": "73099",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.50672,
+            "lon": -97.76254
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Medford",
+          "state": "Oregon",
+          "zip": "97504",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.32652,
+            "lon": -122.87559
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Austin",
+          "state": "Texas",
+          "zip": "78745",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77065",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Investigative Site",
+          "city": "West Jordan",
+          "state": "Utah",
+          "zip": "84088",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.60967,
+            "lon": -111.9391
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "41324898",
+          "type": "DERIVED",
+          "citation": "Sanchez-Pearson Y, Moore J, Daniluk J, Bhangu S, Parra S, El Zailik A, Sarkar P, Aylott A, Moyo F, Peppercorn A, Skingsley A. Safety, Tolerability and Pharmacokinetics of a High-Dose, Rapid-Infusion Monoclonal Antibody: Phase I Results for Intravenous Sotrovimab 3000 mg. Drugs R D. 2025 Dec;25(4):367-376. doi: 10.1007/s40268-025-00530-9. Epub 2025 Dec 1."
+        },
+        {
+          "pmid": "39881564",
+          "type": "DERIVED",
+          "citation": "Moore J, Aylott A, Chen WH, Daniluk J, Hawes IA, Parra S, Sarkar P, Sanchez-Pearson Y, Turner M, Peppercorn A, Skingsley A. Safety and tolerability of intramuscular sotrovimab administered at different injection sites: results from the Phase 1 COSMIC study. MAbs. 2025 Dec;17(1):2456467. doi: 10.1080/19420862.2025.2456467. Epub 2025 Jan 29."
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Part B was optional and was not initiated in alignment with the strategic direction of the sotrovimab program and Part C Cohort-2 was optional and was not conducted as Part C Cohort-1 was stopped for programmatic reasons given the evolving Corona virus disease-19 (COVID-19) variant landscape. Hence, no participants were enrolled in Part B and Part C (Cohort-2) of the study.",
+      "recruitmentDetails": "This was a 3-part (Parts A, B and C) study. A total of 316 participants (216 participants in Part A and 100 participants in Part C) were enrolled in this study. Three participants were enrolled but not dosed. A total of 313 participants (215 in Part A and 98 in Part C) received Sotrovimab creating Safety Population (Safety Population consisted of all randomized participants who were exposed to study intervention).",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+        },
+        {
+          "id": "FG001",
+          "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+        },
+        {
+          "id": "FG002",
+          "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+        },
+        {
+          "id": "FG003",
+          "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+        },
+        {
+          "id": "FG004",
+          "title": "Part B: Sotrovimab",
+          "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+        },
+        {
+          "id": "FG005",
+          "title": "Part C: Cohort 1-Sotrovimab",
+          "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+        },
+        {
+          "id": "FG006",
+          "title": "Part C: Cohort 2-Sotrovimab",
+          "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Part A (Up to Week 35)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "comment": "Enrolled",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "72"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "72"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Safety Population",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "71"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "71"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "35"
+                },
+                {
+                  "groupId": "FG003",
+                  "comment": "Two participants randomized (one for treatment arm 2 and one for treatment arm 3), but dosed in treatment arm 4",
+                  "numSubjects": "38"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "70"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "68"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "33"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Randomized but not received treatment",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Participant was randomized for treatment arm 2 but dosed in treatment arm 4",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Participant was randomized for treatment arm 3 but dosed in treatment arm 4",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Part B (Up to Week 35)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Part C (Up to Week 35)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "comment": "Enrolled",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "100"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Safety Population",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "98"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "96"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Enrolled but not received treatment",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG004",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG005",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG006",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Part B was not initiated in alignment with the strategic direction of the sotrovimab program and Part C Cohort-2 was not conducted as Part C Cohort-1 was stopped for programmatic reasons given the evolving Corona virus disease-19 (COVID-19) variant landscape. Hence, no participants were enrolled in Part B and Part C (Cohort-2). Baseline Characteristic data are reported for Safety Population.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+        },
+        {
+          "id": "BG001",
+          "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+        },
+        {
+          "id": "BG002",
+          "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+        },
+        {
+          "id": "BG003",
+          "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+        },
+        {
+          "id": "BG004",
+          "title": "Part B: Sotrovimab",
+          "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+        },
+        {
+          "id": "BG005",
+          "title": "Part C: Cohort 1-Sotrovimab",
+          "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+        },
+        {
+          "id": "BG006",
+          "title": "Part C: Cohort 2-Sotrovimab",
+          "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+        },
+        {
+          "id": "BG007",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "71"
+            },
+            {
+              "groupId": "BG001",
+              "value": "71"
+            },
+            {
+              "groupId": "BG002",
+              "value": "35"
+            },
+            {
+              "groupId": "BG003",
+              "value": "38"
+            },
+            {
+              "groupId": "BG004",
+              "value": "0"
+            },
+            {
+              "groupId": "BG005",
+              "value": "98"
+            },
+            {
+              "groupId": "BG006",
+              "value": "0"
+            },
+            {
+              "groupId": "BG007",
+              "value": "313"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "19-64 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "96"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "310"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "42"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "47"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "169"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "144"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian - Central/South Asian Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian - East Asian Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian - Japanese Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "14"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian - South East Asian Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "31"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White - Arabic/North African Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White - White/Caucasian/European Heritage",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "60"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "62"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "30"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "61"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "238"
+                    }
+                  ]
+                },
+                {
+                  "title": "Mixed Asian Race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Mixed Race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Missing",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG005",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG007",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Part A (Treatment Arms 1 and 2): Area Under the Serum Concentration-time Curve (AUC) From Day 1 to Day 29 (AUC[D1 to 29]) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. Pharmacokinetic (PK) parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population consisted of all participants in the Safety Population who had at least 1 non-missing PK assessment - i.e., PK sample collected and analyzed. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Day*microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1-Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2-Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "65"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "68"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "944.94",
+                      "lowerLimit": "844.74",
+                      "upperLimit": "1057.02"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "950.67",
+                      "lowerLimit": "837.05",
+                      "upperLimit": "1079.72"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "0.9821",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.8825",
+              "ciUpperLimit": "1.0930",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an Analysis of covariance (ANCOVA) model, with AUC(D1- 29) as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Part A (Treatment Arms 1 and 2): Maximum Observed Concentration (Cmax) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1-Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2-Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "70"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37.91",
+                      "lowerLimit": "33.76",
+                      "upperLimit": "42.57"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "44.10",
+                      "lowerLimit": "39.23",
+                      "upperLimit": "49.57"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.1258",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.0108",
+              "ciUpperLimit": "1.2539",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with Cmax as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Part A (Treatment Arms 1 and 2): Number of Participants With Serious Adverse Events (SAEs), Adverse Events of Special Interest (AESI) and Common (>=5%) Non-serious Adverse Events (Non-SAEs) Through Day 29",
+          "description": "An adverse event (AE) is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life- threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "populationDescription": "Safety Population consisted of all randomized participants who were exposed to study intervention.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to Day 29",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1-Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2-Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "71"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Non-SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AESIs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Part C (Cohorts 1 and 2): Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Day 29",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESI included hypersensitivity reaction based on a predefined list of terms.",
+          "populationDescription": "Safety Population. Data was not collected as no participants were enrolled in Part C: Cohort 2.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to Day 29",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part C: Cohort 1-Sotrovimab",
+              "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part C: Cohort 2-Sotrovimab",
+              "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "98"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Non-SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AESIs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part A (Treatment Arms 1, 3 and 4): AUC(D1 to 29) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Day*microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+            },
+            {
+              "id": "OG002",
+              "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "65"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "31"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "37"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "944.94",
+                      "lowerLimit": "844.74",
+                      "upperLimit": "1057.02"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1849.83",
+                      "lowerLimit": "1691.90",
+                      "upperLimit": "2022.50"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1525.17",
+                      "lowerLimit": "1424.83",
+                      "upperLimit": "1632.58"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.8760",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.6391",
+              "ciUpperLimit": "2.1472",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with AUC(D1-29) as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.5991",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.4086",
+              "ciUpperLimit": "1.8153",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with AUC(D1-29) as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part A (Treatment Arms 1, 3 and 4): Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+            },
+            {
+              "id": "OG002",
+              "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "35"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37.91",
+                      "lowerLimit": "33.76",
+                      "upperLimit": "42.57"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "82.08",
+                      "lowerLimit": "75.75",
+                      "upperLimit": "88.93"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "64.99",
+                      "lowerLimit": "60.50",
+                      "upperLimit": "69.82"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "2.0798",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.8223",
+              "ciUpperLimit": "2.3737",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with Cmax as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.6955",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.4913",
+              "ciUpperLimit": "1.9276",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with Cmax as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part B: AUC(D1-29) Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "populationDescription": "PK Population. Data was not collected as no participants were enrolled in Part B.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part B: Sotrovimab",
+              "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part B: Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "populationDescription": "PK Population. Data was not collected as no participants were enrolled in Part B.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part B: Sotrovimab",
+              "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part C (Cohorts 1 and 2): AUC(D1-29) Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field. Data was not collected as no participants were enrolled in Part C: Cohort 2.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "Day*microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part C: Cohort 1-Sotrovimab",
+              "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part C: Cohort 2-Sotrovimab",
+              "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "82"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12064.44",
+                      "spread": "21.50"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part C (Cohorts 1 and 2): Cmax Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field. Data was not collected as no participants were enrolled in Part C: Cohort 2.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "Microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15 and 29 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part C: Cohort 1-Sotrovimab",
+              "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part C: Cohort 2-Sotrovimab",
+              "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "86"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1124.32",
+                      "spread": "21.69"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part A (Treatment Arms 1, 2, 3 and 4): Area Under the Serum Concentration-time Curve From Time Zero to Infinity (AUCinf) Following Administration of Sotrovimab at 3 Injection Sites",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab. PK parameters were calculated using standard non-compartmental analysis.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_MEAN",
+          "dispersionType": "Geometric Coefficient of Variation",
+          "unitOfMeasure": "Day*microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 (Week 24) post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG002",
+              "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+            },
+            {
+              "id": "OG003",
+              "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "49"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "59"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "32"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "34"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3979.55",
+                      "spread": "39.88"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3851.37",
+                      "spread": "47.68"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "6397.59",
+                      "spread": "20.17"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "5511.58",
+                      "spread": "26.28"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "0.9476",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.8578",
+              "ciUpperLimit": "1.0469",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with AUCinf as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.5482",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.3770",
+              "ciUpperLimit": "1.7407",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with AUCinf as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "OTHER",
+              "paramType": "Ratio of geometric least square mean",
+              "paramValue": "1.4167",
+              "ciPctValue": "90",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "1.2627",
+              "ciUpperLimit": "1.5894",
+              "estimateComment": "The ratio estimate and 90% confidence interval were obtained from an ANCOVA model, with AUCinf as the dependent variable, and sex, baseline body mass index and treatment as covariates."
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part B: AUCinf Following Administration of Sotrovimab at up to 2 Injection Sites",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "populationDescription": "PK Population. Data was not collected as no participants were enrolled in Part B.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 (Week 24) post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part B: Sotrovimab",
+              "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part A (Treatment Arms 1, 2, 3 and 4): Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG002",
+              "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+            },
+            {
+              "id": "OG003",
+              "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "70"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "35"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Day 1: Pre-dose",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "69"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "NA",
+                      "comment": "Standard deviation could not be calculated due to high proportion of non-quantifiable (NQ) values (more than \\[\\>\\] 30 percent \\[%\\] of values were imputed)."
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.0",
+                      "spread": "NA",
+                      "comment": "Standard deviation could not be calculated due to high proportion of non-quantifiable (NQ) values (more than \\[\\>\\] 30 percent \\[%\\] of values were imputed)."
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0.0",
+                      "spread": "NA",
+                      "comment": "Standard deviation could not be calculated due to high proportion of non-quantifiable (NQ) values (more than \\[\\>\\] 30 percent \\[%\\] of values were imputed)."
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "0.0",
+                      "spread": "NA",
+                      "comment": "Standard deviation could not be calculated due to high proportion of non-quantifiable (NQ) values (more than \\[\\>\\] 30 percent \\[%\\] of values were imputed)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 1 hour",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "61"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "60"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.6",
+                      "spread": "0.97"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.6",
+                      "spread": "8.03"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5.0",
+                      "spread": "14.58"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "1.4",
+                      "spread": "1.53"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 2 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "69"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "37"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.8",
+                      "spread": "3.29"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.3",
+                      "spread": "1.39"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4.8",
+                      "spread": "13.05"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "3.1",
+                      "spread": "2.10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 6 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6.7",
+                      "spread": "7.17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11.0",
+                      "spread": "15.56"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "14.1",
+                      "spread": "15.10"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "12.7",
+                      "spread": "7.00"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 8 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9.9",
+                      "spread": "10.46"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11.1",
+                      "spread": "10.93"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "21.2",
+                      "spread": "17.85"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "18.2",
+                      "spread": "12.51"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 2",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19.9",
+                      "spread": "14.34"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21.7",
+                      "spread": "15.61"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "45.1",
+                      "spread": "24.51"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38.9",
+                      "spread": "16.96"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 3",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "30.0",
+                      "spread": "18.26"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34.4",
+                      "spread": "21.40"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "68.8",
+                      "spread": "22.74"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "53.5",
+                      "spread": "17.60"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 5",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "36.2",
+                      "spread": "18.95"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "41.8",
+                      "spread": "22.03"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "80.3",
+                      "spread": "15.63"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "63.3",
+                      "spread": "14.41"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 8",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "38.2",
+                      "spread": "17.92"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "42.5",
+                      "spread": "20.95"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "78.9",
+                      "spread": "14.65"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "62.6",
+                      "spread": "13.77"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 15",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "38.4",
+                      "spread": "16.78"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "41.6",
+                      "spread": "17.43"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "67.8",
+                      "spread": "17.61"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "57.7",
+                      "spread": "11.60"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 29",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "69"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "34.3",
+                      "spread": "12.48"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35.5",
+                      "spread": "14.13"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "59.5",
+                      "spread": "12.24"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "49.9",
+                      "spread": "13.02"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 57",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "69"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24.5",
+                      "spread": "8.71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24.9",
+                      "spread": "10.91"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "39.3",
+                      "spread": "11.65"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "33.2",
+                      "spread": "8.36"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 85",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "68"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17.6",
+                      "spread": "5.74"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "17.5",
+                      "spread": "7.51"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "27.3",
+                      "spread": "7.73"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "25.8",
+                      "spread": "10.53"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 140",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "68"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9.7",
+                      "spread": "3.84"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "10.1",
+                      "spread": "8.66"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "14.6",
+                      "spread": "4.53"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "13.0",
+                      "spread": "3.83"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 168",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "69"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "68"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7.6",
+                      "spread": "3.46"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6.9",
+                      "spread": "3.09"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "10.1",
+                      "spread": "2.73"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "10.3",
+                      "spread": "4.01"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part B: Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were planned to be collected at indicated time points for pharmacokinetic analysis of sotrovimab.",
+          "populationDescription": "PK Population. Data was not collected as no participants were enrolled in Part B.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: Pre-dose, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part B: Sotrovimab",
+              "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part C: Serum Concentration Following Administration of Sotrovimab",
+          "description": "Blood samples were collected at indicated time points for pharmacokinetic analysis of sotrovimab in Cohort 1.",
+          "populationDescription": "PK Population. Only those participants who were measured and analyzed (i.e., contributed data reported in the table) were included in the Overall Number of Participants Analyzed field. Data was not collected as no participants were enrolled in Part C: Cohort 2.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Microgram per milliliter",
+          "timeFrame": "Day 1: Pre-dose, end of infusion, 1, 2, 6 and 8 hours post-dose; Days 2, 3, 5, 8, 15, 29, 57, 85, 140, 168 post-dose",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part C: Cohort 1-Sotrovimab",
+              "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part C: Cohort 2-Sotrovimab",
+              "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "98"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Day 1: Pre-dose",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "87"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "NA",
+                      "comment": "Standard deviation could not be calculated due to high proportion of NQ values (\\>30% of values were imputed)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: End of infusion",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "87"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1069.2",
+                      "spread": "261.39"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 1 hour",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "976.3",
+                      "spread": "265.40"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 2 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "993.3",
+                      "spread": "241.85"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 6 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "921.5",
+                      "spread": "235.27"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 1: 8 hours",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "934.3",
+                      "spread": "224.54"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 2",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "802.9",
+                      "spread": "193.80"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 3",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "97"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "685.1",
+                      "spread": "168.11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 5",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "584.8",
+                      "spread": "149.55"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 8",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "470.9",
+                      "spread": "110.32"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 15",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "97"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "407.4",
+                      "spread": "104.25"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 29",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "98"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "320.2",
+                      "spread": "74.93"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 57",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "223.9",
+                      "spread": "71.55"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 85",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "159.1",
+                      "spread": "56.97"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 140",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "95"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "85.9",
+                      "spread": "32.60"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Day 168",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "61.0",
+                      "spread": "30.72"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part A (Treatment Arms 1, 2, 3 and 4): Number of Participants With SAEs, AESI and Common (>=5%) Non-SAEs Through Day 29 and Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "populationDescription": "Safety Population.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to Day 29 and Up to Week 35",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1."
+            },
+            {
+              "id": "OG002",
+              "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1."
+            },
+            {
+              "id": "OG003",
+              "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+              "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "71"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "35"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Up to Day 29: SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Up to Day 29: Non-SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Up to Day 29: AESIs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Up to Week 35: SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Up to Week 35: Non-SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Up to Week 35: AESIs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part B: Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Day 29 and Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "populationDescription": "Safety Population. Data was not collected as no participants were enrolled in Part B.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Up to Day 29 and Up to Week 35",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part B: Sotrovimab",
+              "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Part C: Number of Participants With SAEs, AESIs and Common (>=5%) Non-SAEs Through Week 35",
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of a study intervention, whether or not considered related to the study intervention. An SAE is defined as any untoward medical occurrence that, at any dose: results in death, is life-threatening, requires inpatient hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, significant medical events that may jeopardize the participant or require medical or surgical intervention to prevent one of the other outcomes listed before. Adverse events which were not Serious were considered as non-serious adverse events. Number of participants who had common (\\>=5%) non-SAEs and SAEs are presented. AESIs included hypersensitivity reactions and injection site reactions based on a predefined list of terms.",
+          "populationDescription": "Safety Population. Data was not collected as no participants were enrolled in Part C: Cohort 2.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to Week 35",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Part C: Cohort 1-Sotrovimab",
+              "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1."
+            },
+            {
+              "id": "OG001",
+              "title": "Part C: Cohort 2-Sotrovimab",
+              "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "98"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Non-SAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AESIs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "All-cause mortality, SAEs and non-SAEs were collected up to Week 35 in Part A and Part C (Cohort-1) of the study",
+      "description": "Safety Population. All-cause mortality, non-SAEs and SAEs were not collected in Part B and Part C (Cohort-2) as no participants were enrolled. Data is presented for Part A and Part C (Cohort-1) only as data was not collected in Part B and Part C (Cohort-2) due to study stopped and Part B and Part C (Cohort-2) were not initiated.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Part A: Treatment Arm 1- Sotrovimab 62.5 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 milligram (mg) of 62.5 milligram per milliliter (mg/mL) sotrovimab administered two injections intramuscularly into the dorsogluteal muscle on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 71,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 71,
+          "otherNumAffected": 29,
+          "otherNumAtRisk": 71
+        },
+        {
+          "id": "EG001",
+          "title": "Part A: Treatment Arm 2- Sotrovimab 100 mg/mL (Dorsogluteal)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the dorsogluteal muscle on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 71,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 71,
+          "otherNumAffected": 22,
+          "otherNumAtRisk": 71
+        },
+        {
+          "id": "EG002",
+          "title": "Part A: Treatment Arm 3- Sotrovimab 100 mg/mL (Anterolateral Thigh)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered intramuscularly into the anterolateral thigh muscles on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 35,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 35,
+          "otherNumAffected": 13,
+          "otherNumAtRisk": 35
+        },
+        {
+          "id": "EG003",
+          "title": "Part A: Treatment Arm 4- Sotrovimab 100 mg/mL (Deltoid)",
+          "description": "Participants received a single 500 mg of 100 mg/mL sotrovimab administered two injections intramuscularly into the deltoid muscles on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 38,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 38,
+          "otherNumAffected": 20,
+          "otherNumAtRisk": 38
+        },
+        {
+          "id": "EG004",
+          "title": "Part B: Sotrovimab",
+          "description": "Participants were planned to receive 500 mg of 100 mg/mL and/or 62.5 mg/mL sotrovimab on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        },
+        {
+          "id": "EG005",
+          "title": "Part C: Cohort 1-Sotrovimab",
+          "description": "Participants received a single 3000 mg of sotrovimab intravenous (IV) infusion over 60 minutes on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 98,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 98,
+          "otherNumAffected": 9,
+          "otherNumAtRisk": 98
+        },
+        {
+          "id": "EG006",
+          "title": "Part C: Cohort 2-Sotrovimab",
+          "description": "Participants were planned to receive up to 3000 mg of sotrovimab intravenously on Day 1.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Arthropod bite",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Chronic lymphocytic leukaemia",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Alcoholism",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Suicidal ideation",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Injection site pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 25,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 14,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 9,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 18,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Injection site induration",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 4,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "COVID-19",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 4,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 9,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 26.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 6,
+              "numAtRisk": 71
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 35
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 38
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 0
+            },
+            {
+              "groupId": "EG005",
+              "numAffected": 0,
+              "numAtRisk": 98
+            },
+            {
+              "groupId": "EG006",
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "LTE60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Study Inquiry",
+        "organization": "Vir Biotechnology, Inc.",
+        "email": "clinicaltrials@vir.bio",
+        "phone": "415-654-5281"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2023-03-30",
+          "uploadDate": "2024-04-04T14:50",
+          "filename": "Prot_000.pdf",
+          "size": 1638531
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2023-11-17",
+          "uploadDate": "2024-04-04T14:48",
+          "filename": "SAP_001.pdf",
+          "size": 1674111
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000711967",
+          "term": "sotrovimab"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

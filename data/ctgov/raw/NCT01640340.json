@@ -1,0 +1,1113 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01640340",
+      "orgStudyIdInfo": {
+        "id": "OSU-10118"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "NCI-2012-01009",
+          "type": "REGISTRY",
+          "domain": "CTRP (Clinical Trial Reporting Program)"
+        }
+      ],
+      "organization": {
+        "fullName": "Ohio State University Comprehensive Cancer Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Ondansetron Versus Palonosetron Antiemetic Regimen Prior to Highly Emetogenic Chemotherapy(HEC)",
+      "officialTitle": "Pilot Study on the Efficacy of an Ondansetron Versus Palonosetron-containing Antiemetic Regimen Prior to Highly Emetogenic Chemotherapy(HEC)."
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2011-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2011-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2011-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-07-10",
+      "studyFirstSubmitQcDate": "2012-07-12",
+      "studyFirstPostDateStruct": {
+        "date": "2012-07-13",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2013-07-19",
+      "resultsFirstSubmitQcDate": "2013-07-19",
+      "resultsFirstPostDateStruct": {
+        "date": "2013-10-07",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-10-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-11-07",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Rachel Layman",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Ohio State University Comprehensive Cancer Center"
+      },
+      "leadSponsor": {
+        "name": "Ohio State University Comprehensive Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Palonosetron is different from ondansetron because it stays in the body longer and may prevent nausea and vomiting for a longer period of time than ondansetron. It is standard practice to use dexamethasone and aprepitant with either ondansetron or palonosetron to prevent nausea and vomiting caused by highly emetogenic chemotherapy. Although these combinations are commonly used, they have never been compared to each other. The purpose of this study is to record the amount of nausea and vomiting, and the amount of \"rescue\" medication that is used with these two different anti-emetic regimens",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. The goal of this study is to evaluate the overall complete response rate (CR, no emesis and no use of rescue medication from 0 to 120 hours after chemotherapy) of two different antiemetic regimens (palonosetron + aprepitant + dexamethasone and ondansetron + aprepitant + dexamethasone) for patients undergoing the first cycle of highly emetogenic chemotherapy (HEC).\n\nOUTLINE: Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Patients receive palonosetron hydrochloride intravenously (IV) 30 minutes prior to chemotherapy on day 1, aprepitant orally (PO) 60 minutes prior to chemotherapy on days 1-3, and dexamethasone PO 30 minutes prior to chemotherapy on days 1-4.\n\nARM II: Patients receive ondansetron PO 30 minutes prior to chemotherapy on day 1 and aprepitant and dexamethasone as in Arm I.\n\nAfter completion of study treatment, patients are followed up for 7 days."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Malignant Neoplasm"
+      ],
+      "keywords": [
+        "ondansetron",
+        "palonosetron",
+        "emetogenic chemotherapy",
+        "HEC"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm I (palonosetron hydrochloride)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive palonosetron hydrochloride IV 30 minutes prior to chemotherapy on day 1, aprepitant PO (by mouth) 60 minutes prior to chemotherapy on days 1-3, and dexamethasone PO 30 minutes prior to chemotherapy on days 1-4.",
+          "interventionNames": [
+            "Drug: aprepitant",
+            "Drug: palonosetron hydrochloride",
+            "Drug: dexamethasone"
+          ]
+        },
+        {
+          "label": "Arm II (ondansetron)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients receive ondansetron PO 30 minutes prior to chemotherapy on day 1 and aprepitant and dexamethasone as in Arm I.",
+          "interventionNames": [
+            "Drug: aprepitant",
+            "Drug: ondansetron",
+            "Drug: dexamethasone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "aprepitant",
+          "description": "Given by mouth",
+          "armGroupLabels": [
+            "Arm I (palonosetron hydrochloride)",
+            "Arm II (ondansetron)"
+          ],
+          "otherNames": [
+            "Emend",
+            "L-754030",
+            "MK-0869",
+            "ONO-7436"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "palonosetron hydrochloride",
+          "description": "Given IV(intervenous infusion)",
+          "armGroupLabels": [
+            "Arm I (palonosetron hydrochloride)"
+          ],
+          "otherNames": [
+            "Aloxi",
+            "RS 25259-197"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ondansetron",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm II (ondansetron)"
+          ],
+          "otherNames": [
+            "GR 38032F",
+            "GR-C507/75",
+            "Zofran"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "dexamethasone",
+          "description": "Given PO",
+          "armGroupLabels": [
+            "Arm I (palonosetron hydrochloride)",
+            "Arm II (ondansetron)"
+          ],
+          "otherNames": [
+            "Aeroseb-Dex",
+            "Decaderm",
+            "Decadron",
+            "DM",
+            "DXM"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall CR(Complete Response)After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication",
+          "description": "We will use exact binomial methods to estimate proportions and their associated 95% confidence intervals.",
+          "timeFrame": "Up to 120 hours after completion of chemotherapy"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Acute CR (Complete Response)",
+          "description": "After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication from time 0 to 24 hours.",
+          "timeFrame": "0-24 hours after chemotherapy"
+        },
+        {
+          "measure": "Delayed CR (Complete Response)",
+          "description": "After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication From Time 24to 120 Hours.",
+          "timeFrame": "24-120 hours after chemotherapy"
+        },
+        {
+          "measure": "Percentage of Patients Who Experienced Grade 1, 2 or 3 Nausea From Time 0 to 120 Hours",
+          "description": "The percentage of patients who experienced grade 1, 2 or 3 nausea from time 0 to 120 hours. Nausea graded using the National Cancer Institute (NCI) CTCAE (Common Toxicity Criteria for Adverse Effects)version 4.0 Nausea Grading Scale. Grade 1=Loss of appetite without alteration in eating habits, Grade 2= Oral intake decreased without significant weight loss, dehydration or malnutrition, Grade 3= Inadequate oral caloric or fluid intake; tube feeding, TPN, or hospitalization indicated.",
+          "timeFrame": "Time 0 to 120 hours"
+        },
+        {
+          "measure": "Visual Analog Scale (VAS) Scores",
+          "timeFrame": "Up to 7 days after completion of study treatment"
+        },
+        {
+          "measure": "Use of Rescue Medication for Each Treatment Arm",
+          "timeFrame": "From time 0 to 120 hours"
+        },
+        {
+          "measure": "Percentage of Patients Who Experienced Grade 1, 2 or 3 Vomiting From Time 0 to 120 Hours",
+          "description": "The percentage of patients who experienced grade 1, 2 or 3 vomiting from time 0 to 120 hours. Nausea graded using the National Cancer Institute (NCI) CTCAE v 4.0 vomiting Grading Scale. Grade 1=Loss of appetite without alteration in eating habits, Grade 2= Oral intake decreased without significant weight loss, dehydration or malnutrition, Grade 3= Inadequate oral caloric or fluid intake; tube feeding, TPN, or hospitalization indicated.",
+          "timeFrame": "From time 0 to 120 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed malignancy\n* Chemotherapy naive or treated with only low or minimally emetogenic chemotherapy in the past (as defined by the National Comprehensive Cancer Network version \\[v\\].2.201 Antiemetic Guidelines)\n* Scheduled to receive the first dose of their first cycle of HEC\n* Patients receiving multi-day chemotherapy, the HEC portion must be on day 1 and the remaining days of chemotherapy must be minimally emetogenic (i.e. fluorouracil)\n* Performance status of Eastern Cooperative Oncology Group (ECOG) grade 0-2\n* Able to provide informed consent\n* Able to read and write in English or have someone that can that can translate to them and record their diary entries\n* Able to take oral medications\n* Patients are allowed to participate in a concurrent clinical trial, if the other trial:\n\n  * Does not mandate an antiemetic regimen that interferes with this study\n  * Allows antiemetic administration at the physician's discretion\n  * Does not prohibit the patient from participating in this study\n* Patients must be willing to participate with daily diary entries for 5 days following chemotherapy, and agree to have a 5 minute follow-up call on day 2 or 3 and day 5, 6 or 7\n\nExclusion Criteria:\n\n* Has stage IV (metastatic) disease\n* Known hypersensitivity to ondansetron, palonosetron, aprepitant, or dexamethasone\n* Have received or will receive agents that are strong cytochrome P450 3A4 (CYP450 3A4) inducers and/or inhibitors and known to cause clinically relevant drug interactions within one week prior to study treatment and continuing through day 5; any vomiting or retching within 24 hours before administration of chemotherapy\n* Grade 2 nausea or greater, according to the Common Terminology Criteria for Adverse Events version 4.0 (CTCAE v 4.0) within 24 hours before administration of chemotherapy\n* Received an antiemetic within 24 hours before study drug administration, excluding the use of benzodiazepines\n* Alanine aminotransferase (ALT) and/or aspartate aminotransferase (AST) \\> 2.5 times upper limit of normal\n* Total bilirubin \\> 1.5 times upper limit of normal",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "88 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Rachel Layman",
+          "affiliation": "Ohio State University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Ohio State University Medical Center",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Jamesline",
+          "url": "http://cancer.osu.edu"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Patients were stratified based upon their chemotherapy regimen (cisplatin versus noncisplatin containing) and then randomized to the ondansetron or palonosetron group.",
+      "recruitmentDetails": "Patients were screened for eligibility during routine clinic visits by a physician, nurse practitioner or pharmacist involved in their care.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+          "description": "Palonosetron 0.25 mg day 1; aprepitant 125 mg day 1, 80 mg days 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4"
+        },
+        {
+          "id": "FG001",
+          "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+          "description": "Ondansetron 24 mg day 1; aprepitant 125 mg day 1, 80 mg day 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "20"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "20"
+                }
+              ]
+            },
+            {
+              "type": "Overall Complete Response Rate",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "20"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "20"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "20"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "20"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Arm A",
+          "description": "Palonosetron 0.25 mg day 1; aprepitant 125 mg day 1, 80 mg day 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4"
+        },
+        {
+          "id": "BG001",
+          "title": "Arm B",
+          "description": "Ondansetron 24 mg day 1; aprepitant 125 mg day 1, 80 mg day 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "20"
+            },
+            {
+              "groupId": "BG001",
+              "value": "20"
+            },
+            {
+              "groupId": "BG002",
+              "value": "40"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "40"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Overall CR(Complete Response)After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication",
+          "description": "We will use exact binomial methods to estimate proportions and their associated 95% confidence intervals.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of patients",
+          "timeFrame": "Up to 120 hours after completion of chemotherapy",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "65",
+                      "lowerLimit": "40.8",
+                      "upperLimit": "84.6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "40",
+                      "lowerLimit": "19.1",
+                      "upperLimit": "63.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Acute CR (Complete Response)",
+          "description": "After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication from time 0 to 24 hours.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of particpants",
+          "timeFrame": "0-24 hours after chemotherapy",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "55"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Delayed CR (Complete Response)",
+          "description": "After the First Course of HEC, Defined as no Emesis and no Use of Rescue Medication From Time 24to 120 Hours.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "24-120 hours after chemotherapy",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "65"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "45"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Patients Who Experienced Grade 1, 2 or 3 Nausea From Time 0 to 120 Hours",
+          "description": "The percentage of patients who experienced grade 1, 2 or 3 nausea from time 0 to 120 hours. Nausea graded using the National Cancer Institute (NCI) CTCAE (Common Toxicity Criteria for Adverse Effects)version 4.0 Nausea Grading Scale. Grade 1=Loss of appetite without alteration in eating habits, Grade 2= Oral intake decreased without significant weight loss, dehydration or malnutrition, Grade 3= Inadequate oral caloric or fluid intake; tube feeding, TPN, or hospitalization indicated.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "Time 0 to 120 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "55"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "65"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Visual Analog Scale (VAS) Scores",
+          "populationDescription": "VAS Scores were not collected",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Up to 7 days after completion of study treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Use of Rescue Medication for Each Treatment Arm",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "From time 0 to 120 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "55"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Patients Who Experienced Grade 1, 2 or 3 Vomiting From Time 0 to 120 Hours",
+          "description": "The percentage of patients who experienced grade 1, 2 or 3 vomiting from time 0 to 120 hours. Nausea graded using the National Cancer Institute (NCI) CTCAE v 4.0 vomiting Grading Scale. Grade 1=Loss of appetite without alteration in eating habits, Grade 2= Oral intake decreased without significant weight loss, dehydration or malnutrition, Grade 3= Inadequate oral caloric or fluid intake; tube feeding, TPN, or hospitalization indicated.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "From time 0 to 120 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Arm A (Palonosetron 0.25 mg IV on Day 1)",
+              "description": "Palonosetron 0.25 mg IV once on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3 at the same time, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            },
+            {
+              "id": "OG001",
+              "title": "Arm B (Ondansetron 24 mg Oral on Day 1)",
+              "description": "Ondansetron 24 mg once orally on day 1, 30 minutes prior to chemotherapy, aprepitant 125 mg orally once on day 1, 60 minutes prior to chemotherapy, then 80 mg once daily on days 2 and 3, and dexamethasone 12 mg orally once on day 1, 30 minutes prior to chemotherapy, then 8 mg once daily on days 2 through 4."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Days 1 through 5 following chemotherapy",
+      "description": "Patients were given a diary on the day of treatment to record symptoms experienced on days 1 through 6. Although symptoms were documented on days 1 through 6, they were only evaluated based upon days 1 through 5. The additional day of recording was instituted to ensure the investigators captured the entire day 1 through time period.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Arm A",
+          "description": "Palonosetron 0.25 mg day 1; aprepitant 125 mg day 1, 80 mg day 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4",
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 20,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 20
+        },
+        {
+          "id": "EG001",
+          "title": "Arm B",
+          "description": "Ondansetron 24 mg day 1; aprepitant 125 mg day 1, 80 mg day 2-3; dexamethasone 12 mg day 1, 8 mg day 2-4",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 20,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 20
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Pancreatitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 20
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 20
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Rachel Layman, MD",
+        "organization": "Ohio State University Medical Center",
+        "email": "Rachel.Layman@osumc.edu",
+        "phone": "614-293-0066"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077608",
+          "term": "Aprepitant"
+        },
+        {
+          "id": "D000077924",
+          "term": "Palonosetron"
+        },
+        {
+          "id": "D017294",
+          "term": "Ondansetron"
+        },
+        {
+          "id": "D003907",
+          "term": "Dexamethasone"
+        },
+        {
+          "id": "D002123",
+          "term": "Calcium Dobesilate"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009025",
+          "term": "Morpholines"
+        },
+        {
+          "id": "D010078",
+          "term": "Oxazines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011812",
+          "term": "Quinuclidines"
+        },
+        {
+          "id": "D006572",
+          "term": "Heterocyclic Compounds, Bridged-Ring"
+        },
+        {
+          "id": "D007546",
+          "term": "Isoquinolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D002227",
+          "term": "Carbazoles"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006575",
+          "term": "Heterocyclic Compounds, 3-Ring"
+        },
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D013259",
+          "term": "Steroids, Fluorinated"
+        },
+        {
+          "id": "D001557",
+          "term": "Benzenesulfonates"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001190",
+          "term": "Arylsulfonates"
+        },
+        {
+          "id": "D017739",
+          "term": "Arylsulfonic Acids"
+        },
+        {
+          "id": "D013451",
+          "term": "Sulfonic Acids"
+        },
+        {
+          "id": "D013456",
+          "term": "Sulfur Acids"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

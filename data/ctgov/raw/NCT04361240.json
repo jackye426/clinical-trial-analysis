@@ -1,0 +1,365 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04361240",
+      "orgStudyIdInfo": {
+        "id": "UPCC 17119"
+      },
+      "organization": {
+        "fullName": "Abramson Cancer Center at Penn Medicine",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cardiotoxicity in Breast Cancer Patients Treated With Proton or Photon Radiotherapy: A RadComp Companion Study",
+      "officialTitle": "Cardiotoxicity in Breast Cancer Patients Treated With Proton or Photon Radiotherapy: A RadComp Companion Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-08-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-05-29",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-05-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-04-06",
+      "studyFirstSubmitQcDate": "2020-04-23",
+      "studyFirstPostDateStruct": {
+        "date": "2020-04-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Abramson Cancer Center at Penn Medicine",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a companion study to the \"Pragmatic Randomized Trial of Proton vs Photon Therapy for Patients with non-Metastatic Breast Cancer Receiving Comprehensive Nodal Radiation: A Radiotherapy Comparative Effectiveness (RadComp) Consortium Trial\" (NCT02603341). The investigators will collect cardiovascular (CV) biomarkers and echocardiograms prior to, during, and for up to 1 year following radiation for a subset of patients enrolled on RadComp and to evaluate the impact of proton vs photon radiation therapy (RT) on CV function and structure.",
+      "detailedDescription": "The study population of the companion study will consist of newly enrolled RadComp trial participants. Patients on this ancillary will be consented prior to RadComp randomization to decrease the bias secondary to RT type and enhance internal validity. The study will define the early changes in biomarkers, imaging measures, and RT dose volume metrics and long-term (5-10 year) CV clinical outcomes using the RadComp parent study's infrastructure for clinical data collection and long-term follow-up. Blood samples, echocardiograms, and questionnaires are obtained at baseline (between end of chemotherapy and start of RT), immediately after the end of RT, and at 6 months and 12 months after the end of RT. An additional blood sample will be collected at 4 weeks after the start of RT. Clinical, demographic, and patient reported outcomes data are collected as part of the RadComp parent study. In addition to data collected by RadComp, we will collect a limited set of clinical data and two additional quality of life instruments for the companion study."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Cancer",
+        "Cardiotoxicity"
+      ],
+      "keywords": [
+        "Cardio-Oncology",
+        "Radiation Therapy Cardiotoxicity"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Plasma, Serum, and Buffy coat are collected."
+      },
+      "enrollmentInfo": {
+        "count": 172,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Ancillary Cohort",
+          "description": "No Intervention: Subjects will be followed before, during and for up to 1 year after radiation with echocardiogram, blood draw, and symptoms and activity survey.",
+          "interventionNames": [
+            "Radiation: Proton vs Photon Radiation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "RADIATION",
+          "name": "Proton vs Photon Radiation",
+          "description": "Assignment to proton vs photon by randomization on RadComp parent study.",
+          "armGroupLabels": [
+            "Ancillary Cohort"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Left ventricular ejection fraction (LVEF)",
+          "description": "Change in echocardiography derived LVEF from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Right Ventricular (RV) Fractional Area Change (FAC)",
+          "description": "Change in echocardiography derived RV FAC from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Circulating N-terminal pro B-type natriuretic peptide (NTproBNP)",
+          "description": "Change in NTproBNP levels from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Circulating Placental Growth Factor (PIGF)",
+          "description": "Change in PIGF levels from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Circulating Growth Differentiation Factor-15 (GDF-15)",
+          "description": "Change in GDF-15 levels from baseline",
+          "timeFrame": "14 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "LV systolic strain",
+          "description": "Change in 2D echocardiography derived LV global longitudinal strain and circumferential strain from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Echocardiography derived Ventricular Arterial Coupling Measurement",
+          "description": "Change from baseline in ventricular arterial coupling as defined by end systolic elastance divided by effective arterial elastance",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Diastolic function (E/e')",
+          "description": "Change in E/e' from baseline as measured by echocardiogram",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Circulating Troponin T(TnT)",
+          "description": "Change in high-sensitivity TnT levels from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Circulating high-sensitivity C-Reactive Protein (hsCRP)",
+          "description": "Change in hsCRP levels from baseline",
+          "timeFrame": "14 months"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "3D LVEF",
+          "description": "Change in 3d echocardiography derived LVEF from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "3D LV systolic strain",
+          "description": "Change in 3D echocardiography derived longitudinal and circumferential strain from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "LV Twist and Torsion",
+          "description": "Change in 3D echocardiography derived measures of LV twist and torsion from baseline",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Patient Reported Outcomes (PRO) Common Terms and Criteria for Adverse Events (CTCAE)",
+          "description": "Incidence and severity of PRO CTCAEs",
+          "timeFrame": "14 months"
+        },
+        {
+          "measure": "Incidence of major cardiovascular events (MCE)",
+          "description": "Collected, defined, and adjudicated by the RadComp study team",
+          "timeFrame": "10 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Consented to RadComp\n* Willing and able to provide written consent\n\nExclusion Criteria:\n\n* Knowledge of randomization on RadComp prior to enrollment on companion study\n* Non-diagnostic echocardiography windows as assessed on local read.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients eligible for and enrolling on the RadComp trial at participating RadComp sites will be approached for the companion cohort.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bonnie Ky, MD, MSCE",
+          "affiliation": "University of Pennsylvania",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Alabama",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35233",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "Northwestern Medicine",
+          "city": "Warrenville",
+          "state": "Illinois",
+          "zip": "60555",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.81781,
+            "lon": -88.1734
+          }
+        },
+        {
+          "facility": "Johns Hopkins",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21287",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10065",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Abramson Cancer Center at University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "University of Washington",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED",
+      "description": "Participants may opt in to allowing data and/or banked samples to be used for future research and shared with other researchers. A detailed plan for sharing IPD will be finalized at a later date, and may depend in part on how many participants elect this option. Additional supporting information may be shared, including the study protocol and informed consent form."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D066126",
+          "term": "Cardiotoxicity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D064420",
+          "term": "Drug-Related Side Effects and Adverse Reactions"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D011832",
+          "term": "Radiation Injuries"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

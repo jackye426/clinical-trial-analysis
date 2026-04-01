@@ -1,0 +1,372 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02189174",
+      "orgStudyIdInfo": {
+        "id": "CCLR457X2101"
+      },
+      "organization": {
+        "fullName": "Novartis",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of CLR457 Administered Orally in Adult Patients With Advanced Solid Malignancies",
+      "officialTitle": "A Phase I/II Multicenter, Open-label Study of CLR457, Administered Orally in Adult Patients With Advanced Solid Malignancies"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-12",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Novartis decided to terminate the study considering safety and tolerability concerns and limited clinical activity with CLR457 study drug administered once daily (qd).",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-08-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-11-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2015-11-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-07-07",
+      "studyFirstSubmitQcDate": "2014-07-10",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-12-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-12-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To estimate the maximum tolerated dose (MTD) or recommended dose for phase II (RP2D) of CLR457 and to investigate the anti-tumor activity of CLR457"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor"
+      ],
+      "keywords": [
+        "Solid tumor,",
+        "breast cancer,",
+        "lung cancer,",
+        "endometrial cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "Phase ll part of the study was not conducted as Novartis decided to terminate the study considering safety and tolerability concerns and limited clinical activity.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "CLR457",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: CLR457"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "CLR457",
+          "armGroupLabels": [
+            "CLR457"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence of DLT",
+          "timeFrame": "First 28 days of dosing"
+        },
+        {
+          "measure": "Objective response rate (ORR) as per RECIST v1.1",
+          "timeFrame": "Baseline, every 8 weeks until discontinuation for an expected average of 4 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Incidence of Adverse Events (AEs) and Serious Advers Events (SAEs)",
+          "timeFrame": "Continously throughout the study until 30 days after treatment discontinuation"
+        },
+        {
+          "measure": "Severity of AEs and SAEs and dose reductions and interruptions",
+          "timeFrame": "Continously throughout the study until 30 days after treatment discontinuation"
+        },
+        {
+          "measure": "Duration of response (DOR)",
+          "description": "per RECIST v1.1",
+          "timeFrame": "Baseline, every 8 weeks until discontinuation for an expected average of 4 months"
+        },
+        {
+          "measure": "Progression free survival (PFS)",
+          "description": "per RECIST v1.1",
+          "timeFrame": "Baseline, every 8 weeks until discontinuation for an expected average of 4 months"
+        },
+        {
+          "measure": "Best overall response (BOR)",
+          "description": "per RECIST v1.1",
+          "timeFrame": "Baseline and every 8 weeks for an expected average of 4 months"
+        },
+        {
+          "measure": "Plasma concentration and Pharmacokinetics (PK) parameters of CLR457",
+          "description": "Parameters including but not limited to Cmax, Cmin, AUCinf, AUCtlast, AUCtau and T1/2",
+          "timeFrame": "During phase I: Baseline; Cycle 1 (C1) Day 1 (D1), 2, 8, 15, 16 and 22; Cycle 2 Day 1, 2, from Cycle 3 to cycle 6 on Day 1 During Phase II: Baseline; Cycle 1 Day 1, 2, 8, 15, 16 and 22"
+        },
+        {
+          "measure": "Changes from baseline in glucose metabolism markers (fasting glucose and insulin)",
+          "timeFrame": "For Phase I and II C1D1, C1D2, C1D15, C1D16 and for Phase I only C2D1 and C2D2"
+        },
+        {
+          "measure": "Pre- and post- treatment immunohistochemistry of PI3K pathway molecules in newly obtained paired tumor samples",
+          "timeFrame": "Baseline, C2D1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent must be obtained prior to any screening procedures\n* Phase I: Patients with advanced/metastatic solid tumors, with measurable or non-measurable disease as determined by modified RECIST version 1.1 who have progressed despite standard therapy or be intolerant of standard therapy, or for whom no standard therapy exists, who have tumors harboring one of the following: confirmed PIK3CA mutation or amplification, PTEN loss of function, EGFR mutation, cMET activation and/or HER2 overexpression. Endometrial carcinoma will not be selected for any molecular status.\n* Phase II: Patients with advanced/metastatic solid tumors, with at least one measurable lesion as determined by modified RECIST version 1.1, who progressed despite standard therapy or be intolerant of standard therapy, or for whom no standard therapy exists, fitting in one of the following groups: Group 1: patients with PIK3CA mutated or amplified ER positive (ER+) breast cancer ; Group 2: patients with endometrial carcinoma (not selected for any molecular status); Group 3: patients with solid tumors (with the exception of PIK3CA mutant/amplified ER+ breast cancer and endometrial carcinoma) harboring PIK3CA mutation or amplification/any PTEN status; Group 4: patients with solid tumors (with the exception of endometrial carcinoma) harboring PTEN loss of function/ PIK3CA wild type; Group 5: non-small cell lung cancer harboring cMET activation and/or EGFR mutation. Up to 3 lines of chemotherapy allowed in advanced/metastatic setting.\n* ECOG Performance Status ≤ 2.\n* Availability of a representative formalin fixed paraffin embedded tumor tissue sample. If archival tumor sample is not available, a newly obtained tumor sample needs to be submitted instead.\n\nExclusion Criteria:\n\n* Brain metastasis unless treated and neurologically stable\n* Patient having out of range laboratory values defined as:\n\nHepatic and renal function:\n\n* Serum total Bilirubin ≥ 1.5 x ULN (upper limit of normal) or aspartate aminotransferase (AST) or alanine aminotransferase (ALT) ≥ 2.5 x ULN\n* For patients with tumor involvement of the liver AST or ALT \\> 5 x ULN\n* For patients with Gilbert's syndrome total bilirubin \\> 2.5 x ULN\n* Serum creatinine \\> 1.5 x ULN and/or measured or calculated creatinine clearance \\< 75% LLN (lower limit of normal)\n\nBone marrow function:\n\n* Platelets \\< 100 x 109/L\n* Hemoglobin (Hgb) \\< 9 g/dL\n* Absolute Neutrophil Count (ANC) \\< 1.5 x 109/L\n\nCardiac function:\n\n* Clinically significant and/or uncontrolled heart disease such as congestive heart failure (CHF) requiring treatment (NYH grade ≥2), hypertension or arrhythmia\n* Left ventricular ejection fraction (LVEF) \\< 45% as determined by MUGA scan or ECHO\n* QTcF \\>480 msec on screening ECG or congenital long QT syndrome\n* Acute myocardial infarction (AMI) or unstable angina pectoris \\< 3 months prior to study entry\n\n  * Peripheral neuropathy CTCAE Grade ≥2\n  * History of pancreatitis of any grade\n  * Patients with diabetes mellitus requiring insulin treatment and/or with clinical signs or with Fasting Plasma Glucose (FPG) ≥ 140 mg/dL / 7.8 mmol/L\n  * Patients receiving treatment with medications that are known to be 1) strong inhibitors or inducers of CYP3A4/5; 2) CYP2C9 substrate with narrow therapeutic index; 3) QT prolonging agents; 4) proton pump inhibitors unless these medications can be discontinued at least a week prior to start of treatment.\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Novartis Pharmaceuticals",
+          "affiliation": "Novartis Pharmaceuticals",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Massachusetts General Hospital SC-9",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Memorial Sloan Kettering SC-4",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10017",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Tennessee Oncology SC",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 1X6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Kashiwa",
+          "state": "Chiba",
+          "zip": "277 8577",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.86224,
+            "lon": 139.97732
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Singapore",
+          "zip": "169610",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Australia",
+        "Austria",
+        "France",
+        "Hong Kong",
+        "Israel",
+        "Italy",
+        "Switzerland"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D016889",
+          "term": "Endometrial Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000657265",
+          "term": "CLR457"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

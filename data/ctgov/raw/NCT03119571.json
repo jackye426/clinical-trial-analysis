@@ -1,0 +1,1226 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03119571",
+      "orgStudyIdInfo": {
+        "id": "CV-2017-25768"
+      },
+      "organization": {
+        "fullName": "University of Minnesota",
+        "class": "OTHER"
+      },
+      "briefTitle": "ACCESS to the Cardiac Cath Lab in Patients Without STEMI Resuscitated From Out-of-hospital VT/VF Cardiac Arrest",
+      "officialTitle": "ACCESS to the Cardiac Catheterization Laboratory in Patients Without ST-segment Elevation Myocardial Infarction Resuscitated From Out-of-hospital Ventricular Fibrillation Cardiac Arrest"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Low enrollment, funding withdrawn",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-12-12",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-11-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-11-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-03-29",
+      "studyFirstSubmitQcDate": "2017-04-13",
+      "studyFirstPostDateStruct": {
+        "date": "2017-04-18",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-11-25",
+      "resultsFirstSubmitQcDate": "2021-01-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2021-01-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-01-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-01-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Minnesota",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "To determine if survival to hospital discharge with good neurological outcome for adults ages 18-75 who are resuscitated from out-of-hospital VT/VF cardiac arrest without clinical signs of a heart attack do better by going straight to the cardiac catheterization laboratory or admitted to the intensive care unit for evaluation. The investigators think a large portion of resuscitated patients presenting with VT/VF have ischemic heart disease which is the cause for the arrest. And prompt access to the cardiac catheterization laboratory to reverse the blocked artery will improve survival with good neurological outcomes.",
+      "detailedDescription": "Primary Aim\n\nDetermine survival to hospital discharge with Modified Rankin Scale Score (mRS) ≤ 3 in adult (18-75 years old) patients resuscitated from out-of-hospital VT/VF cardiac arrest who do not have ST-segment elevation on emergency department 12-lead ECG (no-STEMI) randomized to receive either: 1) initial CCL admission, or 2) initial ICU admission.\n\nHypothesis: The corresponding hypothesis is that a large proportion of all resuscitated patients presenting with VT/VF have ischemic heart disease as the underlying cause for the participants cardiac arrest and that a strategy to facilitate prompt revascularization in all patients presenting with VT/VF who do not have ST-segment elevation on emergency department 12-lead ECG will improve survival with good neurological outcome.\n\nPrimary Endpoint\n\nSurvival to hospital discharge with mRS ≤ 3\n\nSecondary Aims\n\nDetermine secondary assessments of survival, left ventricular function, hospital duration, and rehabilitation in-hospital and assessment of survival and functional status at 3 months in both groups.\n\nHypothesis: The corresponding hypothesis is that initial CCL admission will result in improved secondary assessment values at 3 months.\n\nSecondary Endpoints\n\nIn-hospital secondary endpoints: Survival to hospital discharge, CPC score, mean peak troponin level, mean ejection fraction, mean length of ICU stay, mean hospitalization duration, the incidence of and mean length of rehabilitation.\n\n3-month post-hospital discharge secondary endpoint: Survival to 3 months, survival to 3 months with mRS ≤ 3, functional status at 3 months (CPC score), incidence and length of rehabilitation, incidence of congestive heart failure, incidence of re-hospitalization over 3 months, and incidence and time to return to work.\n\nPragmatic Clinical Trial\n\nThe ACCESS Trial will randomize patients to receive one of two standard treatments currently practiced in the United States: either, 1) initial CCL admission, or 2) initial ICU admission. Other than randomizing to one of these two standard treatments, care is not otherwise specified and is completely at the discretion of the treating clinician, including coronary interventions, if any, hemodynamic support, medications, therapeutic hypothermia, and all other interventions and clinical care."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cardiac Arrest Due to Underlying Cardiac Condition",
+        "Ventricular Fibrillation",
+        "Cardiopulmonary Arrest With Successful Resuscitation"
+      ],
+      "keywords": [
+        "Cardiac arrest",
+        "Ventricular fibrillation",
+        "coronary artery disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 65,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Initial CCL admission",
+          "type": "EXPERIMENTAL",
+          "description": "Admission to the CCL to evaluate the coronary artery disease",
+          "interventionNames": [
+            "Procedure: Initial CCL admission"
+          ]
+        },
+        {
+          "label": "Initial ICU admission",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Admission to the ICU to be evaluated by clinical team and the clinical treatment will be decided by the admitting/attending team.",
+          "interventionNames": [
+            "Diagnostic Test: Initial ICU admission"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Initial CCL admission",
+          "description": "Admission to the cardiac catheterization lab to evaluated coronary artery disease and if present fix the culprit lesion/lesions",
+          "armGroupLabels": [
+            "Initial CCL admission"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Initial ICU admission",
+          "description": "Evaluate for additional testing and/or procedures",
+          "armGroupLabels": [
+            "Initial ICU admission"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Survival to Hospital Discharge With mRS ≤ 3",
+          "description": "Outcome is reported as the percent of participants who survive to hospital discharge with an mRS score less than or equal to 3. The Modified Rankin Score (mRS) is a 6-point scale measuring disability. Scores range from 0 (no disability) to 5 (severe disability; bedridden, incontinent, requires continuous care). Higher scores indicate greater disability. A sixth category is often added for patients who expire.",
+          "timeFrame": "Up to 3 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult presumed or known to be 18-75 years old\n* Resuscitated from OOHCA\n* Initial cardiac arrest rhythm of pulseless VT/VF (including patients treated with an AED)\n* No ST-segment elevation MI (No STEMI) (or STEMI-equivalent syndrome) on ED 12-lead ECG (as interpreted by a physician)\n\nExclusion Criteria:\n\n* Initial non-shockable out-of-hospital cardiac arrest rhythm (pulseless electrical activity or asystole)\n* Valid do not resuscitate orders (DNR),\n* Blunt, penetrating, or burn-related injury, drowning, electrocution or known overdose,\n* Known prisoners\n* Known pregnancy,\n* ST-segment elevation on ED 12-lead ECG (as interpreted by a physician)\n* Absolute contraindications to emergent coronary angiography including,\n* known anaphylactic reaction to angiographic contrast media,\n* active gastrointestinal or internal bleeding, or\n* severe concomitant illness that drastically shortens life expectancy or increases risk of the procedure.\n* Suspected or confirmed intracranial bleeding\n* Refractory cardiac arrest (prior to randomization)\n* Patients meeting ACCESS Trial eligibility criteria initially seen in an outside hospital and then transferred to an ACCESS Trial participating hospital",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Demetris Yannopoulos, MD",
+          "affiliation": "University of Minnesota",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Tom Aufderheide, MD",
+          "affiliation": "MCW",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Grady Memorial Hospital",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30303",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "Indiana University Health Methodist Hospital",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "University Hospital",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "zip": "48109",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        },
+        {
+          "facility": "St. Joseph Mercy Hospital",
+          "city": "Ypsilanti",
+          "state": "Michigan",
+          "zip": "48197",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.24115,
+            "lon": -83.61299
+          }
+        },
+        {
+          "facility": "North Memorial Medical Center",
+          "city": "Brooklyn Center",
+          "state": "Minnesota",
+          "zip": "55429",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.07608,
+            "lon": -93.33273
+          }
+        },
+        {
+          "facility": "Fairview Southdale Hospital",
+          "city": "Edina",
+          "state": "Minnesota",
+          "zip": "55435",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.88969,
+            "lon": -93.34995
+          }
+        },
+        {
+          "facility": "Hennepin County Medical Center",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55415",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "University of Minnesota Medical Center, Fairview",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Methodist Hospital",
+          "city": "Saint Louis Park",
+          "state": "Minnesota",
+          "zip": "55426",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.9483,
+            "lon": -93.34801
+          }
+        },
+        {
+          "facility": "Regions Hospital",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "zip": "55101",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.94441,
+            "lon": -93.09327
+          }
+        },
+        {
+          "facility": "St. Joseph's Hospital",
+          "city": "Saint Paul",
+          "state": "Minnesota",
+          "zip": "55102",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.94441,
+            "lon": -93.09327
+          }
+        },
+        {
+          "facility": "University of Cincinnati",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45267",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "Allegheny General Hospital",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15212",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "University of Pittsburgh",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15261",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "Miriam Hospital",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "facility": "Rhode Island Hospital",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02903",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "facility": "Parkland Memorial Hospital",
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75235",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "University of Utah",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "zip": "84132",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          }
+        },
+        {
+          "facility": "Virginia Commonwealth University Hospital",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23298",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        },
+        {
+          "facility": "Harborview Medical Center",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "facility": "Medical College of Wisconsin Froedtert Hospital",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        },
+        {
+          "facility": "St. Paul's Hospital",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "zip": "V6Z 1Y6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        },
+        {
+          "facility": "Vancouver General Hospital",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "zip": "V6Z 2K8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Initial CCL Admission",
+          "description": "Admission to the CCL to evaluate the coronary artery disease\n\nInitial CCL admission: Admission to the cardiac catheterization lab to evaluated coronary artery disease and if present fix the culprit lesion/lesions"
+        },
+        {
+          "id": "FG001",
+          "title": "Initial ICU Admission",
+          "description": "Admission to the ICU to be evaluated by clinical team and the clinical treatment will be decided by the admitting/attending team.\n\nInitial ICU admission: Evaluate for additional testing and/or procedures"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "31"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "34"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "31"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "34"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Initial CCL Admission",
+          "description": "Admission to the CCL to evaluate the coronary artery disease\n\nInitial CCL admission: Admission to the cardiac catheterization lab to evaluated coronary artery disease and if present fix the culprit lesion/lesions"
+        },
+        {
+          "id": "BG001",
+          "title": "Initial ICU Admission",
+          "description": "Admission to the ICU to be evaluated by clinical team and the clinical treatment will be decided by the admitting/attending team.\n\nInitial ICU admission: Evaluate for additional testing and/or procedures"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "31"
+            },
+            {
+              "groupId": "BG001",
+              "value": "34"
+            },
+            {
+              "groupId": "BG002",
+              "value": "65"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "44"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "21"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "44"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "48"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "49"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "Canada",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "64"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Survival to Hospital Discharge With mRS ≤ 3",
+          "description": "Outcome is reported as the percent of participants who survive to hospital discharge with an mRS score less than or equal to 3. The Modified Rankin Score (mRS) is a 6-point scale measuring disability. Scores range from 0 (no disability) to 5 (severe disability; bedridden, incontinent, requires continuous care). Higher scores indicate greater disability. A sixth category is often added for patients who expire.",
+          "populationDescription": "Of the 34 participants in the ICU group, 27 survived to discharge and 7 died. Of the 31 participants in the CCL group, 24 survived to discharge, and 7 died.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "Up to 3 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Initial CCL Admission",
+              "description": "Admission to the CCL to evaluate the coronary artery disease\n\nInitial CCL admission: Admission to the cardiac catheterization lab to evaluated coronary artery disease and if present fix the culprit lesion/lesions"
+            },
+            {
+              "id": "OG001",
+              "title": "Initial ICU Admission",
+              "description": "Admission to the ICU to be evaluated by clinical team and the clinical treatment will be decided by the admitting/attending team.\n\nInitial ICU admission: Evaluate for additional testing and/or procedures"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "27"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "67.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "73.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Length of hospitalization, up to 3 weeks",
+      "description": "Before the trial started, a list of predefined adverse events was written in the study protocol for both groups. These events fall into 7 categories that were expected for this population. No additional adverse events were collected.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Initial CCL Admission",
+          "description": "Admission to the CCL to evaluate the coronary artery disease\n\nInitial CCL admission: Admission to the cardiac catheterization lab to evaluated coronary artery disease and if present fix the culprit lesion/lesions",
+          "deathsNumAffected": 7,
+          "deathsNumAtRisk": 31,
+          "seriousNumAffected": 12,
+          "seriousNumAtRisk": 31,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 31
+        },
+        {
+          "id": "EG001",
+          "title": "Initial ICU Admission",
+          "description": "Admission to the ICU to be evaluated by clinical team and the clinical treatment will be decided by the admitting/attending team.\n\nInitial ICU admission: Evaluate for additional testing and/or procedures",
+          "deathsNumAffected": 7,
+          "deathsNumAtRisk": 34,
+          "seriousNumAffected": 18,
+          "seriousNumAtRisk": 34,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 34
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Infection/sepsis",
+          "organSystem": "Infections and infestations",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 15,
+              "numAffected": 9,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 16,
+              "numAffected": 11,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Acute Kidney Injury",
+          "organSystem": "Renal and urinary disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Liver Failure/Injury",
+          "organSystem": "Hepatobiliary disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Cardiogenic Shock",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 7,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Multiple Organ Dysfunction Syndrome (MODS)",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Seizure Activity",
+          "organSystem": "Nervous system disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 34
+            }
+          ]
+        },
+        {
+          "term": "Cardiac Arrest",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 31
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 34
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Demetri Yannopoulos, MD",
+        "organization": "University of Minnesota",
+        "email": "yanno001@umn.edu",
+        "phone": "6126261382"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2018-10-25",
+          "uploadDate": "2020-11-24T14:48",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 10734672
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form: Main Consent",
+          "date": "2019-01-03",
+          "uploadDate": "2020-11-24T14:49",
+          "filename": "ICF_001.pdf",
+          "size": 382028
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form: Continued Participation Consent",
+          "date": "2019-01-03",
+          "uploadDate": "2020-11-24T14:50",
+          "filename": "ICF_002.pdf",
+          "size": 443494
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2020-12-21",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D014693",
+          "term": "Ventricular Fibrillation"
+        },
+        {
+          "id": "D006323",
+          "term": "Heart Arrest"
+        },
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001145",
+          "term": "Arrhythmias, Cardiac"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

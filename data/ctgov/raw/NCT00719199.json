@@ -1,0 +1,386 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00719199",
+      "orgStudyIdInfo": {
+        "id": "IMO-2055-210"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "EMR200068_210"
+        }
+      ],
+      "organization": {
+        "fullName": "EMD Serono",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Study of FOLFIRI Plus Cetuximab Plus IMO-2055 in Patients With Colorectal Cancer",
+      "officialTitle": "Open-label Phase 1b Study of FOLFIRI Plus Cetuximab Plus IMO-2055 in Patients With Colorectal Cancer Who Have Progressed Following Chemotherapy for Advanced or Metastatic Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Sponsor will discontinue further development of EMD 1201081",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2009-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2011-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2011-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-07-17",
+      "studyFirstSubmitQcDate": "2008-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2008-07-21",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-10-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-10-22",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "EMD Serono",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Open-label phase 1b trial. Study treatment will be administered in 3 week cycles.\n\nThere are two distinct parts in this study:\n\n* Part 1: Dose escalation from IMO-2055\n* Part 2: Once a recommended phase 2 dose is found additional tolerability and pharmacodynamics will be explored",
+      "detailedDescription": "* Part 1: Dose escalation of IMO-2055, including 3 dose groups. Once a recommended phase 2 dosage (RP2D) of IMO-2055 given concomitantly with FOLFIRI and cetuximab is found the selected cohort will be expanded by an additional 6 to 9 patients (to a total of 12 patients) for confirmation of the RP2D and combination treatment regimen.\n* Part 2: A final cohort of 12 patients (Cohort 6) will be enrolled simultaneously to explore tolerability and pharmacodynamics in patients treated with the RP2D of IMO-2055 in combination with FOLFIRI with cetuximab."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Colorectal Cancer"
+      ],
+      "keywords": [
+        "Colorectal cancer",
+        "metastatic cancer",
+        "prior therapy",
+        "1b"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "IMO 2055 is a novel phosphorothioate oligodeoxynucleotide that is an agonist of Toll-like Receptor 9 (TLR9).",
+          "interventionNames": [
+            "Drug: IMO-2055",
+            "Drug: Cetuximab",
+            "Drug: FOLFIRI"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IMO-2055",
+          "description": "SC weekly injections",
+          "armGroupLabels": [
+            "1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cetuximab",
+          "description": "given weekly through intravenous administration. Cycle 1 Day 1 dose given at 400mg/m2, all subsequent doses given at 250 mg/m2.",
+          "armGroupLabels": [
+            "1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "FOLFIRI",
+          "description": "Given day 1 of each cycle",
+          "armGroupLabels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "• The primary objective of this study is to determine the recommended phase 2 dose of IMO 2055 when combined with FOLFIRI and cetuximab in patients with histologically proven advanced or metastatic colorectal cancer (CRC).",
+          "timeFrame": "10 months from first patient in, Oct 2010"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "• To evaluate the safety of weekly IMO 2055 combined with FOLFIRI plus cetuximab.",
+          "timeFrame": "Assessed weekly at patient visits"
+        },
+        {
+          "measure": "• To investigate the pharmacokinetics (PK) of IMO-2055.",
+          "timeFrame": "Assessed weekly at patient visits until Cycle 4"
+        },
+        {
+          "measure": "• To investigate the tolerability and pharmacodynamic (PD) effects of dexamethasone scheduling with IMO 2055 and FOLFIRI.",
+          "timeFrame": "Assessed weekly at patient visits until Cycle 4"
+        },
+        {
+          "measure": "• To investigate potential signs of efficacy using the Response Evaluation Criteria for Solid Tumors (RECIST) response rate in patients with measurable disease.",
+          "timeFrame": "Every six weeks"
+        },
+        {
+          "measure": "• To investigate progression-free survival (PFS) and overall survival for up to one year in all patients.",
+          "timeFrame": "Every three months"
+        },
+        {
+          "measure": "• To investigate results of subsequent therapy (if any) in all patients.",
+          "timeFrame": "Every three months"
+        },
+        {
+          "measure": "• To investigate potential markers of IMO 2055 immune activation and effect on cellular immunity.",
+          "timeFrame": "Assessed weekly at patient visits until Cycle 4"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPatients must satisfy all the following inclusion criteria in order to be eligible for the study:\n\n1. Signed written informed consent prior to any study-specific screening procedures, with the understanding that the patient has the right to withdraw from the study at any time, without prejudice.\n2. Male or female patients aged ≥ 18 years.\n3. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n4. Histologically confirmed adenocarcinoma of the colon or rectum with advanced or metastatic disease.\n5. Patients whose disease has recurred or progressed during or after completion of at least one (1) standard regimen of cytotoxic agents. Patients may have had any number of prior regimens as long as the other entry criteria are met. Preferred patients are those who have progressed on first line FOLFIRI or FOLFOX with or without bevacizumab. Patients may have had prior exposure to monoclonal antibodies such as cetuximab, bevacizumab or panitumumab.\n6. All clinically significant adverse events of any prior chemotherapy, surgery or radiotherapy must have resolved to CTCAE v3.0 grade ≤ 1. Neuropathy of CTCAE v3.0 grade ≤ 2 will be allowed but the neuropathy should be closely monitored throughout the trial.\n7. A minimum of 4 weeks must occur between last receipt of chemotherapy, biotherapy, radiotherapy, or major surgery and registration.\n8. Be willing and able to comply with the protocol for the duration of the study.\n9. If prior malignancy was diagnosed, other than colorectal, no evidence of disease from that cancer, off all therapy for that cancer and recovered to grade 1 or less toxicity from prior treatment.\n\nExclusion Criteria:\n\nPatients with any of the following will be excluded from participation in the study:\n\nDisease\n\n1. Known central nervous system (CNS) metastases unless controlled for ≥ 4 months without the use of steroids.\n2. Patients who are candidates for neoadjuvant \"conversion\" therapy followed by curative surgery.\n\n   Prior Treatments\n3. Prior pelvic irradiation.\n4. Administration of any investigational agent (therapeutic or diagnostic), within 4 weeks prior to first study dosing.\n5. Patients with a prior history of cetuximab hypersensitivity may be admitted to Part 1 of the study only.\n\n   Other Concomitant Medications\n6. Chronic oral or intravenous corticosteroids. (Note: Doses ≤ 5 mg/day of prednisone or equivalent are permitted. Topical, inhaled and intra-articular corticosteroids are allowed.)\n7. Therapeutic anticoagulation (warfarin \\> 1 mg/day or heparin). Low-dose warfarin for port prophylaxis and low-molecular weight heparin at therapeutic doses are allowed.\n\n   Laboratory\n8. The following laboratory results:\n\n   * Hemoglobin \\< 9.0 g/dL Absolute neutrophil count \\< 1.5 x 109/L Platelet count \\< 100 x 109/L\n   * Total bilirubin \\> 1.5 x upper limit of normal (ULN)\n   * ALT or AST \\> 2.5 x ULN (\\> 5 x ULN if liver metastases present)\n   * Alkaline phosphatase \\> 2.5 x ULN (\\> 5 x ULN if liver metastases present, or \\> 10 x ULN in case of the presence of bone metastases)\n   * Serum creatinine \\> 1.5 x ULN\n   * Albumin \\< 2.5 g/dL Other Conditions or Procedures\n9. Grade 3 or 4 non-hematological toxicity or febrile neutropenia related to previous irinotecan-based regimens.\n10. Homozygous for the UGT1A1\\*28 allele.\n11. Known hypersensitivity to murine proteins or oligonucleotides.\n12. Pregnant or breast-feeding women.\n13. Women of childbearing potential with either positive or no pregnancy test at baseline. Postmenopausal women must have been amenorrheic for at least 12 months to be considered of non-childbearing potential.\n14. Men or women of childbearing potential who refuse or who are unable to use an acceptable means of contraception during the study.\n15. History of uncontrolled seizures, central nervous system disorders or psychiatric disability judged by the Investigator to be clinically significant precluding informed consent or interfering with compliance.\n16. Pre existing autoimmune or antibody-mediated diseases, including, but not limited to, the following: organ allografts, systemic lupus erythematosus, rheumatoid arthritis, multiple sclerosis, Sjogren's syndrome and autoimmune thrombocytopenia, known Gilbert's syndrome.\n17. Signs/symptoms of bowel obstruction or pseudo-obstruction or history of inflammatory bowel disease.\n18. Clinically significant (i.e., active) cardiac disease (e.g., congestive heart failure, symptomatic coronary artery disease and cardiac arrhythmias not well controlled with medication) or myocardial infarction within the last 6 months.\n19. Interstitial pneumonia or extensive symptomatic fibrosis of the lungs.\n20. Serious uncontrolled concomitant disease, intercurrent infections, or other known medical conditions that in the opinion of the Investigator puts the patient at increased risk for significant toxicities from treatment, such as hypertension, uncontrolled by medication, chronic hepatitis (viral or other) or cirrhosis, known human immunodeficiency virus (HIV) infection, or uncontrolled diabetes.\n21. Legal incapacity or limited legal capacity.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Phil Breitfeld, MD",
+          "affiliation": "EMD Serono",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Georgetown University Lombardi Cancer Center",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "Cancer Therapy & Research Center",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Cancer Therapy and Research Center",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25627002",
+          "type": "DERIVED",
+          "citation": "Chan E, Kwak EL, Hwang J, Heiskala M, de La Bourdonnaye G, Mita M. Open-label phase 1b study of FOLFIRI plus cetuximab plus IMO-2055 in patients with colorectal cancer who have progressed following chemotherapy for advanced or metastatic disease. Cancer Chemother Pharmacol. 2015 Apr;75(4):701-9. doi: 10.1007/s00280-015-2682-2. Epub 2015 Jan 28."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015179",
+          "term": "Colorectal Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007414",
+          "term": "Intestinal Neoplasms"
+        },
+        {
+          "id": "D005770",
+          "term": "Gastrointestinal Neoplasms"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D005767",
+          "term": "Gastrointestinal Diseases"
+        },
+        {
+          "id": "D003108",
+          "term": "Colonic Diseases"
+        },
+        {
+          "id": "D007410",
+          "term": "Intestinal Diseases"
+        },
+        {
+          "id": "D012002",
+          "term": "Rectal Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C587694",
+          "term": "IMO-2055"
+        },
+        {
+          "id": "D000068818",
+          "term": "Cetuximab"
+        },
+        {
+          "id": "C480833",
+          "term": "IFL protocol"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

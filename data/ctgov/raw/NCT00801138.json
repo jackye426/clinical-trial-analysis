@@ -1,0 +1,1016 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00801138",
+      "orgStudyIdInfo": {
+        "id": "08-647"
+      },
+      "organization": {
+        "fullName": "The Cleveland Clinic",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Effect of Dexamethasone on the Duration of Interscalene Nerve Blocks With Ropivacaine or Bupivacaine",
+      "officialTitle": "The Effect of Dexamethasone on the Duration of Interscalene Nerve Blocks With Ropivacaine or Bupivacaine"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "A strong primary outcome crosses the efficacy boundary at the interim analysis",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2010-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-12-02",
+      "studyFirstSubmitQcDate": "2008-12-02",
+      "studyFirstPostDateStruct": {
+        "date": "2008-12-03",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2016-07-18",
+      "resultsFirstSubmitQcDate": "2017-03-21",
+      "resultsFirstPostDateStruct": {
+        "date": "2017-05-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-03-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-05-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "The Cleveland Clinic",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will test the hypothesis that adding dexamethasone significantly prolongs the duration of ropivacaine and bupivacaine analgesia, and that the magnitude of the effect differs among the two local anaesthetics.. Participants will be patients undergoing shoulder surgery with an interscalene nerve block.",
+      "detailedDescription": "This is a double-blinded randomized study of four groups of patients undergoing shoulder surgery using interscalene nerve blocks. Participants will be randomized into one of four groups:\n\n* Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline (placebo) for interscalene block;\n* Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline (placebo);\n* Ropivacaine and steroid: 30 ml 0.5% ropivacaine plus dexamethasone 8 mg (2 ml) mixed with the local anesthetic;\n* Bupivacaine and steroid: 30 ml 0.5% bupivacaine plus dexamethasone 8 mg (2 ml) mixed with the local anesthetic.\n\nThe primary outcome is the duration of the interscalene nerve block which is time to first analgesic request after PACU discharge.\n\nKaplan-Meier survival density estimation and stratified Cox proportional hazard regression were used to compare groups."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anesthesia, Local",
+        "Shoulder Surgery"
+      ],
+      "keywords": [
+        "ropivacaine",
+        "bupivacaine",
+        "glucocorticoid"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "FACTORIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 218,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block",
+          "interventionNames": [
+            "Drug: saline",
+            "Drug: ropivacaine"
+          ]
+        },
+        {
+          "label": "Group 2",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline",
+          "interventionNames": [
+            "Drug: saline",
+            "Drug: Bupivacaine"
+          ]
+        },
+        {
+          "label": "Group 3",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Group 3 Ropivacaine and dexamethasone: 30 ml 0.5% ropivacaine mixed with dexamethasone 8 mg (2 ml)",
+          "interventionNames": [
+            "Drug: Dexamethasone",
+            "Drug: ropivacaine"
+          ]
+        },
+        {
+          "label": "Group 4",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Group 4 Bupivacaine and steroid: 30 ml 0.5% bupivacaine mixed with dexamethasone 8 mg (2 ml).",
+          "interventionNames": [
+            "Drug: Dexamethasone",
+            "Drug: Bupivacaine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "saline",
+          "description": "2 ml 0.9% saline (placebo)",
+          "armGroupLabels": [
+            "Group 1",
+            "Group 2"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dexamethasone",
+          "description": "dexamethasone 8 mg (2 ml)",
+          "armGroupLabels": [
+            "Group 3",
+            "Group 4"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "ropivacaine",
+          "description": "30 ml 0.5% ropivacaine",
+          "armGroupLabels": [
+            "Group 1",
+            "Group 3"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bupivacaine",
+          "description": "30 ml 0.5% bupivacaine",
+          "armGroupLabels": [
+            "Group 2",
+            "Group 4"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The Duration of the Interscalene Nerve Block Which is Time to First Administration of Pain Medication After Block",
+          "timeFrame": "Postoperative day 1, 2 and 3"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to First Report of Pain",
+          "timeFrame": "Postoperative day 1, 2 and 3"
+        },
+        {
+          "measure": "Median Maximum VAS Pain Scores at Rest",
+          "description": "Visual Analogue Scale (VAS) pain scale is used to describe the severity or intensity of pain. It ranges from 0 to 10. Zero indicates\"no pain at all\" and ten indicates \"worst pain imaginable.\" , The higher of the score, the worse of the pain.",
+          "timeFrame": "Postoperative day 1, 2 and 3"
+        },
+        {
+          "measure": "Total Three-day Opioid Consumption in Oral Oxycodone Equivalent",
+          "timeFrame": "Postoperative day 1, 2 and 3"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age between 18 and 75 years\n* Patients undergoing shoulder procedures, such as rotator cuff repair, capsular shift, shoulder arthroplasty, subacromial decompression\n\nExclusion Criteria:\n\n* Contraindications to interscalene block (Coagulopathy, infection at the needle insertion site, moderate to severe chronic obstructive pulmonary disease, contralateral pneumothorax or diaphragmatic paralysis)\n* Pregnancy\n* Pre-existing neuropathy involving the surgical limb\n* Systemic glucocorticoid treatment (for 2 weeks or more) within six months of surgery\n* Chronic opioid use (greater than 30 mg oral oxycodone equivalent per day)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Kenneth Cummings, MD",
+          "affiliation": "The Cleveland Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Daniel I Sessler, MD",
+          "affiliation": "The Cleveland Clinic",
+          "role": "STUDY_CHAIR"
+        },
+        {
+          "name": "Ivan Parra Sanchez, MD",
+          "affiliation": "The Cleveland Clinic",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Cleveland Clinic",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Group 1",
+          "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+        },
+        {
+          "id": "FG001",
+          "title": "Group 2",
+          "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+        },
+        {
+          "id": "FG002",
+          "title": "Group 3",
+          "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+        },
+        {
+          "id": "FG003",
+          "title": "Group 4",
+          "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "54"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "56"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "54"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "54"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "54"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "56"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "54"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "54"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Group 1",
+          "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+        },
+        {
+          "id": "BG001",
+          "title": "Group 2",
+          "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+        },
+        {
+          "id": "BG002",
+          "title": "Group 3",
+          "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+        },
+        {
+          "id": "BG003",
+          "title": "Group 4",
+          "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+        },
+        {
+          "id": "BG004",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "54"
+            },
+            {
+              "groupId": "BG001",
+              "value": "56"
+            },
+            {
+              "groupId": "BG002",
+              "value": "54"
+            },
+            {
+              "groupId": "BG003",
+              "value": "54"
+            },
+            {
+              "groupId": "BG004",
+              "value": "218"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "INTER_QUARTILE_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "55",
+                      "lowerLimit": "44",
+                      "upperLimit": "65"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "60",
+                      "lowerLimit": "51",
+                      "upperLimit": "68"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "59",
+                      "lowerLimit": "49",
+                      "upperLimit": "68"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "58",
+                      "lowerLimit": "53",
+                      "upperLimit": "64"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "58",
+                      "lowerLimit": "50",
+                      "upperLimit": "66"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "83"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "135"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "The Duration of the Interscalene Nerve Block Which is Time to First Administration of Pain Medication After Block",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "hours",
+          "timeFrame": "Postoperative day 1, 2 and 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Group 1",
+              "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG001",
+              "title": "Group 2",
+              "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG002",
+              "title": "Group 3",
+              "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+            },
+            {
+              "id": "OG003",
+              "title": "Group 4",
+              "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "56"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "54"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.8",
+                      "lowerLimit": "9.7",
+                      "upperLimit": "13.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.8",
+                      "lowerLimit": "11.8",
+                      "upperLimit": "18.1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "22.2",
+                      "lowerLimit": "18.0",
+                      "upperLimit": "28.6"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "22.4",
+                      "lowerLimit": "20.5",
+                      "upperLimit": "29.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to First Report of Pain",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "hours",
+          "timeFrame": "Postoperative day 1, 2 and 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Group 1",
+              "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG001",
+              "title": "Group 2",
+              "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG002",
+              "title": "Group 3",
+              "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+            },
+            {
+              "id": "OG003",
+              "title": "Group 4",
+              "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "56"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "54"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.9",
+                      "lowerLimit": "9.2",
+                      "upperLimit": "13.8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.7",
+                      "lowerLimit": "13.4",
+                      "upperLimit": "17.9"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "22.3",
+                      "lowerLimit": "18.0",
+                      "upperLimit": "27.2"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "25.7",
+                      "lowerLimit": "21.7",
+                      "upperLimit": "29.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Maximum VAS Pain Scores at Rest",
+          "description": "Visual Analogue Scale (VAS) pain scale is used to describe the severity or intensity of pain. It ranges from 0 to 10. Zero indicates\"no pain at all\" and ten indicates \"worst pain imaginable.\" , The higher of the score, the worse of the pain.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Postoperative day 1, 2 and 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Group 1",
+              "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG001",
+              "title": "Group 2",
+              "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG002",
+              "title": "Group 3",
+              "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+            },
+            {
+              "id": "OG003",
+              "title": "Group 4",
+              "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "56"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "54"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5",
+                      "lowerLimit": "3",
+                      "upperLimit": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5",
+                      "lowerLimit": "3",
+                      "upperLimit": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "4",
+                      "lowerLimit": "2",
+                      "upperLimit": "6"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "3",
+                      "lowerLimit": "0",
+                      "upperLimit": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Total Three-day Opioid Consumption in Oral Oxycodone Equivalent",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "milligrams",
+          "timeFrame": "Postoperative day 1, 2 and 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Group 1",
+              "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG001",
+              "title": "Group 2",
+              "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline"
+            },
+            {
+              "id": "OG002",
+              "title": "Group 3",
+              "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid"
+            },
+            {
+              "id": "OG003",
+              "title": "Group 4",
+              "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "56"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "54"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "54"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "75",
+                      "lowerLimit": "45",
+                      "upperLimit": "153"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "85",
+                      "lowerLimit": "51",
+                      "upperLimit": "118"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "79",
+                      "lowerLimit": "45",
+                      "upperLimit": "153"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "60",
+                      "lowerLimit": "47",
+                      "upperLimit": "105"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "14 days after surgery",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Group 1",
+          "description": "Group 1 Ropivacaine: 30 ml 0.5% ropivacaine plus 2 ml 0.9% saline for interscalene block\n\nRopivacaine\n\nPlacebo: saline",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 54,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 54
+        },
+        {
+          "id": "EG001",
+          "title": "Group 2",
+          "description": "Group 2 Bupivacaine: 30 ml 0.5% bupivacaine plus 2 ml 0.9% saline\n\nBupivacaine\n\nPlacebo: saline",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 56,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 56
+        },
+        {
+          "id": "EG002",
+          "title": "Group 3",
+          "description": "Group 3 Ropivacaine and dexamethasone:\n\nRopivacaine plus dexamethasone\n\nRopivacaine\n\nDexamethasone: steroid",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 54,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 54
+        },
+        {
+          "id": "EG003",
+          "title": "Group 4",
+          "description": "Group 4 Bupivacaine and steroid:\n\nBupivacaine plus dexamethasone\n\nBupivacaine\n\nDexamethasone: steroid",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 54,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 54
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Daniel I Sessler, MD",
+        "organization": "Cleveland Clinic Foundation",
+        "email": "sesslerd@ccf.org",
+        "phone": "2164458396"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012965",
+          "term": "Sodium Chloride"
+        },
+        {
+          "id": "D003907",
+          "term": "Dexamethasone"
+        },
+        {
+          "id": "D000077212",
+          "term": "Ropivacaine"
+        },
+        {
+          "id": "D002045",
+          "term": "Bupivacaine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002712",
+          "term": "Chlorides"
+        },
+        {
+          "id": "D006851",
+          "term": "Hydrochloric Acid"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017670",
+          "term": "Sodium Compounds"
+        },
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D013259",
+          "term": "Steroids, Fluorinated"
+        },
+        {
+          "id": "D000813",
+          "term": "Anilides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000814",
+          "term": "Aniline Compounds"
+        },
+        {
+          "id": "D000588",
+          "term": "Amines"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

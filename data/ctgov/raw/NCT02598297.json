@@ -1,0 +1,6429 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02598297",
+      "orgStudyIdInfo": {
+        "id": "CINC424A2353"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2014-004928-21",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Novartis",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase III Study Investigating the Efficacy and Safety of Ruxolitinib in Early Myelofibrosis Patients With High Molecular Risk Mutations.",
+      "officialTitle": "A Randomized, Double Blind, Placebo-controlled, Multicenter, Phase III Study Investigating the Efficacy and Safety of Ruxolitinib in Early Myelofibrosis Patients With High Molecular Risk Mutations",
+      "acronym": "ReTHINK"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-07",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Unresolvable inability to recruit the patients.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-02-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-10-23",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-10-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-10-27",
+      "studyFirstSubmitQcDate": "2015-11-03",
+      "studyFirstPostDateStruct": {
+        "date": "2015-11-05",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2018-10-23",
+      "resultsFirstSubmitQcDate": "2019-07-08",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-08-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-07-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-08-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Myelofibrosis patients with high molecular risk mutations have an intrinsically aggressive disease with increased risk of leukemic transformation and reduced overall survival. As there are no therapies currently established in the subset of high molecular risk patients with early myelofibrosis, the study aimed to evaluate ruxolitinib in this patient population."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Myelofibrosis With High Molecular Risk Mutations"
+      ],
+      "keywords": [
+        "Early Myelofibrosis",
+        "high molecular risk mutations.",
+        "Ruxolitinib",
+        "INC424",
+        "High molecular risk mutations",
+        "HMR"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Ruxolitinib",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day.",
+          "interventionNames": [
+            "Drug: Ruxolitinib"
+          ]
+        },
+        {
+          "label": "Ruxolitinib Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Two tablets of 5mg placebo were administered orally twice per day.",
+          "interventionNames": [
+            "Drug: Ruxolitinib Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib",
+          "description": "5 mg tablet for oral use",
+          "armGroupLabels": [
+            "Ruxolitinib"
+          ],
+          "otherNames": [
+            "INC424"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Ruxolitinib Placebo",
+          "description": "5 mg placebo tablet for oral use",
+          "armGroupLabels": [
+            "Ruxolitinib Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression Free Survival (PFS-1)",
+          "description": "Progression free survival (PFS-1) from date of randomization until the occurrence of any of the criteria for disease progression:\n\n* Progressive splenomegaly\n* Circulating peripheral blast counts \\> 10%\n* Leukemic transformation\n* Hb \\< 10g/dl with absolute decrease of at least 3 g/dl from baseline\n* White blood cell (WBC) counts \\> 25 x 103/ μL\n* MF-7 score ≥ 30\n* Death from any cause",
+          "timeFrame": "From randomization till disease progression (estimated to be assessed up 48 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to Primary Progression (TTP)",
+          "description": "TTP is defined as time from randomization until disease progression as defined for PFS-1 excluding death as an event.",
+          "timeFrame": "From randomization till progression (estimated to be assessed up to 48 months)"
+        },
+        {
+          "measure": "Percentage Change in Spleen Volume From Baseline",
+          "description": "Change in spleen volume (by MRI/CT) from baseline",
+          "timeFrame": "From baseline and assessed on 12 week intervals until end of treatment (EOT)"
+        },
+        {
+          "measure": "Percentage Change in Symptoms From Baseline Using MF-7",
+          "description": "Percentage change from Baseline in MF-7 total symptom score and 7 individual symptoms at each visit was summarized with descriptive statistics. For this scale, symptoms range from 0 to 10 for the severity experienced within the past 24 hours, with 0 being for absence of symptoms and 10 for worst imaginable symptoms.",
+          "timeFrame": "From Baseline and assessed every 4 weeks until end of treatment"
+        },
+        {
+          "measure": "Number of Participants With Specific Subscale Scores (From Baseline) Using EQ-5D",
+          "description": "EQ-ED5 profiles were summarized at baseline and at each scheduled assessment for each of the 5 dimensions separately (Mobility, self-care, usual activities, pain discomfort, anxiety/depression) Only participants with baseline score and at least one non-missing post-baseline score during the treatment period were included. Percentages were based on all these evaluable participants.\n\nThe 5 scores for mobility, self-care, usual activities, pain/discomfort and anxiety/depression are all self-explanatory (eg \"I have no problems walking\" to \"I am unable to walk\"), except for the following overall health check, where 100 is the best of health, and 0 is the worst health.",
+          "timeFrame": "From Baseline and assessed every 4 weeks until end of treatment"
+        },
+        {
+          "measure": "Overall Survival",
+          "description": "To evaluate the effect of ruxolitinib on overall survival",
+          "timeFrame": "Time from randomization to date of death due to any cause (estimated to be assessed up to 48 months)."
+        },
+        {
+          "measure": "Plasma Ruxolitinib Concentrations",
+          "description": "Characterize pharmacokinetics (PK)by utilizing a population PK approach.",
+          "timeFrame": "Week 12, Wk 48"
+        },
+        {
+          "measure": "Progression Free Survival (PFS-2)",
+          "description": "PFS-2 assessed by 25% increase over new baseline of PFS-1 in any of the following: ● Progressive splenomegaly ● 25 % increase in MF-7 score with absolute score ≥ 30",
+          "timeFrame": "From date of randomization until second disease progression or death, whichever comes first (estimated to be assessed up to 72 months)"
+        },
+        {
+          "measure": "Quality-adjusted Life Years From Baseline",
+          "description": "EQ-5D-5L (EuroQol-5D-5L, is a standardized instrument for measuring health outcomes, is consists of a descriptive system and a visual analogue scale - scores can be summarized into a single index score that provides a simple measure of health for clinical and economic appraisal ) The EQ-5D-5L health states will be converted into index values (utilities) from which the QALY (Quality - adjusted life years) will be calculated. QALY will be summarized descriptively by treatment arm.",
+          "timeFrame": "Change from Baseline compared with scheduled study visits at the following intervals every 4 weeks up to week 24, every 8 weeks up to Week 48, every 12 weeks past Wk 48 until End of treatment and 30 day follow up visit"
+        },
+        {
+          "measure": "Time to First Progressive Splenomegaly (TTPS)",
+          "description": "Time to first progressive splenomegaly as determined by spleen volume (by Magnetic Resonance Imaging (MRI)/Computed Tomography (CT).",
+          "timeFrame": "From randomization until earliest time to progressive splenomegaly (estimated to be assessed up to 48 months)"
+        },
+        {
+          "measure": "Time to First Symptomatic Progression (TTSP)",
+          "description": "Time to first symptomatic progression as determined by Myelofibrosis 7 Item Symptom Scale (MF-7)",
+          "timeFrame": "From randomization until symptomatic progression (MF-7)(estimated to be assessed up to 48 months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed diagnosis of MF with bone marrow fibrosis of at least Grade 1; irrespective of JAK2 mutational status\n* Patients with at least one mutation in one of the five HMR genes (ASXL1, EZH2, SRSF2 and IDH1/2)\n* Patients with non-palpable spleen or spleen palpable ≤ 5 cm from the left costal margin to the point of greatest splenic protrusion\n* Patients with MF-7 score of ≤ 15, with each individual symptom score of ≤ 3\n\nExclusion Criteria:\n\n* Patients with prior treatment with ruxolitinib or other JAK inhibitors.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Novartis Pharmaceuticals",
+          "affiliation": "Novartis Pharmaceuticals",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Concord NSW",
+          "state": "New South Wales",
+          "zip": "2139",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Liverpool",
+          "state": "New South Wales",
+          "zip": "2170",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.91938,
+            "lon": 150.92588
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Wooloongabba",
+          "state": "Queensland",
+          "zip": "4102",
+          "country": "Australia"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Nedlands",
+          "state": "Western Australia",
+          "zip": "6009",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -31.98184,
+            "lon": 115.8073
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Salzburg",
+          "zip": "5020",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 47.79941,
+            "lon": 13.04399
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Vienna",
+          "zip": "A-1090",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Antwerp",
+          "zip": "2060",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.22047,
+            "lon": 4.40026
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Leuven",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Liège",
+          "zip": "4000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "zip": "05403 000",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "zip": "08270-070",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "São Paulo",
+          "zip": "01236030",
+          "country": "Brazil",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 2M9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Aalborg",
+          "zip": "DK 9000",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 57.048,
+            "lon": 9.9187
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Herlev",
+          "zip": "DK 2730",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.72366,
+            "lon": 12.43998
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bayonne",
+          "state": "Bayonne Cedex",
+          "zip": "64109",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.49316,
+            "lon": -1.473
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Angers",
+          "zip": "49033",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Brest",
+          "zip": "29200",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Chambéry",
+          "zip": "73011",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.56628,
+            "lon": 5.92079
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Grenoble",
+          "zip": "38043",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Lille",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Nice",
+          "zip": "06202",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Rouen",
+          "zip": "76038",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Vandœuvre-lès-Nancy",
+          "zip": "54511",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.66115,
+            "lon": 6.17114
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Lübeck",
+          "state": "Schleswig-Holstein",
+          "zip": "23563",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.86893,
+            "lon": 10.68729
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Aachen",
+          "zip": "52074",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.77664,
+            "lon": 6.08342
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bochum",
+          "zip": "44787",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.48165,
+            "lon": 7.21648
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bonn",
+          "zip": "53105",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.73438,
+            "lon": 7.09549
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Chemnitz",
+          "zip": "09113",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.8357,
+            "lon": 12.92922
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Cologne",
+          "zip": "50671",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Dresden",
+          "zip": "01307",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.05089,
+            "lon": 13.73832
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Essen",
+          "zip": "45147",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Halle S",
+          "zip": "06120",
+          "country": "Germany"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Heilbronn",
+          "zip": "74072",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.13995,
+            "lon": 9.22054
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Leipzig",
+          "zip": "04103",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.33962,
+            "lon": 12.37129
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "München",
+          "zip": "81241",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Nordhorn",
+          "zip": "48527",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.43081,
+            "lon": 7.06833
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Rostock",
+          "zip": "18057",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 54.0887,
+            "lon": 12.14049
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Ulm",
+          "zip": "89081",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.39841,
+            "lon": 9.99155
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Athens",
+          "state": "GR",
+          "zip": "115 27",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Thessaloniki",
+          "state": "GR",
+          "zip": "570 10",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Athens",
+          "zip": "106 76",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Athens",
+          "zip": "115 27",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Pátrai",
+          "zip": "265 00",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 38.2462,
+            "lon": 21.73508
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Hong Kong",
+          "country": "Hong Kong",
+          "geoPoint": {
+            "lat": 22.27832,
+            "lon": 114.17469
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Budapest",
+          "zip": "H 1083",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Debrecen",
+          "zip": "4032",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Kaposvár",
+          "zip": "7400",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 46.36667,
+            "lon": 17.8
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Afula",
+          "zip": "1834111",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.60907,
+            "lon": 35.2892
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Haifa",
+          "zip": "3525408",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Jerusalem",
+          "zip": "91120",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Tel Aviv",
+          "zip": "6423906",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.08088,
+            "lon": 34.78057
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Zrifin",
+          "zip": "70300",
+          "country": "Israel"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bari",
+          "state": "BA",
+          "zip": "70124",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.12066,
+            "lon": 16.86982
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bologna",
+          "state": "BO",
+          "zip": "40138",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.49381,
+            "lon": 11.33875
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Brescia",
+          "state": "BS",
+          "zip": "25123",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.53558,
+            "lon": 10.21472
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Catania",
+          "state": "CT",
+          "zip": "95123",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Florence",
+          "state": "FI",
+          "zip": "50134",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Rome",
+          "state": "Lazio",
+          "zip": "00168",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Milan",
+          "state": "MI",
+          "zip": "20122",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Pavia",
+          "state": "PV",
+          "zip": "27100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.19205,
+            "lon": 9.15917
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Reggio Emilia",
+          "state": "RE",
+          "zip": "42123",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.69825,
+            "lon": 10.63125
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Orbassano",
+          "state": "TO",
+          "zip": "10043",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Terni",
+          "state": "TR",
+          "zip": "05100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.56335,
+            "lon": 12.64329
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Varese",
+          "state": "VA",
+          "zip": "21100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.82058,
+            "lon": 8.82511
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "zip": "453-8511",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.18147,
+            "lon": 136.90641
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Fukuoka",
+          "state": "Fukuoka",
+          "zip": "812-8582",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 33.6,
+            "lon": 130.41667
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Maebashi",
+          "state": "Gunma",
+          "zip": "371 8511",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 36.4,
+            "lon": 139.08333
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Kobe",
+          "state": "Hyōgo",
+          "zip": "650-0047",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.6913,
+            "lon": 135.183
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Isehara",
+          "state": "Kanagawa",
+          "zip": "259-1193",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.39932,
+            "lon": 139.31019
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Suita",
+          "state": "Osaka",
+          "zip": "565 0871",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.76143,
+            "lon": 135.51567
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bunkyo Ku",
+          "state": "Tokyo",
+          "zip": "113-8431",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Shinjuku-ku",
+          "state": "Tokyo",
+          "zip": "160-0023",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Chūō",
+          "state": "Yamanashi",
+          "zip": "409-3898",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.59465,
+            "lon": 138.50275
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Osaka",
+          "zip": "545-8586",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bergen",
+          "zip": "N-5021",
+          "country": "Norway",
+          "geoPoint": {
+            "lat": 60.39299,
+            "lon": 5.32415
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Loerenskog",
+          "zip": "NO 1478",
+          "country": "Norway"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Lodz",
+          "zip": "93-513",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Torun",
+          "zip": "87 100",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.01375,
+            "lon": 18.59814
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Wroclaw",
+          "zip": "50 367",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Faro",
+          "zip": "8000-386",
+          "country": "Portugal",
+          "geoPoint": {
+            "lat": 37.01869,
+            "lon": -7.92716
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Porto",
+          "zip": "4200-072",
+          "country": "Portugal",
+          "geoPoint": {
+            "lat": 41.1485,
+            "lon": -8.61097
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Moscow",
+          "zip": "129110",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Saint Petersburg",
+          "zip": "191024",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Saint Petersburg",
+          "zip": "194044",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Singapore",
+          "zip": "119228",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Singapore",
+          "zip": "169608",
+          "country": "Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Cadiz",
+          "state": "Andalusia",
+          "zip": "11009",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 36.52672,
+            "lon": -6.2891
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Málaga",
+          "state": "Andalusia",
+          "zip": "29010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Madrid",
+          "zip": "28041",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Gothenburg",
+          "zip": "SE-413 45",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 57.70716,
+            "lon": 11.96679
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Huddinge",
+          "zip": "SE-14186",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 59.23705,
+            "lon": 17.98192
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Lund",
+          "zip": "SE-221 85",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 55.70584,
+            "lon": 13.19321
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Uddevalla",
+          "zip": "451 80",
+          "country": "Sweden",
+          "geoPoint": {
+            "lat": 58.34784,
+            "lon": 11.9424
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Basel",
+          "zip": "4031",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.55839,
+            "lon": 7.57327
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Sankt Gallen",
+          "zip": "9001",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.42391,
+            "lon": 9.37477
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Zurich",
+          "zip": "8091",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Putzu City",
+          "state": "Chiayi Hsien",
+          "zip": "61363",
+          "country": "Taiwan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Kaohsiung City",
+          "zip": "83301",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Taipei",
+          "zip": "10002",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Taoyuan District",
+          "zip": "33305",
+          "country": "Taiwan",
+          "geoPoint": {
+            "lat": 24.9896,
+            "lon": 121.3187
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Ankara",
+          "zip": "06460",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Istanbul",
+          "zip": "34890",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Samsun",
+          "zip": "55139",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 41.27976,
+            "lon": 36.3361
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Talas / Kayseri",
+          "zip": "38039",
+          "country": "Turkey (Türkiye)"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Edgbaston",
+          "state": "Birmingham",
+          "zip": "B15 2GW",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.4623,
+            "lon": -1.92115
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Westbruy on Trym",
+          "state": "Bristol",
+          "zip": "BS10 5NB",
+          "country": "United Kingdom"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Leeds",
+          "zip": "LS9 7TF",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.79648,
+            "lon": -1.54785
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "London",
+          "zip": "SE1 9RT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Manchester",
+          "zip": "M20 4BX",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Novartis is committed to sharing with qualified external researchers, access to patient-level data and supporting clinical documents from eligible studies. These requests are reviewed and approved by an independent review panel on the basis of scientific merit. All data provided is anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations.\n\nThis trial data availability is according to the criteria and process described on www.clinicalstudydatarequest.com"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "Approximately 320 male or female adults (age 18 or over) with a confirmed diagnosis of MF were planned to be enrolled. The target population was not met due to early study termination. A total of 49 subjects were enrolled in the study, 25 in the ruxolitinib arm and 24 in the placebo arm.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Ruxolitinib (INC424)",
+          "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+        },
+        {
+          "id": "FG001",
+          "title": "Ruxolitinib Placebo",
+          "description": "Two tablets of 5mg placebo were administered orally twice per day"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "One subject in the ruxolitinib arm was not treated with the study drug",
+                  "numSubjects": "25"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "24"
+                }
+              ]
+            },
+            {
+              "type": "Not Treted Wit Study Drug",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Subjects Followed for Survival",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "25"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "24"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Study terminated by Sponsor",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "21"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "23"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Subject/guardian decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Followed for survival",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Ruxolitinib (INC424)",
+          "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+        },
+        {
+          "id": "BG001",
+          "title": "Ruxolitinib Placebo",
+          "description": "Two tablets of 5mg placebo were administered orally twice per day"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "25"
+            },
+            {
+              "groupId": "BG001",
+              "value": "24"
+            },
+            {
+              "groupId": "BG002",
+              "value": "49"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "59.0",
+                      "spread": "14.23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "67.4",
+                      "spread": "7.72"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "63.1",
+                      "spread": "12.17"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "19"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Caucasian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "42"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Missing",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Progression Free Survival (PFS-1)",
+          "description": "Progression free survival (PFS-1) from date of randomization until the occurrence of any of the criteria for disease progression:\n\n* Progressive splenomegaly\n* Circulating peripheral blast counts \\> 10%\n* Leukemic transformation\n* Hb \\< 10g/dl with absolute decrease of at least 3 g/dl from baseline\n* White blood cell (WBC) counts \\> 25 x 103/ μL\n* MF-7 score ≥ 30\n* Death from any cause",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that the primary endpoint of PFS and any other time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From randomization till disease progression (estimated to be assessed up 48 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Primary Progression (TTP)",
+          "description": "TTP is defined as time from randomization until disease progression as defined for PFS-1 excluding death as an event.",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From randomization till progression (estimated to be assessed up to 48 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage Change in Spleen Volume From Baseline",
+          "description": "Change in spleen volume (by MRI/CT) from baseline",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Percentage change from baseline",
+          "timeFrame": "From baseline and assessed on 12 week intervals until end of treatment (EOT)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "25"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Week 12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "19"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-10.8",
+                      "spread": "24.45"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9.1",
+                      "spread": "12.34"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-17.8",
+                      "spread": "18.83"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "17.6",
+                      "spread": "17.78"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 36",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-18.4",
+                      "spread": "31.62"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "32.5",
+                      "spread": "18.81"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-23.5",
+                      "spread": "10.57"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Treatment (EOT)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-11.6",
+                      "spread": "8.08"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18.1",
+                      "spread": "18.58"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage Change in Symptoms From Baseline Using MF-7",
+          "description": "Percentage change from Baseline in MF-7 total symptom score and 7 individual symptoms at each visit was summarized with descriptive statistics. For this scale, symptoms range from 0 to 10 for the severity experienced within the past 24 hours, with 0 being for absence of symptoms and 10 for worst imaginable symptoms.",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Percentage change in scores",
+          "timeFrame": "From Baseline and assessed every 4 weeks until end of treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "25"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Total Score derived (TSD): Baseline (BL)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6.6",
+                      "spread": "5.17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5.9",
+                      "spread": "5.56"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TSD change from baseline @ W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "4.45"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.5",
+                      "spread": "6.08"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TSD change from baseline @ W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.5",
+                      "spread": "3.71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.8",
+                      "spread": "6.44"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TSD change from baseline @ W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "3.06"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TSD change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.1",
+                      "spread": "4.40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.3",
+                      "spread": "9.53"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tiredness: Baseline (BL)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.8",
+                      "spread": "1.45"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.5",
+                      "spread": "1.53"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tiredness: change from baseline @ W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.1",
+                      "spread": "1.47"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.4",
+                      "spread": "1.27"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tiredness: change from baseline @ W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.1",
+                      "spread": "0.76"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.1",
+                      "spread": "2.52"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tiredness: change from baseline @ W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "0.58"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tiredness change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.8",
+                      "spread": "1.32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.1",
+                      "spread": "2.28"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Filling up quickly when you eat (FUQWYE):BL",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.0",
+                      "spread": "1.41"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.8",
+                      "spread": "1.27"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "FUQWYE: change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.1",
+                      "spread": "1.49"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.1",
+                      "spread": "2.09"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "FUQWYE: change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.2",
+                      "spread": "0.99"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.1",
+                      "spread": "1.17"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "FUQWYE: change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.7",
+                      "spread": "1.15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "FUQWYE: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.2",
+                      "spread": "1.08"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "2.29"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abdominal discomfort (AD): BL",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.7",
+                      "spread": "1.43"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.6",
+                      "spread": "1.10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abdominal discomfort change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.1",
+                      "spread": "1.66"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.1",
+                      "spread": "0.85"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abdominal discomfort change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "1.15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.3",
+                      "spread": "0.71"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abdominal discomfort change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "0.00"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AD: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.1",
+                      "spread": "0.92"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "1.40"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Night sweat (NS): Baseline (BL)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.7",
+                      "spread": "1.07"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1.1",
+                      "spread": "1.45"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Night sweat change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.1",
+                      "spread": "0.71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.3",
+                      "spread": "1.29"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Night sweat change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.5",
+                      "spread": "1.45"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.7",
+                      "spread": "1.41"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Night sweat change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "0.58"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Night Sweat: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "0.85"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "2.12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Itching (Pruritus):BL",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "spread": "1.42"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.6",
+                      "spread": "0.93"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Itching (Pruritus): change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.3",
+                      "spread": "0.67"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.1",
+                      "spread": "1.45"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Itching (Pruritus): change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.4",
+                      "spread": "0.77"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.3",
+                      "spread": "1.22"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Itching (Pruritus): change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1.0",
+                      "spread": "1.73"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Itching: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.1",
+                      "spread": "1.03"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.4",
+                      "spread": "1.75"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bone Pain: BL",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "spread": "1.35"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.9",
+                      "spread": "1.33"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bone Pain: change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.4",
+                      "spread": "1.01"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "1.56"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bone Pain: change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.2",
+                      "spread": "1.17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.8",
+                      "spread": "1.79"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bone Pain: change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.7",
+                      "spread": "1.15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bone Pain: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.1",
+                      "spread": "0.96"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.6",
+                      "spread": "1.50"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain under ribs on left side (PUROLS): BL",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.7",
+                      "spread": "1.18"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.4",
+                      "spread": "0.82"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PUROLS: change from BL @W12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.4",
+                      "spread": "1.01"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.1",
+                      "spread": "0.76"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PUROLS: change from BL @W24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "0.41"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.1",
+                      "spread": "1.17"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PUROLS: change from BL @W48",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "spread": "0.00"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "PUROLS: change from BL @ EOT",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.2",
+                      "spread": "0.68"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "1.00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Specific Subscale Scores (From Baseline) Using EQ-5D",
+          "description": "EQ-ED5 profiles were summarized at baseline and at each scheduled assessment for each of the 5 dimensions separately (Mobility, self-care, usual activities, pain discomfort, anxiety/depression) Only participants with baseline score and at least one non-missing post-baseline score during the treatment period were included. Percentages were based on all these evaluable participants.\n\nThe 5 scores for mobility, self-care, usual activities, pain/discomfort and anxiety/depression are all self-explanatory (eg \"I have no problems walking\" to \"I am unable to walk\"), except for the following overall health check, where 100 is the best of health, and 0 is the worst health.",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. Only the categories with non-zero counts are presented with these results. Only subjects with baseline score and at least one non-missing post-baseline score during the treatment period 1 were included. % is based on all these evaluable subjects.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From Baseline and assessed every 4 weeks until end of treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "25"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Mobility- Baseline: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility- Baseline: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility- Baseline: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility- Baseline: Extreme problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 4:No prob.",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 4: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 4: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 8: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 8: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 8: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 12: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 12: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 12: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 16: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 16: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 16: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 20: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 20: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 24: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 24: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 24: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 32: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 32: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 32: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 40: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 40: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 48: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - Week 48: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - EOT: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - EOT: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility - EOT: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility- 30 day safety FU: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mobility- 30 day safety FU: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Baseline: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "22"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Baseline: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 4: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 4: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 4: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 8: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 8: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 12: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "19"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 12: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 12: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 16: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 16: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 20: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 24: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 24: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 32: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 32: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 40: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 40: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - Week 48: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - EOT: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - EOT: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Self-care - 30 day Safety FU: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities -Baseline: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities -Baseline: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Baseline: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 4: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 4: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 4: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 4: Severe problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 8: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 8: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 8: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 12: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 12: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 12: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 16: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 16: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 20: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 20: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 24: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 24: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 32: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 32: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 40: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 40: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - Week 48: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - EOT: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities -EOT: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - 30 day Safety FU: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usual activities - 30 say Safety FU: Slight probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Baseline: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Baseline: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Baseline: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 4: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 4: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 4: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 8: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 8: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 8: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 12: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 12: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 12: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - Week 16: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK16: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK16: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK20: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK20: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK24: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK24: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK32: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK32: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK40: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK40: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - WK48: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - EOT: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - EOT: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - EOT: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - 30 day Safety FU: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - 30 day safety FU: Slight probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain/Discomfort - 30 day Safety FU: Moderate probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - Baseline: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - Baseline: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - Baseline: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK4: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK4: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK4: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK8: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK8: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK8: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK12: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK12: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression -WK12: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK16: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK16: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK16: Moderate problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression -WK20: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK20: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK24: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK24: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK32: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK32: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK40: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK40: Slight problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - WK48: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - EOT: No problem",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - EOT: Slight probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - EOT: Moderate probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression - 30 day Safety FU: No probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression-30 day Safety FU: Slight probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anxiety/Depression-30 day Safety FU: Severe probs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Survival",
+          "description": "To evaluate the effect of ruxolitinib on overall survival",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Time from randomization to date of death due to any cause (estimated to be assessed up to 48 months).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Plasma Ruxolitinib Concentrations",
+          "description": "Characterize pharmacokinetics (PK)by utilizing a population PK approach.",
+          "populationDescription": "The Pharmacokinetics (PK) Analysis Set (PAS) consisted of all patients set who have received at least one dose of ruxolitinib and provided evaluable PK data. The PK analysis was never done as the study terminated early.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Week 12, Wk 48",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Progression Free Survival (PFS-2)",
+          "description": "PFS-2 assessed by 25% increase over new baseline of PFS-1 in any of the following: ● Progressive splenomegaly ● 25 % increase in MF-7 score with absolute score ≥ 30",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From date of randomization until second disease progression or death, whichever comes first (estimated to be assessed up to 72 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Quality-adjusted Life Years From Baseline",
+          "description": "EQ-5D-5L (EuroQol-5D-5L, is a standardized instrument for measuring health outcomes, is consists of a descriptive system and a visual analogue scale - scores can be summarized into a single index score that provides a simple measure of health for clinical and economic appraisal ) The EQ-5D-5L health states will be converted into index values (utilities) from which the QALY (Quality - adjusted life years) will be calculated. QALY will be summarized descriptively by treatment arm.",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Change from Baseline compared with scheduled study visits at the following intervals every 4 weeks up to week 24, every 8 weeks up to Week 48, every 12 weeks past Wk 48 until End of treatment and 30 day follow up visit",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to First Progressive Splenomegaly (TTPS)",
+          "description": "Time to first progressive splenomegaly as determined by spleen volume (by Magnetic Resonance Imaging (MRI)/Computed Tomography (CT).",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From randomization until earliest time to progressive splenomegaly (estimated to be assessed up to 48 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to First Symptomatic Progression (TTSP)",
+          "description": "Time to first symptomatic progression as determined by Myelofibrosis 7 Item Symptom Scale (MF-7)",
+          "populationDescription": "The Full Analysis Set (FAS) included all subjects who were randomized to a study treatment. This endpoint was not analyzed as study was terminated and it was specified in the statistical analysis plan (SAP) that any time to event endpoint would not be derived.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From randomization until symptomatic progression (MF-7)(estimated to be assessed up to 48 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ruxolitinib (INC424)",
+              "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day"
+            },
+            {
+              "id": "OG001",
+              "title": "Ruxolitinib Placebo",
+              "description": "Two tablets of 5mg placebo were administered orally twice per day"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Adverse events and serious adverse events were collected for the maximum actual duration of treatment exposure and follow up for a participant per the protocol for approximately up to approx. 55.1 weeks.",
+      "description": "One subject in the ruxolitinib arm was not treated with the study drug due to subject or guardian's decision post randomization. This subject is included in the FAS but not in the Safety set.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Ruxolitinib (INC424)",
+          "description": "Two tablets of ruxolitinib 5 mg were administered orally twice per day",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 17,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Ruxolitinib Placebo",
+          "description": "Two tablets of 5mg placebo were administered orally twice per day",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 24,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 11,
+          "otherNumAtRisk": 24
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Tendon rupture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Gastric cancer",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Pneumonitis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 24
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 6,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Thrombocytopenia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Night sweats",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Pruritus",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 24
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA (20.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 24
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "The terms and conditions of Novartis' agreements with its investigators may vary. However, Novartis does not prohibit any investigator from publishing. Any publications from a single-site are postponed until the publication of pooled data (i.e.,data from all sites) in clinical trial or disclosure of trial results in their entirety."
+      },
+      "pointOfContact": {
+        "title": "Study Director",
+        "organization": "Novartis Pharmaceuticals",
+        "email": "novartis.email@novartis.com",
+        "phone": "862-778-8300"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2015-09-29",
+          "uploadDate": "2018-10-23T14:33",
+          "filename": "Prot_000.pdf",
+          "size": 3584608
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2017-07-25",
+          "uploadDate": "2018-10-23T14:33",
+          "filename": "SAP_001.pdf",
+          "size": 559726
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Finland",
+        "Thailand"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055728",
+          "term": "Primary Myelofibrosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009196",
+          "term": "Myeloproliferative Disorders"
+        },
+        {
+          "id": "D001855",
+          "term": "Bone Marrow Diseases"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C540383",
+          "term": "ruxolitinib"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

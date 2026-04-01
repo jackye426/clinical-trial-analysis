@@ -1,0 +1,250 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04153955",
+      "orgStudyIdInfo": {
+        "id": "H00018239"
+      },
+      "organization": {
+        "fullName": "University of Massachusetts, Worcester",
+        "class": "OTHER"
+      },
+      "briefTitle": "Earlier Mobilization Post Acute Thrombectomy",
+      "officialTitle": "Earlier Mobilization Post Acute Thrombectomy",
+      "acronym": "EMPATHY-II"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-10",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Study never started/initiated.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-08",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2024-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2019-10-21",
+      "studyFirstSubmitQcDate": "2019-11-04",
+      "studyFirstPostDateStruct": {
+        "date": "2019-11-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR_INVESTIGATOR",
+        "investigatorFullName": "Brian Silver",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "University of Massachusetts, Worcester"
+      },
+      "leadSponsor": {
+        "name": "Brian Silver",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase III trial trying to determine whether 12-hour bed rest following thrombectomy for ischemic stroke is non-inferior to 24-hour bed rest by measure of outcomes on the modified Rankin Scale (mRS) at 90 days post bed rest."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stroke",
+        "Stroke, Acute",
+        "Stroke, Ischemic"
+      ],
+      "keywords": [
+        "Mobilization",
+        "Thrombectomy",
+        "Ischemia",
+        "Cerebrovascular Disorders",
+        "Brain Diseases",
+        "Recovery"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Assessors blind to the subject's treatment/arm will do the evaluations at 90 days",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "12-Hour Bed Rest",
+          "type": "EXPERIMENTAL",
+          "description": "Subjects will be mobilized 12 hours after undergoing thrombectomy per usual care",
+          "interventionNames": [
+            "Behavioral: Mobilization"
+          ]
+        },
+        {
+          "label": "24-Hour Bed Rest",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Subjects will be mobilized 24 hours after undergoing thrombectomy per usual care",
+          "interventionNames": [
+            "Behavioral: Mobilization"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Mobilization",
+          "description": "Any movement out of bed",
+          "armGroupLabels": [
+            "12-Hour Bed Rest",
+            "24-Hour Bed Rest"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "90 Day Modified Rankin Scale (mRS) score",
+          "description": "Proportion of patients with a modified Rankin Scale score (min 0, max 5 with 0 being the best outcome) of 0-2 at 90 days",
+          "timeFrame": "90 days post bed rest"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Pneumonia",
+          "description": "Determine whether rates of pneumonia are at least similar in the two arms. Rates will be measured as percentages of the entire population at risk.",
+          "timeFrame": "Duration of hospitalization stay, average 5 days"
+        },
+        {
+          "measure": "Venous Thromboembolism",
+          "description": "Determine whether rates of Venous Thromboembolism (VTE) are at least similar in the two arms. Rates will be measured as percentages of the entire population at risk.",
+          "timeFrame": "Duration of hospitalization stay, average 5 days"
+        },
+        {
+          "measure": "Neurological Worsening",
+          "description": "Determine whether rates of neurological worsening are at least similar in the two arms. Rates will be measured as percentages of the entire population at risk.",
+          "timeFrame": "Duration of hospitalization stay, average 5 days"
+        },
+        {
+          "measure": "Readmission",
+          "description": "Determine whether rates of readmission are at least similar in the two arms.",
+          "timeFrame": "90 days post bed rest"
+        },
+        {
+          "measure": "Length of Stay",
+          "description": "Determine whether length of hospital stay are at least similar in the two arms. This will be measured in days.",
+          "timeFrame": "Duration of hospitalization stay, average 5 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years or older\n* Received thrombectomy (may have also received intravenous tPA) for a diagnosis of acute ischemic stroke\n* TICI 2b/2c/3 score following thromectomy\n* Patient and/or Legally Authorized Representative provide consent\n\nExclusion Criteria:\n\n* TICI 0/1/2a score following thrombectomy\n* Venous thromboembolism present at symptom onset\n* Pneumonia present at symptom onset\n* STEMI at symptom onset\n* Positive troponins at symptom onset according to local values\n* Bone fracture at symptom onset\n* Intubation anticipated or occurred\n* Symptomatic intracranial hemorrhage (defined as increase in NIHSS by 4 points or more accompanied by PH2 hemorrhage on imaging) at the time of screening.\n* Pre-screening systolic blood pressure \\< 110 mmHg\n* Resting pulse oximetry \\< 92% (with or without supplemental oxygen)\n* Neurological worsening (defined as NIHSS increase of 4 points compared to initial score) prior to screening.\n* Baseline modified Rankin Scale score \\> 2\n* Known Pregnancy\n* Patient not anticipated to survive 3 months\n* Patient not anticipated to follow-up at 3 months",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Brian Silver, MD",
+          "affiliation": "UMass Medical School",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        },
+        {
+          "id": "D000083242",
+          "term": "Ischemic Stroke"
+        },
+        {
+          "id": "D007511",
+          "term": "Ischemia"
+        },
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

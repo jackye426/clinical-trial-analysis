@@ -1,0 +1,296 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04563234",
+      "orgStudyIdInfo": {
+        "id": "202007033"
+      },
+      "organization": {
+        "fullName": "Washington University School of Medicine",
+        "class": "OTHER"
+      },
+      "briefTitle": "Perioperative Cognitive Training in Thoracic Surgery",
+      "officialTitle": "Perioperative Cognitive Flexibility Training for the Prevention of Persistent Pain After Thoracic Surgery",
+      "acronym": "COFLEX-T"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-01",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Trial not funded.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-06-30",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2024-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-09-19",
+      "studyFirstSubmitQcDate": "2020-09-19",
+      "studyFirstPostDateStruct": {
+        "date": "2020-09-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-01-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-01-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Washington University School of Medicine",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "More than 30% of patients undergoing thoracic surgical procedures develop persistent post-surgical pain (PPSP), which results in impaired functioning, diminished quality of life, and increased risk of chronic opioid use. The proposed project aims to determine whether a prospective, randomized, controlled study of smartphone-based perioperative cognitive flexibility training will reduce the incidence of PPSP in high-risk individuals undergoing thoracic surgery."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pain, Postoperative",
+        "Cognitive Function Abnormal",
+        "Lung Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "maskingDescription": "All study team members will be blinded to the subject assignment to either intervention (cognitive flexibility training) or control groups (crossword puzzle training), except one coordinator who will monitor participant adherence with the cognitive flexibility training, and send prompts or contact participants to understand barriers to adherence.",
+          "whoMasked": [
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "COFLEX training",
+          "type": "EXPERIMENTAL",
+          "description": "Neurocognitive training, delivered via a mobile device app",
+          "interventionNames": [
+            "Behavioral: COFLEX neurocognitive training"
+          ]
+        },
+        {
+          "label": "Crossword group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Access to crossword puzzles via a mobile device app",
+          "interventionNames": [
+            "Behavioral: Crossword puzzles"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "COFLEX neurocognitive training",
+          "description": "The COFLEX training group will then be provided with the cognitive training module and participants will be required to complete a targeted 30-minute daily training until the day of surgery, and then after the surgery, for a total of 6 weeks.",
+          "armGroupLabels": [
+            "COFLEX training"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Crossword puzzles",
+          "description": "The control (crossword puzzles) group will be given a training module, where they can access crossword puzzles on the same platform, and can do puzzles whenever they desire over the 6-week time period.",
+          "armGroupLabels": [
+            "Crossword group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The presence of clinically meaningful persistent post-surgical pain 3 months after surgery",
+          "description": "Participants will be asked about pain at or around their surgical area (dichotomous yes/no answer), and rate the intensity of pain, if present, on 0-10 numerical rating scale, where 0=no pain, and 10=worst imaginable pain. The presence of PPSP will be compared between the intervention arm and the control arm",
+          "timeFrame": "3 months after surgery"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Brief Pain Inventory pain severity",
+          "description": "BPI (brief pain inventory) severity score will be compared between the study arms. BPI severity score ranges from 0 (least) to 10 (worst)",
+          "timeFrame": "1 and 3 months after surgery"
+        },
+        {
+          "measure": "Brief Pain Inventory pain interference",
+          "description": "BPI (brief pain inventory) interference score will be compared between the study arms. BPI interference score ranges from 0 (least) to 10 (worst)",
+          "timeFrame": "1 and 3 months after surgery"
+        },
+        {
+          "measure": "PROMIS Anxiety Score",
+          "description": "PROMIS® (Patient-Reported Outcomes Measurement Information System) is a set of person-centered measures that evaluates and monitors physical, mental, and social health. Each item on the measure is rated on a 5-point scale (1=never; 2=rarely; 3=sometimes; 4=often; and 5=always) with a range in score from 7 to 35 with higher scores indicating greater severity of anxiety. The score will be compared between the arms",
+          "timeFrame": "3 months after surgery"
+        },
+        {
+          "measure": "PROMIS Depression score",
+          "description": "PROMIS® (Patient-Reported Outcomes Measurement Information System) is a set of person-centered measures that evaluates and monitors physical, mental, and social health. Each item on the measure is rated on a 5-point scale (1=never; 2=rarely; 3=sometimes; 4=often; and 5=always) with a range in score from 7 to 35 with higher scores indicating greater severity of depression. The score will be compared between the arms.",
+          "timeFrame": "3 months after surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults age 18 to 75 undergoing thoracic surgery\n* Access to an active email account\n* Score \\<50th percentile on Color Word Matching Stroop Test (CWMST) normalized T-score\n\nExclusion Criteria:\n\n* Unable to complete cognitive testing\n* Color blindness assessed via self-report\n* Participants who do not speak or read English\n\nThe inclusion criteria for the observational cohort will be the same, with the exception of Score ≥50th percentile on Color Word Matching Stroop Test (CWMST) normalized T-score.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Simon Haroutounian, PhD",
+          "affiliation": "Washington University School of Medicine",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "16698416",
+          "type": "BACKGROUND",
+          "citation": "Kehlet H, Jensen TS, Woolf CJ. Persistent postsurgical pain: risk factors and prevention. Lancet. 2006 May 13;367(9522):1618-25. doi: 10.1016/S0140-6736(06)68700-X."
+        },
+        {
+          "pmid": "30586070",
+          "type": "BACKGROUND",
+          "citation": "Schug SA, Lavand'homme P, Barke A, Korwisi B, Rief W, Treede RD; IASP Taskforce for the Classification of Chronic Pain. The IASP classification of chronic pain for ICD-11: chronic postsurgical or posttraumatic pain. Pain. 2019 Jan;160(1):45-52. doi: 10.1097/j.pain.0000000000001413."
+        },
+        {
+          "pmid": "22395856",
+          "type": "BACKGROUND",
+          "citation": "Smith BH, Torrance N. Epidemiology of neuropathic pain and its impact on quality of life. Curr Pain Headache Rep. 2012 Jun;16(3):191-8. doi: 10.1007/s11916-012-0256-0."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Alvin J. Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine",
+          "url": "http://www.siteman.wustl.edu"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "United States"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010149",
+          "term": "Pain, Postoperative"
+        },
+        {
+          "id": "D003072",
+          "term": "Cognition Disorders"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011183",
+          "term": "Postoperative Complications"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D019965",
+          "term": "Neurocognitive Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

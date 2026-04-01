@@ -1,0 +1,337 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03928600",
+      "orgStudyIdInfo": {
+        "id": "CES 171-17"
+      },
+      "organization": {
+        "fullName": "Centro Hospitalar De São João, E.P.E.",
+        "class": "OTHER"
+      },
+      "briefTitle": "Labor Induction With a Combined Method (Pharmacologic and Mechanical): Randomized Controlled Trial",
+      "officialTitle": "Labor Induction With a Combined Method (Pharmacologic and Mechanical): Randomized Controlled Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-02-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-01-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-02-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-04",
+      "studyFirstSubmitQcDate": "2019-04-25",
+      "studyFirstPostDateStruct": {
+        "date": "2019-04-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-01-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-01-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Rita Polónia Valente",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Centro Hospitalar De São João, E.P.E."
+      },
+      "leadSponsor": {
+        "name": "Centro Hospitalar De São João, E.P.E.",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Labor induction is a common pregnancy procedure worldwide. Both mechanical and pharmacologic agents are used for induction of labor. These agents reduce the incidence of cesarean delivery in women undergoing induction.\n\nOpposite to old studies of cervical ripening, some recent studies have shown promise in reducing labor time and risk of cesarean delivery with combination methods. The effectiveness of this procedure is of major clinical importance and has a large impact in our quotidian practice.\n\nThe objective is to compare the effectiveness of a combined new method to current guidelines of our department",
+      "detailedDescription": "We designed a randomized trial that will compare two groups: misoprostol-cervical Foley simultaneously and the current department guidelines (misoprostol alone/dinoprostone alone).\n\nInclusion criteria: full-term (≥ 37 weeks of gestation), singleton, vertex-"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Labor, Induced",
+        "Cervical Ripening"
+      ],
+      "keywords": [
+        "induction of labor",
+        "cervical ripening",
+        "combined methods"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 140,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Combined method induction group",
+          "type": "EXPERIMENTAL",
+          "description": "* 25 micrograms misoprostol vaginal applied placed along with cervical Foley (team will repeat misoprostol application each 4 hours till 6 doses of misoprostol)\n* After 4 hours of last misoprostol initiate oxytocin.\n* Cervical Foley will be removed after 12h of placement or when fails out.",
+          "interventionNames": [
+            "Combination Product: Cervical Foley combined with Misoprostol"
+          ]
+        },
+        {
+          "label": "Current department guidelines group",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "* Following current department guidelines, as usual, with the method considered more suitable.\n* If they opted for vaginal misoprostol, team will insert 25micrograms, repeat application 4/4h, until 150micrograms, after last misoprostol, wait 4 hours before initiating oxytocin.\n* If option is vaginal dinoprostone the insert of 10mg is removed after 24h in place.",
+          "interventionNames": [
+            "Drug: Dinoprostone 10mg insert OR",
+            "Drug: Misoprostol"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "COMBINATION_PRODUCT",
+          "name": "Cervical Foley combined with Misoprostol",
+          "description": "Placement of cervical Foley catheter along with application of vaginal misoprostol 25ug that will be repeated 4/4h until 150ug",
+          "armGroupLabels": [
+            "Combined method induction group"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Dinoprostone 10mg insert OR",
+          "description": "Application for 24h of Dinoprostone 10mg insert",
+          "armGroupLabels": [
+            "Current department guidelines group"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Misoprostol",
+          "description": "Application of vaginal misoprostol 25ug 4/4h until 150ug",
+          "armGroupLabels": [
+            "Current department guidelines group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time to delivery",
+          "description": "Time to delivery",
+          "timeFrame": "3 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "cesarean delivery rate",
+          "description": "cesarean delivery rate",
+          "timeFrame": "3 days"
+        },
+        {
+          "measure": "time to active labor",
+          "description": "defined as dilation of 6 cm or greater",
+          "timeFrame": "3 days"
+        },
+        {
+          "measure": "rate of delivery within 12 hours",
+          "description": "rate of delivery within 12 hours",
+          "timeFrame": "12 hours"
+        },
+        {
+          "measure": "rate of delivery within 24 hours",
+          "description": "rate of delivery within 24 hours",
+          "timeFrame": "24 hours"
+        },
+        {
+          "measure": "mean of maternal length of stay",
+          "description": "induction to discharge",
+          "timeFrame": "average 3 days"
+        },
+        {
+          "measure": "indication for cesarean delivery",
+          "description": "indication for cesarean delivery",
+          "timeFrame": "3 days"
+        },
+        {
+          "measure": "composite maternal morbidity outcome",
+          "description": "third- or fourth-degree perineal laceration, blood transfusion, chorioamnionitis, endometritis, wound infection, venous thromboembolism, hysterectomy, intensive care unit admission or death.",
+          "timeFrame": "6 weeks"
+        },
+        {
+          "measure": "composite of neonatal morbidities",
+          "description": "SDR, neonatal sepsis, blood transfusion, encephalopathy hypoxic-ischemic, intraventricular hemorrhage of grade III/IV",
+          "timeFrame": "30 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* full-term (≥ 37 weeks of gestation)\n* singleton\n* vertex-presenting gestations\n* with no contraindication to vaginal delivery\n* intact membranes\n* Bishop score \\< 7 and cervical dilation ≤2 cm\n\nExclusion Criteria:\n\n* contraindication for misoprostol\n* history of previous caesarean\n* rupture of membranes,\n* fetal or maternal morbidities (fetal major abnormalities, FIGO definition of pathological CTG, HELLP syndrome, preeclampsia or hypertension with severe features, fetal growth restriction)",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Rita P Valente, MD",
+          "affiliation": "Centro Hospitalar São João, Porto",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Centro Hospitalar São João",
+          "city": "Porto",
+          "zip": "4100",
+          "country": "Portugal",
+          "geoPoint": {
+            "lat": 41.1485,
+            "lon": -8.61097
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Study Protocol, Informed Consent Form, Statistical Analysis Plan",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF"
+      ],
+      "timeFrame": "no ending",
+      "accessCriteria": "Researchers who provide a methodologically sound proposal."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016595",
+          "term": "Misoprostol"
+        },
+        {
+          "id": "D015232",
+          "term": "Dinoprostone"
+        },
+        {
+          "id": "D016254",
+          "term": "Mutagenesis, Insertional"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011459",
+          "term": "Prostaglandins E, Synthetic"
+        },
+        {
+          "id": "D011465",
+          "term": "Prostaglandins, Synthetic"
+        },
+        {
+          "id": "D011453",
+          "term": "Prostaglandins"
+        },
+        {
+          "id": "D015777",
+          "term": "Eicosanoids"
+        },
+        {
+          "id": "D005231",
+          "term": "Fatty Acids, Unsaturated"
+        },
+        {
+          "id": "D005227",
+          "term": "Fatty Acids"
+        },
+        {
+          "id": "D008055",
+          "term": "Lipids"
+        },
+        {
+          "id": "D012898",
+          "term": "Autacoids"
+        },
+        {
+          "id": "D018836",
+          "term": "Inflammation Mediators"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        },
+        {
+          "id": "D011458",
+          "term": "Prostaglandins E"
+        },
+        {
+          "id": "D015202",
+          "term": "Protein Engineering"
+        },
+        {
+          "id": "D005818",
+          "term": "Genetic Engineering"
+        },
+        {
+          "id": "D005821",
+          "term": "Genetic Techniques"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D009154",
+          "term": "Mutation"
+        },
+        {
+          "id": "D014644",
+          "term": "Genetic Variation"
+        },
+        {
+          "id": "D055614",
+          "term": "Genetic Phenomena"
+        },
+        {
+          "id": "D016296",
+          "term": "Mutagenesis"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

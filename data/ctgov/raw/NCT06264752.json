@@ -1,0 +1,375 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06264752",
+      "orgStudyIdInfo": {
+        "id": "STUDY20120008"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "R01DK121730",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/R01DK121730"
+        }
+      ],
+      "organization": {
+        "fullName": "University of Pittsburgh",
+        "class": "OTHER"
+      },
+      "briefTitle": "Multi-hospital Electronic Decision Support for Drug-associated Acute Kidney Injury",
+      "officialTitle": "Multi-hospital Electronic Decision Support for Drug-associated Acute Kidney Injury (MEnD-AKI)",
+      "acronym": "MEnD-AKI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-02-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-07-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-07-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-02-08",
+      "studyFirstSubmitQcDate": "2024-02-15",
+      "studyFirstPostDateStruct": {
+        "date": "2024-02-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Sandra Kane-Gill, PharmD, MSc, FCCP, FCCM",
+        "investigatorTitle": "Professor of Pharmacy, Department of Pharmacy and Therapeutics",
+        "investigatorAffiliation": "University of Pittsburgh"
+      },
+      "leadSponsor": {
+        "name": "University of Pittsburgh",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "University of Florida",
+          "class": "OTHER"
+        },
+        {
+          "name": "University of Pittsburgh Medical Center",
+          "class": "OTHER"
+        },
+        {
+          "name": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a randomized controlled trial at eight hospitals within the University of Pittsburgh Medical Center-UPMC system. The project will assess the efficacy of a clinical surveillance system augmented with near real-time predictive analytics to support a pharmacist-led intervention delivered to attending physicians (primary service) to reduce the progression and complications of drug-associated acute kidney injury (D-AKI) in hospitalized (non-ICU) adults.",
+      "detailedDescription": "Researchers will randomize 38 hospital service clusters to receive either: 1) a Cerner electronic medical record (EMR)-based AKI passive alert which is standard of care at UPMC: this alert provides decision support within the EMR for the diagnosis and basic staging of AKI but without specific recommendations for management (Usual Care Arm); or 2) protocolized stage-based intervention delivered to the physician by a pharmacist for consideration and approval. The intervention uses an automated alerting system to identify patients: 1) receiving a high-risk drug or drug combination associated with D-AKI and at low-risk for progression to either stage 2 AKI or stage 3 AKI per KDIGO criteria (Level A) and 2) patients without AKI or stage 1 AKI receiving a high-risk drug or drug combination associated with D-AKI and at high risk for progression to either stage 2 AKI or stage 3 AKI per KDIGO criteria, and patients with AKI stage 2 or stage 3 receiving a high-risk drug or drug combination associated with D-AKI or a medication that requires renal dose adjustment (Level B). This patient specific risk-profile will be coupled with recommendations for medication management and delivered to the physician by a pharmacist for consideration and approval. Additionally, the investigators will assess cost-effectiveness and physicians' perception of the pharmacist-led service.\n\nThe primary outcome is Major Adverse Kidney Events within 30 days of randomization (MAKE30), defined as defined as a composite of death, new kidney replacement therapy, or final serum creatinine ≥150% of reference at the earliest of hospital discharge or 30 days from study enrollment, whichever occurs first. Key secondary outcomes include: progression of AKI from time of Level B intervention (first alert generated) to hospital discharge, AKI intensity (duration of AKI by all stages, duration of AKI stage 2, and duration of AKI stage 3), and nephrotoxic burden."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Kidney Injury"
+      ],
+      "keywords": [
+        "acute kidney injury",
+        "drug-associated acute kidney injury",
+        "adverse drug event",
+        "pharmacist"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "This is a prospective, randomized, interventional controlled trial at eight hospitals within the UPMC health-system. Researchers will randomize 38 hospital service clusters to receive either: 1) a Cerner electronic medical record (EMR)-based AKI passive alert which is standard of care at UPMC: this alert provides decision support within the EMR for the diagnosis and basic staging of AKI but without specific recommendations for management (Usual Care Arm); or 2) protocolized stage-based intervention delivered to the physician by a pharmacist for consideration and approval. Hospital service clusters will be allocated 1:1 to the intervention or usual care with a web-based system to maintain concealment using a randomized block design.",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Statisticians performing the analysis will be blinded to the treatment allocation.\n\nThe investigators will randomize clusters to intervention and control within strata defined hospitals to adjust for inherent subgroup differences. The allocation sequence list will be maintained by the data management team (DMT) using a secure web-based system where assignments will be maintained and accessed by the CDSS. Pharmacists will only receive alerts for patients of physicians randomized to the intervention.",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 698,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Protocolized stage-based intervention",
+          "type": "EXPERIMENTAL",
+          "description": "The intervention uses an automated alerting system to identify patients: 1) receiving a high-risk drug or drug combination associated with AKI and at low-risk for progression to either stage 2 AKI or stage 3 AKI (Level A) and 2) patients without AKI or stage 1 AKI receiving a high-risk drug or drug combination associated with AKI and at high risk for progression to either stage 2 AKI or stage 3 AKI, and patients with AKI stage 2 or stage 3 receiving a high-risk drug or drug combination associated with AKI or a medication that requires renal dose adjustment (Level B). This patient specific risk-profile will be coupled with recommendations for medication management and delivered to the physician by a pharmacist for consideration and approval.",
+          "interventionNames": [
+            "Other: Level A",
+            "Other: Level B"
+          ]
+        },
+        {
+          "label": "Usual Care",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "A Cerner EMR-based AKI passive alert which is standard of care at UPMC.",
+          "interventionNames": [
+            "Other: Passive Alert"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Level A",
+          "description": "Pharmacy personnel will generate a general recommendation based on the AKI KDIGO management guidelines to the physician.",
+          "armGroupLabels": [
+            "Protocolized stage-based intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Level B",
+          "description": "The pharmacist will make nephrotoxic/renally eliminated medication management recommendations to the attending physician (or designee). Recommendations may include stopping or changing a drug, changing dose or schedule, ordering laboratory tests, taking no action, or other. The pharmacist will record details of the interaction with the physician and whether recommendations were accepted.",
+          "armGroupLabels": [
+            "Protocolized stage-based intervention"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Passive Alert",
+          "description": "Passive Cerner alert provides decision support within the EMR for the diagnosis and basic staging of AKI but without specific recommendations for management.",
+          "armGroupLabels": [
+            "Usual Care"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Major Adverse Kidney Events within 30 days of randomization (MAKE30)",
+          "description": "Composite of death, new kidney replacement therapy, or final serum creatinine greater than or equal to 150 percent of reference at the earliest of hospital discharge or 30 days from study enrollment, whichever occurs first.",
+          "timeFrame": "up to 30 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression of AKI from time of Level B intervention (first alert generated) to hospital discharge",
+          "description": "Percentage of high-risk patients without AKI at the time of a first level B alert who subsequently progress to maximum AKI severity stages 1, 2, or 3 before hospital discharge or 30 days, whichever comes first.\n\nPercentage of high-risk patients diagnosed with stage-1 AKI at the time of a level B alert who subsequently progress to maximum severity stages 2 or 3 AKI before hospital discharge or 30 days, whichever comes first.\n\nPercentage of high-risk patients diagnosed with stage-2 AKI at the time of a level B alert who subsequently progress to maximum severity stage 3 AKI before hospital discharge or 30 days, whichever comes first.",
+          "timeFrame": "up to 30 days"
+        },
+        {
+          "measure": "AKI Intensity: Duration of AKI for all stages; Duration of AKI Stage 2; Duration of AKI stage 3",
+          "description": "AKI intensity rate (per 100 exposed patient-days) calculated as:\n\nnumber of days patients have AKI/ total number of AKI exposed patient-days standardized per 100 exposed days",
+          "timeFrame": "up to 30 days"
+        },
+        {
+          "measure": "Nephrotoxic burden",
+          "description": "Drug.days\\* in both study arms for those drugs considered possible/probable, probable and definitely related to AKI in adult, non-ICU patients.\n\n\\*Drug.days calculation: each drug and each day of therapy increases the burden by 1 drug.day.",
+          "timeFrame": "up to 30 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPhysician-subject Inclusion\n\n* Physicians employed at UPMC hospital systems\n* Attending physicians of record who care for patients across multiple units outside ICU/ED\n* Physician cares for 1 or more patient receiving a system alert identifying high-risk for AKI\n\nPatient-subject Inclusion\n\n* System alert identifying risk for AKI\n* Patient has attending physician who is participating in the randomized clusters\n* After initial patient inclusion, an individual patient will not be eligible for re-inclusion until after 90 days. Re-inclusion will only be allowed if a separate hospital admission/encounter occurs and only starting on day 91\n\nExclusion Criteria:\n\nPhysician-subject Exclusion\n\n* Physicians of record who only care for ICU or ED patients\n* Physicians who primarily provide care for transplant (heart, kidney, liver, etc.) patients\n* Physicians who primarily provide consult services only (dermatology, rehabilitation, etc.)\n\nPatient-subject Exclusion\n\n• Patients with end stage renal disease on admission, baseline eGFR \\<15, comfort measures only, or died before the intervention could be delivered",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sandra L Kane-Gill, PharmD, MS",
+          "affiliation": "University of Pittsburgh",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Azra Bihorac, MD, MS",
+          "affiliation": "University of Florida",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "UPMC Altoona",
+          "city": "Altoona",
+          "state": "Pennsylvania",
+          "zip": "16601",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.51868,
+            "lon": -78.39474
+          }
+        },
+        {
+          "facility": "UPMC Horizon",
+          "city": "Farrell",
+          "state": "Pennsylvania",
+          "zip": "16121",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.21228,
+            "lon": -80.49674
+          }
+        },
+        {
+          "facility": "UPMC McKeesport",
+          "city": "McKeesport",
+          "state": "Pennsylvania",
+          "zip": "15132",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.34785,
+            "lon": -79.86422
+          }
+        },
+        {
+          "facility": "UPMC Jameson",
+          "city": "New Castle",
+          "state": "Pennsylvania",
+          "zip": "16105",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.00367,
+            "lon": -80.34701
+          }
+        },
+        {
+          "facility": "UPMC Magee",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15213",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "UPMC Presbyterian/Montefiore",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15213",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "UPMC Shadyside",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "UPMC Williamsport",
+          "city": "Williamsport",
+          "state": "Pennsylvania",
+          "zip": "17701",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.24119,
+            "lon": -77.00108
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40850370",
+          "type": "DERIVED",
+          "citation": "Stottlemyer BA, Kellum JA, Bihorac A, Ozrazgat-Baslanti T, Murugan R, Chang CH, Amatullah N, Tran TL, Lukan CJ, Elder MM, Adiyeke E, Ren Y, Ricketts D, Emanuele B, Rashidi P, Kane-Gill SL. Multi-hospital electronic decision support for drug-associated acute kidney injury (MEnD-AKI): Study protocol for a randomized clinical trial. Contemp Clin Trials. 2025 Oct;157:108055. doi: 10.1016/j.cct.2025.108055. Epub 2025 Aug 22."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D058186",
+          "term": "Acute Kidney Injury"
+        },
+        {
+          "id": "D064420",
+          "term": "Drug-Related Side Effects and Adverse Reactions"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D051437",
+          "term": "Renal Insufficiency"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

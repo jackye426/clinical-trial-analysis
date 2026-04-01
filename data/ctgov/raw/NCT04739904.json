@@ -1,0 +1,417 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04739904",
+      "orgStudyIdInfo": {
+        "id": "PreAlti"
+      },
+      "organization": {
+        "fullName": "Jozef Stefan Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Hypoxia Intolerance in Preterm Individuals",
+      "officialTitle": "Mechanisms of Hypoxia (in)Tolerance in Prematurely Born Individuals",
+      "acronym": "PreAlti"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-08",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-04-30",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-03-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-03-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-22",
+      "studyFirstSubmitQcDate": "2021-02-01",
+      "studyFirstPostDateStruct": {
+        "date": "2021-02-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-08-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Tadej Debevec",
+        "investigatorTitle": "Dr.",
+        "investigatorAffiliation": "Jozef Stefan Institute"
+      },
+      "leadSponsor": {
+        "name": "Jozef Stefan Institute",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "University of Lausanne",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Reduced Hypoxic Ventilatory Response (HVR) and systemic O2 saturation subsequently leading to blunted aerobic capacity as well as decreased overall physical and cognitive performance are the main physiological challenges faced by prematurely born individuals in hypobaric hypoxia (i.e. during high altitude sojourn). While these phenomena have been described previously, the underlying mechanisms are currently unresolved. Given that the reduction in altitude-performance and its underlying mechanisms are not well understood, it is currently impossible to give evidence-based recommendation for altitude sojourns in this cohort. It is also of note, that even hypobaric hypoxia exposure during long-haul flights might be detrimental to well-being of pre-term born individuals.\n\nThe present project aims to comprehensively investigate physiological responses to altitude/hypoxia during rest and exercise in prematurely born, but otherwise healthy adults. Specifically, the investigators aim to elucidate the underlying mechanisms of the altered resting and exercise cardiovascular, respiratory, cerebral and hematological responses to hypoxia in prematurely born individuals. The obtained results from this cohort will be compared to the data from a control groups consisting of healthy, age and aerobic capacity-matched individuals born at full-term. While acute hypoxic effects will be the focus of the project's first phase, the researchers will test the effect of prolonged terrestrial (real) or simulated (normobaric hypoxia) altitude exposures in the second part. This phase will, in addition to the insight into the prolonged altitude acclimatization modulation in prematurely born individuals, also enable the potential differences between the effects of normobaric (simulated) and hypobaric (terrestrial) hypoxia in this cohort to be investigated."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Premature Birth",
+        "Hypoxia"
+      ],
+      "keywords": [
+        "Acclimatization",
+        "Altitude",
+        "Preterm birth",
+        "Cardiorespiratory",
+        "Cerebrovascular",
+        "Exercise"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 36,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Preterm born",
+          "description": "Premature born but otherwise healthy adults exposed to normoxic, normobaric hypoxic and hypobaric hypoxic interventions.",
+          "interventionNames": [
+            "Other: Normoxia",
+            "Other: Normobaric hypoxia",
+            "Other: Hypobaric hypoxia"
+          ]
+        },
+        {
+          "label": "Full-term control",
+          "description": "Full-term born healthy adults exposed to normoxic, normobaric hypoxic and hypobaric hypoxic interventions.",
+          "interventionNames": [
+            "Other: Normoxia",
+            "Other: Normobaric hypoxia",
+            "Other: Hypobaric hypoxia"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Normoxia",
+          "description": "48 hours experimental protocol conducted at sea level",
+          "armGroupLabels": [
+            "Full-term control",
+            "Preterm born"
+          ],
+          "otherNames": [
+            "Normoxic condition",
+            "Sea level"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Normobaric hypoxia",
+          "description": "24 hours experimental protocol conducted in a normobaric hypoxic facility",
+          "armGroupLabels": [
+            "Full-term control",
+            "Preterm born"
+          ],
+          "otherNames": [
+            "Simulated altitude"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Hypobaric hypoxia",
+          "description": "72 hours experimental protocol conducted at terrestrial altitude",
+          "armGroupLabels": [
+            "Full-term control",
+            "Preterm born"
+          ],
+          "otherNames": [
+            "Terrestrial altitude"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cerebrovascular reactivity to carbon dioxide (CO2)",
+          "description": "Subjects will breath 4 min 3% CO2 and 4 min 6% CO2 separated by 4 min of breathing ambient air. Gas exchange, blood flow in the middle cerebral artery and peripheral oxygen saturation will be continuously recorded by metabolic cart, transcranial doppler, and finger pulse oximeter, respectively.",
+          "timeFrame": "48 hours after exposure to normoxia and hypobaric hypoxia, respectively."
+        },
+        {
+          "measure": "Cognitive function",
+          "description": "Cognitive function will be assessed by a computerized psychometric test battery previously used by our research group. These will assess working memory and visuo-motor coordination.",
+          "timeFrame": "24 hours after exposure to normoxia, hypobaric hypoxia, and normobaric hypoxia, respectively"
+        },
+        {
+          "measure": "Acute Mountain Sickness (AMS)",
+          "description": "AMS will be assessed by Lake Louise scale. AMS will be diagnosed if the Lake Louise score is 3 or higher.",
+          "timeFrame": "8 hours (prior to sleep) and 16 hours (upon waking) after exposure to hypobaric and normobaric hypoxia"
+        },
+        {
+          "measure": "Change in respiratory function",
+          "description": "Respiratory function will be assessed by spirometry.",
+          "timeFrame": "Immediately after exposure to hypobaric and normobaric hypoxia, relative to baseline."
+        },
+        {
+          "measure": "Lung comets",
+          "description": "Lung comets will be assessed by counting the number of B-lines present, which will be measured using Doppler ultrasound.",
+          "timeFrame": "Every day before and immediately after each exercise bout."
+        },
+        {
+          "measure": "Heart rate response to exercise",
+          "description": "Heart rate (HR, bpm) will be continuously monitored during different exercise bouts of variety intensities (moderate and heavy intensities will be used).",
+          "timeFrame": "Every day before exercise, during exercise and at the instant of volitional exhaustion."
+        },
+        {
+          "measure": "Respiratory response to exercise",
+          "description": "Oxygen consumption (VO2, L/min and mL/min/kg) will be continuously monitored during different exercise bouts of variety intensities (moderate and heavy intensities will be used).",
+          "timeFrame": "Every day before exercise, during exercise and at the instant of volitional exhaustion."
+        },
+        {
+          "measure": "Changes in muscular oxygenation during exercise",
+          "description": "Muscle oxygenation/deoxygenation will be continuously recorded during each exercise bout by Near Infra-Red Spectroscopy (NIRS) placed on the vastus lateralis. NIRS measure the quantity of oxygenated and deoxygenated haemoglobin and myoglobin (microM) in the investigated areas (vastus lateralis).",
+          "timeFrame": "Every day before exercise, during exercise and at the instant of volitional exhaustion."
+        },
+        {
+          "measure": "Changes in cerebral oxygenation during exercise",
+          "description": "Brain oxygenation/deoxygenation will be continuously recorded during each exercise bout by Near Infra-Red Spectroscopy (NIRS) placed at the frontal levels. NIRS measure the quantity of oxygenated and deoxygenated haemoglobin (microM) in the investigated areas (prefrontal cortex).",
+          "timeFrame": "Every day before exercise, during exercise and at the instant of volitional exhaustion."
+        },
+        {
+          "measure": "Changes in the rate of muscular oxygen consumption (mV̇O2)",
+          "description": "Muscle oxygen consumption will be assessed using a previously validated protocol. Briefly, a Near Infra-Red Spectroscopy (NIRS) optode will be placed on the vastus lateralis muscle. Before the protocol, an ischemic calibration will be performed to normalize the NIRS signals by inflating the blood pressure cuff to 250-300 mmHg for a maximum of 5 min. Resting mV̇O2 will be assessed from the decrease in muscle oxygenation which accompanies the arterial occlusion. Four resting measurements will be performed using 10 sec of arterial occlusion. Then, each subject will perform a voluntary knee extension exercise for 15 sec. To measure the recovery of oxygen consumption after exercise, subject will have a series of arterial occlusion as follows: 5 occlusions 5sec on-5sec off, 5 occlusions 5sec on-5sec off, and 8 occlusions 10 sec on-20 sec off.",
+          "timeFrame": "Before each exercise bouts."
+        },
+        {
+          "measure": "Acute change in sleep quality",
+          "description": "Polysomnography will be used to assess sleep quality. Measurements will include electroencephalography (EEG), electrooculography (EOG), chin and tibial surface electromyography (EMG), electrocardiography (ECG), nasal pressure (nasal pressure cannula), respiratory movements (chest and abdominal belts) as well as capillary oxygenated haemoglobin saturation measurement.",
+          "timeFrame": "On the first night in normoxia, normobaric hypoxia and hypobaric hypoxia."
+        },
+        {
+          "measure": "Change in sleep quality after prolonged exposure to hypobaric hypoxia",
+          "description": "Polysomnography will be used to assess sleep quality. Measurements will include electroencephalography (EEG), electrooculography (EOG), chin and tibial surface electromyography (EMG), electrocardiography (ECG), nasal pressure (nasal pressure cannula), respiratory movements (chest and abdominal belts) as well as capillary oxygenated haemoglobin saturation measurement.",
+          "timeFrame": "On the third night after exposure to terrestrial altitude."
+        },
+        {
+          "measure": "Changes in endothelial capacity to flow-mediated dilation (FMD)",
+          "description": "A pneumatic cuff is positioned distal to the ultrasound probe in order to avoid ischemia of the artery studied. Radial artery diameter is measured at rest, during inflation of the distal cuff to suprasystolic pressure (5 min) and for the 5 min following deflation. The subsequent decrease in local blood flow in response to ischemia causes a progressive decrease in the radial artery diameter until a plateau (L-FMC). Upon cuff deflation, the increased blood flow causes radial artery dilatation. L-FMC is calculated as the percentage decrease in arterial diameter in the last 30 s of cuff occlusion as compared with resting diameter. FMD is calculated as the maximum percentage increase in arterial diameter following cuff deflation.",
+          "timeFrame": "24 hours after exposure to normoxia and hypobaric hypoxia."
+        },
+        {
+          "measure": "Changes in orthostatic tolerance",
+          "description": "Orthostatic tolerance will be assessed by measuring heart rate variability. This will involve an app-validated 10-min protocol, which will use a chest-band to monitor heart rate changes from 5 minutes of supine position followed by 5 minutes of standing.",
+          "timeFrame": "At 6am on every trial day (upon waking)."
+        },
+        {
+          "measure": "Changes in oxidative stress markers in the blood",
+          "description": "Oxidative stress markers concentration will be measured on collected venous blood sample.",
+          "timeFrame": "Blood samples will be collected at 6am (upon waking)."
+        },
+        {
+          "measure": "Change in salivary cortisol concentration",
+          "description": "Cortisol concentration will be measured on collected saliva samples.",
+          "timeFrame": "Saliva samples will be collected at 6am (upon waking)."
+        },
+        {
+          "measure": "Change in hydration status",
+          "description": "Urine samples will be assessed using urine specific gravity.",
+          "timeFrame": "Urine samples will be collected at 6am (upon waking)."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in cerebral blood flow in the internal carotid artery",
+          "description": "Cerebral blood flow in the internal will be assessed every morning by doppler ultrasound.",
+          "timeFrame": "Cerebral blood flow will be measured at 10am."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* prematurely born (gestational age: ≤ 32 weeks; gestational weight ≤ 1500g)\n* full-term born\n* healthy individuals\n* male\n\nExclusion Criteria:\n\n* presence of any medical risk factors to exercise and/or exposure to altitude\n* presence of any medical condition that would make the protocol unreasonably hazardous for the patient\n* smokers\n* exposure to altitude above 1000m in the last 2 months",
+      "healthyVolunteers": true,
+      "sex": "MALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "30 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "Prematurely born adults involved in this study must fulfil the following characteristics at birth: gestational age ≤ 32 weeks and gestational weight ≤ 1500g.\n\nConversely, full-term adults involved in this study must fulfil the following characteristics at birth: gestational age of at least 38 weeks.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Jozef Stefan Institute",
+          "city": "Ljubljana",
+          "zip": "1000",
+          "country": "Slovenia",
+          "geoPoint": {
+            "lat": 46.05108,
+            "lon": 14.50513
+          }
+        },
+        {
+          "facility": "University of Ljubljana",
+          "city": "Ljubljana",
+          "zip": "1000",
+          "country": "Slovenia",
+          "geoPoint": {
+            "lat": 46.05108,
+            "lon": 14.50513
+          }
+        },
+        {
+          "facility": "Institute of Sport Sciences of the University of Lausanne",
+          "city": "Lausanne",
+          "state": "Canton of Vaud",
+          "zip": "1015",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "36459101",
+          "type": "DERIVED",
+          "citation": "Manferdelli G, Narang BJ, Bourdillon N, Debevec T, Millet GP. Physiological Responses to Exercise in Hypoxia in Preterm Adults: Convective and Diffusive Limitations in the O 2 Transport. Med Sci Sports Exerc. 2023 Mar 1;55(3):482-496. doi: 10.1249/MSS.0000000000003077. Epub 2022 Oct 26."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D047928",
+          "term": "Premature Birth"
+        },
+        {
+          "id": "D000860",
+          "term": "Hypoxia"
+        },
+        {
+          "id": "D009043",
+          "term": "Motor Activity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007752",
+          "term": "Obstetric Labor, Premature"
+        },
+        {
+          "id": "D007744",
+          "term": "Obstetric Labor Complications"
+        },
+        {
+          "id": "D011248",
+          "term": "Pregnancy Complications"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000080763",
+          "term": "Sea Level Rise"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009792",
+          "term": "Oceans and Seas"
+        },
+        {
+          "id": "D055593",
+          "term": "Geological Phenomena"
+        },
+        {
+          "id": "D055585",
+          "term": "Physical Phenomena"
+        },
+        {
+          "id": "D057231",
+          "term": "Climate Change"
+        },
+        {
+          "id": "D055907",
+          "term": "Climatic Processes"
+        },
+        {
+          "id": "D055669",
+          "term": "Ecological and Environmental Phenomena"
+        },
+        {
+          "id": "D001686",
+          "term": "Biological Phenomena"
+        },
+        {
+          "id": "D014872",
+          "term": "Water Movements"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

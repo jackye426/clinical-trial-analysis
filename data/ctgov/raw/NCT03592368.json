@@ -1,0 +1,1352 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03592368",
+      "orgStudyIdInfo": {
+        "id": "17-0464"
+      },
+      "organization": {
+        "fullName": "University of Colorado, Denver",
+        "class": "OTHER"
+      },
+      "briefTitle": "Hostile Interpretation Bias Training to Treat Irritability",
+      "officialTitle": "Neurocognitive Targets of Hostile Interpretation Bias Training to Treat Irritability"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-10-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-01-27",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-01-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-06-26",
+      "studyFirstSubmitQcDate": "2018-07-18",
+      "studyFirstPostDateStruct": {
+        "date": "2018-07-19",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-02-02",
+      "resultsFirstSubmitQcDate": "2024-03-27",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-04-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-03-27",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-04-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Colorado, Denver",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUnapprovedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Hostile interpretation bias may be a feature of severe, chronic irritability in children, one of the most common psychiatric symptoms of childhood. Interpretation bias training (IBT) is a computer-based training program that may reduce irritability in youths. This trial lays the groundwork for a test IBT on irritability.",
+      "detailedDescription": "This trial lays the foundation for a preliminary test of efficacy of IBT on irritability by establishing IBT's neurocognitive treatment targets: hostile interpretation bias and response in the neural threat-learning system.\n\nThe design is a single-blinded, randomized controlled trial of IBT on its targets. The study will have four arms, with 25 participants in each arm for all four conditions of training (active versus sham) and scanning (in MRI or out of MRI scanner). During IBT, participants judge as happy or angry facial expressions which are on a continuum between happy and angry. The point at which judgments shift from predominantly happy to angry on this continuum is the indifference point. During training feedback encourages no change in the indifference point or a change in the indifference point towards more happy judgments of ambiguous faces. A shift in indifference point towards more benign judgments is interpreted as a reduction in hostile interpretation.\n\nThe design will test whether active relative to sham IBT shifts the indifference point towards more benign judgments. Neural response to active versus sham IBT will be measured in half the sample."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Irritable Mood",
+        "Mood Disorders"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 97,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Active IBT, Out of MRI",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Interpretation bias training where participants learn more positive judgements of ambiguous facial expressions relative to their own baseline bias. This arm is completed in the clinic.",
+          "interventionNames": [
+            "Device: IBT"
+          ]
+        },
+        {
+          "label": "Sham IBT, Out of MRI",
+          "type": "SHAM_COMPARATOR",
+          "description": "Interpretation bias training where participants' baseline judgements of ambiguous facial expressions is reinforced. This arm is completed in the clinic.",
+          "interventionNames": [
+            "Device: IBT"
+          ]
+        },
+        {
+          "label": "Active IBT, In MRI",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Interpretation bias training where participants learn more positive judgements of ambiguous facial expressions relative to their own baseline judgments. This arm is completed in a magnetic resonance imaging machine.",
+          "interventionNames": [
+            "Device: IBT"
+          ]
+        },
+        {
+          "label": "Sham IBT, In MRI",
+          "type": "SHAM_COMPARATOR",
+          "description": "Interpretation bias training where participants' baseline judgements of ambiguous facial expressions is reinforced. This arm is completed in a magnetic resonance imaging machine.",
+          "interventionNames": [
+            "Device: IBT"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "IBT",
+          "description": "Interpretation bias training",
+          "armGroupLabels": [
+            "Active IBT, In MRI",
+            "Active IBT, Out of MRI",
+            "Sham IBT, In MRI",
+            "Sham IBT, Out of MRI"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in Interpretation Bias",
+          "description": "Interpretation bias is measured by the indifference point of happy-angry judgments of a continuum of 15 images of face emotion expression that are morphed between completely happy=1 to completely angry=15 facial expressions. Indifference point is represented on this scale of 1 to 15 faces. It represents the point on the face continuum where judgements change from predominantly happy to predominantly angry. Indifference points have a minimum value of 1 and a maximum value of 15, though are typically in the middle of the face-emotion continuum, e.g. 7. Lower indifference points represent a higher bias towards hostile (or angry) judgments. Change in interpretation bias is the difference between the post- and pre-training indifference points. This can range from -14 to 14, with positive numbers reflecting the degree to which the happy/angry decision bias is shifted towards more happy judgements. High positive numbers reflect a greater increase in happy judgments.",
+          "timeFrame": "Up to one day before and after the single 1 day training session of Interpretation bias training session."
+        },
+        {
+          "measure": "Neural Response in Threat Learning System.",
+          "description": "Amygdala functional connectivity to ventromedial prefrontal cortex is measured by covariance in fluctuations in blood oxygen-level dependent signal between these regions during functional magnetic resonance imaging (fMRI) during the course of training. The outcome measure is a count of these randomized participants for whom the fMRI measure is valid for the planned connectivity analysis. These participants completed the task in scanner with acceptable behavioral data and fMRI data. Quality control for fMRI included visual inspection of brain images for quality, coverage, and proper alignment across functional, anatomic and template images. The fMRI images passed analysis benchmarks of \\<20% censored volumes and \\<0.25 mm Euclidean distance average censored motion across the task. Censor thresholds are 0.3 mm Euclidean distance and 5% voxels with outlying intensity values.",
+          "timeFrame": "During the course of the 1 day single session of interpretation bias training session."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Learning Rate",
+          "description": "Learning rate as measured by a reinforcement learning computational model during IBT, please see the reference Stoddard et al., 2023, for model details. As in general reinforcement learning models, it is the proportion of prediction error that is applied to future expectations. In this trial, when a participant received feedback about a judgement they made of a face, the participant implicitly compares that feedback to their expectations about that face. The difference between the feedback and their expectations is called prediction error. The learning rate the proportion of this prediction error that is applied to future expectations across the learning session. In that way it represents learning. Learning rate is a continuous, unitless value. It ranges from 0, representing no learning, to 1, representing perfect learning. It is generally small. The learning rate reported here is its form estimated across face emotions (see Stoddard et al., 2023).",
+          "timeFrame": "During the course of the 1 day single interpretation bias training session."
+        },
+        {
+          "measure": "Irritability",
+          "description": "Irritability is the tendency towards anger and temper outburst as measured by the Affective Reactivity Index, a seven item scale. Each item has 3 response options which are coded as follows: \"not true\"=0, \"somewhat true\"=1, and \"certainly true\"=2. The first six items are summed to generate a total score that reflects the degree over irritability over the past week. The Affective Reactivity Index ranges from 0 to 12. Higher values reflect more irritability. What is reported here is the average post- minus pre-treatment score, by parent report. In these differences, negative values are in the unit of this scale and the absolute value represents the degree of irritability reduction.",
+          "timeFrame": "Within one week prior to Interpretation bias training and one week +/- 3 days after Interpretation bias training."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adolescents in mental health treatment, with at least:\n\n  1. mild, clinically significant irritability, and\n  2. typical intellectual functioning (IQ\\>80)\n\nExclusion Criteria:\n\n* Any of the following mental health diagnoses:\n\n  1. current post-traumatic stress\n  2. lifetime bipolar I or II disorder\n  3. lifetime cyclothymic disorder\n  4. lifetime psychotic disorder\n  5. lifetime autism spectrum disorder\n* Major medical problems, including head trauma.\n* MRI-specific safety exclusions for the MRI arms.\n* Clinical instability.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "13 Years",
+      "maximumAge": "17 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Joel Stoddard, MD",
+          "affiliation": "University of Colorado, Denver",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Colorado, School of Medicine",
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "26745832",
+          "type": "BACKGROUND",
+          "citation": "Stoddard J, Sharif-Askary B, Harkins EA, Frank HR, Brotman MA, Penton-Voak IS, Maoz K, Bar-Haim Y, Munafo M, Pine DS, Leibenluft E. An Open Pilot Study of Training Hostile Interpretation Bias to Treat Disruptive Mood Dysregulation Disorder. J Child Adolesc Psychopharmacol. 2016 Feb;26(1):49-57. doi: 10.1089/cap.2015.0100. Epub 2016 Jan 8."
+        },
+        {
+          "pmid": "34147585",
+          "type": "BACKGROUND",
+          "citation": "Haller SP, Stoddard J, Botz-Zapp C, Clayton M, MacGillivray C, Perhamus G, Stiles K, Kircanski K, Penton-Voak IS, Bar-Haim Y, Munafo M, Towbin KE, Brotman MA. A Randomized Controlled Trial of Computerized Interpretation Bias Training for Disruptive Mood Dysregulation Disorder: A Fast-Fail Study. J Am Acad Child Adolesc Psychiatry. 2022 Jan;61(1):37-45. doi: 10.1016/j.jaac.2021.05.022. Epub 2021 Jun 17."
+        },
+        {
+          "pmid": "37062362",
+          "type": "BACKGROUND",
+          "citation": "Stoddard J, Haller SP, Costa V, Brotman MA, Jones M. A Computational Model Reveals Learning Dynamics During Interpretation Bias Training With Clinical Applications. Biol Psychiatry Cogn Neurosci Neuroimaging. 2023 Oct;8(10):1033-1040. doi: 10.1016/j.bpsc.2023.03.013. Epub 2023 Apr 14."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "A commitment to data sharing and analytic code has been made. Specifics of the data sharing plan require further work due to the collection of protected health information."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Active IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "FG001",
+          "title": "Sham IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "FG002",
+          "title": "Active IBT, In MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "FG003",
+          "title": "Sham IBT, In MRI",
+          "description": "IBT: Interpretation bias training"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "29"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "26"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "20"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "22"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "28"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "20"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "21"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Per protocol, randomized but not exposed to intervention due to COVID policy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Per protocol, received intervention but with inadequate engagement for arm inclusion",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Active IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "BG001",
+          "title": "Sham IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "BG002",
+          "title": "Active IBT, In MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "BG003",
+          "title": "Sham IBT, In MRI",
+          "description": "IBT: Interpretation bias training"
+        },
+        {
+          "id": "BG004",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "28"
+            },
+            {
+              "groupId": "BG001",
+              "value": "24"
+            },
+            {
+              "groupId": "BG002",
+              "value": "20"
+            },
+            {
+              "groupId": "BG003",
+              "value": "21"
+            },
+            {
+              "groupId": "BG004",
+              "value": "93"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15.2",
+                      "spread": "1.31"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14.8",
+                      "spread": "1.45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15.2",
+                      "spread": "1.55"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "15.2",
+                      "spread": "1.27"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "15.1",
+                      "spread": "1.38"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "54"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "9"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "84"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "80"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "9"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "93"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Indifference Point",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "units on a morph continuum scale",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5.60",
+                      "spread": "1.40"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5.49",
+                      "spread": "1.13"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6.37",
+                      "spread": "6.50"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "5.29",
+                      "spread": "1.36"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "5.66",
+                      "spread": "1.31"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change in Interpretation Bias",
+          "description": "Interpretation bias is measured by the indifference point of happy-angry judgments of a continuum of 15 images of face emotion expression that are morphed between completely happy=1 to completely angry=15 facial expressions. Indifference point is represented on this scale of 1 to 15 faces. It represents the point on the face continuum where judgements change from predominantly happy to predominantly angry. Indifference points have a minimum value of 1 and a maximum value of 15, though are typically in the middle of the face-emotion continuum, e.g. 7. Lower indifference points represent a higher bias towards hostile (or angry) judgments. Change in interpretation bias is the difference between the post- and pre-training indifference points. This can range from -14 to 14, with positive numbers reflecting the degree to which the happy/angry decision bias is shifted towards more happy judgements. High positive numbers reflect a greater increase in happy judgments.",
+          "populationDescription": "Arms are collapsed across completing IBT in or out of the scanner.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Up to one day before and after the single 1 day training session of Interpretation bias training session.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active IBT",
+              "description": "IBT: Interpretation bias training"
+            },
+            {
+              "id": "OG001",
+              "title": "Sham IBT",
+              "description": "IBT: Interpretation bias training"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "48"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "45"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.53",
+                      "spread": "1.05"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.55",
+                      "spread": "1.14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.001",
+              "statisticalMethod": "t-test, 2 sided"
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Neural Response in Threat Learning System.",
+          "description": "Amygdala functional connectivity to ventromedial prefrontal cortex is measured by covariance in fluctuations in blood oxygen-level dependent signal between these regions during functional magnetic resonance imaging (fMRI) during the course of training. The outcome measure is a count of these randomized participants for whom the fMRI measure is valid for the planned connectivity analysis. These participants completed the task in scanner with acceptable behavioral data and fMRI data. Quality control for fMRI included visual inspection of brain images for quality, coverage, and proper alignment across functional, anatomic and template images. The fMRI images passed analysis benchmarks of \\<20% censored volumes and \\<0.25 mm Euclidean distance average censored motion across the task. Censor thresholds are 0.3 mm Euclidean distance and 5% voxels with outlying intensity values.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "During the course of the 1 day single session of interpretation bias training session.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active IBT, In MRI",
+              "description": "IBT: Interpretation bias training"
+            },
+            {
+              "id": "OG001",
+              "title": "Sham IBT, In MRI",
+              "description": "IBT: Interpretation bias training"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "22"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Learning Rate",
+          "description": "Learning rate as measured by a reinforcement learning computational model during IBT, please see the reference Stoddard et al., 2023, for model details. As in general reinforcement learning models, it is the proportion of prediction error that is applied to future expectations. In this trial, when a participant received feedback about a judgement they made of a face, the participant implicitly compares that feedback to their expectations about that face. The difference between the feedback and their expectations is called prediction error. The learning rate the proportion of this prediction error that is applied to future expectations across the learning session. In that way it represents learning. Learning rate is a continuous, unitless value. It ranges from 0, representing no learning, to 1, representing perfect learning. It is generally small. The learning rate reported here is its form estimated across face emotions (see Stoddard et al., 2023).",
+          "populationDescription": "Collapsed across the in and out of scanner groups.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Inter-Quartile Range",
+          "unitOfMeasure": "proportion of prediction error",
+          "timeFrame": "During the course of the 1 day single interpretation bias training session.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active IBT",
+              "description": "IBT: Interpretation bias training"
+            },
+            {
+              "id": "OG001",
+              "title": "Sham IBT",
+              "description": "IBT: Interpretation bias training"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "48"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "45"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.019",
+                      "lowerLimit": "0.0098",
+                      "upperLimit": "0.039"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.017",
+                      "lowerLimit": "0.0082",
+                      "upperLimit": "0.032"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.32",
+              "statisticalMethod": "Wilcoxon (Mann-Whitney)"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Irritability",
+          "description": "Irritability is the tendency towards anger and temper outburst as measured by the Affective Reactivity Index, a seven item scale. Each item has 3 response options which are coded as follows: \"not true\"=0, \"somewhat true\"=1, and \"certainly true\"=2. The first six items are summed to generate a total score that reflects the degree over irritability over the past week. The Affective Reactivity Index ranges from 0 to 12. Higher values reflect more irritability. What is reported here is the average post- minus pre-treatment score, by parent report. In these differences, negative values are in the unit of this scale and the absolute value represents the degree of irritability reduction.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Within one week prior to Interpretation bias training and one week +/- 3 days after Interpretation bias training.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Active IBT",
+              "description": "IBT: Interpretation bias training"
+            },
+            {
+              "id": "OG001",
+              "title": "Sham IBT",
+              "description": "IBT: Interpretation bias training"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "48"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "45"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.04",
+                      "spread": "2.07"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-1.44",
+                      "spread": "2.65"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.12",
+              "statisticalMethod": "t-test, 1 sided"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Adverse event data were collected between randomization and the intervention (up to one week) and through the follow up period following IBT (one week) after interpretation bias training.",
+      "description": "The definitions of adverse events do not differ from the clinicaltrials.gov definition. Adverse event information was collected on follow up query for any clinically significant change.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Active IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 29,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 29,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 29
+        },
+        {
+          "id": "EG001",
+          "title": "Sham IBT, Out of MRI",
+          "description": "IBT: Interpretation bias training",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 26,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 26,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 26
+        },
+        {
+          "id": "EG002",
+          "title": "Active IBT, In MRI",
+          "description": "IBT: Interpretation bias training",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 20,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 20,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 20
+        },
+        {
+          "id": "EG003",
+          "title": "Sham IBT, In MRI",
+          "description": "IBT: Interpretation bias training",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 22,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 22,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 22
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Suicidal Behavior",
+          "organSystem": "Psychiatric disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "Hospitalization for aborted suicide attempt following family argument. Occurred after randomization but prior to exposure to intervention.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 29
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 20
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 22
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Suicidal Ideation",
+          "organSystem": "Psychiatric disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "notes": "Expressed suicidal ideation in direct response to school stressor (with method and intent) but no plan or behavior. Emergency evaluation resulted in discharge to current outpatient care with no increase in level of care.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 29
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 20
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 22
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Joel Stoddard",
+        "organization": "University of Colorado, Anschutz Medical Campus",
+        "email": "joel.stoddard@cuanschutz.edu",
+        "phone": "(720) 777-5702"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2022-10-21",
+          "uploadDate": "2024-01-31T17:48",
+          "filename": "Prot_SAP_001.pdf",
+          "size": 450452
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2019-07-12",
+          "uploadDate": "2020-01-06T13:31",
+          "filename": "ICF_000.pdf",
+          "size": 373777
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-03-01",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019964",
+          "term": "Mood Disorders"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

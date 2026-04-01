@@ -1,0 +1,241 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05160402",
+      "orgStudyIdInfo": {
+        "id": "IGM-6268-001"
+      },
+      "organization": {
+        "fullName": "IGM Biosciences, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Evaluation of IGM-6268 in Healthy Volunteers",
+      "officialTitle": "A Phase 1 Study Evaluating the Safety, Tolerability, and Pharmacokinetics of Intranasal Plus Intraoral IGM-6268 in Healthy Volunteers"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-10",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Sponsor decision",
+      "startDateStruct": {
+        "date": "2021-12-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-08-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-11-24",
+      "studyFirstSubmitQcDate": "2021-12-15",
+      "studyFirstPostDateStruct": {
+        "date": "2021-12-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-10-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-10-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "IGM Biosciences, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 1, multi-center, randomized, double-blinded, placebo-controlled single (SAD) and multiple ascending (MAD) ascending dose study to assess the safety, tolerability, and pharmacokinetics (PK) of IGM-6268 administered intranasally and intraorally in healthy volunteers. IGM-6268 or placebo will be administered by intranasal + intraoral spray using a Teleflex Mucosal Atomization Device Nasal™ Intranasal Mucosal Atomization Device once (SAD), or once or twice each day for 5 days (MAD).",
+      "detailedDescription": "IGM-6268 is an engineered Immunoglobulin M (IgM) antibody that specifically targets the receptor binding domain (RBD) of the SARS-CoV-2 spike protein. This humanized pentameric IgM antibody has 10 binding sites to the spike protein and a J-chain to enable the formation of IgM pentamers.\n\nIGM-6268 is being developed as a treatment for or prophylaxis of symptoms associated with mild to moderate COVID-19. The primary mechanism of action of IGM-6268 is to block the binding of the SARS-CoV-2 RBD on the spike protein to human angiotensin converting enzyme 2 (hACE2), the cellular receptor for SARS-CoV-2. By blocking this binding, IGM 6268 neutralizes the infectivity of the virus."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy Volunteers"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Subjects will be randomized to receive intranasal and intraoral administration of IGM-6268 or placebo at the assigned doses. Cohorts will be enrolled sequentially.",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Cohorts 1-6 will receive IGM-6268 or placebo. Subjects and Investigators will be blinded.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1 (SAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 1, subjects will be randomized to receive a single intranasal and intraoral administration of 1 mg of IGM 6268 or placebo",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 2 (SAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 2, subjects will be randomized to receive a single intranasal and intraoral administration of 3.75 mg of IGM 6268 or placebo",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 3 (SAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 3, subjects will be randomized to receive a single intranasal and intraoral administration of 7.5 mg of IGM 6268 or placebo",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 4 (MAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 4, subjects will be randomized to receive a single intranasal and intraoral administration of 3.75 mg of IGM 6268 or placebo once a day for 5 days.",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 5 (MAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 5, subjects will be randomized to receive a single intranasal and intraoral administration of 7.5 mg of IGM 6268 or placebo once a day for 5 days.",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Cohort 6 (MAD)",
+          "type": "EXPERIMENTAL",
+          "description": "In Cohort 6, subjects will be randomized to receive a single intranasal and intraoral administration of 7.5 mg of IGM 6268 or placebo twice a day for 5 days.",
+          "interventionNames": [
+            "Drug: IGM-6268",
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "IGM-6268",
+          "description": "Active comparator",
+          "armGroupLabels": [
+            "Cohort 1 (SAD)",
+            "Cohort 2 (SAD)",
+            "Cohort 3 (SAD)",
+            "Cohort 4 (MAD)",
+            "Cohort 5 (MAD)",
+            "Cohort 6 (MAD)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Placebo comparator",
+          "armGroupLabels": [
+            "Cohort 1 (SAD)",
+            "Cohort 2 (SAD)",
+            "Cohort 3 (SAD)",
+            "Cohort 4 (MAD)",
+            "Cohort 5 (MAD)",
+            "Cohort 6 (MAD)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety & tolerability of IGM-6268 by assessing the number, severity, and type of adverse events per CTCAE 5.0",
+          "timeFrame": "Through 60 days following receipt of final dose"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "IGM-6268 in serum",
+          "timeFrame": "Predose through Day 3 (SAD) or Day 6 (MAD)"
+        },
+        {
+          "measure": "Incidence of anti-IGM-6268 antibodies in serum",
+          "timeFrame": "Prior to dosing and at Day 28 following receipt of initial dose"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Is male or non-pregnant female adult ≥ 18 and ≤ 55 years of age\n* Has a body mass index (BMI) \\< 35 kg/m2.\n* Is healthy as determined by medical history, physical examination, 12-lead electrocardiogram, laboratory assessments, and vital signs at screening.\n* For women of childbearing potential or men, agreement to use at least one highly effective form of non-hormonal contraception or one highly effective form and one effective form of non-hormonal contraception through the course of study treatment and for 3 months after the last dose of IGM-6268.\n* Agrees to the collection of blood, urine, saliva, and nasopharyngeal samples, per protocol.\n\nExclusion Criteria:\n\n* Receipt of any COVID-19 vaccine or contemplating receipt of any COVID-19 vaccine (or participating in a COVID-19 vaccine trial) during this study and follow-up periods (approximately 65 days from enrollment). Subjects are permitted to withdraw at any time if they decide to receive the vaccine\n* History of prior positive SARS-CoV-2 diagnostic test (antigen or NAAT), or positive SARS-CoV-2 serology test, at any time before enrollment.\n* Confirmed or suspected pulmonary or systemic bacterial infection.\n* Current or planned participation in any interventional clinical trial during the study and follow-up periods.\n* History of hepatitis B virus (HBV) or hepatitis C virus (HCV) infection.\n* Uncontrolled human immunodeficiency virus (HIV) infection.\n* Nasal polyps (history or physical exam) or any structural abnormality of nose that, in the opinion of the investigator, could compromise administration or receipt of study drug (e.g., nasal septal deviation).\n* History of reactive airway disease or hypersensitivity to any component of study drug or placebo.\n* Use of any nasally-administered drug between 5 days prior to study enrollment and 2 days after receipt of last dose administered.",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "55 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Roel Funke",
+          "affiliation": "IGM Biosciences, Inc.",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Aventiv Research",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43213",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000721989",
+          "term": "IGM-6268"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

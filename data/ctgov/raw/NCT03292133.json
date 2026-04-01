@@ -1,0 +1,3996 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03292133",
+      "orgStudyIdInfo": {
+        "id": "17-291"
+      },
+      "organization": {
+        "fullName": "Massachusetts General Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Study of EGF816 and Gefitinib in TKI-naïve EGFR-mutant Non-Small Cell Lung Cancer",
+      "officialTitle": "A Phase 2 Study of EGF816 and Gefitinib in TKI-naïve EGFR-mutant Non-Small Cell Lung Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Slow accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-10-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-03-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-09-21",
+      "studyFirstSubmitQcDate": "2017-09-22",
+      "studyFirstPostDateStruct": {
+        "date": "2017-09-25",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-04-10",
+      "resultsFirstSubmitQcDate": "2025-05-22",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-06-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-06-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Zofia Piotrowska",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "Massachusetts General Hospital"
+      },
+      "leadSponsor": {
+        "name": "Massachusetts General Hospital",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Novartis",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This research study is studying a combination of drugs as a possible treatment for EGFR mutation-positive lung cancer.\n\nThe drugs involved in this study are:\n\n* EGF816\n* Gefitinib",
+      "detailedDescription": "This research study is a Phase II clinical trial. Phase II clinical trials test the safety and effectiveness of an investigational drug to learn whether the drug works in treating a specific disease or patient population. \"Investigational\" means that the drug or drugs are being studied and have not been approved together for patients.\n\nThe FDA (the U.S. Food and Drug Administration) has approved gefitinib as a treatment option for EGFR mutation-positive lung cancer.\n\nThe FDA has not approved EGF816 as a treatment for any disease at this time.\n\nIn this research study, the investigators are studying the safety and efficacy of the combination of the study drugs EGF816 and gefitinib.\n\nBoth EGF816 and gefitinib are inhibitors which target a specific mutation in cancer and may stop tumors growing and multiplying."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Lung Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "EGF816 + Gefitinib",
+          "type": "EXPERIMENTAL",
+          "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication",
+          "interventionNames": [
+            "Drug: EGF816",
+            "Drug: Gefitinib"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "EGF816",
+          "description": "EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying",
+          "armGroupLabels": [
+            "EGF816 + Gefitinib"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gefitinib",
+          "description": "Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying",
+          "armGroupLabels": [
+            "EGF816 + Gefitinib"
+          ],
+          "otherNames": [
+            "Iressa"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "9 Months Progression Free Rate",
+          "description": "The percentage of participants that are free from objective disease progression or death at 9 months after the start treatment. Progression is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\nProgressive Disease (PD): At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "timeFrame": "9 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall Response Rate (ORR)",
+          "description": "The number of participants that achieve either a complete response (CR) or a partial response (PR). Response is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\n* Complete Response (CR): Disappearance of all target lesions. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\<10 mm.\n* Partial Response (PR): At least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum diameters.\n\nAll CRs and PRs must be confirmed by a second assessment not earlier than 4 weeks after the criteria for response are first met.",
+          "timeFrame": "4 years and 4 months"
+        },
+        {
+          "measure": "Median Overall Survival",
+          "description": "Overall survival is defined as time from the start of treatment until death or loss to follow up. Overall survival will be analyzed using the Kaplan-Meier method.",
+          "timeFrame": "6 years"
+        },
+        {
+          "measure": "Median Progression Free Survival (PFS)",
+          "description": "PFS is defined as the time from start of treatment to the time of objective disease progression, death, or loss to follow up. Progression is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\nProgressive Disease (PD): At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "timeFrame": "4.2 years"
+        },
+        {
+          "measure": "Summary of Treatment-related Adverse Events",
+          "description": "Treatment-related adverse events, defined as those at least possibly related to study treatment, are summarized below as a measure of patient safety and treatment tolerability. Subjects were evaluated for adverse events by the Common Terminology Criteria for Adverse Events (CTCAE) v4. For each treatment-related event, subjects are counted below by the highest grade they experienced on study per CTCAE v 4.0 to demonstrate the range and severity of treatment-related toxicities documented on study. Grade refers to the severity of the toxicity, with Grade 1 corresponding to mild toxicity, Grade 2 to moderate toxicity, and Grade 3 to severe toxicity. Patients who did not experience a given event at any grade are counted in the final category for each row.",
+          "timeFrame": "Start of treatment through 30 days after the end of treatment (max 4 years and 5 months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must have a pathologically-confirmed diagnosis of non-small cell lung cancer (NSCLC).\n* Participants must have advanced disease - either stage IV disease, stage IIIB disease not amenable to definitive multi-modality therapy, or recurrent disease after a prior diagnosis of stage I-III disease. All staging is via the American Joint Committee on Cancer (AJCC)/IASLC 7th edition proposed staging criteria\n* An EGFR sensitizing mutation must be detected in tumor tissue. Specifically, patients harboring the most common mutations, deletions in exon 19 or the L858R mutation in exon 21 are eligible. Other EGFR sensitizing mutations may be eligible after discussion with the principal investigator. Patients may be enrolled in the study based on an activating EGFR mutation detected by a CLIA-certified tissue or plasma-based assay, but will be required to undergo a mandatory tumor biopsy during study screening.\n* Participants must have measurable disease, per RECIST 1.1. See Section 11 for the evaluation of measurable disease.\n* Patients in the six patient safety run-in cohort may have had a prior EGFR TKI in the metastatic setting (to allow for patients who started initial therapy at an outside hospital), but treatment duration must have been less than three months. After the initial six-patient safety run-in, no prior EGFR TKI therapy in the metastatic setting is allowed. An EGFR TKI given in the adjuvant setting (i.e. with no measurable disease at the time of administration) is allowable provided the subject has been off of EGFR TKI therapy for at least six months at the time of enrollment.\n* Patients may have had no more than one prior line of chemotherapy or immunotherapy in the metastatic setting. At least 14 days must have elapsed from the last chemo/immunotherapy administration until the start of protocol treatment, and patients must have recovered from the side effects of any of these agents.\n* Patients must be screened for HBV. Patients who are either HBsAg positive or HBV-DNA positive must be willing and able to take antiviral therapy 1-2 weeks prior to 1st dose of study treatment and continue on antiviral therapy for at least 4 weeks after the last dose of EGF816. Additional management of the patients would be provided by a physician with expertise in management of HBV, if needed. Patients must have negative hepatitis C antibody (HCV-Ab) or positive HCV-Ab but undetectable level of HCV-RNA. Note: patients with detectable HCV-RNA are not eligible for the study.\n* Patients must receive insurance approval for or be willing to pay for commercial gefitinib.\n* Age \\>/= 18 years.\n* ECOG performance status ≤2 (Karnofsky ≥60%, see Appendix A)\n* Life expectancy of greater than 12 weeks.\n* Participants must have normal organ and marrow function as defined below:\n\n  * Leukocytes ≥3,000/mcL\n  * Absolute neutrophil count ≥1,500/mcL\n  * Platelets ≥100,000/mcL\n  * Total bilirubin \\>1.5 x upper limit of normal (ULN)\n\n    \\*For patients with Gilbert's syndrome total bilirubin \\>3.0 x ULN\n  * AST(SGOT)/ALT(SGPT) ≤3 × institutional upper limit of normal; for patients with known hepatic metastases AST and/or ALT \\> 5x ULN\n  * Creatinine ≤1.5 × institutional upper limit of normal\n* The effects of EGF816 and gefitinib on the developing human fetus are unknown. For this reason, women of child-bearing potential and men must agree to use highly effective contraception during the study and for 3 months after stopping the study treatment. Highly effective contraception methods include:\n\n  * Total abstinence (when this is in line with the preferred and usual lifestyle of the subject. Periodic abstinence (e.g., calendar, ovulation, symptom thermal, postovulation methods) and withdrawal are not acceptable methods of contraception\n  * Female sterilization (have had surgical bilateral oophorectomy with or without hysterectomy) or tubal ligation at least six weeks before taking study treatment. In case of oophorectomy alone, only when the reproductive status of the woman has been confirmed by follow up hormone level assessment\n  * Male Partner: male sterilization (at least 6 months prior to screening). For female subjects on the study the vasectomized male partner should be the sole partner for that subject.\n  * Combination of any two of the following (a+b or a+c, or b+c):\n  * A. Use of oral, injected or implanted hormonal methods of contraception or other forms of hormonal contraception that have comparable efficacy (failure rate \\<1%), for example hormone vaginal ring or transdermal hormone contraception.\n  * B. Placement of an intrauterine device (IUD) or intrauterine system (IUS)\n  * C. Barrier methods of contraception: Condom or Occlusive cap (diaphragm or cervical/vault caps) with spermicidal foam/gel/film/cream/vaginal suppository.\n  * D. In case of use of oral contraception women should have been stable on the same pill for a minimum of 30 days before taking study treatment.\n  * Women are considered post-menopausal and not of childbearing potential if they have had 12 months of natural (spontaneous) amenorrhea with an appropriate clinical profile (e.g. age appropriate, history of vasomotor symptoms) or have had surgical bilateral oophorectomy (with or without hysterectomy) or tubal ligation at least six weeks ago. In the case of oophorectomy alone, only when the reproductive status of the woman has been confirmed by follow up hormone level assessment is she considered not of childbearing potential.\n  * Sexually active males must agree to use a condom during intercourse while taking drug and for 3 months after stopping treatment; men should not father a child in this period. A condom is required to be used also by vasectomized men in order to prevent delivery of the drug via seminal fluid.\n* Ability to understand and the willingness to sign a written informed consent document. Written informed consent must be obtained prior to any screening procedures.\n\nExclusion Criteria:\n\n* Participants with clinically active or symptomatic interstitial lung disease or interstitial pneumonitis (i.e., affecting activities of daily living or requiring therapeutic intervention) and patients with history of clinically significant interstitial lung disease or radiation pneumonitis.\n* Patients with clinically symptomatic brain metastases or leptomeningeal disease. Patients may be on a stable dose of corticosteroids to control brain metastases if they have been on a stable dose for two weeks prior to study treatment and are clinically asymptomatic.\n* Patients who have had radiation to the lung fields within four weeks of starting treatment. For patients receiving palliative radiation to thoracic vertebrae, ribs or other sites where the radiation field includes the lungs, radiation must be completed at least two weeks before starting treatment. For all palliative radiation to all other sites, at least 7 days must have elapsed prior to starting to treatment. At least six months must have elapsed from radiation given with curative intent.\n* Patients who have had major surgery (e.g., intra-thoracic, intra-abdominal or intra-pelvic) within 2 weeks prior to starting study drug or who have not recovered from side effects of such procedure. Video-assisted thoracic surgery (VATS) and mediastinoscopy will not be counted as major surgery and patients can be enrolled in the study ≥1 week after the procedure.\n* Patients unable or unwilling to undergo a biopsy for research during the screening period, 2-3 weeks into the course of therapy and at the time of progression.\n* Patients with a second, clinically active, cancer. Patients with second cancers which have been treated with curative intent and/or are currently inactive are allowed.\n* Patients who have undergone a bone marrow or solid organ transplant.\n* Known history of human immunodeficiency virus (HIV) seropositivity (HIV testing is not mandatory).\n* Participants who are receiving any other investigational agents. Patients previously treated with investigational agents must complete a washout period of at least one week or five half-lives, whichever is longer, before starting treatment.\n* Patients receiving concomitant immunosuppressive agents or chronic corticosteroid use, except those on steroid to control brain metastases, those on topical or inhaled steroids, or steroids given via local injection.\n* Patients with clinically significant, uncontrolled cardiovascular disease, such as:\n\n  * Unstable angina within 6 months prior to screening\n  * Myocardial infarction within 6 months prior to screening\n  * Patients with a history of documented congestive heart failure (New York Heart Association functional classification III-IV)\n  * Peripheral vascular disease\n  * Patients with uncontrolled hypertension defined as a Systolic Blood Pressure (SBP) ≥ 160 mm Hg and/or Diastolic Blood Pressure (DBP) ≥ 100 mm Hg, with or without anti-hypertensive medication. Initiation or adjustment of antihypertensive medication(s) is allowed prior to screening\n  * Ventricular arrhythmias\n  * Supraventricular and nodal arrhythmias not controlled with medication\n  * Other cardiac arrhythmia not controlled with medication\n  * Patients with corrected QT (QTc) ≥450 ms (male patients) or ≥460 ms (female patients) using Fridericia correction (QTcF) on the screening ECG (using triplicate ECGs)\n  * Patients with history of congenital long QT syndrome or history of torsade de pointes\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to EGF816 or gefitinib.\n* Participants receiving any medications or substances that are strong inhibitors or inducers of CYP3A4 are ineligible. Because the lists of these agents are constantly changing, it is important to regularly consult a frequently-updated list such as http://medicine.iupui.edu/clinpharm/ddis/table.aspx; medical reference texts such as the Physicians' Desk Reference may also provide this information. As part of the enrollment/informed consent procedures, the patient will be counseled on the risk of interactions with other agents, and what to do if new medications need to be prescribed or if the patient is considering a new over-the-counter medicine or herbal product.\n* Unable or unwilling to swallow tablets or capsules.\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women are excluded from this study because the effects of EGF816 and gefitinib on a developing fetus are unknown. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with EGF816 or gefitinib, breastfeeding should be discontinued if the mother is treated with EGF816 and gefitinib",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Zofia Piotrowska, MD",
+          "affiliation": "Massachusetts General Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Massachusetts General Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02214",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "EGF816 + Gefitinib",
+          "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "EGF816 + Gefitinib",
+          "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "11"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "58",
+                      "lowerLimit": "47",
+                      "upperLimit": "72"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "9 Months Progression Free Rate",
+          "description": "The percentage of participants that are free from objective disease progression or death at 9 months after the start treatment. Progression is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\nProgressive Disease (PD): At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "9 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "EGF816 + Gefitinib",
+              "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Response Rate (ORR)",
+          "description": "The number of participants that achieve either a complete response (CR) or a partial response (PR). Response is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\n* Complete Response (CR): Disappearance of all target lesions. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\<10 mm.\n* Partial Response (PR): At least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum diameters.\n\nAll CRs and PRs must be confirmed by a second assessment not earlier than 4 weeks after the criteria for response are first met.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "4 years and 4 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "EGF816 + Gefitinib",
+              "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Overall Survival",
+          "description": "Overall survival is defined as time from the start of treatment until death or loss to follow up. Overall survival will be analyzed using the Kaplan-Meier method.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "months",
+          "timeFrame": "6 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "EGF816 + Gefitinib",
+              "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "35.7",
+                      "lowerLimit": "6.18",
+                      "upperLimit": "NA",
+                      "comment": "Upper confidence interval not reached because too few survival events occurred."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Median Progression Free Survival (PFS)",
+          "description": "PFS is defined as the time from start of treatment to the time of objective disease progression, death, or loss to follow up. Progression is evaluated using Response Evaluation Criteria In Solid Tumors (RECIST) 1.1.\n\nProgressive Disease (PD): At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "months",
+          "timeFrame": "4.2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "EGF816 + Gefitinib",
+              "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20.86",
+                      "lowerLimit": "5.42",
+                      "upperLimit": "39.57"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Summary of Treatment-related Adverse Events",
+          "description": "Treatment-related adverse events, defined as those at least possibly related to study treatment, are summarized below as a measure of patient safety and treatment tolerability. Subjects were evaluated for adverse events by the Common Terminology Criteria for Adverse Events (CTCAE) v4. For each treatment-related event, subjects are counted below by the highest grade they experienced on study per CTCAE v 4.0 to demonstrate the range and severity of treatment-related toxicities documented on study. Grade refers to the severity of the toxicity, with Grade 1 corresponding to mild toxicity, Grade 2 to moderate toxicity, and Grade 3 to severe toxicity. Patients who did not experience a given event at any grade are counted in the final category for each row.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Start of treatment through 30 days after the end of treatment (max 4 years and 5 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "EGF816 + Gefitinib",
+              "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Anemia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cardiac disorders - other, specify",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Dry eye",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Eye Pain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Abdominal Pain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bloating",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Diarrhea",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Dry mouth",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Dyspepsia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Gastroesophageal Reflux disease",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Gastrointestinal disorders - other, specify",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mucositis oral",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Nausea",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Oral pain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Fatigue",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Fever",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Paronychia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Alanine aminotransferase increased",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Aspartate aminotransferase increased",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Electrocardiogram QT corrected interval prolonged",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Neutrophil count decreased",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Weight gain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anorexia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypomagnesemia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hyponatremia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Metabolism and nutrition disorders - other, specify",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Arthralgia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Myalgia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Renal and urinary disorders - other, specify",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Erectile dysfunction",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Vaginal pain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cough",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Dyspnea",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Epistaxis",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pneumonitis",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sore throat",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Alopecia",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bullous dermatitis",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Dry skin",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Erythema multiforme",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pain of skin",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pruritis",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rash acneiform",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rash maculo-papular",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Scalp pain",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Skin/subcutaneous tissue disorders - other, specify",
+              "categories": [
+                {
+                  "title": "Grade 1 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 2 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Grade 3 (CTCAE v4)",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Subject did not experience this treatment-related toxicity",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse events are collected from informed consent until 30 days after the end of treatment (maximum 4 years and 5 months). Patients were monitored for survival up to 6 years.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "EGF816 + Gefitinib",
+          "description": "* All patients will receive gefitinib orally once daily\n* EGF816 will be administered orally once daily\n* Participant will be requested to maintain a medication diary of each dose of medication\n\nEGF816: EGF816 is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying\n\nGefitinib: Gefitinib is an inhibitor which target a specific mutation in cancer and may stop tumors growing and multiplying",
+          "deathsNumAffected": 4,
+          "deathsNumAtRisk": 11,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 11,
+          "otherNumAffected": 11,
+          "otherNumAtRisk": 11
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Fever",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pericardial effusion",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Abdominal pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Allergic reaction",
+          "organSystem": "Immune system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Alopecia",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Anemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Anorexia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Anxiety",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Arthralgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Arthritis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Aspartate aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Bloating",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Blood and lymphatic system disorders - Other, specify: Hyperlipidemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Blood and lymphatic system disorders - Other, specify: Deep Vein Thrombosis",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Blood bilirubin increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Bone pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Breast pain",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Bullous dermatitis",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cardiac disorders - Other, specify: heartburn",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cardiac disorders - Other, specify: Papillary Fibroelastoma of the Heart",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cardiac disorders - Other, specify: Prolonged QT",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Chest pain - cardiac",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Chest wall pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Chills",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cholesterol high",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cognitive disturbance",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Creatinine increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Depressed level of consciousness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Depression",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 11,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dry eye",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dry mouth",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dry skin",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dyspepsia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Dyspnea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Electrocardiogram QT corrected interval prolonged",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Epistaxis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Erectile dysfunction",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Erythema multiforme",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Eye pain",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Fever",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Floaters",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Gastroesophageal reflux disease",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Gastrointestinal disorders - Other, specify: mouth sores",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "General disorders and administration site conditions - Other, specify: Lisinopril allergy",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Glucose intolerance",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hoarseness",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hot flashes",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hyperglycemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hyperkalemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hypokalemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hypomagnesemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hyponatremia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Hypothyroidism",
+          "organSystem": "Endocrine disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Immune system disorders - Other, specify: Environmental Allergy",
+          "organSystem": "Immune system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Leukocytosis",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Metabolism and nutrition disorders - Other, specify: Decrease Appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Mucositis oral",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal and connective tissue disorder - Other, specify: Right Knee Strain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal and connective tissue disorder - Other, specify: Right hip discomfort",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal and connective tissue disorder - Other, specify: numbness",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal and connective tissue disorder - Other, specify: muscle cramps",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal and connective tissue disorder - Other, specify: Sciatica",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Myalgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Neck edema",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Neck pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Neutrophil count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Non-cardiac chest pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Oral pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pain in extremity",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pain of skin",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Paresthesia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Paronychia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pericardial tamponade",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Peripheral motor neuropathy",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pleural effusion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pleuritic pain",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pneumonitis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Postnasal drip",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Pruritus",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Rash acneiform",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Rash maculo-papular",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 8,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Renal and urinary disorders - Other, specify: Dysuria",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Respiratory, thoracic and mediastinal disorders - other, specify: Asthma",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Respiratory, thoracic and mediastinal disorders: other: Chronic Obstructive Pulmonary Disease",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Scalp pain",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Sinus bradycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Skin/subcutaneous tissue disorders; Other, specify: Blister on right toe",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Skin/subcutaneous tissue disorders; Other, specify: Angular Cheilitis",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Skin/subcutaneous tissue disorders; Other, specify: Tenderness and redness of left fourth finger",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Skin/subcutaneous tissue disorders; Other, specify: cracks of the fingertips",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Skin/subcutaneous tissue disorders; Other, specify: Hypersensitivity",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Sore throat",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Syncope",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Vaginal Pain",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        },
+        {
+          "term": "Weight gain",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 11
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "While the original sample size was planned to be 36 patients, only 11 patients were enrolled, as the study was terminated early due to slow accrual."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Zofia Piotrowska, MD",
+        "organization": "Massachusetts General Hospital",
+        "email": "Zofia.Piotrowska@MGH.HARVARD.EDU",
+        "phone": "6176439707"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2019-01-10",
+          "uploadDate": "2025-04-09T16:35",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 1469645
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2025-04-30",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000619734",
+          "term": "nazartinib"
+        },
+        {
+          "id": "D000077156",
+          "term": "Gefitinib"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011799",
+          "term": "Quinazolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

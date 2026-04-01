@@ -1,0 +1,2178 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04081298",
+      "orgStudyIdInfo": {
+        "id": "RG1005660"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "NCI-2019-05372",
+          "type": "REGISTRY",
+          "domain": "NCI / CTRP"
+        },
+        {
+          "id": "P30CA015704",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA015704"
+        },
+        {
+          "id": "10270",
+          "type": "OTHER",
+          "domain": "Fred Hutch/University of Washington Cancer Consortium"
+        }
+      ],
+      "organization": {
+        "fullName": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "eHealth Diet and Physical Activity Program for the Improvement of Health in Rural Latino Cancer Survivors",
+      "officialTitle": "Adaptation and Evaluation of an Online and eHealth Diet and Physical Activity Program to Improve Cardiometabolic Health in Rural Latino Adults \"Mi Vida Saludable en el Valle\"",
+      "acronym": "MiVSEEV"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Terminated due to slow accrual.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-02-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-02-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-09-05",
+      "studyFirstSubmitQcDate": "2019-09-05",
+      "studyFirstPostDateStruct": {
+        "date": "2019-09-09",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-02-10",
+      "resultsFirstSubmitQcDate": "2023-03-30",
+      "resultsFirstPostDateStruct": {
+        "date": "2023-04-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-06-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-07-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Rachel Ceballos",
+        "investigatorTitle": "Associate Professor",
+        "investigatorAffiliation": "Fred Hutchinson Cancer Center"
+      },
+      "leadSponsor": {
+        "name": "Fred Hutchinson Cancer Center",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Cancer Institute (NCI)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial studies how to improve the diet quality and physical activity level of Latino cancer survivors living in rural areas. The recommendation to eat a high-quality diet and engage in moderate-to-vigorous physical exercise may reduce cancer risk, improve cancer survival rate, and reduce associated conditions. However, it is not well understood how best to teach cancer survivors, especially Latino cancer survivors living in rural areas, to achieve and maintain diet and physical activity. Understanding how to build a culturally appropriate education that is effective may improve the diet quality and physical activity level of Latino cancer survivors.",
+      "detailedDescription": "OUTLINE:\n\nPatients attend 6 online nutrition and physical activity (PA) education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nAfter completion of study, patients are followed up periodically."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphoid Cell Neoplasm",
+        "Malignant Solid Neoplasm"
+      ],
+      "keywords": [
+        "Cancer Survivor"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Health services research (eHealth program)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.",
+          "interventionNames": [
+            "Behavioral: Health Education",
+            "Other: Physical Activity",
+            "Other: Health Promotion and Education: Text Messages",
+            "Other: Health Promotion and Education: Web Site",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Health Education",
+          "description": "Attend nutrition and PA classes, and cooking sessions",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Physical Activity",
+          "description": "Participate in physical activities",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Health Promotion and Education: Text Messages",
+          "description": "Receive motivational text messages",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ],
+          "otherNames": [
+            "Text"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Health Promotion and Education: Web Site",
+          "description": "Given access to nutrition website",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ],
+          "otherNames": [
+            "Internet Website",
+            "Website",
+            "www-website"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Quality-of-Life Assessment",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ],
+          "otherNames": [
+            "Quality of Life Assessment"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Health services research (eHealth program)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Feasibility: Retention",
+          "description": "Number of participants that completed the follow-up (3 month) data collection. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3-months"
+        },
+        {
+          "measure": "Feasibility: Adherence for Text Messages",
+          "description": "Number of participants who responded to 1 or more text messages. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Adherence of Grocery Deliveries",
+          "description": "Number of times participant received all 6 grocery deliveries. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Adherence for Online Sessions",
+          "description": "For the purpose of this feasibility study, participants who completed at least 3 of the 6 online sessions were assessed. Participants attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website Health Education: Attend nutrition and PA classes, and cooking sessions Physical Activity: Participate in physical activities This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Cooking Sessions",
+          "description": "Acceptability of the cooking sessions was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Recipes",
+          "description": "Acceptability of recipes was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability Nutrition and Physical Activity Sessions",
+          "description": "Acceptability of the nutrition and physical activity sessions was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Nutrition Text Messages",
+          "description": "Acceptability of the nutrition text messages was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Physical Activity Text Messages",
+          "description": "Acceptability of physical activity text messages was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Website",
+          "description": "Acceptability of the website was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery.This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of FITBit",
+          "description": "Acceptability of the FITBit was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery.This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Monthly check-in Calls",
+          "description": "Acceptability of monthly check-in calls was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Feasibility: Acceptability of Contact With Study Staff",
+          "description": "Acceptability of contact with study staff was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "timeFrame": "At 3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Nutrition Preferences: Fruit and Vegetables",
+          "description": "Nutrition preferences were measured using 17-questions adapted from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate their like or dislike for 11 specific fruits or vegetables (e.g., green cabbage, kale, turkey or veggie burgers, foods made with oil instead of butter or lard). For each fruit or vegetable listed they were asked to rate on a 5 point likert scale with 1=strongly dislike to 5=strongly like or respond with \"never tried it\"=0. Scores are averaged across the 17 items. Higher scores are considered a better outcome.",
+          "timeFrame": "Baseline and 3 months"
+        },
+        {
+          "measure": "Nutrition Self-Efficacy",
+          "description": "Nutrition Self-efficacy was measured using 11-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate thow confident they are in their ability to engage in healthy dietary behaviors for one month. For each behavior listed they were asked to rate on a 5 point likert scale with 1=not at all confident to 5=extremely confident. Scores are averaged across the 11 items. Higher scores are considered a better outcome.",
+          "timeFrame": "Baseline and 3 months"
+        },
+        {
+          "measure": "Nutrition Knowledge",
+          "description": "Nutrition knowledge was a single question. The value reflects a change in the percent of women who correctly answered the targeted number of daily serving intake of fruits and vegetables at baseline compared to 3-month follow-up. The correct answer was 5-9 servings per day.",
+          "timeFrame": "Change in correct nutrition knowledge response from baseline to 3 month follow-up"
+        },
+        {
+          "measure": "Physical Activity Preferences",
+          "description": "Physical Activity preferences were measured using 8-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate their like or dislike for 8 specific types of physical activity (e.g., doing housework with vigorous effort, dancing in a group setting, playing with children with vigorous effort). For each activity listed they were asked to rate on a 5 point likert scale with 1=strongly dislike to 5=strongly like or respond with \"never tried it\"=0. Scores are averaged across the 8 items. Higher scores are considered a better outcome.",
+          "timeFrame": "Baseline and 3 months"
+        },
+        {
+          "measure": "Physical Activity Self-Efficacy",
+          "description": "Physical Activity Self-Efficacy: Self-efficacy was measured using 5-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate how confident they are in their ability to engage in healthy physical activity behaviors given certain conditions (e.g., when you can't notice any improvements in your fitness, when you have many other demands on your time, when you feel a little stiff or sore) for one month. For each behavior listed they were asked to rate on a 5 point likert scale with 1=not at all confident to 5=extremely confident. Scores are averaged across the 5 items. Higher scores are considered a better outcome.",
+          "timeFrame": "Baseline and 3 months"
+        },
+        {
+          "measure": "Self-Reported Physical Activity: Time Sitting",
+          "description": "Self-reported physical activity reflects change in time spent sitting (minutes/day). NOTE: The outcomes are reported as a change score (value at 3 months minus value at baseline)",
+          "timeFrame": "Baseline and 3 month follow-up"
+        },
+        {
+          "measure": "Self-Reported Physical Activity: Walking",
+          "description": "Self-reported physical activity: walking (MET-minutes/week). NOTE: METs=metabolic equivalent of task. Walking in this case is defined as a light activity equivalent to \\< 3 METs. The outcomes are reported as a change score (value at 3 months minus value at baseline).",
+          "timeFrame": "Baseline and 3 month-follow-up"
+        },
+        {
+          "measure": "Self-Reported Physical Activity: Moderate to Vigorous Physical Activity",
+          "description": "Self-reported physical activity includes moderate to vigorous physical activity (MET-minutes/week).\n\nNOTE: METs=metabolic equivalent of task. Moderate to Vigorous Physical Activity is considered activities estimated at 3 or more METs. The outcomes are reported as a change score (value at 3 months minus value at baseline)",
+          "timeFrame": "Baseline and 3-month follow-up"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must self-identify as being at least 18 years of age or older\n* Participants must self-identify as Latino\n* Participants must be a resident of the Lower Yakima Valley (LYV) and anticipate remaining in the LYV for at least 1 year\n* Participants must speak Spanish or English and fully understand Spanish for online group sessions\n* Participants must self-identify as having a medical history of hypertension\n* Participants must self-identify as having a medical history of diabetes\n* Participants must self-identify as having a medical history of cardiovascular disease\n* Participants must self-identify as having a medical history of obesity, as defined by a body mass index (BMI) of \\> 30 kg/m\\^2\n* Participants must self-identify as having a medical history of cancer (excluding non-melanoma skin cancer). All other cancer types will be included provided\n* There is no evidence of recurrent or metastatic disease\n* The patient has not received a bone marrow, stem cell, or cord blood transplant\n* For cancer survivors, participants must self-identify as being at least 60 days post final chemotherapy, biologic therapy, or radiation therapy treatment and/or surgery. Current use of hormonal therapy is permitted (e.g., tamoxifen and aromatase inhibitors)\n* Participants must be willing and able to receive text messages via cellphone for 3-6 months\n* Participants must be willing and able to attend six 120-minute online group sessions\n* Participants must be willing to complete the surveys, and diet/PA assessments\n* Participants who report having been told by a health professional they have diabetes or cardiovascular disease must provide a clearance from their physician for participation\n* Participants must consume \\< 5 servings of fruits and vegetables per day and/or engage in \\< 150 minutes per week of moderate to vigorous physical activity, as assessed by brief questionnaires\n* Participants must have an Eastern Cooperative Oncology Group (ECOG) scale of performance status score of 0 or 1 for performance status. These scales and criteria are commonly used by doctors and trained research staff to assess a person's daily living abilities. These scales and criteria are commonly used by doctors and trained research staff to assess a person's daily living abilities. Scores of 0 and 1 corresponds to being fully active, able to carry on all pre-disease performance without restriction; and restricted in physically strenuous activity but ambulatory and able to carry our work of a light or sedentary nature, respectively\n* Ability to understand and the willingness to sign an online informed consent document \\* Depending on preference, the consent will be provided in English or Spanish\n\nExclusion Criteria:\n\n* Participants must not be active smokers within the past 30 days. Active smoking is defined as any smoking, even a puff. Participants who smoke are much less likely to engage in healthy lifestyle behaviors, and it is probably more important for participants to stop smoking than it is to change their dietary patterns. If identified as a smoker, the individual will be referred the Centers for Disease Control and Prevention (CDC) \"Quit Now\" phone line which supports smoking cessation, or the National Institutes of Health (NIH) quit support website SmokeFree.gov which are both available in English and Spanish\n* Women must not be pregnant at time of enrollment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Rachel Ceballos",
+          "affiliation": "Fred Hutch/University of Washington Cancer Consortium",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Fred Hutch/University of Washington Cancer Consortium",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98109",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "As this was a single arm study, participants were not assigned to any arm or group.",
+      "recruitmentDetails": "The study was paused April 2020 due to the pandemic. Because we had not reached the number needed to begin our first intervention cohort and pandemic protocols halted our in-person study design, the project was paused. We revised the study design and began recruitment again with a new online version of the protocol, recruitment protocols, and participant eligibility on 9/16/2021. The revised protocol concluded on 2/25/2022.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "eHealth Diet and Physical Activity Education and Communication",
+          "description": "This is a single arm feasibility study to assess a culturally tailored eHealth diet and physical activity education and communication program for rural Latino adults with a history of hypertension, diabetes, cardiovascular disease, cancer, and/or obesity in the Lower Yakima Valley in Washington State."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "20"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Single Arm",
+          "description": "This is a single arm feasibility study to assess a culturally tailored eHealth diet and physical activity program for rural Latino adults with a history of hypertension, diabetes, cardiovascular disease, cancer, and/or obesity in the Lower Yakima Valley."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "20"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "49.8",
+                      "spread": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "19"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Race",
+              "categories": [
+                {
+                  "title": "Other",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "description": "Because this is a feasibility study, retention was measured. The overall number of baseline participants was 20 and 19 were included in the final analyses. This is due to a loss to follow up of 1 participant and reflects a 95% retention rate.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Place of Birth",
+          "description": "Indicates if participant is born in the U.S. vs foreign-born",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "U.S born",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Foreign born",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Years of education",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12.3",
+                      "spread": "3.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Body Mass Index",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m-squared",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "33.6",
+                      "spread": "7.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Married or Living With Partner",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Married or Living with Partner",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Living Alone",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Number of Household Members",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Household Members",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3.9",
+                      "spread": "2.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Use of Electronic Benefit Transfer/Supplemental Nutrition Assistance Program",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Employment Status",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Employed (FT or PT)",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Unemployed",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Languages Spoken at Home",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Only Spanish",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "More Spanish than English",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Both Spanish and English Equally",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "More English than Spanish",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clinical Diagnosis",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Diabetes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypertension",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cholesterol",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Liver Disease",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Gastrointestinal Problems",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cancer",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Retention",
+          "description": "Number of participants that completed the follow-up (3 month) data collection. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3-months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Adherence for Text Messages",
+          "description": "Number of participants who responded to 1 or more text messages. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Adherence of Grocery Deliveries",
+          "description": "Number of times participant received all 6 grocery deliveries. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Adherence for Online Sessions",
+          "description": "For the purpose of this feasibility study, participants who completed at least 3 of the 6 online sessions were assessed. Participants attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website Health Education: Attend nutrition and PA classes, and cooking sessions Physical Activity: Participate in physical activities This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Cooking Sessions",
+          "description": "Acceptability of the cooking sessions was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Cooking sessions were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cooking sessions were somewhat or not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Recipes",
+          "description": "Acceptability of recipes was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Recipes were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    }
+                  ]
+                },
+                {
+                  "title": "Recipes were somewhat or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability Nutrition and Physical Activity Sessions",
+          "description": "Acceptability of the nutrition and physical activity sessions was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Nutrition and physical activity sessions were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "19"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nutrition and physical activity sessions were not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Nutrition Text Messages",
+          "description": "Acceptability of the nutrition text messages was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "nutrition text messages were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "nutrition text messages were not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Physical Activity Text Messages",
+          "description": "Acceptability of physical activity text messages was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "physical activity text messages were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "physical activity text messages were not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Website",
+          "description": "Acceptability of the website was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery.This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Website was somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Website was not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of FITBit",
+          "description": "Acceptability of the FITBit was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery.This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Fitbits were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    }
+                  ]
+                },
+                {
+                  "title": "Fitbits were not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Monthly check-in Calls",
+          "description": "Acceptability of monthly check-in calls was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Monthly checking in calls were somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "Monthly checking in calls were not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Feasibility: Acceptability of Contact With Study Staff",
+          "description": "Acceptability of contact with study staff was assessed during the exit interview. The exit interview asked participants to respond to a series of 15-questions assessing the helpfulness of each intervention component (e.g., online session, FITBit, e-communications, etc). Response options include a 6-item Likert scale (1=not at all helpful to 5=very helpful). A space for written-qualitative responses was also provided to allow the participant to provide information about the context and recommendations related to the intervention components/delivery. This feasibility study has primary outcomes that are descriptive in nature and do not include statistical analyses. The outcome measure data table provide the feasibility results for the project.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "At 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Contact with study staff was somewhat or very helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                },
+                {
+                  "title": "Contact with study staff was not very helpful or not at all helpful",
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Nutrition Preferences: Fruit and Vegetables",
+          "description": "Nutrition preferences were measured using 17-questions adapted from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate their like or dislike for 11 specific fruits or vegetables (e.g., green cabbage, kale, turkey or veggie burgers, foods made with oil instead of butter or lard). For each fruit or vegetable listed they were asked to rate on a 5 point likert scale with 1=strongly dislike to 5=strongly like or respond with \"never tried it\"=0. Scores are averaged across the 17 items. Higher scores are considered a better outcome.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline and 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.80",
+                      "spread": "0.89"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 month follow-up",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.04",
+                      "spread": "0.41"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "feasibility assessment",
+              "pValue": "0.24",
+              "pValueComment": "The threshold for statistical significance is p=0.05. (feasibility assessment)",
+              "statisticalMethod": "Paired sample t-test",
+              "paramType": "Mean Difference (Final Values)",
+              "paramValue": "0.24",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_DEVIATION",
+              "dispersionValue": "0.80"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Nutrition Self-Efficacy",
+          "description": "Nutrition Self-efficacy was measured using 11-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate thow confident they are in their ability to engage in healthy dietary behaviors for one month. For each behavior listed they were asked to rate on a 5 point likert scale with 1=not at all confident to 5=extremely confident. Scores are averaged across the 11 items. Higher scores are considered a better outcome.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline and 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.20",
+                      "spread": "0.76"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 month follow-up",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.34",
+                      "spread": "0.69"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "feasibility assessment",
+              "pValue": "0.43",
+              "pValueComment": "The threshold for statistical significance was p=0.5 (feasibility assessment)",
+              "statisticalMethod": "paired t-test",
+              "paramType": "Mean Difference (Final Values)",
+              "paramValue": "0.14",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_DEVIATION",
+              "dispersionValue": "0.78"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Nutrition Knowledge",
+          "description": "Nutrition knowledge was a single question. The value reflects a change in the percent of women who correctly answered the targeted number of daily serving intake of fruits and vegetables at baseline compared to 3-month follow-up. The correct answer was 5-9 servings per day.",
+          "populationDescription": "McNemar's test for binary measures.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "change in % of correct responses",
+          "timeFrame": "Change in correct nutrition knowledge response from baseline to 3 month follow-up",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "groupDescription": "Single arm pre-post comparison at baseline and 3-month follow-up (feasibility study)",
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "McNemar's test evaluates equivalence between nominal groups. Power not calculated as this is a feasibility study with small sample size.",
+              "pValue": "0.10",
+              "statisticalMethod": "McNemar"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Physical Activity Preferences",
+          "description": "Physical Activity preferences were measured using 8-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate their like or dislike for 8 specific types of physical activity (e.g., doing housework with vigorous effort, dancing in a group setting, playing with children with vigorous effort). For each activity listed they were asked to rate on a 5 point likert scale with 1=strongly dislike to 5=strongly like or respond with \"never tried it\"=0. Scores are averaged across the 8 items. Higher scores are considered a better outcome.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline and 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.47",
+                      "spread": "0.70"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 month follow-up",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.66",
+                      "spread": "0.55"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "feasibility assessment",
+              "pValue": "0.20",
+              "pValueComment": "The threshold for statistical significance was p=0.5 (feasibility assessment)",
+              "statisticalMethod": "paired-sample t-test",
+              "paramType": "Mean Difference (Final Values)",
+              "paramValue": "0.20",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_DEVIATION",
+              "dispersionValue": "0.65"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Physical Activity Self-Efficacy",
+          "description": "Physical Activity Self-Efficacy: Self-efficacy was measured using 5-questions from a battery developed and validated by the study team. The battery is titled \"The Preferences and Self-Efficacy of Diet and Physical Activity Behaviors Questionnaires for Latinas\" (preparing manuscript for submission). Participants were asked to rate how confident they are in their ability to engage in healthy physical activity behaviors given certain conditions (e.g., when you can't notice any improvements in your fitness, when you have many other demands on your time, when you feel a little stiff or sore) for one month. For each behavior listed they were asked to rate on a 5 point likert scale with 1=not at all confident to 5=extremely confident. Scores are averaged across the 5 items. Higher scores are considered a better outcome.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline and 3 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.12",
+                      "spread": "0.69"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 month follow-up",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.18",
+                      "spread": "0.64"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "paired sample t-test (feasibility assessment)",
+              "pValue": "0.71",
+              "statisticalMethod": "paired sample t-test",
+              "paramType": "Mean Difference (Final Values)",
+              "paramValue": "0.06",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_DEVIATION",
+              "dispersionValue": "0.73"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Self-Reported Physical Activity: Time Sitting",
+          "description": "Self-reported physical activity reflects change in time spent sitting (minutes/day). NOTE: The outcomes are reported as a change score (value at 3 months minus value at baseline)",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "change in mean (minutes/day)",
+          "timeFrame": "Baseline and 3 month follow-up",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services Research (eHealth Program)",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-3.6",
+                      "spread": "128.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "groupDescription": "Single arm pre-post comparison at baseline and 3-month follow-up (feasibility study)",
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "The analysis is an equivalence analysis of change (H1) in mean value from baseline to 3 month follow-up. Power was not calculated for this analysis because this is a feasibility study. The sample size is not large enough to approach appropriate power.",
+              "pValue": "0.94",
+              "statisticalMethod": "paired-sample t-test"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Self-Reported Physical Activity: Walking",
+          "description": "Self-reported physical activity: walking (MET-minutes/week). NOTE: METs=metabolic equivalent of task. Walking in this case is defined as a light activity equivalent to \\< 3 METs. The outcomes are reported as a change score (value at 3 months minus value at baseline).",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "change in mean (MET-minutes/week)",
+          "timeFrame": "Baseline and 3 month-follow-up",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website.\n\nHealth Education: Attend nutrition and PA classes, and cooking sessions\n\nPhysical Activity: Participate in physical activities\n\nHealth Promotion and Education: Text Messages: Receive motivational text messages\n\nHealth Promotion and Education: Web Site: Given access to nutrition website\n\nQuality-of-Life Assessment: Ancillary studies\n\nQuestionnaire Administration: Ancillary studies"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "490",
+                      "spread": "907"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "The analysis is an equivalence analysis of change (H1) in mean value from baseline to 3 month follow-up using a paired-sample t-test. Power was not calculated for this analysis because this is a feasibility study. The sample size is not large enough to approach appropriate power.",
+              "pValue": "0.03",
+              "statisticalMethod": "paired-sample t-test"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Self-Reported Physical Activity: Moderate to Vigorous Physical Activity",
+          "description": "Self-reported physical activity includes moderate to vigorous physical activity (MET-minutes/week).\n\nNOTE: METs=metabolic equivalent of task. Moderate to Vigorous Physical Activity is considered activities estimated at 3 or more METs. The outcomes are reported as a change score (value at 3 months minus value at baseline)",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "change in mean (MET-minutes/week)",
+          "timeFrame": "Baseline and 3-month follow-up",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Health Services: Single Arm Feasibility Online Diet and Physical Activity and eHealth Communication",
+              "description": "Patients attend 6 online nutrition and PA education classes, cooking sessions, and participate in physical activities over 120 minutes each. Patients also receive text messages, electronic newsletters and have access to an interactive nutrition website."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1024",
+                      "spread": "4709"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "EQUIVALENCE",
+              "nonInferiorityComment": "The analysis is an equivalence analysis of change (H1) in mean value from baseline to 3 month follow-up using a paired-sample t-test. Power was not calculated for this analysis because this is a feasibility study. The sample size is not large enough to approach appropriate power.",
+              "pValue": "0.36",
+              "statisticalMethod": "paired-sample t-test"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "3 month intervention delivery period.",
+      "description": "No adverse events to report.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "eHealth Diet and Physical Activity Program",
+          "description": "This is a single arm feasibility study to assess a culturally tailored eHealth diet and physical activity education and communication program for rural Latino adults with a history of hypertension, diabetes, cardiovascular disease, cancer, and/or obesity in the Lower Yakima Valley in Washington State.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 20,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 20,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 20
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Heather Greenlee",
+        "organization": "Fred Hutchinson Cancer Center",
+        "email": "hgreenlee@fredhutch.org",
+        "phone": "206-667-4502"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2021-10-18",
+          "uploadDate": "2023-02-10T17:38",
+          "filename": "Prot_SAP_001.pdf",
+          "size": 496098
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2021-09-24",
+          "uploadDate": "2022-01-19T14:12",
+          "filename": "ICF_000.pdf",
+          "size": 1202766
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015444",
+          "term": "Exercise"
+        },
+        {
+          "id": "D006293",
+          "term": "Health Promotion"
+        },
+        {
+          "id": "D003143",
+          "term": "Communication Devices for People with Disabilities"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009043",
+          "term": "Motor Activity"
+        },
+        {
+          "id": "D009068",
+          "term": "Movement"
+        },
+        {
+          "id": "D009142",
+          "term": "Musculoskeletal Physiological Phenomena"
+        },
+        {
+          "id": "D055687",
+          "term": "Musculoskeletal and Neural Physiological Phenomena"
+        },
+        {
+          "id": "D006266",
+          "term": "Health Education"
+        },
+        {
+          "id": "D011314",
+          "term": "Preventive Health Services"
+        },
+        {
+          "id": "D006296",
+          "term": "Health Services"
+        },
+        {
+          "id": "D005159",
+          "term": "Health Care Facilities Workforce and Services"
+        },
+        {
+          "id": "D012656",
+          "term": "Self-Help Devices"
+        },
+        {
+          "id": "D004864",
+          "term": "Equipment and Supplies"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

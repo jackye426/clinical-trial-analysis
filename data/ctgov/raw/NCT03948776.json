@@ -1,0 +1,262 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03948776",
+      "orgStudyIdInfo": {
+        "id": "13206"
+      },
+      "organization": {
+        "fullName": "Tufts Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Body Composition Ultrasound for Patients With Heart Failure",
+      "officialTitle": "Validation of Body Composition Ultrasound for Identification of Sarcopenia and Cachexia in Patients With Heart Failure"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-05-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-05-10",
+      "studyFirstSubmitQcDate": "2019-05-10",
+      "studyFirstPostDateStruct": {
+        "date": "2019-05-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-09",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Tufts Medical Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to determine whether skeletal muscle ultrasound is a useful technique for measuring low muscle mass in patients with heart failure (HF). Muscle wasting and abnormal muscle quality has been identified in patients with advanced HF and may contribute to patients' physical limitations. However assessments of body composition for patients with HF currently rely on the research tool of dual X-ray absorptiometry (DXA) for measurements of skeletal muscle mass, which is limited by cost, use of radiation, and the need for patients to be transported to the DXA scanner for imaging. Therefore this observational study is designed to validate a new approach that allows a safe and portable assessment of body composition.",
+      "detailedDescription": "The investigators will be recruiting both healthy subjects without HF, as well as subjects with either HF, a left ventricular assist device (LVAD) or cardiac transplantation. This is an observational study to validate the use of the BodyMetrix BX 2000 Pro ultrasound machine for the assessment of body composition, particularly muscle wasting. The ultrasound device received 501(k) designation from the FDA in 2009 for measurement of localized fat and muscle thickness. Participation will last for only one day, with approximately 2 hours of study activity in total:\n\n1. For woman with child-bearing potential, potential participants will be required to undergo a urine pregnancy test prior to DXA imaging.\n2. The investigators will record participant age, sex, height, weight and heart failure status.\n3. Muscle ultrasound: investigators will make measurements at 7 positions on the arm, chest wall, and leg (participant's dominant side). Clear ultrasound gel will be applied to the skin, a BodyMetrix ultrasound probe placed against the skin, and the muscle thickness measurement made five times at each position. The gel is then wiped away.\n4. Whole body dual X-ray absorptiometry (DXA) scan: the DXA scan involves lying on a flat and open scanner for approximately 5 minutes while an X-ray arm passes over the body to form a picture for whole body composition.\n5. Handgrip strength: this involves the participant squeezing a handheld machine on three occasions in the dominant hand to measure grip strength.\n6. 5 sit-to-stand test: investigators will time how long it takes for the participant to stand up from a seated position five times to assess lower body strength."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Heart Failure"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Healthy volunteers",
+          "description": "Adults without HF or prior heart transplantation",
+          "interventionNames": [
+            "Diagnostic Test: BodyMetrix body composition ultrasound"
+          ]
+        },
+        {
+          "label": "Participants in our existing LVAD body composition study",
+          "description": "Currently-enrolled LVAD body composition participants, who chose to participate in this study on the same day as a DXA scan already scheduled for study #12026",
+          "interventionNames": [
+            "Diagnostic Test: BodyMetrix body composition ultrasound"
+          ]
+        },
+        {
+          "label": "Patients with heart failure, an LVAD or heart transplantation",
+          "description": "Any patients with a current diagnosis of HF, with or without an LVAD, or prior HF now status post heart transplantation",
+          "interventionNames": [
+            "Diagnostic Test: BodyMetrix body composition ultrasound"
+          ]
+        },
+        {
+          "label": "Inpatients with heart failure, LVAD, heart transplantation",
+          "description": "Patients with a current diagnosis of HF, with or without an LVAD, or prior HF now status post heart transplantation, currently admitted as inpatients at Tufts Medical Center. The 6/20/2019 protocol update includes these patients who will participate without a DXA scan (which can only be performed as an outpatient).",
+          "interventionNames": [
+            "Diagnostic Test: BodyMetrix body composition ultrasound only"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "BodyMetrix body composition ultrasound",
+          "description": "Investigators will make ultrasound measurements of fat and muscle thickness at 7 positions on the arm, chest wall, and leg (subject's dominant side) using the BodyMetrix BX 2000 ultrasound machine. Clear ultrasound gel will be applied to the skin, a probe placed against the skin, and the fat/muscle thickness measurement made five times at each position. The gel is then wiped away. The images are analyzed by the BodyView Software and estimations of fat and muscle mass calculated. These will be compared to the reference technique of whole-body DXA imaging.",
+          "armGroupLabels": [
+            "Healthy volunteers",
+            "Participants in our existing LVAD body composition study",
+            "Patients with heart failure, an LVAD or heart transplantation"
+          ]
+        },
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "BodyMetrix body composition ultrasound only",
+          "description": "Investigators will make ultrasound measurements of fat and muscle thickness at 7 positions on the arm, chest wall, and leg (subject's dominant side) using the BodyMetrix BX 2000 ultrasound machine. Clear ultrasound gel will be applied to the skin, a probe placed against the skin, and the fat/muscle thickness measurement made five times at each position. The gel is then wiped away. The images are analyzed by the BodyView Software and estimations of fat and muscle mass calculated. For inpatients currently admitted to the hospital, whole-body DXA imaging cannot be performed, as so the only assessment of body composition will be with the ultrasound.",
+          "armGroupLabels": [
+            "Inpatients with heart failure, LVAD, heart transplantation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Primary DXA endpoint: fat free mass (FFM) measured by DXA",
+          "description": "This is the fat free mass calculated by whole-body DXA, which is the gold standard for measuring skeletal muscle mass",
+          "timeFrame": "On study day 1"
+        },
+        {
+          "measure": "Primary ultrasound endpoint: FFM measured by BodyMetrix ultrasound",
+          "description": "This is the muscle mass estimation from the BodyMetrix ultrasound device which the investigators are seeking to validate as a method of body composition assessment",
+          "timeFrame": "On study day 1"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Handgrip strength",
+          "description": "Average of 3 handgrip strength measurements in the dominant upper extremity",
+          "timeFrame": "On study day 1"
+        },
+        {
+          "measure": "Sit-to-stand test",
+          "description": "Time (in seconds) for the participant complete 5 sit-to-stands, starting in a seated position on a chair",
+          "timeFrame": "On study day 1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Cohort 1: Healthy volunteers:\n\n   * 18+ years\n   * No history of heart failure\n   * Not pregnant\n   * Willing to take a urinary pregnancy test if there is a possibility of pregnancy\n   * Able to freely provide informed consent\n2. Cohort 2: Participants in our existing left ventricular assist device (LVAD) body composition study (#12026) who consent to undergo skeletal muscle ultrasound the same day as an LVAD body composition study visit that already includes the DXA and handgrip strength procedures:\n\n   • Meet the eligibility criteria outlined in study #12026\n3. Cohort 3: Patients with heart failure, an LVAD or heart transplantation\n\n   * 18+ years\n   * Not pregnant\n   * Willing to take a urinary pregnancy test if there is a possibility of pregnancy\n\nExclusion Criteria:\n\n1. Patients requiring temporary mechanical circulatory support\n2. Pregnant women, or women who report there is a possibility they could be pregnant and decline to complete a pregnancy test",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Three study populations will be recruited for this observational validation study:\n\nCohort 1: Healthy volunteers Cohort 2: Participants in our existing left ventricular assist device (LVAD) body composition study (#12026) who consent to undergo skeletal muscle ultrasound the same day as an LVAD body composition study visit that already includes the DXA and handgrip strength procedures Cohort 3: Patients with heart failure, an LVAD or heart transplantation Cohort 4: Inpatients with heart failure, an LVAD or heart transplantation, currently admitted to Tufts Medical Center",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Amanda R Vest, MBBS, MPH",
+          "affiliation": "Tufts Medical Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Tufts Medical Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34674473",
+          "type": "BACKGROUND",
+          "citation": "Perkisas S, Baudry S, Bauer J, Beckwee D, De Cock AM, Hobbelen H, Jager-Wittenaar H, Kasiukiewicz A, Landi F, Marco E, Merello A, Piotrowicz K, Sanchez E, Sanchez-Rodriguez D, Scafoglieri A, Cruz-Jentoft A, Vandewoude M. Application of ultrasound for muscle assessment in sarcopenia: towards standardized measurements. Eur Geriatr Med. 2018 Dec;9(6):739-757. doi: 10.1007/s41999-018-0104-9. Epub 2018 Sep 17."
+        },
+        {
+          "pmid": "27321173",
+          "type": "BACKGROUND",
+          "citation": "Abe T, Fujita E, Thiebaud RS, Loenneke JP, Akamine T. Ultrasound-Derived Forearm Muscle Thickness Is a Powerful Predictor for Estimating DXA-Derived Appendicular Lean Mass in Japanese Older Adults. Ultrasound Med Biol. 2016 Sep;42(9):2341-4. doi: 10.1016/j.ultrasmedbio.2016.05.008. Epub 2016 Jun 17."
+        },
+        {
+          "pmid": "25444689",
+          "type": "BACKGROUND",
+          "citation": "Abe T, Loenneke JP, Young KC, Thiebaud RS, Nahar VK, Hollaway KM, Stover CD, Ford MA, Bass MA, Loftin M. Validity of ultrasound prediction equations for total and regional muscularity in middle-aged and older men and women. Ultrasound Med Biol. 2015 Feb;41(2):557-64. doi: 10.1016/j.ultrasmedbio.2014.09.007. Epub 2014 Nov 25."
+        },
+        {
+          "pmid": "24950147",
+          "type": "BACKGROUND",
+          "citation": "Takai Y, Ohta M, Akagi R, Kato E, Wakahara T, Kawakami Y, Fukunaga T, Kanehisa H. Applicability of ultrasound muscle thickness measurements for predicting fat-free mass in elderly population. J Nutr Health Aging. 2014;18(6):579-85. doi: 10.1007/s12603-013-0419-7."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2019-06-20",
+          "uploadDate": "2019-07-02T11:19",
+          "filename": "Prot_SAP_002.pdf",
+          "size": 592900
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006333",
+          "term": "Heart Failure"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

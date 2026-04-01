@@ -1,0 +1,215 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03637231",
+      "orgStudyIdInfo": {
+        "id": "USZ-2017-01158"
+      },
+      "organization": {
+        "fullName": "University of Zurich",
+        "class": "OTHER"
+      },
+      "briefTitle": "Ultra-low-dose CACS in a Large Population",
+      "officialTitle": "Ultra-low-dose Coronary Artery Calcium Scoring: Evaluation of Prognostic Performance and Impact of Physiological Factors on Quantification in a Large Population",
+      "acronym": "ULDCACSLARGE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "The preliminary findings render it very unlikely that the methodology can be refined further in order to yield more accurate results even if more patients would be included and the study would be continued.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-07-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-10-25",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-10-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-07-26",
+      "studyFirstSubmitQcDate": "2018-08-16",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-11-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-11-14",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Zurich",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Radiation exposure to patients from CT for CAC scoring has steadily decreased in recent years. This is mainly achieved through lowering tube currents alongside with the introduction of iterative reconstruction algorithms which allow compensating for increased image noise. However, the greatest radiation dose reduction can be obtained by reducing peak tube voltage. Yet lowering peak tube voltage remains challenging because tissue attenuation is closely related to photon energy, thus rendering the established thresholds for calculating CAC scores (i.e. Agatston scores) incomparable if peak tube voltages other than the standard 120 kilovolt peak (kVp) are applied. The investigators have developed novel tube-adapted thresholds for CAC scoring by CT at 80 kVp and 70-kVp tube voltage and have shown that these novel thresholds are valid, yielding results closely comparable to the standard 120-kVp protocol. The present study aims to optimize application of such low-dose scans in a general population through assessment of the impact of physiological patient parameters on image parameters such as image noise which per se may impact the accuracy and feasibility of ultra-low-dose CAC scoring with reduced tube voltage. Furthermore, the prognostic performance of such low-dose CAC scoring will be elucidated."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coronary Artery Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 301,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Standard and ultra-low-dose CAC scoring",
+          "type": "OTHER",
+          "interventionNames": [
+            "Diagnostic Test: Ultra low-dose CTAC"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Ultra low-dose CTAC",
+          "description": "All patients undergo two non-contrast enhanced CT scans with standard dose (i.e. 120 kVp), one with 80 kVp and one with 70 kVp.",
+          "armGroupLabels": [
+            "Standard and ultra-low-dose CAC scoring"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Impact of BMI on CAC scores derived from low-dose versus standard-dose CT",
+          "description": "Assessment of deviation of CAC scores derived from low-dose CT versus standard-dose CT (i.e. standard of reference) by calculating bias and Bland-Altmann limits of agreement as well as intraclass correlation in different subgroups of patients, stratified by body mass index.",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Prognostic value of CAC scores derived from CT scans with varying tube voltages",
+          "description": "Assessment of sensitivity and specificity CAC scores derived from low-dose CT versus standard-dose CT (i.e. standard of reference) to predict future cardiovascular events (i.e. myocardial infarction, revascularisation, death) over a short to mid-term follow-up period (i.e. 2 years).",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients referred for a non-contrast enhanced CT scan for CAC scoring\n* Male and Female subjects ≥18 years of age,\n* Written informed consent\n\nExclusion Criteria:\n\n* Pregnancy or breast-feeding\n* CACS of 0 after inclusion of 50 patients with CACS 0 (as assessed visually after the first CT scan, prior to performing the 3 additional study scans)\n* History of coronary artery stenting, coronary artery bypass grafting, of implantation of cardiac devices (e.g. valve prosthesis, pacemaker, implantable cardioverter defibrillator etc.)\n* Enrolment of the investigator, his/her family members, employees and other dependent persons",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Department of Nuclear Medicine, University Hospital Zurich",
+          "city": "Zurich",
+          "zip": "8091",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "29432592",
+          "type": "BACKGROUND",
+          "citation": "Grani C, Vontobel J, Benz DC, Bacanovic S, Giannopoulos AA, Messerli M, Grossmann M, Gebhard C, Pazhenkottil AP, Gaemperli O, Kaufmann PA, Buechel RR. Ultra-low-dose coronary artery calcium scoring using novel scoring thresholds for low tube voltage protocols-a pilot study. Eur Heart J Cardiovasc Imaging. 2018 Dec 1;19(12):1362-1371. doi: 10.1093/ehjci/jey019."
+        },
+        {
+          "pmid": "37726457",
+          "type": "DERIVED",
+          "citation": "Bechtiger FA, Grossmann M, Bakula A, Patriki D, von Felten E, Fuchs TA, Gebhard C, Pazhenkottil AP, Kaufmann PA, Buechel RR. Risk stratification using coronary artery calcium scoring based on low tube voltage computed tomography. Int J Cardiovasc Imaging. 2022 Oct;38(10):2227-2234. doi: 10.1007/s10554-022-02615-x. Epub 2022 Apr 23."
+        },
+        {
+          "pmid": "35301677",
+          "type": "DERIVED",
+          "citation": "Sartoretti T, Gennari AG, Sartoretti E, Skawran S, Maurer A, Buechel RR, Messerli M. Fully automated deep learning powered calcium scoring in patients undergoing myocardial perfusion imaging. J Nucl Cardiol. 2023 Feb;30(1):313-320. doi: 10.1007/s12350-022-02940-7. Epub 2022 Mar 17."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

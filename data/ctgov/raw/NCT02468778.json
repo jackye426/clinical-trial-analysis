@@ -1,0 +1,3128 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02468778",
+      "orgStudyIdInfo": {
+        "id": "SJM-CIP-10148 Ver. J"
+      },
+      "organization": {
+        "fullName": "Abbott Medical Devices",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "SHIELD II Clinical Investigation",
+      "officialTitle": "Supporting Patients Undergoing HIgh-Risk PCI Using a High-Flow PErcutaneous Left Ventricular Support Device (SHIELD II)",
+      "acronym": "SHIELD II"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Abbott has decided to discontinue our percutaneous heart pump (PHP) program and the SHIELD II trial because the product was not meeting the needs of the patients it was intended to serve.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-08",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-05-17",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-05-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-05-29",
+      "studyFirstSubmitQcDate": "2015-06-08",
+      "studyFirstPostDateStruct": {
+        "date": "2015-06-11",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2022-05-17",
+      "resultsFirstSubmitQcDate": "2022-06-20",
+      "resultsFirstPostDateStruct": {
+        "date": "2022-06-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-06-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-06-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Abbott Medical Devices",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUnapprovedDevice": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is the appropriate therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events.",
+      "detailedDescription": "Prospective, randomized, multi-center, open-label trial of the HeartMate PHP at up to 120 sites in the United States (U.S.). Control device will be any Abiomed Impella device approved for use in high-risk PCI.\n\nThis clinical investigation is divided into two phases, a feasibility phase and a pivotal phase.\n\n* Feasibility Phase: Includes 75 roll-in and 120 randomized subjects registered under the clinical investigational plan (CIP) versions 2-4 at 48 sites in the U.S. prior to January 30, 2017\n* Pivotal Phase: Includes subjects to be registered under Version F or a later version of the CIP at up to 120 sites in the U.S.\n\nNon-randomized Roll-in Cohort: Up to 480 subjects with the HeartMate PHP.\n\nRandomized Cohort: A minimum of 473 and a maximum of 716 subjects will be randomized in a 2:1 ratio to the HeartMate PHP and Impella."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "keywords": [
+        "HeartMate PHP",
+        "High Risk PCI",
+        "Mechanical circulatory support device",
+        "MCS",
+        "Abbott",
+        "SJM-CIP-10148"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 54,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "HeartMate PHP (Roll-in)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants who receive a HeartMate PHP device without randomisation will be included in this arm",
+          "interventionNames": [
+            "Device: HeartMate PHP"
+          ]
+        },
+        {
+          "label": "HeartMate PHP (Randomised)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants who receive a HeartMate PHP device after randomisation will be included in this arm",
+          "interventionNames": [
+            "Device: HeartMate PHP"
+          ]
+        },
+        {
+          "label": "Any Abiomed Impella® (Randomised)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants who receive any Abiomed Impella® Device approved for use in high-risk PCI after randomisation will be included in this arm",
+          "interventionNames": [
+            "Device: Any Abiomed Impella® device approved for use in high-risk PCI"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "HeartMate PHP",
+          "description": "The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events.",
+          "armGroupLabels": [
+            "HeartMate PHP (Randomised)",
+            "HeartMate PHP (Roll-in)"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "Any Abiomed Impella® device approved for use in high-risk PCI",
+          "description": "Any Abiomed Impella® device approved for use in high-risk PCI.",
+          "armGroupLabels": [
+            "Any Abiomed Impella® (Randomised)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rate of Participants With Composite of Cardiovascular Death, Myocardial Infarction, Stroke, Any Unplanned Repeat Revascularization (PCI/CABG), Bleeding (BARC 3/5) up to 14 Days Post-device Removal, Severe Hypotension, and Change in Aortic Insufficiency",
+          "description": "The primary endpoint, including the following components representing important safety and effectiveness endpoints will be evaluated using the difference in event rates in the ITT population.\n\n* Cardiovascular Death\n* Myocardial infarction (MI)\n* Stroke\n* Any unplanned repeat revascularization (PCI or CABG)\n* Bleeding (BARC 3 or 5) up to 14 days post-device removal\n* Severe hypotension, defined as: systolic blood pressure (SBP) or augmented diastolic pressure (whichever is greater) \\<90 mmHg while on device support requiring (1) more than one administration of OR (2) continuous infusion of inotropic/pressor medications to restore hemodynamics\n* Change in aortic insufficiency from baseline to 90 days by echocardiographic assessment.",
+          "timeFrame": "90 Days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* At least 18 years of age\n* Subject is undergoing elective or urgent high-risk PCI procedure and is hemodynamically stable\n* Subject is indicated for a revascularization of at least one de novo or restenotic lesion in a native coronary vessel or bypass graft\n* A heart team, including a cardiac surgeon, has determined high risk PCI is an acceptable therapeutic option\n* Subject must provide written informed consent prior to any clinical investigation related procedure\n\nImaging Inclusion Criteria:\n\n• The presence of complex coronary artery disease (CAD) makes hemodynamic instability resulting from repeat episodes of reversible myocardial ischemia during PCI likely. Complex CAD is defined as an ejection fraction of \\<50% by echocardiographic assessment AND at least one of the following:\n\n* intervention of the last patent coronary conduit, OR\n* intervention of an unprotected left main artery, OR\n* intervention on patient presenting with triple vessel disease defined as at least one significant stenosis (at least 50% diameter stenosis on visual assessment) in all three major epicardial territories\n\nExclusion Criteria:\n\n* Emergency PCI\n* Any prior coronary revascularization within the last 6 months\n* Any MI with elevated cardiac biomarker (creatinine kinase-MB (CK-MB) or troponin \\>1X upper limit of normal (ULN)) and no evidence of at least 1 consecutive CK-MB or troponin value trending downward from previous value (at least 4 hours apart) OR ST Elevation MI (STEMI) within 72 hours prior to the index procedure regardless of the level of cardiac biomarker\n* Cardiac arrest within 24 hours of procedure requiring cardiopulmonary resuscitation (CPR) or defibrillation\n* Any use of a mechanical circulatory support device within 14 days prior to the index procedure (Note: Subjects must be hemodynamically stable without any hemodynamic support to be eligible for this clinical investigation.)\n* Hemodynamic support with a mechanical circulatory support device (e.g.,the HeartMate PHP, Impella, intra-aortic balloon pump (IABP), or extracorporeal membrane oxygenation (ECMO)), post-PCI is anticipated\n* Any condition that requires discontinuation of antiplatelet and/or anticoagulant therapy within 90 days following the index procedure (e.g., planned noncardiac surgery)\n* Any use of vasopressors or inotropes within 24 hours prior to the index procedure\n* Staged PCI is planned within 90 days following device removal\n* Cardiogenic shock (SBP \\<90 mmHg for \\>1 hour with either cool clammy skin OR oliguria OR altered sensorium AND cardiac index \\<2.2 L/min/m\\^2)\n* History of aortic valve replacement or repair\n* Severe peripheral vascular disease that will preclude the use of a 14F access sheath, which is required for the insertion of the HeartMate PHP catheter (If the investigator is unsure of the presence or severity of the peripheral vascular diseases for study device access, an appropriate imaging assessment (e.g., duplex ultrasound, angiogram or computerized tomography) should be performed to verify the access before randomization.)\n* Known abnormalities of the aorta that would preclude surgery, including aneurysms and significant tortuosity or calcifications\n* Subject is on hemodialysis\n* Liver dysfunction with elevation of liver enzymes and bilirubin levels to ≥ 3X ULN or Internationalized Normalized Ratio (INR) ≥1.6 or lactate dehydrogenase (LDH) \\> 2.5X ULN\n* Abnormal coagulation parameters (platelet count ≤75000/mm\\^3 or INR ≥1.6 or fibrinogen ≤1.5 g/l)\n* Active systemic infection requiring treatment with antibiotics\n* Subject had active COVID-19 symptoms and/or a positive test result within the prior 2 months\n* Stroke or transient ischemic attack (TIA) within 6 months of procedure\n* Any allergy or intolerance to ionic and nonionic contrast media, anticoagulants (including heparin), or antiplatelet therapy drugs that cannot be adequately premedicated\n* Subject is pregnant (For a female subject of childbearing potential, a pregnancy test must be performed within 14 days (≤14 days) prior to the index procedure per site standard test)\n* Participation in another clinical study of an investigational drug or device that has not met its primary endpoint\n* Presence of other anatomic or comorbid conditions, or other medical, social, or psychological conditions that, in the investigator's opinion, could limit the subject's ability to participate in the clinical investigation or to comply with followup requirements, or impact the scientific soundness of the clinical investigation results\n* Life expectancy \\<1 year\n\nImaging Exclusion Criteria:\n\n* Mural thrombus in the left ventricle\n* Documented presence of aortic stenosis (orifice area of 1.5 cm\\^2 or less)\n* Moderate to severe aortic insufficiency by echocardiographic assessment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "100 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jessie Coe",
+          "affiliation": "Abbott",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Scottsdale Shea Medical Center",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "zip": "85258",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          }
+        },
+        {
+          "facility": "University of Arizona",
+          "city": "Tucson",
+          "state": "Arizona",
+          "zip": "85724",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "Kaiser Permanente Los Angeles Medical Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90027",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "USC University Hospital",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90033",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Cedars-Sinai Medical Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90048",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "St.Joseph Hospital",
+          "city": "Orange",
+          "state": "California",
+          "zip": "92868",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          }
+        },
+        {
+          "facility": "University of Miami",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33136",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "Orlando Regional Medical Center",
+          "city": "Orlando",
+          "state": "Florida",
+          "zip": "32806",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          }
+        },
+        {
+          "facility": "Piedmont Heart Institute",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30309",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "Northwestern University",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60611",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Chicago",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60637",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Iowa Heart Center",
+          "city": "West Des Moines",
+          "state": "Iowa",
+          "zip": "50266",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.57721,
+            "lon": -93.71133
+          }
+        },
+        {
+          "facility": "Cardiovascular Research Institute of Kansas",
+          "city": "Wichita",
+          "state": "Kansas",
+          "zip": "67226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          }
+        },
+        {
+          "facility": "Louisiana State University Health Sciences Center",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "zip": "70112",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          }
+        },
+        {
+          "facility": "Ochsner Medical Center",
+          "city": "New Orleans",
+          "state": "Louisiana",
+          "zip": "70121",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          }
+        },
+        {
+          "facility": "Tufts Medical Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Massachusetts General Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Beth Israel Deaconness Medical Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Henry Ford Hospital",
+          "city": "Detroit",
+          "state": "Michigan",
+          "zip": "48202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          }
+        },
+        {
+          "facility": "Spectrum Health Butterworth Hospital",
+          "city": "Grand Rapids",
+          "state": "Michigan",
+          "zip": "49503",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          }
+        },
+        {
+          "facility": "University of Minnesota Medical Center Fairview",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "North Mississippi Medical Center",
+          "city": "Tupelo",
+          "state": "Mississippi",
+          "zip": "38801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.25807,
+            "lon": -88.70464
+          }
+        },
+        {
+          "facility": "St. Luke's Hospital",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "zip": "64111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "Mercy Medical Research Institute, Springfield",
+          "city": "Springfield",
+          "state": "Missouri",
+          "zip": "65804",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.21533,
+            "lon": -93.29824
+          }
+        },
+        {
+          "facility": "Barnes-Jewish Hospital",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "University of Nebraska Medical Center",
+          "city": "Omaha",
+          "state": "Nebraska",
+          "zip": "68198",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "facility": "Lourdes Cardiology Services",
+          "city": "Voorhees Township",
+          "state": "New Jersey",
+          "zip": "08043",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.4795,
+            "lon": -74.49062
+          }
+        },
+        {
+          "facility": "New Mexico Heart Institute",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87102",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "facility": "Maimonides",
+          "city": "Brooklyn",
+          "state": "New York",
+          "zip": "11219",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.6501,
+            "lon": -73.94958
+          }
+        },
+        {
+          "facility": "New York University",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Mount Sinai Hospital",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10029",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Columbia University Medical Center/New York Presbyterian Hospital",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10032",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "University of Rochester Medical Center",
+          "city": "Rochester",
+          "state": "New York",
+          "zip": "14642",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.15478,
+            "lon": -77.61556
+          }
+        },
+        {
+          "facility": "St. Francis Hospital",
+          "city": "Roslyn",
+          "state": "New York",
+          "zip": "11576",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.79982,
+            "lon": -73.65096
+          }
+        },
+        {
+          "facility": "Stony Brook University Medical Center",
+          "city": "Stony Brook",
+          "state": "New York",
+          "zip": "11794",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.92565,
+            "lon": -73.14094
+          }
+        },
+        {
+          "facility": "Montefiore Medical Center - Moses Division",
+          "city": "The Bronx",
+          "state": "New York",
+          "zip": "10467",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          }
+        },
+        {
+          "facility": "Duke University Medical Center",
+          "city": "Durham",
+          "state": "North Carolina",
+          "zip": "27705",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "facility": "Wake Forest University Medical Center Clinical Sciences",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "The Christ Hospital",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45219",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "University of Cincinnati",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45267",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "University Hospitals Cleveland",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Ohio State University",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        },
+        {
+          "facility": "Integris Baptist Medical Center",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "zip": "73112",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        },
+        {
+          "facility": "Hospital of the University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Allegheny Singer Research Institute",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "zip": "15212",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "The Miriam Hospital",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02906",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "facility": "The Stern Cardiovascular Foundation",
+          "city": "Germantown",
+          "state": "Tennessee",
+          "zip": "38138",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08676,
+            "lon": -89.81009
+          }
+        },
+        {
+          "facility": "Centennial Medical Center",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "Seton Medical Center",
+          "city": "Austin",
+          "state": "Texas",
+          "zip": "78705",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "Baylor St. Luke's Medical Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Memorial Hermann Hospital",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Methodist Hospital",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "The Heart Hospital Baylor Plano",
+          "city": "Plano",
+          "state": "Texas",
+          "zip": "75074",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.01984,
+            "lon": -96.69889
+          }
+        },
+        {
+          "facility": "Inova Fairfax Hospital",
+          "city": "Falls Church",
+          "state": "Virginia",
+          "zip": "22042",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.88233,
+            "lon": -77.17109
+          }
+        },
+        {
+          "facility": "Sentara Norfolk General Hospital",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "zip": "23507",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.84681,
+            "lon": -76.28522
+          }
+        },
+        {
+          "facility": "Winchester Medical Center",
+          "city": "Winchester",
+          "state": "Virginia",
+          "zip": "22601",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.18566,
+            "lon": -78.16333
+          }
+        },
+        {
+          "facility": "Swedish Medical Center",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98122",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "facility": "University of Washington Medical Center",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "A total of 18 PHP roll-in and 36 randomized subjects were registered at 15 sites in the pivotal phase of the study.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "HeartMate PHP (Roll-in)",
+          "description": "Participants who receive a HeartMate PHP device without randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+        },
+        {
+          "id": "FG001",
+          "title": "HeartMate PHP (Randomised)",
+          "description": "Participants who receive a HeartMate PHP device after randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+        },
+        {
+          "id": "FG002",
+          "title": "Any Abiomed Impella® (Randomised)",
+          "description": "Participants who receive any Abiomed Impella® Device approved for use in high-risk PCI after randomisation will be included in this arm\n\nAny Abiomed Impella® device approved for use in high-risk PCI: Any Abiomed Impella® device approved for use in high-risk PCI."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "18"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "26"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "22"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "HeartMate PHP (Roll-in)",
+          "description": "Participants who receive a HeartMate PHP device without randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+        },
+        {
+          "id": "BG001",
+          "title": "HeartMate PHP (Randomised)",
+          "description": "Participants who receive a HeartMate PHP device after randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+        },
+        {
+          "id": "BG002",
+          "title": "Any Abiomed Impella® (Randomised)",
+          "description": "Participants who receive any Abiomed Impella® Device approved for use in high-risk PCI after randomisation will be included in this arm\n\nAny Abiomed Impella® device approved for use in high-risk PCI: Any Abiomed Impella® device approved for use in high-risk PCI."
+        },
+        {
+          "id": "BG003",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "18"
+            },
+            {
+              "groupId": "BG001",
+              "value": "26"
+            },
+            {
+              "groupId": "BG002",
+              "value": "10"
+            },
+            {
+              "groupId": "BG003",
+              "value": "54"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "73.3",
+                      "spread": "8.7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "67.8",
+                      "spread": "8.8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "72.2",
+                      "spread": "6.7"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "70.5",
+                      "spread": "8.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "21"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "44"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "8"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "35"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "8"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "33"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "26"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "54"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Percutaneous Coronary Intervention (PCI)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "29"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Rate of Participants With Composite of Cardiovascular Death, Myocardial Infarction, Stroke, Any Unplanned Repeat Revascularization (PCI/CABG), Bleeding (BARC 3/5) up to 14 Days Post-device Removal, Severe Hypotension, and Change in Aortic Insufficiency",
+          "description": "The primary endpoint, including the following components representing important safety and effectiveness endpoints will be evaluated using the difference in event rates in the ITT population.\n\n* Cardiovascular Death\n* Myocardial infarction (MI)\n* Stroke\n* Any unplanned repeat revascularization (PCI or CABG)\n* Bleeding (BARC 3 or 5) up to 14 days post-device removal\n* Severe hypotension, defined as: systolic blood pressure (SBP) or augmented diastolic pressure (whichever is greater) \\<90 mmHg while on device support requiring (1) more than one administration of OR (2) continuous infusion of inotropic/pressor medications to restore hemodynamics\n* Change in aortic insufficiency from baseline to 90 days by echocardiographic assessment.",
+          "populationDescription": "The number of participants analyzed includes subjects who were available at that time of analysis",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "90 Days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "HeartMate PHP (Roll-in)",
+              "description": "Participants who receive a HeartMate PHP device without randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+            },
+            {
+              "id": "OG001",
+              "title": "HeartMate PHP (Randomised)",
+              "description": "Participants who receive a HeartMate PHP device after randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events."
+            },
+            {
+              "id": "OG002",
+              "title": "Any Abiomed Impella® (Randomised)",
+              "description": "Participants who receive any Abiomed Impella® Device approved for use in high-risk PCI after randomisation will be included in this arm\n\nAny Abiomed Impella® device approved for use in high-risk PCI: Any Abiomed Impella® device approved for use in high-risk PCI."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "17"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "21"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29.4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "19.0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "50.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "90 days",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "HeartMate PHP (Roll-in)",
+          "description": "Participants who receive a HeartMate PHP device without randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events.",
+          "deathsNumAffected": 2,
+          "deathsNumAtRisk": 18,
+          "seriousNumAffected": 5,
+          "seriousNumAtRisk": 18,
+          "otherNumAffected": 8,
+          "otherNumAtRisk": 18
+        },
+        {
+          "id": "EG001",
+          "title": "HeartMate PHP (Randomised)",
+          "description": "Participants who receive a HeartMate PHP device after randomisation will be included in this arm\n\nHeartMate PHP: The HeartMate PHP System is a temporary (\\<6 hours) ventricular assist device indicated for use during high-risk percutaneous coronary interventions (PCI) performed electively or urgently in hemodynamically stable patients with severe coronary artery disease, when a heart team, including a cardiac surgeon, has determined high-risk PCI is an acceptable therapeutic option. Use of the HeartMate PHP Systems in these patients may prevent hemodynamic instability, which can result from repeat episodes of reversible myocardial ischemia that occur during planned temporary coronary occlusions and may reduce peri-and post-procedural adverse events.",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 26,
+          "seriousNumAffected": 9,
+          "seriousNumAtRisk": 26,
+          "otherNumAffected": 8,
+          "otherNumAtRisk": 26
+        },
+        {
+          "id": "EG002",
+          "title": "Any Abiomed Impella® (Randomised)",
+          "description": "Participants who receive any Abiomed Impella® Device approved for use in high-risk PCI after randomisation will be included in this arm\n\nAny Abiomed Impella® device approved for use in high-risk PCI: Any Abiomed Impella® device approved for use in high-risk PCI.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 10,
+          "seriousNumAffected": 5,
+          "seriousNumAtRisk": 10,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 10
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Atrial Fibrillation",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cardiac Failure",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cardiac Failure Congestive",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cardiogenic Shock",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Coronary Artery Thrombosis",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Myocardial Infarction",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Ventricular Tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Abdominal Distension",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Haematochezia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Arthritis Infective",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Corona Virus Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Urinary Tract Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hip Fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Subdural Haematoma",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Vascular Access Complication",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Troponin Increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hyperkalaemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cerebrovascular Accident",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Syncope",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Renal Impairment",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Respiratory Distress",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Respiratory Failure",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Haemorrhage",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypertensive Crisis",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Shock Haemorrhagic",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hemolysis",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Atrial Fibrillation",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Bradycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Myocardial Infarction",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Ventricular Extrasystoles",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Ventricular Tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Dysphagia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Chest Pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Corona Virus Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Urinary Tract Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Contusion",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Incision Site Hemorrhage",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Vascular Access Complication",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Blood Lactate Dehydrogenase Increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Cardiac Enzymes Increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 8,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 3,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Free Hemoglobin Present",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hemoglobin Decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Platelet Count Decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Troponin Increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Back Pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Costochondritis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Neck Pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Neuropathy Peripheral",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Syncope",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Major Depression",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Haematuria",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Renal Impairment",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Urinary Retention",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Epistaxis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Respiratory Failure",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Decubitus Ulcer",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Arterial Occlusive Disease",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Haematoma",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Haemorrhage",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 15.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 18
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 26
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 10
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "Institution may publish or present results of its performance of the Study consistent with the terms of this section. If the Study is part of a multi-center clinical study, Institution agrees that the first publication of results will be made as a joint multi-center publication with investigators from all sites contributing data."
+      },
+      "pointOfContact": {
+        "title": "Sandeep Pingle, Principal Clinical Scientist",
+        "organization": "Abbott Vascular",
+        "email": "Sandeep.pingle1@abbott.com",
+        "phone": "408-845-2111"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2020-08-19",
+          "uploadDate": "2022-06-20T03:22",
+          "filename": "Prot_000.pdf",
+          "size": 10939544
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2020-08-19",
+          "uploadDate": "2022-05-16T01:18",
+          "filename": "SAP_001.pdf",
+          "size": 556939
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003324",
+          "term": "Coronary Artery Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003327",
+          "term": "Coronary Disease"
+        },
+        {
+          "id": "D017202",
+          "term": "Myocardial Ischemia"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

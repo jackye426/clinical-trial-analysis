@@ -1,0 +1,1815 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01659099",
+      "orgStudyIdInfo": {
+        "id": "GAINED"
+      },
+      "organization": {
+        "fullName": "The Lymphoma Academic Research Organisation",
+        "class": "OTHER"
+      },
+      "briefTitle": "GA In NEwly Diagnosed Diffuse Large B Cell Lymphoma",
+      "officialTitle": "Randomized Phase III Study Using a Pet-driven Strategy and Comparing GA101 OR Rituximab Associated to a Chemotherapy Delivered Every 14 Days (ACVBP or CHOP) in DLBCL CD20+ Lymphoma Untreated Patients From 18 to 60 Presenting With 1 or More Adverse Prognostic Factors of the Age-adjusted IPI",
+      "acronym": "GAINED"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-03",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "experimental treatment not Superior to standard - no need to continue the follow-up",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-09",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-07-04",
+      "studyFirstSubmitQcDate": "2012-08-02",
+      "studyFirstPostDateStruct": {
+        "date": "2012-08-07",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-03-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-03-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "The Lymphoma Academic Research Organisation",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Hoffmann-La Roche",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is designed to investigate:\n\n* the interest of a new monoclonal antibody (GA101)versus rituximab\n* the interest of PET to identify early responders\n\nPatients will receive either rituximab (standard treatment), either GA101 (study treatment), according to the randomization arm.\n\nThe monoclonal antibody will be associated to a chemotherapy: CHOP or ACVBP according to site's choice.A PET scan will be done before inclusion, after 2 chemotherapy cycles, and after 4 chemotherapy cycles, to identify early patients responders, for who consolidation with ASCT is not required."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diffuse Large B Cell Lymphoma CD20 Positive"
+      ],
+      "keywords": [
+        "DLBCL",
+        "aa-IPI > or equal to 1",
+        "Diagnosis",
+        "18 to 60 years",
+        "Lymphoma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 671,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "GA101",
+          "type": "EXPERIMENTAL",
+          "description": "GA101 - Chemotherapy (ACVBP or CHOP)",
+          "interventionNames": [
+            "Drug: GA101",
+            "Drug: Doxorubicin",
+            "Drug: Cyclophosphamide",
+            "Drug: Prednisone",
+            "Drug: Bleomycin",
+            "Drug: Vindesin",
+            "Drug: Vincristine"
+          ]
+        },
+        {
+          "label": "Rituximab",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Rituximab - Chemotherapy (ACVBP or CHOP)",
+          "interventionNames": [
+            "Drug: Rituximab",
+            "Drug: Doxorubicin",
+            "Drug: Cyclophosphamide",
+            "Drug: Prednisone",
+            "Drug: Bleomycin",
+            "Drug: Vindesin",
+            "Drug: Vincristine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GA101",
+          "description": "in GA-ACBVP or in GA-CHOP 1000 mg on D1 and D8 (D8 in cycle 1 and 2)",
+          "armGroupLabels": [
+            "GA101"
+          ],
+          "otherNames": [
+            "obinutuzumab",
+            "Gazivaro"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Rituximab",
+          "description": "in R-ACBVP or in R-CHOP 375 mg/m² on D1",
+          "armGroupLabels": [
+            "Rituximab"
+          ],
+          "otherNames": [
+            "Mabthera"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Doxorubicin",
+          "description": "in ACBVP : 75 mg/m² on D1 in CHOP : 50 mg/m² on D1",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cyclophosphamide",
+          "description": "in ACBVP : 1200 mg/m² on D1 in CHOP : 750 mg/m² on D1",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Prednisone",
+          "description": "in ACBVP : 60 mg/m² from D1 to D5 in CHOP : 40 mg/m² from D1 to D5",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Bleomycin",
+          "description": "in ACBVP 10 mg from D1 to D5",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vindesin",
+          "description": "in ACBVP 2 mg/m² from D1 to D5",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vincristine",
+          "description": "in CHOP 1,4 mg/m² on D1",
+          "armGroupLabels": [
+            "GA101",
+            "Rituximab"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "2-year Event Free Survival",
+          "description": "EFS is defined as PET positivity according to ΔSUVmax criteria after 2 or 4 induction cycles as defined by RAC (based on central PET review), progression or relapse according to Cheson 2007, modification of planned treatment out of progression or death of any cause.",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "• Overall Response rate and Best overall response after 4 cycles and end of treatment according to Cheson 2007 criteria",
+          "description": "Response will be assessed after 4 cycles and again at the end of treatment, based on RAC assessment for PET 4 and investigator assessment for EoT PET. Assessment of response will be based on the International Workshop to Standardize Response criteria for NHL Criteria for evaluation of response in Non-Hodgkin's lymphoma (Cheson, 2007). Overall (CR//PR) response rates and Best Response Rate will be presented. Patient without response assessment (due to whatever reason) will be considered as non-responder.",
+          "timeFrame": "Up to 3.5years"
+        },
+        {
+          "measure": "• Overall Response Rate and Best overall response after 4 cycles and end of treatment according to Cheson 1999 criteria",
+          "description": "Response will be assessed after 4 cycles and at the end of treatment, based on investigator assessment. Assessment of response will be based on the International Workshop to Standardize Response criteria for NHL Criteria for evaluation of response in Non-Hodgkin's lymphoma (Cheson, 1999). Overall (CR/CRu/PR) response rates and Best Overall Response Rate will be presented. Patient without response assessment (due to whatever reason) will be considered as non-responder.",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "• Duration of response (DoR)",
+          "description": "Duration of response is defined as the period from the time of attainment a CR or PR to the date of progression, relapse or death from any cause. Duration or response would be assessed as survival in the whole population, in the two inductive arms (R-Chemo14 vs GA101-Chemo14) For patients achieving a response but who have not progressed or relapsed or died at the time of analysis, DOR will be censored on the date of last disease assessment",
+          "timeFrame": "Up to 6.5 years"
+        },
+        {
+          "measure": "• Progression-Free Survival (PFS)",
+          "description": "Progression-Free Survival is defined as the period from the date of randomization to the date of first documented disease progression, relapse, or death from any cause. For patients who have not progressed, relapsed, or died at the time of analysis, PFS will be censored on the date of last disease assessment. If no tumor assessments were performed after the baseline visit, PFS will be censored at the time of randomization",
+          "timeFrame": "Up to 6.5 years"
+        },
+        {
+          "measure": "• Overall survival (OS)",
+          "description": "Overall survival is defined as the period from the date of randomization to the date of death from any cause. Alive patients at the time of the analysis will be censored at their last contact date",
+          "timeFrame": "Up to 6.5 years"
+        },
+        {
+          "measure": "• Blood samples and on tumor tissue biopsy",
+          "description": "Analysis on blood samples and tumor tissue biopsy will be driven, in order to explore prognosis factors of the patients and their tumors that influence treatment response based on PET assessment and prognosis",
+          "timeFrame": "Up to 6.5 years"
+        },
+        {
+          "measure": "• Focus on subpopulation",
+          "description": "Duration of response, PFS and OS will be performed according to treatment arms (R-Chemo14 vs GA101-Chemo14) on different analysis populations. The subpopulations are based on the outcome during the induction phase and a statistical bias could be introduced as subpopulations have not been defined at baseline.\n\n* Population with a Δ SUVmaxPET0-2≤66% (slow and intermediate responders),\n* Population with a Δ SUVmaxPET0-2\\>66% (fast responders),\n* Patients submitted to autologous stem cell transplant (PFS and OS only)",
+          "timeFrame": "Up to 6.5 years"
+        },
+        {
+          "measure": "Number of stem cell collected after GA101 treatment",
+          "description": "Number of stem cell collected after GA101 administration Number of required collects to achieve 3Mcells/kg.",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "• Early metabolic response according to PET after 2 and 4 cycles",
+          "description": "Based on results of central PET review",
+          "timeFrame": "Up to 3.5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically proven CD20+ diffuse large B cell lymphoma (WHO Classification)\n* Baseline PET scan available with at least one hypermetabolic lesion\n* Aged ≥ 18 years and ≤ 60 years\n* Eligible for autologous stem cell transplant\n* Patient not previously treated\n* Age adjusted International Prognostic Index (aa-IPI) equal to 1, 2 or 3\n* Life expectancy ≥ 3 months\n* Negative HIV, HBV (anti-HBc negativity) and HCV serologies before inclusion\n* Having signed a written informed consent\n* Having ability and willingness to comply with study protocol procedures\n* Men must agree to use a barrier method of contraception during the treatment period and until 3 months after the last dose of GA101 or rituximab, or ACVBP14 or CHOP14 chemotherapy, whichever is longer\n* Women of childbearing potential must agree to use an adequate method of contraception, such as oral contraceptives, intrauterine device, or barrier method of contraception during the treatment period and until 12 months after the last dose of GA101, Rituximab, ACVBP14, or CHOP14 chemotherapy, whichever is longer\n\nExclusion Criteria:\n\n* Any other histological type of lymphoma\n* Any history of treated or non-treated indolent lymphoma. However, patients not previously diagnosed and having a diffuse large B-cell lymphoma with some small cell infiltration in bone marrow or lymph node may be included\n* Central nervous system or meningeal involvement by lymphoma\n* Contra-indication to any drug contained in the chemotherapy regimens\n* Poor cardiac function (LVEF \\< 50%) on echocardiogram or MUGA scan\n* Poor renal function (creatinine level \\> 150\\*mol/l or clearance \\< 30ml/min), poor hepatic function (total bilirubin level \\> 30µmol/l, transaminases \\> 2.5 X maximum normal level) unless these abnormalities are related to the lymphoma\n* Poor bone marrow reserve as defined by neutrophils \\< 1.5 G/L or platelets \\< 100 G/L, unless related to bone marrow infiltration\n* Any history of cancer during the last 5 years, with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma\n* Any serious active disease (according to the investigator's decision)\n* Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy\n* Pregnant or lactating women\n* Adult patient under tutelage\n* Prior history of Progressive Multifocal Leukoencephalopathy (PML)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "60 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Olivier Casasnovas, MD",
+          "affiliation": "Lymphoma Study Association",
+          "role": "STUDY_CHAIR"
+        },
+        {
+          "name": "Steven Le Gouill, MD",
+          "affiliation": "Lymphoma Study Association",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "ZNA Stuivenberg",
+          "city": "Antwerp",
+          "zip": "2060",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.22047,
+            "lon": 4.40026
+          }
+        },
+        {
+          "facility": "Hôpital Saint Joseph",
+          "city": "Arlon",
+          "zip": "6700",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 49.68333,
+            "lon": 5.81667
+          }
+        },
+        {
+          "facility": "RHMS Baudour",
+          "city": "Baudour",
+          "zip": "7331",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.48296,
+            "lon": 3.8332
+          }
+        },
+        {
+          "facility": "AZ St Jan Brugge Oostende AV",
+          "city": "Bruges",
+          "zip": "8000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.20892,
+            "lon": 3.22424
+          }
+        },
+        {
+          "facility": "Institut Jules Bordet",
+          "city": "Brussels",
+          "zip": "1000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "CHU Brugmann",
+          "city": "Brussels",
+          "zip": "1020",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Hôpital Erasme",
+          "city": "Brussels",
+          "zip": "1070",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Clinique universitaire Saint LUC",
+          "city": "Brussels",
+          "zip": "1200",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "CHU de Charleroi",
+          "city": "Charleroi",
+          "zip": "6000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.41136,
+            "lon": 4.44448
+          }
+        },
+        {
+          "facility": "Grand Hôpital de Charleroi",
+          "city": "Charleroi",
+          "zip": "6000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.41136,
+            "lon": 4.44448
+          }
+        },
+        {
+          "facility": "Universitair Ziekenhuis Gent",
+          "city": "Ghent",
+          "zip": "900",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          }
+        },
+        {
+          "facility": "Ch Jolimont",
+          "city": "Haine-Saint-Paul",
+          "zip": "7100",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.45544,
+            "lon": 4.1885
+          }
+        },
+        {
+          "facility": "AZ GROENINGE - Oncology Centre - Campus Maria's Voorzienigheid",
+          "city": "Kortrijk",
+          "zip": "8500",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.82803,
+            "lon": 3.26487
+          }
+        },
+        {
+          "facility": "CHR de la Citadelle",
+          "city": "Liège",
+          "zip": "4000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "CHU de Liège - Clinique Saint Joseph",
+          "city": "Liège",
+          "zip": "4000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "CHU de Liège -Domaine Sart Tilman",
+          "city": "Liège",
+          "zip": "4000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "CHU Ambroise Paré",
+          "city": "Mons",
+          "zip": "7000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.45413,
+            "lon": 3.95229
+          }
+        },
+        {
+          "facility": "Clinique Saint Joseph -Hôpital de Warquignies",
+          "city": "Mons",
+          "zip": "7000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.45413,
+            "lon": 3.95229
+          }
+        },
+        {
+          "facility": "Clinique Sainte Elisabeth",
+          "city": "Namur",
+          "zip": "5000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.4669,
+            "lon": 4.86746
+          }
+        },
+        {
+          "facility": "Clinique Saint Pierre",
+          "city": "Ottignies",
+          "zip": "1340",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.66535,
+            "lon": 4.56679
+          }
+        },
+        {
+          "facility": "Heilig Hart Ziekenhuis",
+          "city": "Roeselare",
+          "zip": "8800",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.94653,
+            "lon": 3.12269
+          }
+        },
+        {
+          "facility": "Centre Hospitalier de Wallonie Picarde - CHwapi",
+          "city": "Tournai",
+          "zip": "7500",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.60715,
+            "lon": 3.38932
+          }
+        },
+        {
+          "facility": "CH de la Tourelle-Peltzer",
+          "city": "Verviers",
+          "zip": "4800",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.58907,
+            "lon": 5.86241
+          }
+        },
+        {
+          "facility": "Université Catholique de Louvain Mont Godinne",
+          "city": "Yvoir",
+          "zip": "5530",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.3279,
+            "lon": 4.88059
+          }
+        },
+        {
+          "facility": "CH d'Abbeville",
+          "city": "Abbeville",
+          "zip": "80142",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.10521,
+            "lon": 1.83547
+          }
+        },
+        {
+          "facility": "CHU d'Amiens - Hôpital Sud",
+          "city": "Amiens",
+          "zip": "80054",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          }
+        },
+        {
+          "facility": "CHU d'Angers",
+          "city": "Angers",
+          "zip": "49033",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "CH Victor Dupouy",
+          "city": "Argenteuil",
+          "zip": "95100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.94788,
+            "lon": 2.24744
+          }
+        },
+        {
+          "facility": "CH d'Arras",
+          "city": "Arras",
+          "zip": "62022",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.29301,
+            "lon": 2.78186
+          }
+        },
+        {
+          "facility": "CH d'Avignon",
+          "city": "Avignon",
+          "zip": "84902",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.94834,
+            "lon": 4.80892
+          }
+        },
+        {
+          "facility": "Hôpital de Bayonne - CHU de la Côte Basque",
+          "city": "Bayonne",
+          "zip": "64109",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.49316,
+            "lon": -1.473
+          }
+        },
+        {
+          "facility": "CH de Beauvais",
+          "city": "Beauvais",
+          "zip": "60000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.43333,
+            "lon": 2.08333
+          }
+        },
+        {
+          "facility": "CHU de Besançon - Hôpital Jean Minjoz",
+          "city": "Besançon",
+          "zip": "25030",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          }
+        },
+        {
+          "facility": "CH de Blois",
+          "city": "Blois",
+          "zip": "41016",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.59432,
+            "lon": 1.32912
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Avicenne",
+          "city": "Bobigny",
+          "zip": "93000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.90982,
+            "lon": 2.45012
+          }
+        },
+        {
+          "facility": "Institut Bergonié",
+          "city": "Bordeaux",
+          "zip": "33076",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "Polyclinique Bordeaux Nord Aquitaine",
+          "city": "Bordeaux",
+          "zip": "33077",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CH Dr Duchenne",
+          "city": "Boulogne-sur-Mer",
+          "zip": "62321",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.72485,
+            "lon": 1.61373
+          }
+        },
+        {
+          "facility": "CH Fleyriat",
+          "city": "Bourg-en-Bresse",
+          "zip": "01012",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.20574,
+            "lon": 5.2258
+          }
+        },
+        {
+          "facility": "CHU de Brest - Hôpital de Morvan",
+          "city": "Brest",
+          "zip": "29609",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "CH Brive la Gaillarde",
+          "city": "Brive-la-Gaillarde",
+          "zip": "19100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.1589,
+            "lon": 1.53326
+          }
+        },
+        {
+          "facility": "CHU de Caen",
+          "city": "Caen",
+          "zip": "14033",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "Centre François Baclesse",
+          "city": "Caen",
+          "zip": "14076",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "CH de Cannes",
+          "city": "Cannes",
+          "zip": "06400",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.55135,
+            "lon": 7.01275
+          }
+        },
+        {
+          "facility": "Clinique Du Parc",
+          "city": "Castelnau-le-Lez",
+          "zip": "34170",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.63605,
+            "lon": 3.90137
+          }
+        },
+        {
+          "facility": "CH de Chambéry",
+          "city": "Chambéry",
+          "zip": "73011",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.56628,
+            "lon": 5.92079
+          }
+        },
+        {
+          "facility": "CHU de Châlon sur Saône",
+          "city": "Châlon Sur Saône",
+          "zip": "71100",
+          "country": "France"
+        },
+        {
+          "facility": "APHP - Hôpital Antoine Béclère",
+          "city": "Clamart",
+          "zip": "92140",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80299,
+            "lon": 2.26692
+          }
+        },
+        {
+          "facility": "Hôpital d'Instruction des Armées Percy",
+          "city": "Clamart",
+          "zip": "92141",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80299,
+            "lon": 2.26692
+          }
+        },
+        {
+          "facility": "CHU d'Estaing",
+          "city": "Clermont-Ferrand",
+          "zip": "63003",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "Pôle Santé Publique",
+          "city": "Clermont-Ferrand",
+          "zip": "63050",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "CH de Compiègne",
+          "city": "Compiègne",
+          "zip": "60200",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.41794,
+            "lon": 2.82606
+          }
+        },
+        {
+          "facility": "CH Sud Francilien",
+          "city": "Corbeil-Essonnes",
+          "zip": "91100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.60603,
+            "lon": 2.48757
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Henri Mondor",
+          "city": "Créteil",
+          "zip": "94010",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        },
+        {
+          "facility": "CHU de Dijon",
+          "city": "Dijon",
+          "zip": "21000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          }
+        },
+        {
+          "facility": "CH de Dunkerque",
+          "city": "Dunkirk",
+          "zip": "59385",
+          "country": "France",
+          "geoPoint": {
+            "lat": 51.0344,
+            "lon": 2.37681
+          }
+        },
+        {
+          "facility": "Institut Daniel Hollard",
+          "city": "Grenoble",
+          "zip": "38000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "CHU de Grenoble",
+          "city": "Grenoble",
+          "zip": "38043",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "CHD Vendée",
+          "city": "La Roche-sur-Yon",
+          "zip": "85925",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.66974,
+            "lon": -1.42757
+          }
+        },
+        {
+          "facility": "CH La Rochelle",
+          "city": "La Rochelle",
+          "zip": "17019",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.16308,
+            "lon": -1.15222
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Bicêtre",
+          "city": "Le Kremlin-Bicêtre",
+          "zip": "94275",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.81471,
+            "lon": 2.36073
+          }
+        },
+        {
+          "facility": "CH du Mans",
+          "city": "Le Mans",
+          "zip": "72000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          }
+        },
+        {
+          "facility": "Clinique Victor Hugo",
+          "city": "Le Mans",
+          "zip": "72000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          }
+        },
+        {
+          "facility": "CH de Lens",
+          "city": "Lens",
+          "zip": "62307",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.43302,
+            "lon": 2.82791
+          }
+        },
+        {
+          "facility": "CH Saint Vincent de Paul",
+          "city": "Lille",
+          "zip": "59000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "CHRU Lille - Hôpital Claude Huriez",
+          "city": "Lille",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "CHU Dupruytren - Limoges",
+          "city": "Limoges",
+          "zip": "87042",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          }
+        },
+        {
+          "facility": "CH Bretagne Sud",
+          "city": "Lorient",
+          "zip": "56100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.74817,
+            "lon": -3.37177
+          }
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "city": "Lyon",
+          "zip": "69008",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "CH Mantes La Jolie",
+          "city": "Mantes-la-Jolie",
+          "zip": "78201",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.99048,
+            "lon": 1.7167
+          }
+        },
+        {
+          "facility": "Hôpital de la Conception",
+          "city": "Marseille",
+          "zip": "13005",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "Institut Paoli Calmettes",
+          "city": "Marseille",
+          "zip": "13009",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "CH de Meaux",
+          "city": "Meaux",
+          "zip": "77100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.96014,
+            "lon": 2.87885
+          }
+        },
+        {
+          "facility": "CH Marc Jacquet",
+          "city": "Melun",
+          "zip": "77011",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.5457,
+            "lon": 2.65356
+          }
+        },
+        {
+          "facility": "Hôpital Notre Dame Bon Secours",
+          "city": "Metz",
+          "zip": "57038",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.11911,
+            "lon": 6.17269
+          }
+        },
+        {
+          "facility": "CHI de Meulan",
+          "city": "Meulan-en-Yvelines",
+          "zip": "78250",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.00768,
+            "lon": 1.90602
+          }
+        },
+        {
+          "facility": "CHU de Montpellier - Saint Eloi",
+          "city": "Montpellier",
+          "zip": "34295",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "facility": "Centre Val d'Aurélie - Paul Lamarque",
+          "city": "Montpellier",
+          "zip": "34298",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "facility": "Centre Auréen de Cancérologie",
+          "city": "Mougins",
+          "zip": "06250",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60068,
+            "lon": 6.99523
+          }
+        },
+        {
+          "facility": "CH de Mulhouse - Hôpital Emile Muller",
+          "city": "Mulhouse",
+          "zip": "68070",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          }
+        },
+        {
+          "facility": "CHU de Nantes - Hôtel Dieu",
+          "city": "Nantes",
+          "zip": "44093",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Centre Catherine de Sienne",
+          "city": "Nantes",
+          "zip": "44200",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Centre Antoine Lacassagne",
+          "city": "Nice",
+          "zip": "06189",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "CHU de Nice",
+          "city": "Nice",
+          "zip": "06202",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "CHU de Nîmes",
+          "city": "Nîmes",
+          "zip": "30029",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.83665,
+            "lon": 4.35788
+          }
+        },
+        {
+          "facility": "Clinique Valdegour",
+          "city": "Nîmes",
+          "zip": "30900",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.83665,
+            "lon": 4.35788
+          }
+        },
+        {
+          "facility": "CHR d'Orléans",
+          "city": "Orléans",
+          "zip": "45067",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.90248,
+            "lon": 1.90407
+          }
+        },
+        {
+          "facility": "Institut Curie",
+          "city": "Paris",
+          "zip": "75005",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP - Hôpital de la Pitié Salpetrière",
+          "city": "Paris",
+          "zip": "75013",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Hôpital Cochin",
+          "city": "Paris",
+          "zip": "75014",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Necker",
+          "city": "Paris",
+          "zip": "75015",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Saint Louis",
+          "city": "Paris",
+          "zip": "75475",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP - Hôpital Saint Antoine",
+          "city": "Paris",
+          "zip": "75571",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "CH Saint Jean",
+          "city": "Perpignan",
+          "zip": "66000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 42.69764,
+            "lon": 2.89541
+          }
+        },
+        {
+          "facility": "CHU de Haut Lévèque",
+          "city": "Pessac",
+          "zip": "33604",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.80565,
+            "lon": -0.6324
+          }
+        },
+        {
+          "facility": "Hospices Civils de Lyon - CHU Lyon Sud",
+          "city": "Pierre-Bénite",
+          "zip": "69495",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.70359,
+            "lon": 4.82424
+          }
+        },
+        {
+          "facility": "CHU de Poitiers",
+          "city": "Poitiers",
+          "zip": "86000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.58261,
+            "lon": 0.34348
+          }
+        },
+        {
+          "facility": "CH René Dubos",
+          "city": "Pontoise",
+          "zip": "95300",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.05,
+            "lon": 2.1
+          }
+        },
+        {
+          "facility": "CH d'Annecy",
+          "city": "Pringy",
+          "zip": "74370",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.94622,
+            "lon": 6.12608
+          }
+        },
+        {
+          "facility": "CHU Robert Debré",
+          "city": "Reims",
+          "zip": "51100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "Institut du Cancer de Courlancy",
+          "city": "Reims",
+          "zip": "51100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "CHU de Rennes",
+          "city": "Rennes",
+          "zip": "35033",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "CH de Roubaix",
+          "city": "Roubaix",
+          "zip": "59100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.69421,
+            "lon": 3.17456
+          }
+        },
+        {
+          "facility": "Centre Henri Becquerel",
+          "city": "Rouen",
+          "zip": "76000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "Clinique Mathilde",
+          "city": "Rouen",
+          "zip": "76000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "CH Yves Le Foll - St Brieuc",
+          "city": "Saint-Brieuc",
+          "zip": "22000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.51513,
+            "lon": -2.76838
+          }
+        },
+        {
+          "facility": "Centre René Huguenin",
+          "city": "Saint-Cloud",
+          "zip": "92210",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.84598,
+            "lon": 2.20289
+          }
+        },
+        {
+          "facility": "CHI de Poissy St Germain",
+          "city": "Saint-Germain-en-Laye",
+          "zip": "78105",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.89643,
+            "lon": 2.0904
+          }
+        },
+        {
+          "facility": "Institut de Cancérologie",
+          "city": "Saint-Priest-en-Jarez",
+          "zip": "42270",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.4739,
+            "lon": 4.37678
+          }
+        },
+        {
+          "facility": "CH de Saint Quentin",
+          "city": "Saint-Quentin",
+          "zip": "21000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.84889,
+            "lon": 3.28757
+          }
+        },
+        {
+          "facility": "CHU de Saint Malo",
+          "city": "St-Malo",
+          "zip": "35400",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.64738,
+            "lon": -2.00877
+          }
+        },
+        {
+          "facility": "Strasbourg Oncologie Libérale",
+          "city": "Strasbourg",
+          "zip": "67000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "CHU de Strasbourg",
+          "city": "Strasbourg",
+          "zip": "67098",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "Hopital Saint Husse",
+          "city": "Toulon",
+          "zip": "83100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          }
+        },
+        {
+          "facility": "Institut Universitaire du Cancer - Oncopole Toulouse (IUCT-O)",
+          "city": "Toulouse",
+          "zip": "31059",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "CHU de Tours",
+          "city": "Tours",
+          "zip": "37000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "facility": "CHU de Valence",
+          "city": "Valence",
+          "zip": "26953",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.9256,
+            "lon": 4.90956
+          }
+        },
+        {
+          "facility": "CH de Valenciennes",
+          "city": "Valenciennes",
+          "zip": "59322",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.35909,
+            "lon": 3.52506
+          }
+        },
+        {
+          "facility": "CHU de Brabois",
+          "city": "Vandœuvre-lès-Nancy",
+          "zip": "54511",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.66115,
+            "lon": 6.17114
+          }
+        },
+        {
+          "facility": "CH Bretagne Atlantique",
+          "city": "Vannes",
+          "zip": "56017",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.65688,
+            "lon": -2.76205
+          }
+        },
+        {
+          "facility": "CH de Versailles",
+          "city": "Versailles",
+          "zip": "78750",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80359,
+            "lon": 2.13424
+          }
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "city": "Villejuif",
+          "zip": "84085",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40030008",
+          "type": "DERIVED",
+          "citation": "Camus V, Molina T, Desmots F, Blanc-Durand P, Kanoun S, Moslemi A, Ruminy P, Le Gouill S, Ghesquieres H, Oberic L, Morschhauser F, Tilly H, Ribrag V, Houot R, Thieblemont C, Maisonneuve H, Claves F, Bouabdallah K, Haioun C, Damaj GL, Fornecker LM, Noel R, Feugier P, Sibon D, Cartron G, Bonnet C, Bernard W, Kraeber-Bodere F, Bodet-Milin C, Jais JP, Briere J, Rossi C, Elsensohn MH, Chartier L, Itti E, Jardin F, Fest T. Interim PET after 4 cycles predicts outcome in histomolecularly confirmed primary mediastinal B-cell lymphoma. Blood Adv. 2025 May 13;9(9):2232-2246. doi: 10.1182/bloodadvances.2024015577."
+        },
+        {
+          "pmid": "37734837",
+          "type": "DERIVED",
+          "citation": "Itti E, Blanc-Durand P, Berriolo-Riedinger A, Kanoun S, Kraeber-Bodere F, Meignan M, Gat E, Gouill SL, Casasnovas RO, Bodet-Milin C. Validation of the DeltaSUVmax for Interim PET Interpretation in Diffuse Large B-Cell Lymphoma on the Basis of the GAINED Clinical Trial. J Nucl Med. 2023 Nov;64(11):1706-1711. doi: 10.2967/jnumed.123.265871. Epub 2023 Sep 21."
+        },
+        {
+          "pmid": "34572728",
+          "type": "DERIVED",
+          "citation": "Jullien M, Tessoulin B, Ghesquieres H, Oberic L, Morschhauser F, Tilly H, Ribrag V, Lamy T, Thieblemont C, Villemagne B, Gressin R, Bouabdallah K, Haioun C, Damaj G, Fornecker LM, Schiano De Colella JM, Feugier P, Hermine O, Cartron G, Bonnet C, Andre M, Bailly C, Casasnovas RO, Le Gouill S. Deep-Learning Assessed Muscular Hypodensity Independently Predicts Mortality in DLBCL Patients Younger Than 60 Years. Cancers (Basel). 2021 Sep 7;13(18):4503. doi: 10.3390/cancers13184503."
+        },
+        {
+          "pmid": "33211799",
+          "type": "DERIVED",
+          "citation": "Le Gouill S, Ghesquieres H, Oberic L, Morschhauser F, Tilly H, Ribrag V, Lamy T, Thieblemont C, Maisonneuve H, Gressin R, Bouhabdallah K, Haioun C, Damaj G, Fornecker L, Bouhabdallah R, Feugier P, Sibon D, Cartron G, Bonnet C, Andre M, Chartier L, Ruminy P, Kraeber-Bodere F, Bodet-Milin C, Berriolo-Riedinger A, Briere J, Jais JP, Molina TJ, Itti E, Casasnovas RO. Obinutuzumab vs rituximab for advanced DLBCL: a PET-guided and randomized phase 3 study by LYSA. Blood. 2021 Apr 29;137(17):2307-2320. doi: 10.1182/blood.2020008750."
+        },
+        {
+          "pmid": "33097974",
+          "type": "DERIVED",
+          "citation": "Blanc-Durand P, Jegou S, Kanoun S, Berriolo-Riedinger A, Bodet-Milin C, Kraeber-Bodere F, Carlier T, Le Gouill S, Casasnovas RO, Meignan M, Itti E. Fully automatic segmentation of diffuse large B cell lymphoma lesions on 3D FDG-PET/CT for total metabolic tumour volume prediction using a convolutional neural network. Eur J Nucl Med Mol Imaging. 2021 May;48(5):1362-1370. doi: 10.1007/s00259-020-05080-7. Epub 2020 Oct 24."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004194",
+          "term": "Disease"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C543332",
+          "term": "obinutuzumab"
+        },
+        {
+          "id": "D000069283",
+          "term": "Rituximab"
+        },
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        },
+        {
+          "id": "D003520",
+          "term": "Cyclophosphamide"
+        },
+        {
+          "id": "D011241",
+          "term": "Prednisone"
+        },
+        {
+          "id": "D001761",
+          "term": "Bleomycin"
+        },
+        {
+          "id": "D014751",
+          "term": "Vindesine"
+        },
+        {
+          "id": "D014750",
+          "term": "Vincristine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D058846",
+          "term": "Antibodies, Monoclonal, Murine-Derived"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D010752",
+          "term": "Phosphoramide Mustards"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D063088",
+          "term": "Phosphoramides"
+        },
+        {
+          "id": "D009943",
+          "term": "Organophosphorus Compounds"
+        },
+        {
+          "id": "D011244",
+          "term": "Pregnadienediols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D006020",
+          "term": "Glycopeptides"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D014748",
+          "term": "Vinca Alkaloids"
+        },
+        {
+          "id": "D046948",
+          "term": "Secologanin Tryptamine Alkaloids"
+        },
+        {
+          "id": "D026121",
+          "term": "Indole Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D054836",
+          "term": "Indolizidines"
+        },
+        {
+          "id": "D007212",
+          "term": "Indolizines"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

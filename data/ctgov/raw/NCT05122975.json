@@ -1,0 +1,264 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05122975",
+      "orgStudyIdInfo": {
+        "id": "CL2-210-01"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "1R01FD007279-01",
+          "type": "FDA",
+          "link": "https://reporter.nih.gov/quickSearch/1R01FD007279-01"
+        }
+      ],
+      "organization": {
+        "fullName": "RyCarma Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Treatment of an Inherited Ventricular Arrhythmia",
+      "officialTitle": "Treatment of Catecholaminergic Polymorphic Ventricular Tachycardia Type 1 (CPVT1)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Due to challenges in recruiting patients.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-08-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-10-22",
+      "studyFirstSubmitQcDate": "2021-11-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-11-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-09-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-09-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "RyCarma Therapeutics, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of the proposed project is to determine the safety and tolerability as well as the preliminary efficacy of a novel small molecule drug, S48168 (ARM210), for the treatment of Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT1). This disease is associated with fatal changes in heart rhythms leading to sudden death with exercise or excessive excitement. It is due to mutations in the Ryanodine Receptor calcium release channel, which cause leaky channels leading to the disease. S48168 (ARM210) repairs these leaky channels and can be a disease-modifying therapy restoring normal function to the channels. This result would allow patients with CPVT to live normal, active lives. Funding Source- FDA OOPD."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Catecholaminergic Polymorphic Ventricular Tachycardia Type 1"
+      ],
+      "keywords": [
+        "Ventricular Arrhythmia",
+        "Calcium",
+        "Ryanodine Receptor 2"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "S48168 and exact matching placebo",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 8,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "S48168 (ARM210) once daily for 28 days",
+          "type": "EXPERIMENTAL",
+          "description": "Oral dose of S48168 (ARM210) once daily on top of standard of care regimen for 28 days.",
+          "interventionNames": [
+            "Drug: S48168 (ARM210)"
+          ]
+        },
+        {
+          "label": "Matching Placebo once daily for 28 days",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Oral dose of placebo once daily on top of standard of care regimen for 28 days.",
+          "interventionNames": [
+            "Drug: Matching Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "S48168 (ARM210)",
+          "description": "Ryanodine Receptor modulator",
+          "armGroupLabels": [
+            "S48168 (ARM210) once daily for 28 days"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Matching Placebo",
+          "description": "Placebo of same size and consistency as S48168 (ARM210)",
+          "armGroupLabels": [
+            "Matching Placebo once daily for 28 days"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The effect of S48168 (ARM210) treatment on the amount and complexity of exercise-• Change in ectopy score from baseline to Day 28 versus placebo (pre-dose Period 1 baseline to Day 28 Period 1 versus Day 28 Period 2",
+          "description": "Analysis of ECG recordings during exercise testing examining for abnormal beats occurring with exercise, such as premature ventricular contractions (PVCs). The scale is as follows:\n\nEctopy Scoring Scale (0-4)\n\nNo ectopy 0\n\nIsolated PVCs 1\n\nBigeminy 2\n\nCouplets 3\n\nNon-sustained VT 4\n\nvan der Werf, C., et al. (2011). \"Flecainide therapy reduces exercise-induced ventricular arrhythmias in patients with catecholaminergic polymorphic ventricular tachycardia.\" J Am Coll Cardiol 57(22): 2244-2254.",
+          "timeFrame": "28 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Incidence of Treatment-Emergent Adverse Events",
+          "description": "The number and severity of adverse events that can be related to treatment with S48168 (ARM210)",
+          "timeFrame": "28 days"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "The pharmacokinetics (PK) of a 28-day administration of S48168 (ARM210) in patients",
+          "description": "Day one and day 28 maximal plasma concentration (Cmax)",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Total Plasma Drug Exposure of a 28-day administration of S48168 (ARM210) in patients",
+          "description": "Measurement of the area under the curve (AUC) at day 1 and day 28 in plasma",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Evaluation of a novel expanded ectopy scale in exercise stress tests which qualifies both the ectopy and the heart rate at which it occurs.",
+          "description": "Expanded novel ectopy scale No ectopy 0 points PVCs only 1 point Bigeminy 2 points Couplets 5 points Non-sustained VT 10 points Add 5 points for ectopy onset at heart rate \\<=120 bpm; 3 points for ectopy onset at heart rate \\> 120 but \\<= 150 bpm; 1 point for ectopy onset at heart rate \\> 150 bpm",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Evaluation of heart rhythm throughout treatment periods",
+          "description": "Using a wearable cardiac monitoring device continuously throughout the treatment periods to determine frequency of abnormal beats including PVCs, bigeminy and couplets in the active and placebo treatment periods",
+          "timeFrame": "28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nParticipants must meet all the following conditions to be eligible for enrollment into the study:\n\n1. Participant must be 18 to 65 years of age inclusive, at the time of signing the informed consent.\n2. Participants who are willing and able to comply with scheduled visits, study drug administration plan, study restrictions, and study procedures.\n3. Participants have a confirmed genetic diagnosis of CPVT1 and supporting clinical phenotype, including residual ventricular ectopy (a complexity score ≥ 2; requiring at minimum the presence of PVCs in bigeminy on exercise stress test) on a stable (at least 1 month) standard-of-care, CPVT1-directed treatment regimen as decided by their CPVT treating physician.\n4. Have a body mass index (BMI) ≤ 36 kg/m2 (inclusive) at screening.\n5. Male participants agree to not donate sperm from the first day of dosing of study drug until 5 half-lives plus 90 days (approximately 94 days) after the last dose of study drug.\n\n   Female participants:\n\n   eligible to participate if she is not pregnant or breastfeeding, and uses one of the following highly effective birth control methods (from the first dose until 5 half-lives plus 90 days (approximately 94 days):\n   * Prescribed hormonal oral contraceptives, vaginal ring, or transdermal patch.\n   * Intrauterine device (IUD).\n   * Intrauterine hormone-releasing system (IUS).\n   * Depot/implantable hormone (e.g., Depo-Provera®, Implanon).\n   * Bilateral tubal occlusion/ligation.\n   * Sexual abstinence.\n   * Refraining from heterosexual intercourse during the entire period of risk associated with the study requirements.\n   * If the participant decides to become sexually active during the study, then one of the highly effective birth control methods must be used.\n\n   OR\n\n   Is a woman of non-childbearing potential; defined by at least 1 of the following criteria:\n   * Postmenopausal defined as 12 months of spontaneous amenorrhea without a medical cause and follicle stimulating hormone (FSH) serum level \\> 40 mIU/mL without the use of hormonal supplementation. Appropriated documentation of FSH levels is required.\n   * Surgically sterile by hysterectomy and/or bilateral oophorectomy with appropriate documentation of surgical procedure.\n   * Has a congenital condition resulting in no uterus.\n6. Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in the protocol.\n7. Daily use of medicines and dietary supplements need to be approved by the PI and Sponsor, or a drug/supplement-dependent wash-out prior to inclusion.\n\nExclusion Criteria:\n\nThe presence of any of the following conditions will exclude a participant from study enrollment:\n\n1. History or presence of alcoholism or drug abuse within the past 2 years prior to the first dose of study drug.\n2. History or presence of hypersensitivity or idiosyncratic reaction to the study drug, related compounds, or inactive ingredients.\n3. ALT or AST levels three times above the upper limits of normal (ULN) at screening (isolated elevations of total bilirubin \\< 2 X ULN with direct bilirubin below the ULN will be included). A recheck for confirmation is allowed.\n4. History of documented, EEG-confirmed epileptic seizures.\n5. History of cancer (malignancy). Exceptions: (1) Subjects with adequately treated non-melanomatous carcinoma or carcinoma in situ of the cervix may participate in the trial; (2) Subjects with other malignancies who have been successfully treated \\> 10 years prior to the screening where in the judgment of the investigator has revealed no evidence of recurrence from the time of treatment through the time of the screening except those identified at the beginning of the exclusion criterion; or (3) Subjects who in the opinion of the investigator are highly unlikely to sustain a recurrence for the duration of the trial.\n6. Currently has uncontrolled diabetes defined as HbA1c \\> 7% at screening visit or diabetic neuropathy.\n7. Estimated creatinine clearance \\< 40mL/minute at screening visit.\n8. Clinically significant abnormality on their screening and/or prior to first dosing resting ECG, other than hypertensive related, or heart failure (ejection fraction \\< 30%) or other clinically significant structural heart disease.\n9. History of myocardial infarction in the last five years, or evidence of congestive heart failure.\n10. Ongoing medical condition that is deemed by the PI to interfere with the conduct or assessments of the study or safety of the subject.\n11. Unable to refrain from or anticipates the use of:\n\n    * Any non-approved medicines (prescribed standard-of-care for CPVT is approved) and/or dietary supplements beginning 14 days prior to the first dose of study drug and throughout the study. Thyroid hormone replacement medication may be permitted if subject has been on same stable dose for the last 3 months prior to the first dose of study drug.\n    * Any drugs known to be significant inducers or inhibitors of CYP2C8 enzymes for 28 days prior to the first dose of study drug and throughout the study. Is currently taking any drug which raises gastric pH, including proton pump inhibitors or H2 antagonists. Antacids may be used if taken at night.\n12. Participation in clinical trials for other therapeutic investigational drugs simultaneously or within the 4 weeks prior to the first dose of study drug.\n13. Plasma donation within 7 days prior to the first dose of study drug.\n14. Donation of blood or significant blood loss within 56 days prior to the first dose of study drug.\n15. Is mentally or legally incapacitated at the time of screening visit.\n16. Is unable to take orally administered tablets.\n17. Is an immediate family member of the Sponsor or employee of the clinical site or may consent under duress.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michael J Ackerman, MD PhD",
+          "affiliation": "Mayo Clinic",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Mayo Clinic",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "facility": "Amsterdam University Medical Center",
+          "city": "Amsterdam-Zuidoost",
+          "zip": "91105",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.3075,
+            "lon": 4.97222
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2025-03-27",
+        "submissionInfos": [
+          {
+            "releaseDate": "2025-03-27",
+            "resetDate": "2025-04-15",
+            "mcpReleaseN": 10
+          },
+          {
+            "releaseDate": "2025-05-16",
+            "resetDate": "2025-06-04",
+            "mcpReleaseN": 11
+          },
+          {
+            "releaseDate": "2025-06-28",
+            "resetDate": "2025-07-16",
+            "mcpReleaseN": 12
+          },
+          {
+            "releaseDate": "2025-07-24",
+            "resetDate": "2025-08-08",
+            "mcpReleaseN": 13
+          },
+          {
+            "releaseDate": "2025-09-29",
+            "resetDate": "2025-10-14",
+            "mcpReleaseN": 14
+          }
+        ]
+      }
+    }
+  },
+  "hasResults": false
+}

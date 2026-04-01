@@ -1,0 +1,384 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06964776",
+      "orgStudyIdInfo": {
+        "id": "27387"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "J6E-MC-KWAC",
+          "type": "OTHER",
+          "domain": "Eli Lilly and Company"
+        },
+        {
+          "id": "MORF-057",
+          "type": "OTHER",
+          "domain": "Eli Lilly and Company"
+        }
+      ],
+      "organization": {
+        "fullName": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of LY4268989 (MORF-057) in Healthy Participants",
+      "officialTitle": "A Phase 1 Study to Further Investigate the Pharmacokinetics, Safety and Tolerability, Food Effect and Drug-Drug Interaction of LY4268989 (MORF-057) in Healthy Participants"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-05-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-02-17",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2026-02-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-05-01",
+      "studyFirstSubmitQcDate": "2025-05-01",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to measure the body's absorption and processing of the study drug, the study drug's effect on the body, safety, and tolerability with LY4268989 (MORF-57) in healthy participants, including Japanese and Chinese participants"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Cohort 1, 4 and 5 are blinded while Cohort 2, 3, 6, 7, and 8 are open label.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 144,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "LY4268989 or Placebo Cohort 1 (Blinded)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive LY4268989 orally or placebo single dose followed by BID administration",
+          "interventionNames": [
+            "Drug: LY4268989",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 2 (Open-Label)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive LY4268989 orally tablet (formulation compared to capsule formulation) in a fasted state",
+          "interventionNames": [
+            "Drug: LY4268989"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 3 (Open-Label)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive multiple doses of LY4268989 orally BID administration with midazolam orally and intravenously (IV).",
+          "interventionNames": [
+            "Drug: LY4268989",
+            "Drug: Midazolam"
+          ]
+        },
+        {
+          "label": "LY4268989 or Placebo Cohort 4 (Blinded)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive single escalating doses of LY4268989 orally or placebo",
+          "interventionNames": [
+            "Drug: LY4268989",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 5 (Blinded)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive multiple doses of LY4268989 orally or placebo",
+          "interventionNames": [
+            "Drug: LY4268989",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 6 (Open-Label)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive LY4268989 single dose orally in a fasted and fed state",
+          "interventionNames": [
+            "Drug: LY4268989"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 7 (Open-Label)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive multiple doses of LY4268989 orally BID administration in a fed state",
+          "interventionNames": [
+            "Drug: LY4268989"
+          ]
+        },
+        {
+          "label": "LY4268989 Cohort 8 (Open-Label)",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will receive multiple doses of LY4268989 orally BID administration with midazolam IV in a fasted state.",
+          "interventionNames": [
+            "Drug: LY4268989",
+            "Drug: Midazolam"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "LY4268989",
+          "description": "Administered orally",
+          "armGroupLabels": [
+            "LY4268989 Cohort 2 (Open-Label)",
+            "LY4268989 Cohort 3 (Open-Label)",
+            "LY4268989 Cohort 5 (Blinded)",
+            "LY4268989 Cohort 6 (Open-Label)",
+            "LY4268989 Cohort 7 (Open-Label)",
+            "LY4268989 Cohort 8 (Open-Label)",
+            "LY4268989 or Placebo Cohort 1 (Blinded)",
+            "LY4268989 or Placebo Cohort 4 (Blinded)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Administered placebo",
+          "armGroupLabels": [
+            "LY4268989 Cohort 5 (Blinded)",
+            "LY4268989 or Placebo Cohort 1 (Blinded)",
+            "LY4268989 or Placebo Cohort 4 (Blinded)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Midazolam",
+          "description": "Administered orally",
+          "armGroupLabels": [
+            "LY4268989 Cohort 3 (Open-Label)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Midazolam",
+          "description": "Administered intravenously (IV)",
+          "armGroupLabels": [
+            "LY4268989 Cohort 3 (Open-Label)",
+            "LY4268989 Cohort 8 (Open-Label)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pharmacokinetics (PK): Maximum Concentration (Cmax) of LY4268989 (Cohort 1) and (Cohort 5)",
+          "timeFrame": "Day 1 to Day 17"
+        },
+        {
+          "measure": "PK: Area Under the Concentration Curve (AUC) of LY4268989 (Cohort 1) and (Cohort 5)",
+          "timeFrame": "Day 1 to Day 17"
+        },
+        {
+          "measure": "Number of Participants with Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs) (Cohort 1), (Cohort 3), and (Cohort 5)",
+          "description": "A summary of TEAEs, SAEs and other non-serious adverse events (AEs), regardless of causality, will be reported in the reported adverse events module",
+          "timeFrame": "Baseline to Study Completion (Up to Day 17)"
+        },
+        {
+          "measure": "Number of Participants with TEAEs and SAEs (Cohort 4)",
+          "description": "A summary of TEAEs, SAEs and other non-serious adverse events (AEs), regardless of causality, will be reported in the reported adverse events module",
+          "timeFrame": "Baseline to Study Completion (Up to Period 4, Day 4)"
+        },
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 2)",
+          "timeFrame": "Day 1 to Day 13"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 2)",
+          "timeFrame": "Day 1 to Day 13"
+        },
+        {
+          "measure": "PK: AUC of Midazolam and 1'-Hydroxymidazolam (Cohort 3)",
+          "description": "PK of midazolam and 1'-hydroxymidazolam (AUC), where midazolam is administered alone and in the presence of LY4268989",
+          "timeFrame": "Day 1 to Day 17"
+        },
+        {
+          "measure": "PK: AUC of Midazolam and 1'-Hydroxymidazolam (Cohort 8)",
+          "description": "PK of midazolam and 1'-hydroxymidazolam (AUC), where midazolam is administered alone and in the presence of LY4268989",
+          "timeFrame": "Day 3 and Day 11"
+        },
+        {
+          "measure": "PK: Cmax of Midazolam and 1'-Hydroxymidazolam (Cohort 3)",
+          "description": "PK of midazolam and 1'-hydroxymidazolam (Cmax), when midazolam is administered alone and in the presence of LY4268989",
+          "timeFrame": "Day 1 to Day 17"
+        },
+        {
+          "measure": "PK: Cmax of Midazolam and 1'-Hydroxymidazolam (Cohort 8)",
+          "description": "PK of midazolam and 1'-hydroxymidazolam (Cmax), when midazolam is administered alone and in the presence of LY4268989",
+          "timeFrame": "Day 3 to Day 11"
+        },
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 6)",
+          "timeFrame": "Day 1 to Day 7"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 6)",
+          "timeFrame": "Day 1 to Day 7"
+        },
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 7)",
+          "timeFrame": "Day 1 to Day 12"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 7)",
+          "timeFrame": "Day 1 to Day 12"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 4)",
+          "timeFrame": "Day 1 to Day 4"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 4)",
+          "timeFrame": "Day 1 to Day 4"
+        },
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 3)",
+          "timeFrame": "Time Frame: Day 6 to Day 15"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 3)",
+          "timeFrame": "Time Frame: Day 6 to Day 15"
+        },
+        {
+          "measure": "PK: Cmax of LY4268989 (Cohort 8)",
+          "timeFrame": "Time Frame: Day 3 and Day 10"
+        },
+        {
+          "measure": "PK: AUC of LY4268989 (Cohort 8)",
+          "timeFrame": "Time Frame: Day 3 and Day 10"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Are healthy as determined by medical evaluation including medical history, physical examination, laboratory test, electrocardiograms (ECGs), and vital signs.\n* Cohort 5 includes Japanese participants. To qualify, the participants must be first-generation Japanese in the US, defined as the participant's biological parents, and all the participant's biological grandparents, being of exclusive Japanese descent, and being born in Japan.\n* Cohort 5 includes Chinese participants. To qualify as Chinese for this study, all 4 of the participant's biological grandparents must be of exclusive Chinese descent and born in China.\n* Have a body mass index within the range of 18.0 to 32.0 kilogram/square meter (kg/m²), inclusive, at screening.\n\nExclusion Criteria:\n\n* Have a current or recent acute, active infection. For at least 30 days before screening and up to Day 1, participants must have no symptoms or signs of confirmed or suspected infection, and must have completed any appropriate anti-infective treatment.\n* Have presence of significant uncontrolled respiratory, cerebrocardiovascular, cardiovascular, hepatic, renal, gastrointestinal, endocrine, hematologic, neurologic or psychiatric disorders, or abnormal laboratory values at screening that, in the opinion of the sponsor or investigator, pose an unacceptable risk to the participant if participating in the study or of interfering with the interpretation of data.\n* Are immunocompromised to an extent that participation in the study would pose an unacceptable risk to the participant as determined by the investigator.\n* Use or intend to use prescription or nonprescription medication, including dietary supplements, vitamins, herbal supplements, traditional Chinese medicine, or alternative medicines, within 14 days or 5 half-lives (whichever is longer), prior to dosing, unless, in the opinion of the investigator and sponsor, the medication will not interfere with the study",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 8 AM - 8 PM Eastern time (UTC/GMT - 5 hours, EST)",
+          "affiliation": "Eli Lilly and Company",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CenExel ACT",
+          "city": "Anaheim",
+          "state": "California",
+          "zip": "92801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.83529,
+            "lon": -117.9145
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008874",
+          "term": "Midazolam"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001569",
+          "term": "Benzodiazepines"
+        },
+        {
+          "id": "D001552",
+          "term": "Benzazepines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

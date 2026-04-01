@@ -1,0 +1,330 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05394090",
+      "orgStudyIdInfo": {
+        "id": "Pomeranian Medical University"
+      },
+      "organization": {
+        "fullName": "Pomeranian Medical University Szczecin",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Role of Periodontal Diseases and Stimulation of Saliva Secretion in the Acute Phase of Ischemic Stroke",
+      "officialTitle": "The Role of Periodontal Diseases and Stimulation of Saliva Secretion in the Acute Phase of"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-01-24",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-04-26",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-04-26",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-05-16",
+      "studyFirstSubmitQcDate": "2022-05-23",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Pomeranian Medical University Szczecin",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Methods: 100 consecutive patients with their first ever ischemic stroke were enrolled in the study. 56 randomly selected patients were subjected to stimulation of salivation, the remaining patients were not stimulated. The severity of the neurological condition was assessed using the NIHSS scale on days 1, 3 and 7 of stroke. The incidence of periodontal diseases was classified using the Hall's scale in the 1st day of stroke. On days 1 and 7 of stroke, the concentration of IL-1beta, MMP8, OPG and RANKL in the patients' saliva was assessed using the Elisa technique. At the same time, the level of CRP and the number of leukocytes in the peripheral blood were tested on days 1, 3 and 7 of the stroke, and the incidence of upper respiratory and urinary tract infections was assessed.",
+      "detailedDescription": "The course of an ischemic stroke varies by many factors. The influence of periodontal diseases and the stimulation of salivation on the course and difficulty of stroke remains unresolved.\n\nMethods: 100 consecutive patients with their first ever ischemic stroke were enrolled in the study. 56 randomly selected patients were subjected to stimulation of salivation, the remaining patients were not stimulated. The severity of the neurological condition was assessed using the NIHSS scale on days 1, 3 and 7 of stroke. The incidence of periodontal diseases was classified using the Hall's scale in the 1st day of stroke. On days 1 and 7 of stroke, the concentration of IL-1beta, MMP8, OPG and RANKL in the patients' saliva was assessed using the Elisa technique. At the same time, the level of CRP and the number of leukocytes in the peripheral blood were tested on days 1, 3 and 7 of the stroke, and the incidence of upper respiratory and urinary tract infections was assessed."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Periodontal Diseases",
+        "Saliva Altered",
+        "Stroke"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "saliva-stimulated group",
+          "type": "EXPERIMENTAL",
+          "description": "In approximately 50 randomly selected patients (group 1), from the second day of admission until the end of hospitalization, a 15-minute manual stimulation of the submandibular and sublingual bib was performed internally and externally. In addition, oral hygiene was performed in patients, taking into account the tongue and cheeks.",
+          "interventionNames": [
+            "Diagnostic Test: saliva stimulation"
+          ]
+        },
+        {
+          "label": "the group in which the saliva was not stimulated",
+          "type": "NO_INTERVENTION",
+          "description": "There was no saliva in the group of 50 patients"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "saliva stimulation",
+          "description": "In 50 patients with ischemic stroke, saliva was the option of a neurologopedic massage of choice",
+          "armGroupLabels": [
+            "saliva-stimulated group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "evaluation of saliva parameters od day 1",
+          "description": "On the first day of admission, saliva (2 ml) is collected and the parameters are MMP8 (ng/mL), OPG ( (ng/mL) and RANKL (ng/mL)",
+          "timeFrame": "day 1 of stroke"
+        },
+        {
+          "measure": "evaluation of saliva parameters od day 1",
+          "description": "On the first day of admission, saliva (2 ml) is collected and the parameter IL-1Beta(pg/mL)",
+          "timeFrame": "day 1 of stroke"
+        },
+        {
+          "measure": "assessment of blood parameters from day 1",
+          "description": "Assessment of CRP(mg/L) in blood on the first day of hospitalization",
+          "timeFrame": "day 1 of stroke"
+        },
+        {
+          "measure": "assessment of blood parameters from day 1",
+          "description": "Assessment of WBC( G/µL)in blood on the first day of hospitalization",
+          "timeFrame": "day 1 of stroke"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "evaluation of saliva parameters- second measurement",
+          "description": "On the seventh day of admission, saliva (2 ml) is collected with the parameters MMP8MMP8 (ng/mL), OPG ( (ng/mL) and RANKL (ng/mL)",
+          "timeFrame": "day 7 of stroke"
+        },
+        {
+          "measure": "evaluation of saliva parameters- second measurement",
+          "description": "On the seven day of admission, saliva (2 ml) is collected and the parameter IL-1Beta(pg/mL)",
+          "timeFrame": "day 7 of stroke"
+        },
+        {
+          "measure": "assessment of blood parameters from day 7",
+          "description": "Assessment of CRP(mg/L) in blood on the seven day of hospitalization",
+          "timeFrame": "day 7 of stroke"
+        },
+        {
+          "measure": "assessment of blood parameters from day 7",
+          "description": "Assessment of WBC( G/µL)in blood on the seven day of hospitalization",
+          "timeFrame": "day 7 of stroke"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Neurological assessment using the NIHSS scale",
+          "description": "On admission, the patient's neurological status is assessed using the NIHSS scale",
+          "timeFrame": "day 1 of stroke"
+        },
+        {
+          "measure": "Neurological assessment using the NIHSS scale",
+          "description": "On the third, the patient's neurological status is assessed using the NIHSS scale",
+          "timeFrame": "day 3 of stroke"
+        },
+        {
+          "measure": "Neurological assessment using the NIHSS scale",
+          "description": "On the seventh day, the patient's neurological status is assessed using the NIHSS scale",
+          "timeFrame": "day 7 of stroke"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* men and women,\n* at the age of 48-80,\n* first-ever stroke,\n* with symptoms from the anterior cerebral vascularity (basin of the internal carotid artery),\n* with a significant neurological deficit (minimum 3 points according to the NIH scale)\n* capable of giving informed consent;\n\nExclusion Criteria:\n\n* aphasia, disturbance of consciousness, mental disorders - making it impossible to express informed consent\n* surgery of the salivary glands - disrupting the secretion of saliva\n* diseases of the salivary glands that disrupt the secretion of saliva (diabetes, Sjögren's syndrome, state after radiotherapy in the area of the salivary glands)",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "48 Years",
+      "maximumAge": "80 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Wioletta W Pawlukowska, dr hab.",
+          "affiliation": "Department of Neurology, Pomeranian Medical University, Szczecin, Poland",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Departmen of Neurology",
+          "city": "Szczecin",
+          "state": "Unii Lubelskiej",
+          "zip": "71-228",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.42894,
+            "lon": 14.55302
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "16298220",
+          "type": "BACKGROUND",
+          "citation": "Pihlstrom BL, Michalowicz BS, Johnson NW. Periodontal diseases. Lancet. 2005 Nov 19;366(9499):1809-20. doi: 10.1016/S0140-6736(05)67728-8."
+        },
+        {
+          "pmid": "19774803",
+          "type": "BACKGROUND",
+          "citation": "Blaizot A, Vergnes JN, Nuwwareh S, Amar J, Sixou M. Periodontal diseases and cardiovascular events: meta-analysis of observational studies. Int Dent J. 2009 Aug;59(4):197-209."
+        },
+        {
+          "pmid": "10728977",
+          "type": "BACKGROUND",
+          "citation": "Mattila KJ, Asikainen S, Wolf J, Jousimies-Somer H, Valtonen V, Nieminen M. Age, dental infections, and coronary heart disease. J Dent Res. 2000 Feb;79(2):756-60. doi: 10.1177/00220345000790020901."
+        },
+        {
+          "pmid": "24348618",
+          "type": "BACKGROUND",
+          "citation": "Hashemipour MA, Afshar AJ, Borna R, Seddighi B, Motamedi A. Gingivitis and periodontitis as a risk factor for stroke: A case-control study in the Iranian population. Dent Res J (Isfahan). 2013 Sep;10(5):613-9."
+        },
+        {
+          "pmid": "14707235",
+          "type": "BACKGROUND",
+          "citation": "Grau AJ, Becher H, Ziegler CM, Lichy C, Buggle F, Kaiser C, Lutz R, Bultmann S, Preusch M, Dorfer CE. Periodontal disease as a risk factor for ischemic stroke. Stroke. 2004 Feb;35(2):496-501. doi: 10.1161/01.STR.0000110789.20526.9D. Epub 2004 Jan 5."
+        },
+        {
+          "pmid": "23278448",
+          "type": "BACKGROUND",
+          "citation": "Pinho MM, Faria-Almeida R, Azevedo E, Manso MC, Martins L. Periodontitis and atherosclerosis: an observational study. J Periodontal Res. 2013 Aug;48(4):452-7. doi: 10.1111/jre.12026. Epub 2012 Dec 30."
+        },
+        {
+          "pmid": "25014033",
+          "type": "BACKGROUND",
+          "citation": "Orlandi M, Suvan J, Petrie A, Donos N, Masi S, Hingorani A, Deanfield J, D'Aiuto F. Association between periodontal disease and its treatment, flow-mediated dilatation and carotid intima-media thickness: a systematic review and meta-analysis. Atherosclerosis. 2014 Sep;236(1):39-46. doi: 10.1016/j.atherosclerosis.2014.06.002. Epub 2014 Jun 17."
+        },
+        {
+          "pmid": "20732683",
+          "type": "BACKGROUND",
+          "citation": "Carallo C, Fortunato L, de Franceschi MS, Irace C, Tripolino C, Cristofaro MG, Giudice M, Gnasso A. Periodontal disease and carotid atherosclerosis: are hemodynamic forces a link? Atherosclerosis. 2010 Nov;213(1):263-7. doi: 10.1016/j.atherosclerosis.2010.07.025. Epub 2010 Jul 29."
+        },
+        {
+          "pmid": "18294231",
+          "type": "BACKGROUND",
+          "citation": "Paraskevas S, Huizinga JD, Loos BG. A systematic review and meta-analyses on C-reactive protein in relation to periodontitis. J Clin Periodontol. 2008 Apr;35(4):277-90. doi: 10.1111/j.1600-051X.2007.01173.x. Epub 2008 Feb 20."
+        },
+        {
+          "pmid": "11107570",
+          "type": "RESULT",
+          "citation": "Czlonkowska A, Ryglewicz D. [Epidemiology of cerebral stroke in Poland]. Neurol Neurochir Pol. 1999;32 Suppl 6:99-103. Polish."
+        }
+      ],
+      "availIpds": [
+        {
+          "type": "Individual Participant Data Set",
+          "url": "http://www.pum.edu.pl"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010510",
+          "term": "Periodontal Diseases"
+        },
+        {
+          "id": "D020521",
+          "term": "Stroke"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009059",
+          "term": "Mouth Diseases"
+        },
+        {
+          "id": "D009057",
+          "term": "Stomatognathic Diseases"
+        },
+        {
+          "id": "D002561",
+          "term": "Cerebrovascular Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

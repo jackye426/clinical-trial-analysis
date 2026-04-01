@@ -1,0 +1,295 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05384665",
+      "orgStudyIdInfo": {
+        "id": "EUCT 2022-500369-28-00"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Sud Francilien",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact of Opioids on Heart Rate During Rapid Sequence Intubation",
+      "officialTitle": "Impact of Opioids on Heart Rate During Rapid Sequence Intubation: Double-blind Randomized Controlled Study",
+      "acronym": "CANDY-CRASH"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "rate of inclusion too low",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-05-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-10-18",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-10-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-05-17",
+      "studyFirstSubmitQcDate": "2022-05-19",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-11-03",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-11-07",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Sud Francilien",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The patient is seen upstream by an anaesthetists resuscitator (MAR) in order to carry out his anesthesia consultation. If the patient meets the eligibility criteria he will be informed of the study and his signed consent will be obtained.\n\nPatients will be divided into 3 parallel groups :\n\n* Group A (placebo +remifentanil)\n* Group B (sufentanil + placebo)\n* Group C (placebo + placebo)\n\nConstants are taken at T0. A non-invasive continuous monitoring (Clearsight ©) will be used to collect data: blood pressure, heart rate, cardiac output.\n\nTo ensure double-blinding the nurse who prepares the syringes is not part of the anesthesia team. He/she numbers them in syringe n°1 and n°2 to indicate the order of injection to the MAR.\n\nThe MAR injects the drugs according to the standardized study plan (see below):\n\n* T1: the patient receives an intravenous bolus (IV) over 5 seconds of molecule n°1\n* 3 minute delay\n* Patient receives Etomidate 0.3 mg/kg IV over 10 seconds\n* 5 second delay\n* The patient receives an IV bolus over 30 seconds of molecule n°2\n* 5 second delay\n* The patient receives Succinylcholine or Rocuronium IV over 5 seconds\n* T2: End of induction, oro-tracheal intubation (= T2)\n\nThe laryngoscopy is performed by an experienced MAR or nurse (IADE). The end of the intubation is defined by the fixation of the intubation tube (T3). Hemodynamic parameters are measured every minute for ten minutes after intubation (T4 to T13).\n\nMaintenance of anesthesia is standardized with halogen gas (SEVOFLURANE) and an opioid (SUFENTANIL). Ten minutes after the patient's intubation (T13), the blind is lifted, allowing the addition of sufentanil in groups A and C before any surgical procedure."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Rapid Sequence Induction"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Double-blind randomized controlled study",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group A (placebo + remifentanil)",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Remifentanil",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Group B (sufentanil + placebo)",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Sufentanil",
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "Group C (placebo + placebo)",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Remifentanil",
+          "description": "REMIFENTANIL, 5 µg/cc, solution for injection, 0.5 µg/kg, parenteral (intravenous) route, injection delay of 30 seconds, once only",
+          "armGroupLabels": [
+            "Group A (placebo + remifentanil)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Sufentanil",
+          "description": "SUFENTANIL, 5 µg/cc, solution for injection, 0.2 µg/kg, parenteral (intravenous) route, bolus over 5 seconds, once",
+          "armGroupLabels": [
+            "Group B (sufentanil + placebo)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "PLACEBO contains 0.9% NaCl, parenteral (intravenous), bolus, one-time",
+          "armGroupLabels": [
+            "Group A (placebo + remifentanil)",
+            "Group B (sufentanil + placebo)",
+            "Group C (placebo + placebo)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "heart rate beats per minute",
+          "description": "Absolute variation of heart rate beats per minute between T0 (reference value at the entrance into the operating room) and T2 (end of induction and oro-tracheal intubation)",
+          "timeFrame": "T2 : oro-tracheal induction"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Cormack score",
+          "description": "Cormack score in each group",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "Laryngoscopy of Macintosh number",
+          "description": "Laryngoscopy number for each group",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "Use of a long bent mandrel",
+          "description": "Use of a long bent mandrel for each group",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess side effects according to the opioids used",
+          "description": "Percentage of patients with intraoperative vomiting at T2 for each group",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess side effects according to the opioids used",
+          "description": "Percentage of patients requiring vasopressor before T2",
+          "timeFrame": "before T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess side effects according to the opioids used",
+          "description": "Percentage of patients with thoracic rigidity and/or bradycardia \\< 50/min at T2 for each group",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess significant variation in hemodynamic responses",
+          "description": "Absolute and relative variations of +-20% in SAP/DAP and MAP between T0 and T2",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess significant variation in hemodynamic responses",
+          "description": "Absolute and relative variations of +/- 20% in SAP/DA and MAP between T0 and T13",
+          "timeFrame": "T13 (10 minutes after intubation)"
+        },
+        {
+          "measure": "assess significant variation in hemodynamic responses",
+          "description": "Relative variation of +/- 20% of HR between T0 and T2",
+          "timeFrame": "T2 : oro-tracheal induction"
+        },
+        {
+          "measure": "assess significant variation in hemodynamic responses",
+          "description": "Absolute and relative variations of +/- 20% of HR between T0 and T13.",
+          "timeFrame": "T13 (10 minutes after intubation)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient over 65 years old and any possible ASA OR Patient aged 55 to 65 years old with an ASA ≥ 3,\n* Patient undergoing surgery (urgent or scheduled), requiring general anesthesia in rapid sequence, because considered to have a \"full stomach\", i.e. with: gastro-oesophageal pathology or gastroparesis or a history of bariatric surgery or food intake within two hours for liquids and within six hours for solids,\n* Patient informed of the study who gave their written consent before starting the study procedures,\n* Patient affiliated to a French social security system.\n\nExclusion Criteria:\n\n* Patient \\< 55 years old,\n* Patient on beta blockers,\n* Atrial fibrillation or other rhythm or conduction disturbances,\n* Patient in hemodynamic failure and/or on catecholamines before the start of GA,\n* Patient having a history of stroke, hemorrhagic and/or ischemic and/or transient\n* Combination with opioid agonists-antagonists or partial opioid antagonists\n* Known hypersensitivity to one of the study drugs or to opioids,\n* History of difficult intubation,\n* Patient under guardianship, curatorship or deprived of liberty,\n* Patient participating in another interventional clinical research,\n* Patient under AME (State Medical Aid)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "55 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Marine FONTAINE, MD",
+          "affiliation": "Centre Hospitalier Sud Francilien",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Centre Hospitalier Sud Francilien",
+          "city": "Corbeil-Essonnes",
+          "zip": "91106",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.60603,
+            "lon": 2.48757
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077208",
+          "term": "Remifentanil"
+        },
+        {
+          "id": "D017409",
+          "term": "Sufentanil"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011422",
+          "term": "Propionates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D010880",
+          "term": "Piperidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005283",
+          "term": "Fentanyl"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,243 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01771484",
+      "orgStudyIdInfo": {
+        "id": "121178"
+      },
+      "organization": {
+        "fullName": "Vanderbilt University Medical Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "High Sodium Diet and External Abdominal Compression in POTS",
+      "officialTitle": "Clinical Efficacy of High-Sodium Diet and External Abdominal Compression in the Treatment of Orthostatic Intolerance in POTS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Not enough volunteer recruited before funding could be secured.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-12"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-12-12",
+      "studyFirstSubmitQcDate": "2013-01-15",
+      "studyFirstPostDateStruct": {
+        "date": "2013-01-18",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-01-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-01-18",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Italo Biaggioni",
+        "investigatorTitle": "Professor of Medicine",
+        "investigatorAffiliation": "Vanderbilt University"
+      },
+      "leadSponsor": {
+        "name": "Vanderbilt University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The investigators will test to determine if an external Automated Abdominal Binder (non-commercial product) during high sodium diet improves orthostatic tolerance, compared to wearing the binder during a low sodium diet session.",
+      "detailedDescription": "The study will involve a crossover design in which each subject will be assessed (as below) while on a very low-sodium (10 milliequivalent/day) diet compared with a very high-sodium diet (300 milliequivalent/day). These acute dietary interventions will be part of the parent study (\"Dietary Salt in Postural Tachycardia Syndrome\" IRB#111261) for 4-5 days at the time of the study. Dietary success will be assessed using a 24h urine for sodium and creatinine as a part of the parent study.\n\nStudy Day:\n\n* Studies will be performed at the end of the low and high-sodium diet phases.\n* Blood pressure recording will not begin until at least 2 hours after the last meal (to avoid any confounding hypotension from the last meal).\n* Subject will be asked to void prior to data collection.\n* The subject will be seated in a chair, with their feet comfortably on the floor.\n* The Dinamap electrocardiographic and blood pressure (brachial cuff) recorder will be attached to the patient and set up for measurements every 10 minutes throughout the study with digital download into the Autonomic Dysfunction Center BP database.\n* After a 20-minute seated baseline, the subject will stand for up to10 minutes. Heart rate and blood pressure (HR/BP) will be measured at 1, 3, 5, and 10 minutes of standing. At the end of the baseline stand period, subjects will be asked to rate their symptoms using the provided orthostatic intolerance Symptoms questionnaire.\n* The subject will then be seated and the abdominal binder will be applied without compression.\n* The Dinamap electrocardiographic and blood pressure (brachial cuff) recorder will be attached to the patient and set up for measurements every 10 minutes throughout the study with digital download into the Autonomic Dysfunction Center BP database.\n* At 1 and 2 hours post intervention, the subject will be asked to stand for up to 10 minutes while applying external automated abdominal binder compression (up to 40 mmHg). HR/BP will be measured at 1, 3, 5, and 10 minutes of standing.\n\n  o If nursing staffing shortages make q1h standing difficult, then the subject should be asked to stand at least at 2 hours post intervention.\n* Study termination for that day."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Postural Orthostatic Tachycardia Syndrome"
+      ],
+      "keywords": [
+        "tachycardia",
+        "pots",
+        "orthostatic intolerance"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 13,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Low Sodium Diet",
+          "type": "EXPERIMENTAL",
+          "description": "participants will consume a diet (10 milliequivalent Na+/day)for 4-5 days prior to study day.",
+          "interventionNames": [
+            "Device: External automated abdominal binder"
+          ]
+        },
+        {
+          "label": "High sodium diet",
+          "type": "EXPERIMENTAL",
+          "description": "Participants will consume a diet high in sodium (300 milliequivalent Na+/day) for 4-5 days prior to study intervention.",
+          "interventionNames": [
+            "Device: External automated abdominal binder"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "External automated abdominal binder",
+          "description": "Participants will wear the abdominal compression binder on day 4 or 5 of the study diet. Seated and standing vitals will be collected before and during application of binder.",
+          "armGroupLabels": [
+            "High sodium diet",
+            "Low Sodium Diet"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change from baseline in orthostatic tachycardia",
+          "description": "The primary end point is the change from baseline in orthostatic heart rate (change in HR on standing from a seated position) 2 hrs after baseline.",
+          "timeFrame": "2 hours post baseline"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change from baseline in orthostatic symptoms",
+          "description": "The secondary endpoint is the change from baseline in orthostatic symptoms (total score) 2 hours after baseline.",
+          "timeFrame": "2 hours post baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Postural Tachycardia Syndrome: Diagnosed with POTS by the Vanderbilt Autonomic Dysfunction Center\n* Increase in heart rate ≥30 beats/min with position change from supine to standing (10 minutes)\n* Chronic symptoms consistent with POTS that are worse when upright and get better with recumbence\n* Participation in the parent study \"Dietary Salt in Postural Tachycardia Syndrome\" (IRB#111261)\n* Age between 18-60 years\n* Male and females\n* Able and willing to provide informed consent\n\nExclusion Criteria:\n\n* Overt cause for postural tachycardia (such as acute dehydration)\n* Inability to give, or withdrawal of, informed consent\n* Pregnancy\n* Other factors which in the investigator's opinion would prevent the subject from completing the protocol.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "60 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Italo Biaggioni, MD",
+          "affiliation": "Vanderbilt University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Vanderbilt University",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37232",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D054972",
+          "term": "Postural Orthostatic Tachycardia Syndrome"
+        },
+        {
+          "id": "D013610",
+          "term": "Tachycardia"
+        },
+        {
+          "id": "D054971",
+          "term": "Orthostatic Intolerance"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054969",
+          "term": "Primary Dysautonomias"
+        },
+        {
+          "id": "D001342",
+          "term": "Autonomic Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D001145",
+          "term": "Arrhythmias, Cardiac"
+        },
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D000075224",
+          "term": "Cardiac Conduction System Disease"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

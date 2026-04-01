@@ -1,0 +1,238 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04351633",
+      "orgStudyIdInfo": {
+        "id": "2020_31"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2020-A00911-38",
+          "type": "OTHER",
+          "domain": "ID-RCB number,ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "Psychological Impact of Quarantine in Osteoporosis Patient During COVID-19 Outbreak",
+      "officialTitle": "Psychological Impact of Quarantine in Osteoporosis Patient During COVID-19 Outbreak",
+      "acronym": "OsPsyCOVID"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-04-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-04-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-04-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-04-15",
+      "studyFirstSubmitQcDate": "2020-04-15",
+      "studyFirstPostDateStruct": {
+        "date": "2020-04-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-12-10",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-11",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "In the context of quarantine with COVID-19, we wish to study the experience and psychological impact in adult patients living with osteoporosis."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Sars-CoV2",
+        "Osteoporosis"
+      ],
+      "keywords": [
+        "Psychological impact",
+        "COVID-19"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "FAMILY_BASED",
+        "timePerspective": "CROSS_SECTIONAL"
+      },
+      "enrollmentInfo": {
+        "count": 52,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "osteoporosis patient",
+          "interventionNames": [
+            "Other: questionnaire assesment"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "questionnaire assesment",
+          "description": "questionnaire assesment",
+          "armGroupLabels": [
+            "osteoporosis patient"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "percentage of patient with feeling of disabilities",
+          "timeFrame": "maximum 1 week from baseline on"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient with osteoporosis\n* Patient in confinement\n* Patient with sufficient understanding of the French language\n\nExclusion Criteria:\n\n* Non adult patient\n* patient without quarantine",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "osteoporosis patient will be interviewed par internet questionnaire (patient association / AFLAR)",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bernard Cortet, MD,PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hopital Roger Salengro, CHU Lille",
+          "city": "Lille",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010024",
+          "term": "Osteoporosis"
+        },
+        {
+          "id": "D000086382",
+          "term": "COVID-19"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001851",
+          "term": "Bone Diseases, Metabolic"
+        },
+        {
+          "id": "D001847",
+          "term": "Bone Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D011024",
+          "term": "Pneumonia, Viral"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D014777",
+          "term": "Virus Diseases"
+        },
+        {
+          "id": "D018352",
+          "term": "Coronavirus Infections"
+        },
+        {
+          "id": "D003333",
+          "term": "Coronaviridae Infections"
+        },
+        {
+          "id": "D030341",
+          "term": "Nidovirales Infections"
+        },
+        {
+          "id": "D012327",
+          "term": "RNA Virus Infections"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

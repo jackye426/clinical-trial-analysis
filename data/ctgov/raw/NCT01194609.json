@@ -1,0 +1,275 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01194609",
+      "orgStudyIdInfo": {
+        "id": "RadImmune Cx-1001"
+      },
+      "organization": {
+        "fullName": "Korea Cancer Center Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "A Pilot Study of Radiation-Immune Cell Combination Therapy in Cervical Cancer",
+      "officialTitle": "A Pilot Study of Radiation-Immune Cell Combination Therapy in Recurrent or Persistent Cervical Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "No further enrollment after two patients",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2011-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2012-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-09-02",
+      "studyFirstSubmitQcDate": "2010-09-02",
+      "studyFirstPostDateStruct": {
+        "date": "2010-09-03",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-05-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-05-09",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Sang-Young Ryu",
+        "investigatorTitle": "A staff at department of obstetrics and gynecology",
+        "investigatorAffiliation": "Korea Cancer Center Hospital"
+      },
+      "leadSponsor": {
+        "name": "Korea Cancer Center Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Among the immune cell therapy, autologous adoptive immune cell therapy is a method to transfer the immune cells derived from peripheral white blood cells and expanded and stimulated with various cytokines and tumor specific antigens in cancer patients. Recently, the low-dose radiation is known to increase the immune response in many human cancer patients. In a clinical trial, 70% response rate with combination of low-dose radiation and adoptive immune cell therapy was reported in recurrent melanoma patients. This study is to investigate the feasibility of combination of low-dose radiation and autologous immune cell therapy in recurrent cervical cancer which is resistant to conventional palliative treatment.",
+      "detailedDescription": "Immune cell therapy is considered one of the most promising anti-cancer strategy in many human cancers. Compared to the destructive methods such as surgery, radiation, and chemotherapy, anti-cancer immune therapy is safer and less toxic method in the treatment of human cancer patients.\n\nAmong the immune cell therapy, autologous adoptive immune cell therapy is a method to transfer the immune cells derived from peripheral white blood cells and expanded and stimulated with various cytokines and tumor specific antigens in cancer patients. Recent development of the technique to expand immune cells ex vivo make autologous adoptive immune cell therapy much more feasible and popular. However, immune cell therapy showed response of below 10% currently in several clinical trials. The reason of poor response is that the adopted immune cells have to overcome the highly immune compromised environment in advanced or recurrent cancer patients.\n\nThe low-dose radiation, defined as the radiation below the therapeutic dose range, is known to increase the immune response in many human cancer patients. Despite the exact mechanism is not well known, the 'danger signal' and the decrease of T-regulatory cells by low-dose radiation are the possible mechanism of enhanced immunity by low-dose radiation. So, the combination of low-dose radiation and immune cell therapy can be a attractive strategy to recurrent or advanced cancer patients who are resistant to conventional treatment.\n\nA challenging clinical trial performed in recurrent melanoma cancers, Dr. Rosenverg reported around 70% response rate with combination of low-dose radiation and adoptive immune cell therapy. However, the feasibility of combination of low-dose radiation and immune cell therapy is still unknown in many human cancers.\n\nThis study is to investigate the feasibility of combination of low-dose radiation and autologous immune cell therapy in recurrent cervical cancer which is resistant to conventional palliative treatment. The cervical cancer, highly responsive to radiation, becomes resistant to radiation in case of recurrent disease. We hypothetize that if the low-dose radiation can reverse the immune compromised environment, adoptive immune cells derived from the autologous peripheral blood immune cells will be highly effective in recurrent cervical cancers."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Uterine Cervical Neoplasms"
+      ],
+      "keywords": [
+        "Low dose radiation",
+        "Adoptive immune cell therapy",
+        "Cervical cancer",
+        "Pilot study"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Low dose radiation, Immune cell therapy",
+          "type": "EXPERIMENTAL",
+          "description": "Combination treatment of low-dose radiation 20cGy every 3 weeks three times and autologous immune cell therapy 2 consecutive weeks 3 times every 3 weeks",
+          "interventionNames": [
+            "Biological: Immune cell",
+            "Radiation: Low dose radiation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Immune cell",
+          "description": "InnoLak two consecutive weeks every 3 weeks for 3 times",
+          "armGroupLabels": [
+            "Low dose radiation, Immune cell therapy"
+          ],
+          "otherNames": [
+            "InnoLAK"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Low dose radiation",
+          "description": "20cGy whole body radiation every three weeks for three times",
+          "armGroupLabels": [
+            "Low dose radiation, Immune cell therapy"
+          ],
+          "otherNames": [
+            "Whole body radiation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "description": "Response rate according to RECIST criteria for 12 months",
+          "timeFrame": "12months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Toxicity",
+          "description": "Toxcity according to CTCSEver4.0",
+          "timeFrame": "12months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients must have signed an approved informed consent and authorization permitting release of personal health information.\n2. Age 18-75 years\n3. Pathologically proven recurrent or persistent cervical cancer patients resistant to conventional palliative chemotherapy or radiation therapy\n\n   1. Persistent tumor more than 1cm after initial chemoradiation or radiation therapy\n   2. Persistent tumor more than 1cm after chemoradiation, radiation or chemotherapy in recurrent cervical cancer\n   3. Metastatic cervical cancer to lung resistant to conventional chemotherapy\n4. ECOG performance status 0, 1, 2.\n5. Expected survival more than 3 months\n6. Patients must have adequate:\n\n   Hematologic function: ANC ≥ 1,500/mcl, Hemoglobin \\>10g/dL, platelets ≥ 100,000/mcl Renal function: creatinine ≤ 1.5 x ULN Hepatic function: AST, ALT ≤ 1.5 x ULN,\n7. More than 3 weeks from the last day of previous chemotherapy or radiation\n\nExclusion Criteria:\n\n1. Patients with immune disease or auto-immune disease (ex. rheumatoid arthritis, SLE, immune vasculitis, IDDM)\n2. Immune deficiency disease\n3. Cancers other than cervical cancer within 5 years\n4. Acute myocardial infarction, uncontrolled hypertension\n5. Severe allergic disease\n6. Severe psychotic disease\n7. Those who can be a candidate for curative surgery",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sang-Young Ryu, MD",
+          "affiliation": "Korea Institute of Radiological & Medical Sciences",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Sang-Young Ryu",
+          "city": "Seoul",
+          "state": "Nowon-Gu",
+          "zip": "139-706",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002583",
+          "term": "Uterine Cervical Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D002577",
+          "term": "Uterine Cervical Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011827",
+          "term": "Radiation"
+        },
+        {
+          "id": "D014916",
+          "term": "Whole-Body Irradiation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D055585",
+          "term": "Physical Phenomena"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

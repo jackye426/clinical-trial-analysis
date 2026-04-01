@@ -1,0 +1,211 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02348047",
+      "orgStudyIdInfo": {
+        "id": "2014-CH-01"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Intercommunal de Toulon La Seyne sur Mer",
+        "class": "OTHER"
+      },
+      "briefTitle": "(S5-SAMU) Randomized Study Comparing the ASV (Adaptative Support Ventilation) to Conventional Ventilation",
+      "officialTitle": "Randomized Study Comparing the ASV to Conventional Ventilation for Intubated Patients During Inter-hospital Transfers. Controlled Randomized Monocentric Prospective Study Comparing ASV Versus Conventional Ventilation Modes",
+      "acronym": "S5-SAMU"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "PI resignation",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-03-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2015-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2015-01-16",
+      "studyFirstSubmitQcDate": "2015-01-22",
+      "studyFirstPostDateStruct": {
+        "date": "2015-01-28",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-05-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-05-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Intercommunal de Toulon La Seyne sur Mer",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Centre Hospitalier Universitaire de Nice",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Compare ventilation parameters in Adaptative Support Ventilation mode to conventional mode, on intubated, ventilated and sedated patients, during their secondary transfer from an hospital to another, by a SMUR team."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Respiratory Distress Syndrome"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Conventional ventilation",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Conventional ventilation - manual mode",
+          "interventionNames": [
+            "Device: Hamilton T1"
+          ]
+        },
+        {
+          "label": "ASV",
+          "type": "EXPERIMENTAL",
+          "description": "Intellivent ASV ( Adaptative Support Ventilation )Ventilation- automatic mode",
+          "interventionNames": [
+            "Device: Hamilton T1"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Hamilton T1",
+          "armGroupLabels": [
+            "ASV",
+            "Conventional ventilation"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Ventilation parameter: VT",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        },
+        {
+          "measure": "Ventilation parameter: respiratory rate",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        },
+        {
+          "measure": "Ventilation parameters: Fi02",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        },
+        {
+          "measure": "Ventilation parameter: PEEP",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        },
+        {
+          "measure": "Ventilation parameter: ETC02",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Numbers of manual adjustments",
+          "timeFrame": "Participants are followed during their inter hospital transfer,an expected average of 1 or 2 hours\""
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Intubation\n* Secondary transfer (interhospital)\n* Informed patients / close relations, signed consent\n\nExclusion Criteria:\n\n* Primary transport of a ventilated, intubated, sedated patient\n* Patient in limitation and stop of active therapeutics, dying person\n* Broncho pleural fistula\n* Patient under ECMO\n* Patient included in another research submitted to consent\n* Supervision, loss of liberty\n* Pregnant woman",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Marilyne ROTI BOUNY, MD",
+          "affiliation": "Centre Hospitalier Intercommunal de Toulon La Seyne sur Mer",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Centre Hospitalier Intercommunal de Toulon La Seyne sur Mer, Service d'infectiologie",
+          "city": "Toulon",
+          "zip": "83056",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012128",
+          "term": "Respiratory Distress Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

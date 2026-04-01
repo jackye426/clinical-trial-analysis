@@ -1,0 +1,320 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05758818",
+      "orgStudyIdInfo": {
+        "id": "RAIN-3258"
+      },
+      "organization": {
+        "fullName": "Rain Oncology Inc",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of Milademetan Administration on Cardiac Repolarization in Healthy Subjects",
+      "officialTitle": "A Randomized, Positive and Placebo-Controlled Trial to Evaluate the Effects of Milademetan Administration on Cardiac Repolarization in Healthy Subjects"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "sponsor decision",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-04-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-06-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-06-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-01-29",
+      "studyFirstSubmitQcDate": "2023-03-06",
+      "studyFirstPostDateStruct": {
+        "date": "2023-03-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-08-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-08-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Rain Oncology Inc",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This will be a Phase 1, single-center, 2-part study in healthy subjects. Parts 1 and 2 need to be conducted in sequential order.",
+      "detailedDescription": "Part 1 will enroll up to 3 cohorts of 6 healthy adult subjects to receive a single dose. The total duration of participation from the Screening visit to the follow-up will be up to 7 weeks (up to 45 days).\n\nPart 2 of this study will randomize approximately 32 subjects. The total duration of participation from the Screening visit to the follow-up will be up to 8 weeks (up to 55 days)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cardiac Repolarization"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "A = Placebo (negative control)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Dosage Form: Capsules\n\nRoute of Administration: Oral\n\nThe placebo and milademetan will be identical in appearance.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        },
+        {
+          "label": "B = Moxifloxacin (positive control)",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Dosage Form: Tablets\n\nRoute of Administration: Oral\n\nDosage: 400 mg",
+          "interventionNames": [
+            "Drug: Moxifloxacin (positive control)"
+          ]
+        },
+        {
+          "label": "C = Milademetan",
+          "type": "EXPERIMENTAL",
+          "description": "Drug: Milademetan\n\nDosage:\n\nPart 1: 300, 330, 360 mg. Part 2: 260 mg single oral dose or higher, as determined in Part 1.",
+          "interventionNames": [
+            "Drug: Milademetan"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Participants will receive a single dose of placebo on Day 1, Day 8 or Day 15 of part 2",
+          "armGroupLabels": [
+            "A = Placebo (negative control)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Moxifloxacin (positive control)",
+          "description": "Participants will receive a single dose of moxifloxacin on Day 1,Day 8, or Day 15 of Part 2",
+          "armGroupLabels": [
+            "B = Moxifloxacin (positive control)"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Milademetan",
+          "description": "Participants will receive a single dose of Milademetan on Day 1 for part 1\n\nParticipants will receive a single dose of milademetan on Day 1, Day 8, or Day 15 of Part 2",
+          "armGroupLabels": [
+            "C = Milademetan"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants with adverse events (AEs)",
+          "description": "The intensity of all AEs will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Number of participants with adverse events (AEs)",
+          "description": "The intensity of all AEs will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on hematology test results",
+          "description": "Hematocrit, Hemoglobin, Mean cell hemoglobin",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on hematology test results",
+          "description": "Hematocrit, Hemoglobin, Mean cell hemoglobin",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on clinical chemistry test results",
+          "description": "Alanine aminotransferase, Albumin, Alkaline phosphatase, Aspartate aminotransferase",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on clinical chemistry test results",
+          "description": "Alanine aminotransferase, Albumin, Alkaline phosphatase, Aspartate aminotransferase",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on urinalysis test results",
+          "description": "Bilirubin, color and appearance, glucose, ketones, protein",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Incidence of laboratory abnormalities based on urinalysis test results",
+          "description": "Bilirubin, color and appearance, glucose, ketones, protein",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Vital signs measurements",
+          "description": "Supine systolic blood pressure in mmHg and supine diastolic blood pressure in mmHg",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Vital signs measurements",
+          "description": "Supine systolic blood pressure in mmHg and supine diastolic blood pressure in mmHg",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Change from baseline in QT interval of the ECG",
+          "description": "QT interval measured in msec",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Change from baseline in QT interval of the ECG",
+          "description": "QT interval measured in msec",
+          "timeFrame": "Part 2: Up to 25 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Observed maximum plasma concentration (Cmax)",
+          "description": "observed maximum plasma concentration in ng/ml",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Observed maximum plasma concentration (Cmax)",
+          "description": "observed maximum plasma concentration in ng/ml",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "Time to observed maximum concentration (Tmax)",
+          "description": "time to observed maximum concentration in hour",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "Time to observed maximum concentration (Tmax)",
+          "description": "time to observed maximum concentration in hour",
+          "timeFrame": "Part 2: Up to 25 days"
+        },
+        {
+          "measure": "area under the time-concentration curve from time zero to the time of the last quantifiable concentration (AUC0-tlast)",
+          "description": "Expressed as ng/ml x hr",
+          "timeFrame": "Part 1:Up to 15 days"
+        },
+        {
+          "measure": "area under the time-concentration curve from time zero to the time of the last quantifiable concentration (AUC0-tlast)",
+          "description": "Expressed as ng/ml x hr",
+          "timeFrame": "Part 2: Up to 25 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Is capable of understanding informed consent and is willing and able to provide written informed consent.\n2. Is willing to comply with all protocol procedures.\n3. Healthy, male, nonsmoking (for at least 90 days) subjects from 18 through 55 years of age, inclusive, at Screening, and healthy, female, nonsmoking (for at least 90 days) subjects of nonchildbearing potential from 18 through 55 years of age, inclusive, at Screening.\n4. Body weight \\> 50 kg, body mass index between 18.0 and 30 kg/m2, inclusive.\n\nExclusion Criteria:\n\n1. Past or present clinically relevant systemic disease as judged by the Investigator including, but not limited to, clinically relevant medical abnormalities such as psychiatric, neurologic, pulmonary, respiratory, cardiac, gastrointestinal, genitourinary, renal, hepatic, metabolic, endocrinologic, hematological, or autoimmune disorders making implementation of the protocol or interpretation of the study results difficult, or that would put the subject at risk by participating in the study in the opinion of the Investigator.\n2. History of significant hypersensitivity, intolerance, or allergy to any drug compound, food, or other substance, unless approved by the Investigator (or designee).\n3. Knowledge of any kind of cardiovascular disorder/condition/procedure known to increase the possibility of QT prolongation or a history of additional risk factors for torsade de pointes (eg, heart failure, hypokalemia, hypomagnesemia, congenital long QT syndrome, or family history of long QT syndrome, or Brugada syndrome), or cardiac conduction disorders.\n4. Resting supine systolic blood pressure greater than 140 mm Hg; resting supine diastolic blood pressure greater than 90 mm Hg at Screening or Day -1. Blood pressure measurements may be repeated once at the discretion of the Investigator.\n5. Resting supine HR less than 45 beats per minute or greater than 100 beats per minute at Screening or Day -1 (may be repeated once at the discretion of the Investigator). Minor deviations are acceptable if considered to be of no clinical significance by the Investigator.\n6. Abnormal 12-lead ECG at Screening or Day -1 (a single repeat is allowed), including:\n\n   1. QTcF \\> 450 msec\n   2. QRS \\> 110 msec\n   3. PR \\> 200 msec\n   4. Second or third-degree atrioventricular block\n7. Any rhythm other than sinus rhythm, which is interpreted by the Investigator to be clinically significant at Screening or Day -1.\n8. Dosing in another clinical trial within the last 30 days (or 5 half-lives, whichever is longer) prior to Day -1.\n9. Family history of unexplainable sudden death at \\< 50 years of age.\n10. History of unexplained loss of consciousness, unexplained syncope, unexplained irregular heartbeats or palpitations, clinically significant head injury, or near drowning with hospital admission.\n11. Known allergic reactions to moxifloxacin (for Part 2 only) or any study medication or history of tendonitis or tendon rupture as a result of moxifloxacin or any other quinolone type drug use (for Part 2 only).",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "55 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Nucleus Network Melbourne",
+          "city": "Melbourne",
+          "state": "Victoria",
+          "zip": "3004",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077266",
+          "term": "Moxifloxacin"
+        },
+        {
+          "id": "C000717787",
+          "term": "milademetan"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D024841",
+          "term": "Fluoroquinolones"
+        },
+        {
+          "id": "D042462",
+          "term": "4-Quinolones"
+        },
+        {
+          "id": "D015363",
+          "term": "Quinolones"
+        },
+        {
+          "id": "D011804",
+          "term": "Quinolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

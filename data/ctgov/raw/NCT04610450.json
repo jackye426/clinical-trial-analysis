@@ -1,0 +1,259 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04610450",
+      "orgStudyIdInfo": {
+        "id": "RCI-NEXT"
+      },
+      "organization": {
+        "fullName": "Insel Gruppe AG, University Hospital Bern",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Performance of a Robot-assisted Minimally Invasive Direct Cochlear Access for Cochlear Implantation",
+      "officialTitle": "The Performance of a Robot-assisted Minimally Invasive Direct Cochlear Access for Cochlear Implantation"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-04-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-11-23",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-11-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-10-22",
+      "studyFirstSubmitQcDate": "2020-10-29",
+      "studyFirstPostDateStruct": {
+        "date": "2020-10-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-11-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-11-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Insel Gruppe AG, University Hospital Bern",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The cochlear implant is a neural prosthesis and has been the gold standard treatment for severe to profound sensorineural hearing loss over several decades. The surgical procedure for cochlear implantation aims to atraumatically insert the electrode array of the cochlear implant into the cochlea. However, due to the location of the cochlea inside the skull, the surgeon is required to create an access from the surface of the temporal bone to the cochlea (inner ear). In conventional methods, this access is acquired by removal of portions of the mastoid bone through a mastoidectomy and posterior tympanotomy. The outcome and success of the conventional procedure varies due to mainly two factors: surgeon skill and subject anatomical variation. To overcome these variables toward a more consistent and less invasive cochlear implantation surgery, the development of robotic and image guided cochlear implantation has taken place. This study primarily aims to explore the performance of robotic cochlear implantation surgery."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Sensorineural Hearing Loss"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "RCI-BE-10",
+          "type": "EXPERIMENTAL",
+          "description": "Robot assisted cochlear implant surgery.",
+          "interventionNames": [
+            "Device: HEARO",
+            "Device: OTOPLAN"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "HEARO",
+          "description": "Robotic system for otological procedures",
+          "armGroupLabels": [
+            "RCI-BE-10"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "OTOPLAN",
+          "description": "Otological surgical planning software",
+          "armGroupLabels": [
+            "RCI-BE-10"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Relative ratio of successful electrode array insertions through the drilled direct cochlear access with the HEARO procedure to the total HEARO procedures.",
+          "description": "The primary outcome measure of this study is to explore the relative ratio of the successful electrode array insertions into the cochlea through the drilled direct cochlear access with the HEARO procedure to the total HEARO procedures. Aborted or converted procedures count as procedure in which insertion through the direct cochlea access was not possible. The results will be expressed in relative numbers and in percentage.",
+          "timeFrame": "day 0"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Electrode array insertion outcome",
+          "description": "The angular insertion depth (in degrees) will be evaluated.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Electrode array insertion outcome",
+          "description": "The number of inserted electrode contacts will be evaluated.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Electrode array insertion outcome",
+          "description": "The surgical outcome (categories: nominal, tip-fold over or scalar deviation) will be evaluated.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Insertion depth prediction accuracy",
+          "description": "The insertion depth prediction accuracy as the difference between the estimated insertion depth of the electrode at the planning and the actual insertion depth.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Absolute angular accuracy of the drilled tunnel access",
+          "description": "The absolute in-plane and out-plane accuracy of the drilled tunnel is measured as the angular deviation between the planned trajectory in-plane and out-plane angles and the actual drilled angles from the intra-op image.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Absolute lateral accuracy of the drilled tunnel at the facial recess",
+          "description": "The absolute lateral accuracy of the drilled tunnel to the facial nerve and chorda tympani is measured as the difference between the planned trajectory and the actual drilled trajectory distance.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Absolute lateral accuracy of the drilled tunnel at the target",
+          "description": "The absolute lateral accuracy of the drilled tunnel is measured as the distance between the planned target trajectory position and actual target of the drilled trajectory position.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Ratio of the round window membrane preservation during the inner ear access",
+          "description": "The ratio of the visibility of round window membrane surface at the robotic inner ear access by visual inspection. This will be assessed as subjective evaluation by the surgeon.",
+          "timeFrame": "day 0"
+        },
+        {
+          "measure": "Timing of the HEARO procedure",
+          "description": "The timing of the different steps of the HEARO procedure will be recorded.",
+          "timeFrame": "day 0"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subjects scheduled for CI surgery according to clinical routine\n* Subjects who will receive a cochlear implant\n* Signed and dated informed consent form\n\nExclusion Criteria:\n\n* Lack of compliance with any inclusion criteria\n* Age under 18 years\n* Pregnancy\n* Distance of the planned trajectory to the facial nerve is \\< 0.4 mm as per screening CT scan\n* Distance of the planned trajectory to the chorda tympani is \\< 0.3 mm as per screening CT scan\n* A safe inner ear access cannot be planned for preservation of RW membrane and cochlear structures\n* Individuals where image guidance or robotic procedures are not indicated",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Marco Caversaccio, Prof. Dr.",
+          "affiliation": "University Hospital Bern (Inselspital)",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Inselspital, Bern University Hospital",
+          "city": "Bern",
+          "zip": "3010",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 46.94809,
+            "lon": 7.44744
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006319",
+          "term": "Hearing Loss, Sensorineural"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D034381",
+          "term": "Hearing Loss"
+        },
+        {
+          "id": "D006311",
+          "term": "Hearing Disorders"
+        },
+        {
+          "id": "D004427",
+          "term": "Ear Diseases"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D012678",
+          "term": "Sensation Disorders"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

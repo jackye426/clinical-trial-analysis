@@ -1,0 +1,1635 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01189409",
+      "orgStudyIdInfo": {
+        "id": "H0901329"
+      },
+      "organization": {
+        "fullName": "British Columbia Cancer Agency",
+        "class": "OTHER"
+      },
+      "briefTitle": "Polyethylene Glycol (PEG) Versus Sennosides Study in Opioid-Induced Constipation in Cancer Patients",
+      "officialTitle": "A Randomized, Double Blind, Double-dummy, 2-treatment, 2-period Crossover Comparison of Sennosides and Polyethylene Glycol in Treatment of Opioid-induced Constipation in Outpatients With Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "This study was terminated based on results of interim analysis.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2017-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-03-17",
+      "studyFirstSubmitQcDate": "2010-08-25",
+      "studyFirstPostDateStruct": {
+        "date": "2010-08-26",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2018-09-25",
+      "resultsFirstSubmitQcDate": "2018-10-17",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-10-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-08-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-08-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Pippa Hawley",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "British Columbia Cancer Agency"
+      },
+      "leadSponsor": {
+        "name": "British Columbia Cancer Agency",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a study to compare the efficacy and tolerability of two laxatives for treatment of opioid-induced constipation in adult outpatients with cancer treated at the British Columbia Cancer Pain and Symptom Management/Palliative Care clinics. Each participating patient will be randomly assigned to one of two treatment groups.",
+      "detailedDescription": "One group will be started on a bowel protocol of escalating doses of sennosides, plus a dummy polyethylene glycol (lactose), and the other will receive dummy sennosides capsules (lactose) plus polyethylene glycol, with the same dosing protocol. After three weeks of one active treatment the patients will switch to the alternate active product and dummy preparation. The total duration for the study will be 6 weeks for each patient."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Constipation",
+        "Cancer"
+      ],
+      "keywords": [
+        "Constipation",
+        "Opioids",
+        "Cancer",
+        "Polyethylene glycol",
+        "Sennosides",
+        "Opioid Therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "interventionModelDescription": "The primary outcome will be treated as a binomial outcome, expressed as the number of successful trials out of a pre-defined number of trials n = 18. Given this, the primary outcome will be analysed via a generalized mixed effects model. The model will include: (i) fixed effects for treatment, treatment period and their interaction, (ii) fixed effects for the baseline characteristics and (iii) a random patient effect. Including the latter effect in the model will help capture the within-patient correlation among the values of the primary outcome collected in Period I and Period II for the same patient.\n\nAll statistical analyses will be conducted using the open-source statistical software package R.",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "maskingDescription": "Double blind using a dummy alternate treatment.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 70,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "PEG then Senna",
+          "type": "EXPERIMENTAL",
+          "description": "PEG in stepped bowel protocol",
+          "interventionNames": [
+            "Drug: PEG then Senna"
+          ]
+        },
+        {
+          "label": "Senna then PEG",
+          "type": "EXPERIMENTAL",
+          "description": "Stepped bowel protocol with Senna then PEG",
+          "interventionNames": [
+            "Drug: Senna then PEG"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "PEG then Senna",
+          "description": "Stepped bowel protocol with PEG for 3 weeks followed by senna for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder).",
+          "armGroupLabels": [
+            "PEG then Senna"
+          ],
+          "otherNames": [
+            "Lax-a-Day"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Senna then PEG",
+          "description": "Stepped bowel protocol with senna for 3 weeks followed by PEG for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder).",
+          "armGroupLabels": [
+            "Senna then PEG"
+          ],
+          "otherNames": [
+            "senokot"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Bowel Performance Scale (BPS)",
+          "description": "Mean values of Number of Days with Satisfactory Bowel Movements Per Days of Treatment across time by treatment, derived from the mixed effects Poisson regression model. If the BPS rating on a day was -1, 0 or +1, the patient's bowel movement on that day was deemed to be satisfactory.",
+          "timeFrame": "Last 18 days of each 21 day study period"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Patient Preference",
+          "description": "The patients will be asked to state which treatment period they prefer. Only assessed using patients who completed both arms of the study (n=28).",
+          "timeFrame": "end of study (6 weeks)"
+        },
+        {
+          "measure": "Time (in Days) to Attain an Ideal BPS Score of Goal",
+          "description": "Proportion of patients in the study population estimated to reach a BPS at goal in the first period as a function of the time (in days) from day 1, presuming they were followed for 21 days and contributed a BPS score on each of those days.\n\nConstipation was graded using the Victoria Bowel Performance Scale (BPS), a nine-point scale from -4 (constipation) to +4 (diarrhea) which has been validated for use in patients receiving palliative care.",
+          "timeFrame": "3 weeks (ascertained at the end of period 1)"
+        },
+        {
+          "measure": "Incidence of Cramps",
+          "description": "The patients were asked to indicate any experience of cramps while on study treatment",
+          "timeFrame": "Last 18 days of each 21 day study period"
+        },
+        {
+          "measure": "Rectal Measures",
+          "description": "The patients were asked to indicate any experience of rectal bleeding or rectal pain while on study treatment",
+          "timeFrame": "Last 18 days of each 21 day study period"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Adult patient (18 years and above) with diagnosis of cancer.\n2. Patient requires treatment or prevention of constipation.\n3. Patient is able to communicate effectively with staff.\n4. Expected prognosis more than 12 weeks.\n5. On or starting opioid therapy\n\nExclusion Criteria:\n\n1. Patient unable to take oral medication.\n2. Allergy or previous intolerance to PEG or sennosides.\n3. Lactose intolerant.\n4. Contraindication to PEG or sennosides.\n5. Known or suspected bowel obstruction or ileus.\n6. Colostomy or ileostomy.\n7. Inflammatory bowel disease.\n8. Hospitalisation expected within the study period.\n9. Patient unable to complete the study diary in English.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Philippa Hawley, FRCPC",
+          "affiliation": "British Columbia Cancer Agency",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "BC Cancer Agency",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "zip": "V5Z 4E6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "PEG Then Senna",
+          "description": "PEG in stepped bowel protocol\n\nPEG then Senna: Stepped bowel protocol with PEG for 3 weeks followed by senna for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder)."
+        },
+        {
+          "id": "FG001",
+          "title": "Senna Then PEG",
+          "description": "Stepped bowel protocol with Senna then PEG\n\nSenna then PEG: Stepped bowel protocol with senna for 3 weeks followed by PEG for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder)."
+        }
+      ],
+      "periods": [
+        {
+          "title": "First 3 Weeks",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "37"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "33"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "23"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "18"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Second 3 Weeks (Switch to 2nd Treatment)",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "23"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "13"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "6"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "8"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "PEG Then Senna",
+          "description": "PEG in stepped bowel protocol\n\nPEG then Senna: Stepped bowel protocol with PEG for 3 weeks followed by senna for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder)."
+        },
+        {
+          "id": "BG001",
+          "title": "Senna Then PEG",
+          "description": "Stepped bowel protocol with Senna then PEG\n\nSenna then PEG: Stepped bowel protocol with senna for 3 weeks followed by PEG for 3 weeks. Both active treatments accompanied by placebo of alternate (lactose powder)."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "37"
+            },
+            {
+              "groupId": "BG001",
+              "value": "33"
+            },
+            {
+              "groupId": "BG002",
+              "value": "70"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "42"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "28"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "72.8",
+                      "lowerLimit": "26",
+                      "upperLimit": "89"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "59.2",
+                      "lowerLimit": "38",
+                      "upperLimit": "74"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "66",
+                      "lowerLimit": "26",
+                      "upperLimit": "89"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "38"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Diagnosis",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Lung",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Breast",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "GI",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Brain",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Kidney",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prostate",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bladder",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Haematological",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "33"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "70"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "24"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Bowel Performance Scale (BPS)",
+          "description": "Mean values of Number of Days with Satisfactory Bowel Movements Per Days of Treatment across time by treatment, derived from the mixed effects Poisson regression model. If the BPS rating on a day was -1, 0 or +1, the patient's bowel movement on that day was deemed to be satisfactory.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Ratio",
+          "timeFrame": "Last 18 days of each 21 day study period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Polyethylene Glycol (PEG)",
+              "description": "Those patients on PEG during either treatment period"
+            },
+            {
+              "id": "OG001",
+              "title": "Sennosides",
+              "description": "Those patients on sennosides during either treatment period"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "28"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "28"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Period 1",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.659",
+                      "lowerLimit": "0",
+                      "upperLimit": "0.941"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.534",
+                      "lowerLimit": "0",
+                      "upperLimit": "1.0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Period 2",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.641",
+                      "lowerLimit": "0.333",
+                      "upperLimit": "1.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.636",
+                      "lowerLimit": "0.111",
+                      "upperLimit": "1.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Patient Preference",
+          "description": "The patients will be asked to state which treatment period they prefer. Only assessed using patients who completed both arms of the study (n=28).",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "end of study (6 weeks)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Polyethylene Glycol (PEG)",
+              "description": "Participants who completed both arms of the study and preferred PEG over Senna"
+            },
+            {
+              "id": "OG001",
+              "title": "Senna",
+              "description": "Participants who completed both arms of the study and preferred Senna over PEG"
+            },
+            {
+              "id": "OG002",
+              "title": "No Preference",
+              "description": "Participants who completed both arms of the study and had no preference in treatment"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "28"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "28"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "28"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time (in Days) to Attain an Ideal BPS Score of Goal",
+          "description": "Proportion of patients in the study population estimated to reach a BPS at goal in the first period as a function of the time (in days) from day 1, presuming they were followed for 21 days and contributed a BPS score on each of those days.\n\nConstipation was graded using the Victoria Bowel Performance Scale (BPS), a nine-point scale from -4 (constipation) to +4 (diarrhea) which has been validated for use in patients receiving palliative care.",
+          "populationDescription": "Patients with a minimum of 7 days of treatment in the first period were included in the modeling.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Days",
+          "timeFrame": "3 weeks (ascertained at the end of period 1)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Polyethylene Glycol (PEG)",
+              "description": "Patients on the stepped bowel protocol with PEG accompanied by placebo alternate for the first 3 weeks."
+            },
+            {
+              "id": "OG001",
+              "title": "Senna",
+              "description": "Patients on the stepped bowel protocol with Senna accompanied by placebo alternate for the first 3 weeks."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "23"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6",
+                      "lowerLimit": "4",
+                      "upperLimit": "13"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8",
+                      "lowerLimit": "6",
+                      "upperLimit": "NA",
+                      "comment": "Only the lower bound could be computed"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Incidence of Cramps",
+          "description": "The patients were asked to indicate any experience of cramps while on study treatment",
+          "populationDescription": "Patients who reported incidence of cramps at least once.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Last 18 days of each 21 day study period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Polyethylene Glycol (PEG)",
+              "description": "Patients on PEG during either treatment period"
+            },
+            {
+              "id": "OG001",
+              "title": "Senna",
+              "description": "Patients on Senna during either treatment period"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "70"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "70"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "27"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Rectal Measures",
+          "description": "The patients were asked to indicate any experience of rectal bleeding or rectal pain while on study treatment",
+          "populationDescription": "Patients who reported incidence of rectal pain or rectal bleeding at least once.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Last 18 days of each 21 day study period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Polyethylene Glycol (PEG)",
+              "description": "Patients on PEG during either treatment period"
+            },
+            {
+              "id": "OG001",
+              "title": "Senna",
+              "description": "Patients on Senna during either treatment period"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "70"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "70"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Rectal Bleeding",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rectal Pain",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "6 weeks (the end of the second treatment period)",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Polyethylene Glycol (PEG)",
+          "description": "Patients on PEG during either treatment period",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 70,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 70,
+          "otherNumAffected": 6,
+          "otherNumAtRisk": 70
+        },
+        {
+          "id": "EG001",
+          "title": "Senna",
+          "description": "Patients on Senna during either treatment period",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 70,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 70,
+          "otherNumAffected": 7,
+          "otherNumAtRisk": 70
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Dysphagia",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Pain",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Shortness of Breath",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Cramps",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "term": "Allergic Reaction",
+          "organSystem": "Product Issues",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Lactose intolerance to placebo",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 70
+            }
+          ]
+        },
+        {
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Unable to determine patient adverse event - patient withdrew from study",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 70
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 70
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Philippa Hawley",
+        "organization": "BC Cancer",
+        "email": "PHawley@bccancer.bc.ca",
+        "phone": "607-877-6000",
+        "phoneExt": "67-2707"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2017-10-11",
+          "uploadDate": "2018-04-09T11:33",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 1140790
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003248",
+          "term": "Constipation"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012817",
+          "term": "Signs and Symptoms, Digestive"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D020113",
+          "term": "Phenolphthalein"
+        },
+        {
+          "id": "D000081226",
+          "term": "Sennosides"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010635",
+          "term": "Phenolphthaleins"
+        },
+        {
+          "id": "D010636",
+          "term": "Phenols"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D012676",
+          "term": "Senna Extract"
+        },
+        {
+          "id": "D000880",
+          "term": "Anthraquinones"
+        },
+        {
+          "id": "D000095322",
+          "term": "Anthrones"
+        },
+        {
+          "id": "D000873",
+          "term": "Anthracenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D011809",
+          "term": "Quinones"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D010936",
+          "term": "Plant Extracts"
+        },
+        {
+          "id": "D028321",
+          "term": "Plant Preparations"
+        },
+        {
+          "id": "D001688",
+          "term": "Biological Products"
+        },
+        {
+          "id": "D045424",
+          "term": "Complex Mixtures"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

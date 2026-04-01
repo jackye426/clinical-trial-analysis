@@ -1,0 +1,173 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04119518",
+      "orgStudyIdInfo": {
+        "id": "2016-00614"
+      },
+      "organization": {
+        "fullName": "Insel Gruppe AG, University Hospital Bern",
+        "class": "OTHER"
+      },
+      "briefTitle": "Night Ambulatory Monitoring Of Blood Pressure",
+      "officialTitle": "Night Ambulatory Monitoring Of Blood Pressure Clinical Study Protocol",
+      "acronym": "NAMBP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-12-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-12-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-10-04",
+      "studyFirstSubmitQcDate": "2019-10-07",
+      "studyFirstPostDateStruct": {
+        "date": "2019-10-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-01-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-01-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Insel Gruppe AG, University Hospital Bern",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "CSEM Centre Suisse d'Electronique et de Microtechnique SA - Recherche et Developpement",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To determine accuracy of nightly non occlusive blood pressure measurements by the non-occlusive CSEM Pulse Watch compared to a gold standard oscillometric device Spacelabs OnTrak Ambulatory Blood Pressure monitor, Spacelabs Healthcare, Washington, USA) internationally validated for the 24h ABPM in Patients.",
+      "detailedDescription": "Elevated Blood Pressure (BP) is a chronic medical condition with a prevalence of about 45% in the middle-aged population.\n\nThe particular interest of this project is given to the diagnosis and treatment of so-called nocturnal hypertension. Unfortunately, current monitoring practice relies on the use of occlusive pneumatic cuffs inflated around the arm to assess BP. Based on oscillometric technique, occlusive cuffs perform intermittent BP measurements every 20 minutes, thus providing only a limited view of the BP regulation landscape. In addition, oscillometric measurement performs a full occlusion of the measured arm inducing awakening reactions, and leading to non-representative overestimated BP values. The non-occlusive measurement of BP is thus an unsolved problem of modern medicine.\n\nThe aim of the NAMBP (Night Ambulatory Monitoring of Blood Pressure) project is to develop, implement and test in clinical trials a first-ever non-occlusive BP sensor to be used during sleep.\n\nA novel technology for the non-occlusive measurement of BP from photoplethysmographic (optical) signals, known as Pulse Wave Analysis (PWA), has been investigated for the past decade by the Centre Suisse d'Electronique et de Microtechnique (CSEM, Neuchâtel, Switzerland). The herein proposed system - the CSEM Pulse Watch - consists in a single sensor (watch-like device) attached at the wrist that measures photoplethysmographic waveforms induced by the pulsatility of the skin arteries of the wrist. These waveforms are then post-processed via PWA: The system will detect features in the measured waveforms that correlate, through the phenomenon of wave reflections, to the underlying BP of the patient."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Blood Pressure"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "Prospective, method-comparison, proof of concept, single centre study",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 70,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Healthy and hypertensive subjects",
+          "type": "OTHER",
+          "description": "Subjects will be enrolled to be monitored for 24 hours via: the non-occlusive CSEM Pulse Watch, and a gold standard oscillometric device (Spacelabs OnTrak Ambulatory Blood Pressure monitor, Spacelabs Healthcare, Washington, USA) internationally validated for the 24h ABPM.",
+          "interventionNames": [
+            "Device: CSEM Pulse Watch"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "CSEM Pulse Watch",
+          "description": "Comparison of CSEM Pulse Watch with a gold standard oscillometric device Spacelabs OnTrak Ambulatory Blood Pressure monitor.",
+          "armGroupLabels": [
+            "Healthy and hypertensive subjects"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Assessment of the accuracy",
+          "description": "Continuous blood pressure measurement of the novel device will be compared to measurements assessed by a standard 24h blood pressure monitor at normal out of hospital conditions during night periods.",
+          "timeFrame": "Day 0 for 24 hours"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Assessment of the acceptability",
+          "description": "Acceptability of the novel blood pressure device in patients when used during 24 hours will be assessed by means of a questionnaire filled in by patients at day 1. The scale title is: Fragebogen. The minimum value is -1 and the maximum value is 10. The higher score means worse outcome.",
+          "timeFrame": "Day 1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients \\> 18y\n* Good understanding of written and oral German\n* Signed informed consent\n* Scheduled for 24h blood pressure exam\n\nExclusion Criteria:\n\n* Patients with unhealthy mental state\n* Patients with an active implantable medical device (AIMD)\n* Arteriopathy of the upper limbs with/without stenosis\n* Severe congestive heart failure (LV-EF ≤25%)\n* Sever aortic-valve stenosis mean gradient \\>40mmHg, valve area \\<1cm2)\n* Congenital heart disease including aortic isthmus stenosis\n* Untreated heart rhythm disorders, heart rate at rest \\> 120/bpm\n* Severe untreated arterial hypertension (BPsyst \\> 180mmHg, BPdiast \\> 100mmHg)\n* Atrial fibrillation\n* Instable angina pectoris\n* Malcompliance concerning medication intake\n* Active alcohol or drug abuse\n* Pregnancy or lactation (women of childbearing age will be asked to performed urinary pregnancy test before the screening phase)",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Emrush Rexhaj, MD",
+          "affiliation": "University Hospital Inselspital",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Inselspital",
+          "city": "Bern",
+          "zip": "3010",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 46.94809,
+            "lon": 7.44744
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

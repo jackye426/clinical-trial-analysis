@@ -1,0 +1,316 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06443255",
+      "orgStudyIdInfo": {
+        "id": "2023-506644-17"
+      },
+      "organization": {
+        "fullName": "Rigshospitalet, Denmark",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cocaine, Lidocaine/xylometazoline and Saline for Nasal Analgesia",
+      "officialTitle": "Comparison of Cocaine, Lidocaine/xylometazoline and Saline for Intranasal Analgesia - a Blinded Triple Crossover Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-07-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-08-27",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-08-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-05-29",
+      "studyFirstSubmitQcDate": "2024-06-03",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-09-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-09-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Mo Haslund Larsen",
+        "investigatorTitle": "Principal investigator",
+        "investigatorAffiliation": "Rigshospitalet, Denmark"
+      },
+      "leadSponsor": {
+        "name": "Rigshospitalet, Denmark",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "When performed by trained personnel nasotracheal intubation is a safe and effective technique for attaining a secure airway in preparation for surgery of the head and neck. The procedure can be deemed necessary due to the nature of the surgical procedure or considerations in regard to the patient's comorbidities. For a certain group of patients with expected difficult airways, the procedure is done whilst they are awake and aided by fiberoptics.\n\nFor these awake patients, extra precautions must be taken to ensure the procedure is conducted with minimal pain and discomfort. The pain and discomfort arises from the mechanical manipulation of the nasal mucosa and can be alleviated in part by means of topical analgesia as well as through decongestion, providing more space within the nasal cavity. For these purposes, several drugs in varying combinations and dosages are used, but no single drug choice is universally recommended.\n\nCocaine is one of these appropriate drugs. It is a magistral formula used especially due to its unique combination of both vasoconstrictive and analgesic properties. Concerns have though been raised regarding cocaine's potential toxicity and alternative medications are continuously sought after.\n\nA combination of lidocaine and xylometazoline can also be used for preparation of the nose prior to awake nasal fiberoptic intubation. Lidocaine contributes with its analgesic effect whilst xylometazoline functions as the vasoconstrictor.\n\nThe investigators wish to compare the analgesic effects of cocaine and lidocaine/phenylephrine to each other and saline when subjectively scored on a visual analogue scale of 0-100 mm immediately after simulated awake nasal intubation on healthy volunteers."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Analgesia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cocaine",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "2 mL 4% cocaine hydrochloride",
+          "interventionNames": [
+            "Drug: Cociane hydrochloride 4%"
+          ]
+        },
+        {
+          "label": "Xylometazoline and lidocaine",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "1.5 mL of 4% lidocaine and 0.5 mL 0.1% xylometazoline",
+          "interventionNames": [
+            "Drug: Lidocaine 4%",
+            "Drug: Xylometazoline 0.1%"
+          ]
+        },
+        {
+          "label": "Saline",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "2 ml of 0,9% saline solution",
+          "interventionNames": [
+            "Drug: Saline 0.9%"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Cociane hydrochloride 4%",
+          "description": "2 mL of 4% cocaine",
+          "armGroupLabels": [
+            "Cocaine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lidocaine 4%",
+          "description": "1.5 mL of 4% lidocaine",
+          "armGroupLabels": [
+            "Xylometazoline and lidocaine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Xylometazoline 0.1%",
+          "description": "0.5 mL of xylometazoline 0.1%",
+          "armGroupLabels": [
+            "Xylometazoline and lidocaine"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Saline 0.9%",
+          "description": "2 mL of saline 0.9%",
+          "armGroupLabels": [
+            "Saline"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pain regarding the procedure",
+          "description": "Self reported pain on a visual analogue scale of 0-100 mm",
+          "timeFrame": "Immediately following the procedure of 10 cm insertion of a 6.0 nasal endotracheal tube"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Pain regarding the procedure",
+          "description": "Self reported pain on a visual analogue scale of 0-100 mm",
+          "timeFrame": "One minute after the procedure of insertion of a 6.0 nasal endotracheal tube"
+        },
+        {
+          "measure": "Volume",
+          "description": "Volume within both nasal cavities measured with acoustic rhinometry",
+          "timeFrame": "5 minutes before drug administration and 1, 3, 5, 7 and 9 minutes after drug administration"
+        },
+        {
+          "measure": "Fiberoptic endoscopy",
+          "description": "Preferred nasal cavity based on a comparison of the degree of vasoconstriction of the nasal mucosa evaluated by fiberoptic endoscopy assessed by ENT-specialist",
+          "timeFrame": "Fiberoptic endoscopy performed 10 minutes before drug administraion and 10 minutes after drug administration"
+        },
+        {
+          "measure": "Drug test detection",
+          "description": "Concentraion of cocaine and cocaine's main metabolite benzoylecgonine in blood and saliva samples respectively",
+          "timeFrame": "15 minutes before drug administration and 1, 2 and 3 hours after drug administration"
+        },
+        {
+          "measure": "Heart rate",
+          "description": "Measurement of heart rate",
+          "timeFrame": "5 minutes before drug administration and 1, 2, 3, 4 and 5 minutes after drug administration"
+        },
+        {
+          "measure": "Blood pressure",
+          "description": "Measurement of mean arterial blood pressure",
+          "timeFrame": "5 minutes before drug administration and 1, 2, 3, 4 and 5 minutes after drug administration"
+        },
+        {
+          "measure": "Patient-centred questions",
+          "description": "The degree of discomfort and unpleasentness of taste of the drug administration on a scale of 1-10 and whether they felt exaltation after drug administration.",
+          "timeFrame": "15 minutes after drug administration"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Proficient in spoken and written Danish\n* Healthy volunteers (no active diagnoses)\n* Negative hCG (human chorionic gonadotropin) urine stix for women of childbearing potential\n\nExclusion Criteria:\n\n* Known nasal malformation\n* Known coagulopathy\n* Current antithrombotic treatment\n* Self-reported epistaxis occurring more than once a month\n* Symptoms of a common cold within the past week\n* Hypersensitivity to local anaesthetics of amide type or any of the excipients\n* Hypertension\n* Narrow-angle glaucoma",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mo H Larsen, MD",
+          "affiliation": "Rigshospitalet, Denmark",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Rigshospitalet",
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "40346884",
+          "type": "DERIVED",
+          "citation": "Larsen MH, Rosenkrantz O, Knudsen RL, Hesselfeldt R, Hilberg O, Siersma V, Heiberg J, Rasmussen LS, Isbye D. Analgesic Effect of Cocaine and Lidocaine/Xylometazoline in Healthy Volunteers Undergoing Awake Nasal Intubation: A Randomized Controlled Crossover Trial. Acta Anaesthesiol Scand. 2025 Jul;69(6):e70056. doi: 10.1111/aas.70056."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000377",
+          "term": "Agnosia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010468",
+          "term": "Perceptual Disorders"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012965",
+          "term": "Sodium Chloride"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002712",
+          "term": "Chlorides"
+        },
+        {
+          "id": "D006851",
+          "term": "Hydrochloric Acid"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017670",
+          "term": "Sodium Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

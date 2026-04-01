@@ -1,0 +1,528 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06149416",
+      "orgStudyIdInfo": {
+        "id": "CRD10351"
+      },
+      "organization": {
+        "fullName": "Stryker Sustainability Solutions",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "SpO2 Accuracy of Noninvasive Pulse Oximeter Sensor With Motion Conditions",
+      "officialTitle": "Post-Launch Hypoxia Clinical Study Protocol for Reprocessed Masimo RD SET Pulse Oximeters With Motion"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-05-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-05-28",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-05-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-11-20",
+      "studyFirstSubmitQcDate": "2023-11-28",
+      "studyFirstPostDateStruct": {
+        "date": "2023-11-29",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-05-27",
+      "resultsFirstSubmitQcDate": "2025-05-19",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-06-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-06-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Stryker Sustainability Solutions",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this clinical study is to validate the SpO2 accuracy of the Stryker Sustainability Solutions pulse oximetry sensors during motion conditions over the range of 70 -100% SaO2 as compared to arterial blood samples assessed by CO-Oximetry during conditions in which the subject is moving. The end goal is to provide supporting documentation for the SpO2 accuracy validation of the reprocessed sensors with motion indications.",
+      "detailedDescription": "In this study, the level of oxygen within the blood will be reduced in a controlled manner by reducing the concentration of oxygen the study volunteer breathes. The accuracy of a noninvasive pulse oximeter sensor will be assessed by comparison to the oxygen saturation measurements from a laboratory blood gas analyzer.\n\nA machine will be used to induce motions of 20 mm during testing at a sine rate of 2Hz, 3Hz, and 4Hz. A third motion moves the arm a random distance of 0 to 30mm at a random speed up to 5Hz.\n\nIt is required that the Accuracy Root Mean Square (ARMS) performance of the Stryker pulse oximetry sensors will meet a specification of +/-3% with a target of +/-3% or better in motion conditions for the range of 70 - 100% SaO2 (typically, saturation is determined once with air breathing and then at three or six levels, e.g. 94%, 90%, 85%, 80%, 75% and 70% or 95%, 85% and 75% saturation for about 30-60 seconds or 60-90 seconds at each level), thereby demonstrating an acceptable SpO2 accuracy performance specification. This study should utilize a three level structure (95%, 85% and 75%)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy",
+        "Hypoxia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Experimental Arms",
+          "type": "EXPERIMENTAL",
+          "description": "Experimental: Healthy adult participants All participants are enrolled in the test group and receive the noninvasive adhesive reprocessed pulse oximeter sensors",
+          "interventionNames": [
+            "Device: Experimental Masimo RD SET SpO2 Adhesive Sensors"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Experimental Masimo RD SET SpO2 Adhesive Sensors",
+          "description": "Masimo RD SET SpO2 Adhesive Sensors, Adult (4000 Adt), Adult \\& Neonate (4003 Neo)",
+          "armGroupLabels": [
+            "Experimental Arms"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Accuracy of Sensor by Comparing SpO2 Percent Blood Oxygen Saturation to SaO2 Percent Blood Oxygen Saturation Utilizing Arms Calculation Calculation [Time Frame: 1 - 5 Hours]",
+          "description": "The outcome of this study is the accuracy of the SpO2 (percent oxygen saturation by pulse oximetry) measured by the Reprocessed Oximeter pulse oximetry sensors during motion conditions over the range of 70 - 100% saturation compared to SaO2 (percent oxygen saturation by co-oximetry from blood samples) from arterial blood samples. The accuracy is calculated using the Arms error between measured SpO2 and reference SaO2. The Arms must meet the 3% specification for each reprocessed pulse oximetry sensor style. Standard deviation of the differences is computed as the precision. Square root of the sum of the squares of bias and precision is computed as the Arms Error value.",
+          "timeFrame": "1 - 5 hours"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The subject is male or female, aged ≥18 and \\<50\n* The subject is in good general health with no evidence of any medical problems.\n* The subject is fluent in both written and spoken English\n* The subject has provided informed consent and is willing to comply with the study procedures\n\nExclusion Criteria:\n\nThe subject is obese (BMI\\>30)\n\n* The subject has a known history of heart disease, lung disease, kidney or liver disease\n* Diagnosis of asthma, sleep apnea, or use of CPAP\n* Subject has diabetes\n* Subject has a clotting disorder\n* The subject a hemoglobinopathy or history of anemia, per subject report or the first blood sample, that in the opinion of the investigator, would make them unsuitable for study participation\n* The subject has any other serious systemic illness\n* The subject is a current smoker\n* Any injury, deformity, or abnormality at the sensor sites that in the opinion of the investigators would interfere with the sensors working correctly\n* The subject has a history of fainting or vasovagal response\n* The subject has a history of sensitivity to local anesthesia\n* The subject has a diagnosis of Raynaud's disease\n* The subject has unacceptable collateral circulation based on exam by the investigator (Allen's test)\n* The subject is pregnant, lactating or trying to get pregnant\n* The subject is unable or unwilling to provide informed consent, or is unable or unwilling to comply with study procedures\n* The subject has any other condition, which in the opinion of the investigators would make them unsuitable for the study",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Philip Bickler, MD, PhD",
+          "affiliation": "UCSF Hypoxia Research Laboratory",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "UCSF Hypoxia Research Laboratory",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94133",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Healthy Adult Participants",
+          "description": "Experimental: Healthy adult participants All participants are enrolled in the test group and receive the noninvasive adhesive reprocessed pulse oximeter sensors\n\nExperimental Masimo RD SET SpO2 Adhesive Sensors: Masimo RD SET SpO2 Adhesive Sensors, Adult (4000 Adt), Adult \\& Neonate (4003 Neo)"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Healthy Adult Participants",
+          "description": "Experimental: Healthy adult participants All participants are enrolled in the test group and receive the noninvasive adhesive reprocessed pulse oximeter sensors\n\nExperimental Masimo RD SET SpO2 Adhesive Sensors: Masimo RD SET SpO2 Adhesive Sensors, Adult (4000 Adt), Adult \\& Neonate (4003 Neo)"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "11"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Caucasian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Black",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hispanic",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Multiethnic",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Accuracy of Sensor by Comparing SpO2 Percent Blood Oxygen Saturation to SaO2 Percent Blood Oxygen Saturation Utilizing Arms Calculation Calculation [Time Frame: 1 - 5 Hours]",
+          "description": "The outcome of this study is the accuracy of the SpO2 (percent oxygen saturation by pulse oximetry) measured by the Reprocessed Oximeter pulse oximetry sensors during motion conditions over the range of 70 - 100% saturation compared to SaO2 (percent oxygen saturation by co-oximetry from blood samples) from arterial blood samples. The accuracy is calculated using the Arms error between measured SpO2 and reference SaO2. The Arms must meet the 3% specification for each reprocessed pulse oximetry sensor style. Standard deviation of the differences is computed as the precision. Square root of the sum of the squares of bias and precision is computed as the Arms Error value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Root Mean Square Error (%)",
+          "timeFrame": "1 - 5 hours",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Masimo RD SET SpO2 Adhesive Sensors: Adult (4000 Adt), Adult & Neonate (4003)",
+              "description": "Experimental: Healthy adult participants All participants are enrolled in the test group and receive the noninvasive adhesive reprocessed pulse oximeter sensors"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "11"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Device 1 4000-Adt Accuracy",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.84"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Device 2 4003-Neo Accuracy",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.33"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "2 Days",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Healthy Adult Participants",
+          "description": "Experimental: Healthy adult participants All participants are enrolled in the test group and receive the noninvasive adhesive reprocessed pulse oximeter sensors\n\nExperimental Masimo RD SET SpO2 Adhesive Sensors: Masimo RD SET SpO2 Adhesive Sensors, Adult (4000 Adt), Adult \\& Neonate (4003 Neo)",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 11,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 11,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 11
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Senior Principal Regulatory Affairs",
+        "organization": "Stryker Sustainability Solutions",
+        "email": "moira.barton@stryker.com",
+        "phone": "5602-410-0204"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP_ICF",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": true,
+          "label": "Study Protocol, Statistical Analysis Plan, and Informed Consent Form",
+          "date": "2023-05-25",
+          "uploadDate": "2024-05-27T20:08",
+          "filename": "Prot_SAP_ICF_000.pdf",
+          "size": 1236562
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-06-21",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000860",
+          "term": "Hypoxia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

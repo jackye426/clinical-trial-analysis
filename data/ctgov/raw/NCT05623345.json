@@ -1,0 +1,5275 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05623345",
+      "orgStudyIdInfo": {
+        "id": "22104"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2022-501362-22",
+          "type": "OTHER",
+          "domain": "EU Trial Number"
+        }
+      ],
+      "organization": {
+        "fullName": "ACELYRIN Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Psoriatic Arthritis Study of Izokibep",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter Phase 2b/3 Study to Evaluate the Efficacy and Safety of Izokibep in Subjects With Active Psoriatic Arthritis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Per our 13Aug24 press release, we announced discontinuation of internal development in this indication. This decision was not due to safety reasons.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2022-11-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-11-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-08-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-11-13",
+      "studyFirstSubmitQcDate": "2022-11-13",
+      "studyFirstPostDateStruct": {
+        "date": "2022-11-21",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-05-07",
+      "resultsFirstSubmitQcDate": "2025-05-22",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-05-23",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2024-11-25",
+      "dispFirstPostDateStruct": {
+        "date": "2024-10-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "ACELYRIN Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Izokibep is a potent and selective inhibitor of interleukin (IL)-17A that is being developed for treatment of psoriatic arthritis (PsA).\n\nThis study will evaluate the efficacy of izokibep in subjects with PsA."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Psoriatic Arthritis"
+      ],
+      "keywords": [
+        "psoriatic arthritis (PsA)",
+        "psoriasis",
+        "inflammatory arthritis",
+        "enthesitis"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 351,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1",
+          "type": "EXPERIMENTAL",
+          "description": "Placebo from Day 1/Week 0 to Week 15, then izokibep from Week 16 to Week 51",
+          "interventionNames": [
+            "Drug: Izokibep",
+            "Drug: Placebo to izokibep"
+          ]
+        },
+        {
+          "label": "Group 2",
+          "type": "EXPERIMENTAL",
+          "description": "Izokibep Dose 1 from Day 1/Week 0 to Week 51",
+          "interventionNames": [
+            "Drug: Izokibep"
+          ]
+        },
+        {
+          "label": "Group 3",
+          "type": "EXPERIMENTAL",
+          "description": "Izokibep Dose 2 from Day 1/Week 0 to Week 51",
+          "interventionNames": [
+            "Drug: Izokibep",
+            "Drug: Placebo to izokibep"
+          ]
+        },
+        {
+          "label": "Group 4",
+          "type": "EXPERIMENTAL",
+          "description": "Izokibep Dose 3 from Day 1/Week 0 to Week 51",
+          "interventionNames": [
+            "Drug: Izokibep",
+            "Drug: Placebo to izokibep"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Izokibep",
+          "description": "Biologic: IL-17A inhibitor\n\nForm: Solution for injection\n\nRoute of administration: Subcutaneous (SC)",
+          "armGroupLabels": [
+            "Group 1",
+            "Group 2",
+            "Group 3",
+            "Group 4"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo to izokibep",
+          "description": "Form: Solution for injection\n\nRoute of administration: Subcutaneous (SC)",
+          "armGroupLabels": [
+            "Group 1",
+            "Group 3",
+            "Group 4"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants Who Achieved 50% Improvement in American College of Rheumatology (ACR50) at Week 16",
+          "description": "ACR50 is a clinical trial measure for PsA, indicating a 50% improvement in symptoms. To qualify, participants must show a 50% reduction in tender and swollen joint counts plus improvements in three of five additional criteria, including pain, global assessments, physical function, and inflammatory markers. ACR50 is binary-patients either meet it or not.",
+          "timeFrame": "Week 16"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Baseline ≥ 3% Body Surface Area (BSA) Psoriasis Who Achieved a 90% or Greater Reduction in Psoriasis Area and Severity Index (PASI90) at Week 16",
+          "description": "PASI is a tool used in clinical trials to measure the severity and extent of psoriasis. Scores range from a minimum of 0 to a maximum of 72, with higher scores indicating more severe disease.",
+          "timeFrame": "Baseline and Week 16"
+        },
+        {
+          "measure": "Number of Participants With Baseline Enthesitis > 0 With Resolution of Enthesitis (Leeds Enthesitis Index [LEI] = 0) at Week 16",
+          "description": "LEI is a clinical tool used to assess enthesitis in conditions like psoriatic arthritis and spondyloarthritis. It evaluates six sites: bilateral lateral epicondyles, medial femoral condyles, and achilles tendons. Each site is scored 0 (no pain) or 1 (pain on pressure), with a total score ranging from a minimum of 0 to a maximum of 6, where higher scores indicate more severe enthesitis.",
+          "timeFrame": "Baseline and Week 16"
+        },
+        {
+          "measure": "Number of Participants Achieving Minimal Disease Activity (MDA) at Week 16",
+          "description": "A participants was classified as being in MDA when at least five of the following seven criteria were met:\n\n* Tender joint count based on 68 joints (TJC68) ≤ 1\n* Swollen joint count based on 66 joints (SJC66) ≤ 1\n* PASI ≤ 1 or BSA ≤ 3%\n* Participant's Pain Assessment (Visual Analogue Scale \\[VAS\\]) ≤ 15 mm\n* Participant's Global Activity VAS ≤ 20 mm (corresponding to participant's Global Assessment of Disease Activity)\n* Health Assessment Questionnaire-Disability Index (HAQ-DI) ≤ 0.5\n* Tender enthesitis points ≤ 1 out of 6 sites assessed by the LEI.",
+          "timeFrame": "Week 16"
+        },
+        {
+          "measure": "Number of Participants Achieving 20% Improvement in ACR (ACR20) at Week 16",
+          "description": "ACR20 is a clinical trial measure for PsA, indicating a 20% improvement in symptoms. To qualify, participants must show a 20% reduction in tender and swollen joint counts plus improvements in three of five additional criteria, including pain, global assessments, physical function, and inflammatory markers. ACR20 is binary-patients either meet it or not.",
+          "timeFrame": "Week 16"
+        },
+        {
+          "measure": "Number of Participants With Baseline Psoriatic Arthritis Impact of Disease (PsAID) Score ≥ 3 With Improvement in PsAID Score at Week 16",
+          "description": "The PsAID consists of nine items, each scored on a numeric rating scale (0-10), covering key aspects of disease burden, including pain, fatigue, skin problems, work/leisure activities, functional capacity, sleep disturbance, anxiety, coping, and social participation. The total score is calculated as a weighted sum of these individual items, with higher scores indicating a greater impact of the disease. The minimum score is 0 (no disease impact), while the maximum is 10 (worst possible disease impact). Reaching an improvement was considered an increase of 3 units from baseline score.",
+          "timeFrame": "Week 16"
+        },
+        {
+          "measure": "Change in Physical Function as Assessed by HAQ-DI From Baseline to Week 16",
+          "description": "The HAQ-DI consists of 20 questions divided into eight categories: dressing, arising, eating, walking, hygiene, reaching, grip, and other activities. Each item is scored on a scale from 0 to 3, where 0 = no difficulty, 1 = some difficulty, 2 = much difficulty, and 3 = unable to perform. The final HAQ-DI score is calculated as the average of the highest scores in each category, resulting in a range from 0 (no disability) to 3 (severe disability). Higher scores indicate greater functional impairment. A negative change indicates an improvement in functional impairment.",
+          "timeFrame": "Baseline and Week 16"
+        },
+        {
+          "measure": "Number of Participants Who Experienced Treatment-emergent Adverse Events (TEAEs), Serious TEAEs and AE of Special Interest During Period 1",
+          "description": "An AE was any untoward medical occurrence in a participant, regardless of a causal relationship with the study treatment. TEAEs included any event occurring after the participant received study treatment. Clinically significant changes in vital signs, electrocardiograms and laboratory tests recorded after treatment administration were documented as TEAEs.\n\nTEAEs were considered serious if they led to death, were life-threatening, required hospitalization or its prolongation, caused disability, resulted in congenital anomalies or were considered medically important.\n\nThe events of special interest monitored were : candida infection; inflammatory bowel disease; suicidal ideation; malignancies; major adverse cardiovascular and cerebrovascular events (cerebrovascular accident and transient ischemic attack, nonfatal myocardial infarction or unstable angina, cardiovascular death); tuberculosis; infections (opportunistic, serious, or fungal); cytopenia; systemic hypersensitivity reactions.",
+          "timeFrame": "Up to Week 16, or 4 weeks after participant's last dose in case of treatment discontinuation"
+        },
+        {
+          "measure": "Number of Participants Who Experienced TEAEs, Serious TEAEs and AE of Special Interest During Period 2",
+          "description": "An AE was any untoward medical occurrence in a participant, regardless of a causal relationship with the study treatment. TEAEs included any event occurring after the participant received study treatment. Clinically significant changes in vital signs, electrocardiograms and laboratory tests recorded after treatment administration were documented as TEAEs.\n\nTEAEs were considered serious if they led to death, were life-threatening, required hospitalization or its prolongation, caused disability, resulted in congenital anomalies or were considered medically important.\n\nThe events of special interest monitored were : candida infection; inflammatory bowel disease; suicidal ideation; malignancies; major adverse cardiovascular and cerebrovascular events (cerebrovascular accident and transient ischemic attack, nonfatal myocardial infarction or unstable angina, cardiovascular death); tuberculosis; infections (opportunistic, serious, or fungal); cytopenia; systemic hypersensitivity reactions.",
+          "timeFrame": "First dose of study treatment on or after Week 16 up to Week 55"
+        },
+        {
+          "measure": "Number of Participants With a Positive Treatment-emergent Anti-drug Antibody (ADA) Result",
+          "description": "Blood samples were collected at different timepoints throughout the study. ADA is considered \"Positive\" if any titer value is available.",
+          "timeFrame": "Baseline to Week 65"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nGeneral\n\n* Subject has provided signed informed consent including consenting to comply with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol.\n* Subject must be ≥18 (or the legal age of consent in the jurisdiction in which the study is taking place) and ≤75 years of age, at the time of signing the informed consent.\n\nType of Subject and Disease Characteristics\n\n* Clinical diagnosis of psoriatic arthritis (PsA) with symptom onset at least 6 months prior to first dose of study drug and fulfillment of the ClASsification for Psoriatic ARthritis (CASPAR) criteria at Screening.\n* Active PsA defined as ≥3 tender joints (based on 68 joint counts) and ≥3 swollen joints (based on 66 joint counts) at Screening and Baseline Visits\n* Rheumatoid factor (RF) and anti-cyclic citrullinated peptide (anti-CCP) negative at screening.\n* Subject must have had an inadequate response, intolerance, or contraindication to at least one of the following:\n\n  1. nonsteroidal anti-inflammatory drug (NSAID)\n  2. conventional-synthetic disease-modifying anti-rheumatic drugs (csDMARD) (i.e. methotrexate, sulfasalazine, leflunomide, hydroxychloroquine, cyclosporine A)\n  3. tumor necrosis factor-alpha inhibitor(s) (TNFi) (e.g. adalimumab, infliximab, etanercept, golimumab, certolizumab).\n* For subjects using methotrexate, leflunomide, sulfasalazine, hydroxychloroquine, or apremilast, treated for ≥3 months and a stable dose (not to exceed 25 mg methotrexate per week, 20 mg leflunomide per day, sulfasalazine 3 g per day, hydroxychloroquine 400 mg per day, or apremilast 60 mg per day) for ≥4 weeks prior to first dose of study drug.\n* For subjects using corticosteroids, must have been on a stable dose and regimen and not to exceed 7.5 mg per day of prednisone (or other corticosteroid equivalent to 7.5 mg per day of prednisone) for ≥4 weeks prior to first dose of study drug.\n* Subjects using NSAIDs, or low potency opioid medications (tramadol, paracetamol in combination with hydrocodone or with codeine) must have been on a stable dose and regimen for ≥2 weeks prior to first dose of study drug.\n\nOther Inclusions\n\n* No known history of active tuberculosis (TB).\n* Subject has a negative TB test at screening\n\nExclusion Criteria:\n\nDisease-related Medical Conditions\n\n* Any history or current confirmed diagnosis of inflammatory bowel disease (IBD)\n\nOR\n\n* Any of the following symptoms (of unknown etiology) or any signs or symptoms within the last year that in the opinion of the Investigator may be suggestive of IBD, with fecal calprotectin ≥ 500 μg/g; OR if fecal calprotectin \\>150 to \\<500 μg/g without confirmed approval from a GI consult that an IBD diagnosis is clinically unlikely when the following clinical signs and symptoms are present:\n\n  1. prolonged or recurrent diarrhea\n  2. prolonged or recurrent abdominal pain\n  3. blood in stool\n* History of fibromyalgia, or any arthritis with onset prior to age 17 years or current diagnosis of inflammatory joint disease other than psoriatic arthritis (PsA) (including, but not limited to rheumatoid arthritis, gout, connective tissue diseases). Prior history of axial spondyloarthritis or fibromyalgia is permitted if documentation of change in diagnosis to PsA or documentation that the diagnosis was made incorrectly. Prior history of reactive arthritis or axial spondyloarthritis is permitted if an additional diagnosis of PsA is made. Chronic osteoarthritis symptoms that in the Investigator's opinion may interfere with study assessments.\n* Uncontrolled, clinically significant system disease\n* Malignancy within 5 years\n* Severe, uncontrolled, medically unstable mood disorder, such as severe depression.\n* History or evidence of any clinically significant disorder (including psychiatric), condition, or disease that, in the opinion of the investigator, may pose a risk to subject safety or interfere with the study evaluation, procedures, or completion.\n* Active infection or history of certain infections\n* Candida infection requiring systemic treatment within 3 months prior to first dose of study drug.\n* Tuberculosis or fungal infection seen on available chest x-ray taken within 3 months prior to first dose of study drug or at screening (Exception: documented evidence of completed treatment and clinically resolved).\n* Known history of human immunodeficiency virus (HIV) or positive HIV test at screening.\n\nOther protocol defined Inclusion/Exclusion criteria may apply",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Shepard Mpofu, MD, Clinical Development",
+          "affiliation": "ACELYRIN Inc.",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinical Research Site",
+          "city": "Flagstaff",
+          "state": "Arizona",
+          "zip": "86001",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.19807,
+            "lon": -111.65127
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Glendale",
+          "state": "Arizona",
+          "zip": "85306",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.53865,
+            "lon": -112.18599
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Mesa",
+          "state": "Arizona",
+          "zip": "85210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.42227,
+            "lon": -111.82264
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "zip": "85037",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Tucson",
+          "state": "Arizona",
+          "zip": "85704",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Jonesboro",
+          "state": "Arkansas",
+          "zip": "72401",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.8423,
+            "lon": -90.70428
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Encino",
+          "state": "California",
+          "zip": "91436",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.15917,
+            "lon": -118.50119
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Fountain Valley",
+          "state": "California",
+          "zip": "92708",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.70918,
+            "lon": -117.95367
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Fullerton",
+          "state": "California",
+          "zip": "92835",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.87029,
+            "lon": -117.92534
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Rancho Mirage",
+          "state": "California",
+          "zip": "92270",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.73974,
+            "lon": -116.41279
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Sacramento",
+          "state": "California",
+          "zip": "95815",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "San Diego",
+          "state": "California",
+          "zip": "92128",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.71571,
+            "lon": -117.16472
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Santa Monica",
+          "state": "California",
+          "zip": "90404",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.01949,
+            "lon": -118.49138
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Upland",
+          "state": "California",
+          "zip": "91786",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.09751,
+            "lon": -117.64839
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Aventura",
+          "state": "Florida",
+          "zip": "33180",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.95648,
+            "lon": -80.13921
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Clearwater",
+          "state": "Florida",
+          "zip": "33765",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.96585,
+            "lon": -82.8001
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Kissimmee",
+          "state": "Florida",
+          "zip": "34741",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.30468,
+            "lon": -81.41667
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "New Port Richey",
+          "state": "Florida",
+          "zip": "34652",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.24418,
+            "lon": -82.71927
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Ormond Beach",
+          "state": "Florida",
+          "zip": "32714",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.28581,
+            "lon": -81.05589
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Sarasota",
+          "state": "Florida",
+          "zip": "34239-6900",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.33643,
+            "lon": -82.53065
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Gainesville",
+          "state": "Georgia",
+          "zip": "30501",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.29788,
+            "lon": -83.82407
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Hinsdale",
+          "state": "Illinois",
+          "zip": "60521",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.80086,
+            "lon": -87.93701
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Orland Park",
+          "state": "Illinois",
+          "zip": "60467",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.63031,
+            "lon": -87.85394
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Skokie",
+          "state": "Illinois",
+          "zip": "60076",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.03336,
+            "lon": -87.73339
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Lexington",
+          "state": "Kentucky",
+          "zip": "40504",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Grand Blanc",
+          "state": "Michigan",
+          "zip": "48439",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.92753,
+            "lon": -83.62995
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Kalispell",
+          "state": "Montana",
+          "zip": "59901",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 48.19579,
+            "lon": -114.31291
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Santa Fe",
+          "state": "New Mexico",
+          "zip": "87505",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.68698,
+            "lon": -105.9378
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Hickory",
+          "state": "North Carolina",
+          "zip": "28602",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.73319,
+            "lon": -81.3412
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Middleburg Heights",
+          "state": "Ohio",
+          "zip": "44130",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.36144,
+            "lon": -81.81291
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Corvallis",
+          "state": "Oregon",
+          "zip": "97330",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.56457,
+            "lon": -123.26204
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Duncansville",
+          "state": "Pennsylvania",
+          "zip": "16635-8445",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.42341,
+            "lon": -78.4339
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Jackson",
+          "state": "Tennessee",
+          "zip": "38305",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.61452,
+            "lon": -88.81395
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Memphis",
+          "state": "Tennessee",
+          "zip": "38119",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Colleyville",
+          "state": "Texas",
+          "zip": "76034",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.88096,
+            "lon": -97.15501
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Irving",
+          "state": "Texas",
+          "zip": "75013",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.81402,
+            "lon": -96.94889
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Mesquite",
+          "state": "Texas",
+          "zip": "75150",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.7668,
+            "lon": -96.59916
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98122",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Beckley",
+          "state": "West Virginia",
+          "zip": "25801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77817,
+            "lon": -81.18816
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Burgas",
+          "zip": "8000",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.50651,
+            "lon": 27.46886
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Pleven",
+          "zip": "5808",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.41791,
+            "lon": 24.61666
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Rousse",
+          "zip": "7012",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.84872,
+            "lon": 25.9534
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Sofia",
+          "zip": "1303",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Sydney",
+          "state": "Nova Scotia",
+          "zip": "B1S 3N1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.1351,
+            "lon": -60.1831
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Windsor",
+          "state": "Ontario",
+          "zip": "N8X 1T3",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 42.30008,
+            "lon": -83.01654
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Québec",
+          "state": "Quebec",
+          "zip": "G1V 3M7",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Trois-Rivières",
+          "state": "Quebec",
+          "zip": "G8Z 1Y2",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.34515,
+            "lon": -72.5477
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Saskatoon",
+          "state": "Saskatchewan",
+          "zip": "S7H 5M7",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 52.13238,
+            "lon": -106.66892
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Ostrava",
+          "zip": "702 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.83465,
+            "lon": 18.28204
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Prague",
+          "zip": "140 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Zlín",
+          "zip": "760 01",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.22645,
+            "lon": 17.67065
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Frankfurt am Main",
+          "zip": "60590",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.11552,
+            "lon": 8.68417
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Hamburg",
+          "zip": "20095",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Budapest",
+          "zip": "1027",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Clinical Research Site (003)",
+          "city": "Budapest",
+          "zip": "1036",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Kalocsa",
+          "zip": "6300",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 46.52981,
+            "lon": 18.97283
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Székesfehérvár",
+          "zip": "8000",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.18995,
+            "lon": 18.41034
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Veszprém",
+          "zip": "8200",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.09327,
+            "lon": 17.91149
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Bialystok",
+          "zip": "15-077",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Bialystok",
+          "zip": "15-351",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Bydgoszcz",
+          "zip": "85-650",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.1235,
+            "lon": 18.00762
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Elblag",
+          "zip": "82-300",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 54.1522,
+            "lon": 19.40884
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Krakow",
+          "zip": "30-510",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Poznan",
+          "zip": "00-874",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Poznan",
+          "zip": "61-113",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Warsaw",
+          "zip": "00-874",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Warsaw",
+          "zip": "02-691",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Alcobendas",
+          "zip": "28100",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.54746,
+            "lon": -3.64197
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Santiago de Compostela",
+          "zip": "15702",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 42.88052,
+            "lon": -8.54569
+          }
+        },
+        {
+          "facility": "Clinical Research Site",
+          "city": "Seville",
+          "zip": "41010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "This study was divided into two Periods. In Period 1 (Phase 2b portion of the study), participants received either izokibep or placebo, until Week 16. Period 2 (Phase 3 portion of the study) lasted until Week 52. Participants who received placebo QW during Period 1 started receiving izokibep QW during Period 2 and participants who received izokibep during Period 1 continued to receive izokibep at the same dosing frequency in Period 2.",
+      "recruitmentDetails": "A total of 351 participants with Psoriatic Arthritis (PsA) symptoms were recruited in Canada, United States, Bulgaria, Czech Republic, Germany, Hungary, Poland, and Spain between November 2022 and August 2024.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Period 1: Placebo QW ; Period 2: Izokibep 160 mg QW",
+          "description": "Participants received placebo as a subcutaneous (SC) injection QW for up to Week 16. Then, participants received izokibep 160 mg as a SC injection QW from Week 16 up to Week 52."
+        },
+        {
+          "id": "FG001",
+          "title": "Izokibep 80 mg Q4W",
+          "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+        },
+        {
+          "id": "FG002",
+          "title": "Izokibep 160 mg Q2W",
+          "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+        },
+        {
+          "id": "FG003",
+          "title": "Izokibep 160 mg QW",
+          "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "118"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "8"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "113"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "112"
+                }
+              ]
+            },
+            {
+              "type": "Completed Period 1",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "114"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "8"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "111"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "105"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "64"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "57"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "52"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "54"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "56"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "60"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "14"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "20"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "7"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Termination of Study By Sponsor",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "37"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "40"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "38"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Period 1: Placebo QW",
+          "description": "Participants received placebo as a SC injection QW up to Week 16."
+        },
+        {
+          "id": "BG001",
+          "title": "Izokibep 80 mg Q4W",
+          "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+        },
+        {
+          "id": "BG002",
+          "title": "Izokibep 160 mg Q2W",
+          "description": "Participants received izokibep 160 mg as a SC injection every Q2W up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+        },
+        {
+          "id": "BG003",
+          "title": "Izokibep 160 mg QW",
+          "description": "Participants received izokibep 160 mg as a SC injection QW up to Week 52."
+        },
+        {
+          "id": "BG004",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "118"
+            },
+            {
+              "groupId": "BG001",
+              "value": "8"
+            },
+            {
+              "groupId": "BG002",
+              "value": "113"
+            },
+            {
+              "groupId": "BG003",
+              "value": "112"
+            },
+            {
+              "groupId": "BG004",
+              "value": "351"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "52.6",
+                      "spread": "11.74"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63.1",
+                      "spread": "9.40"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "49.5",
+                      "spread": "13.26"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "51.8",
+                      "spread": "12.20"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "51.6",
+                      "spread": "12.49"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "67"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "46"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "48"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "166"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "51"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "67"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "64"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "185"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "35"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "105"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "99"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "104"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "315"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "American Indian or Alaska Native",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Native Hawaiian or Other Pacific Islander",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Black or African American",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "White",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "110"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "108"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "109"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "335"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "More than one race",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG004",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Participants Who Achieved 50% Improvement in American College of Rheumatology (ACR50) at Week 16",
+          "description": "ACR50 is a clinical trial measure for PsA, indicating a 50% improvement in symptoms. To qualify, participants must show a 50% reduction in tender and swollen joint counts plus improvements in three of five additional criteria, including pain, global assessments, physical function, and inflammatory markers. ACR50 is binary-patients either meet it or not.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "118"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "113"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "112"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "49"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "45"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0377",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "36.22",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "17.43"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "27.69",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.68"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "24.44",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.65"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Baseline ≥ 3% Body Surface Area (BSA) Psoriasis Who Achieved a 90% or Greater Reduction in Psoriasis Area and Severity Index (PASI90) at Week 16",
+          "description": "PASI is a tool used in clinical trials to measure the severity and extent of psoriasis. Scores range from a minimum of 0 to a maximum of 72, with higher scores indicating more severe disease.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.\n\nOnly participants with ≥ 3% BSA psoriasis at baseline were analyzed for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Baseline and Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "60"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "64"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "59"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "38"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0483",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "43.71",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "22.14"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "46.15",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "7.62"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "52.80",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "7.56"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Baseline Enthesitis > 0 With Resolution of Enthesitis (Leeds Enthesitis Index [LEI] = 0) at Week 16",
+          "description": "LEI is a clinical tool used to assess enthesitis in conditions like psoriatic arthritis and spondyloarthritis. It evaluates six sites: bilateral lateral epicondyles, medial femoral condyles, and achilles tendons. Each site is scored 0 (no pain) or 1 (pain on pressure), with a total score ranging from a minimum of 0 to a maximum of 6, where higher scores indicate more severe enthesitis.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.\n\nOnly participants with LEI \\> 0 at baseline were analyzed for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Baseline and Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "75"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "5"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "68"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "66"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "30"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0883",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "32.26",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "18.93"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.2713",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "9.19",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "8.35"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.8872",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "-1.20",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "8.44"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Achieving Minimal Disease Activity (MDA) at Week 16",
+          "description": "A participants was classified as being in MDA when at least five of the following seven criteria were met:\n\n* Tender joint count based on 68 joints (TJC68) ≤ 1\n* Swollen joint count based on 66 joints (SJC66) ≤ 1\n* PASI ≤ 1 or BSA ≤ 3%\n* Participant's Pain Assessment (Visual Analogue Scale \\[VAS\\]) ≤ 15 mm\n* Participant's Global Activity VAS ≤ 20 mm (corresponding to participant's Global Assessment of Disease Activity)\n* Health Assessment Questionnaire-Disability Index (HAQ-DI) ≤ 0.5\n* Tender enthesitis points ≤ 1 out of 6 sites assessed by the LEI.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "118"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "113"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "112"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "47"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "46"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.1654",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "23.45",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "16.90"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "26.58",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.53"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "25.84",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.55"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Achieving 20% Improvement in ACR (ACR20) at Week 16",
+          "description": "ACR20 is a clinical trial measure for PsA, indicating a 20% improvement in symptoms. To qualify, participants must show a 20% reduction in tender and swollen joint counts plus improvements in three of five additional criteria, including pain, global assessments, physical function, and inflammatory markers. ACR20 is binary-patients either meet it or not.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to 16 Week."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "118"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "113"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "112"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "41"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "72"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "66"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0106",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "43.09",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "16.85"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "28.46",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "6.22"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0002",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "23.70",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "6.40"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Baseline Psoriatic Arthritis Impact of Disease (PsAID) Score ≥ 3 With Improvement in PsAID Score at Week 16",
+          "description": "The PsAID consists of nine items, each scored on a numeric rating scale (0-10), covering key aspects of disease burden, including pain, fatigue, skin problems, work/leisure activities, functional capacity, sleep disturbance, anxiety, coping, and social participation. The total score is calculated as a weighted sum of these individual items, with higher scores indicating a greater impact of the disease. The minimum score is 0 (no disease impact), while the maximum is 10 (worst possible disease impact). Reaching an improvement was considered an increase of 3 units from baseline score.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.\n\nOnly participants with PsAID ≥ 3 at baseline were analyzed for this endpoint.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "98"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "102"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "105"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.1147",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "30.15",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "19.11"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "29.04",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.92"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<.0001",
+              "statisticalMethod": "Cochran-Mantel-Haenszel",
+              "paramType": "Risk Difference (RD)",
+              "paramValue": "24.99",
+              "ciNumSides": "TWO_SIDED",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "5.81"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change in Physical Function as Assessed by HAQ-DI From Baseline to Week 16",
+          "description": "The HAQ-DI consists of 20 questions divided into eight categories: dressing, arising, eating, walking, hygiene, reaching, grip, and other activities. Each item is scored on a scale from 0 to 3, where 0 = no difficulty, 1 = some difficulty, 2 = much difficulty, and 3 = unable to perform. The final HAQ-DI score is calculated as the average of the highest scores in each category, resulting in a range from 0 (no disability) to 3 (severe disability). Higher scores indicate greater functional impairment. A negative change indicates an improvement in functional impairment.",
+          "populationDescription": "Full Analysis Set: all participants randomized who received at least one administration of test material was included in the summaries and analyses.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Score on scale",
+          "timeFrame": "Baseline and Week 16",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "114"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "106"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "103"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.14",
+                      "lowerLimit": "-0.23",
+                      "upperLimit": "-0.06"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.03",
+                      "lowerLimit": "-0.35",
+                      "upperLimit": "0.28"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-0.30",
+                      "lowerLimit": "-0.39",
+                      "upperLimit": "-0.21"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "-0.31",
+                      "lowerLimit": "-0.40",
+                      "upperLimit": "-0.22"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.514",
+              "statisticalMethod": "Mixed model repeated measures analysis",
+              "paramType": "LS Mean Difference",
+              "paramValue": "0.11",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-0.22",
+              "ciUpperLimit": "0.44",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.166"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.010",
+              "statisticalMethod": "Mixed model repeated measures analysis",
+              "paramType": "LS Mean Difference",
+              "paramValue": "-0.16",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-0.28",
+              "ciUpperLimit": "-0.04",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.061"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG003"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.006",
+              "statisticalMethod": "Mixed model repeated measures analysis",
+              "paramType": "LS Mean Difference",
+              "paramValue": "-0.17",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-0.29",
+              "ciUpperLimit": "-0.05",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.061"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Who Experienced Treatment-emergent Adverse Events (TEAEs), Serious TEAEs and AE of Special Interest During Period 1",
+          "description": "An AE was any untoward medical occurrence in a participant, regardless of a causal relationship with the study treatment. TEAEs included any event occurring after the participant received study treatment. Clinically significant changes in vital signs, electrocardiograms and laboratory tests recorded after treatment administration were documented as TEAEs.\n\nTEAEs were considered serious if they led to death, were life-threatening, required hospitalization or its prolongation, caused disability, resulted in congenital anomalies or were considered medically important.\n\nThe events of special interest monitored were : candida infection; inflammatory bowel disease; suicidal ideation; malignancies; major adverse cardiovascular and cerebrovascular events (cerebrovascular accident and transient ischemic attack, nonfatal myocardial infarction or unstable angina, cardiovascular death); tuberculosis; infections (opportunistic, serious, or fungal); cytopenia; systemic hypersensitivity reactions.",
+          "populationDescription": "Safety Analysis Set: All participants randomized who received at least one administration of test material during the study.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to Week 16, or 4 weeks after participant's last dose in case of treatment discontinuation",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "118"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "113"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "112"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "48"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "76"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "82"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Serious TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AEs of Special Interest",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants Who Experienced TEAEs, Serious TEAEs and AE of Special Interest During Period 2",
+          "description": "An AE was any untoward medical occurrence in a participant, regardless of a causal relationship with the study treatment. TEAEs included any event occurring after the participant received study treatment. Clinically significant changes in vital signs, electrocardiograms and laboratory tests recorded after treatment administration were documented as TEAEs.\n\nTEAEs were considered serious if they led to death, were life-threatening, required hospitalization or its prolongation, caused disability, resulted in congenital anomalies or were considered medically important.\n\nThe events of special interest monitored were : candida infection; inflammatory bowel disease; suicidal ideation; malignancies; major adverse cardiovascular and cerebrovascular events (cerebrovascular accident and transient ischemic attack, nonfatal myocardial infarction or unstable angina, cardiovascular death); tuberculosis; infections (opportunistic, serious, or fungal); cytopenia; systemic hypersensitivity reactions.",
+          "populationDescription": "Safety Analysis Set: All participants randomized who received at least one administration of test material during the study.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "First dose of study treatment on or after Week 16 up to Week 55",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 2: Placebo/Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW from Week 16 up to Week 52."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "114"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "103"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "98"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "89"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "67"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "67"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Serious TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AEs of Special Interest",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With a Positive Treatment-emergent Anti-drug Antibody (ADA) Result",
+          "description": "Blood samples were collected at different timepoints throughout the study. ADA is considered \"Positive\" if any titer value is available.",
+          "populationDescription": "ADA Analysis Set: Included all participants include who received at least one administration of izokibep and had both a baseline ADA measurement and at least one post-dose ADA measurement.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Baseline to Week 65",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Period 1: Placebo QW; Period 2: Izokibep 160 mg QW",
+              "description": "Participants received placebo as a SC injection QW for up to Week 16. Then, participants received izokibep 160 mg as a SC injection QW from Week 16 up to Week 52."
+            },
+            {
+              "id": "OG001",
+              "title": "Izokibep 80 mg Q4W",
+              "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG002",
+              "title": "Izokibep 160 mg Q2W",
+              "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind."
+            },
+            {
+              "id": "OG003",
+              "title": "Izokibep 160 mg QW",
+              "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "116"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "8"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "108"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "108"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "116"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "108"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "108"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "56"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "57"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "54"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 2",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "113"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "105"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "105"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "56"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "61"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "54"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 4",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "114"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "105"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "106"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "56"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "58"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "55"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 12",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "114"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "106"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "103"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "53"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "55"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "51"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 16",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "112"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "103"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "100"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "54"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "57"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "57"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 24",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "104"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "102"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "96"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "70"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "75"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 36",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "102"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "97"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "93"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "62"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "67"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "76"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Week 52",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "83"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "87"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "76"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "65"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "63"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "68"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Follow-up Visit - Week 59",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "96"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "92"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "87"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "76"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "67"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "77"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study - Week 65",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "64"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "52"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "49"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "49"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "31"
+                    },
+                    {
+                      "groupId": "OG003",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "For Placebo QW - Period 1: Up to Week 16, or 4 weeks after participant's last dose in case of treatment discontinuation. A TEAE that occurred before the first dose of study drug in Period 2 and is within 28 days after the end of study drug in Period 1 is assigned to Period 1. For Placebo/Izokibep 160 mg QW - Period 2: From Week 16 up to Week 55. For Izokibep 80 mg Q4W, Izokibep 160 mg Q2W, Izokibep 160 mg QW: Up to Week 55.",
+      "description": "Safety Analysis Set: All participants randomized who received at least one administration of test material during the study.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Placebo QW - Period 1",
+          "description": "Participants received placebo as a SC injection QW for up to Week 16.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 118,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 118,
+          "otherNumAffected": 9,
+          "otherNumAtRisk": 118
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo/Izokibep 160 mg QW - Period 2",
+          "description": "Participants received izokibep 160 mg as a SC injection QW from Week 16 up to Week 52.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 114,
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 114,
+          "otherNumAffected": 65,
+          "otherNumAtRisk": 114
+        },
+        {
+          "id": "EG002",
+          "title": "Izokibep 80 mg Q4W",
+          "description": "Participants received izokibep 80 mg as a SC injection every 4 weeks (Q4W) for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 8,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 8,
+          "otherNumAffected": 6,
+          "otherNumAtRisk": 8
+        },
+        {
+          "id": "EG003",
+          "title": "Izokibep 160 mg Q2W",
+          "description": "Participants received izokibep 160 mg as a SC injection every Q2W for up to Week 52. Matching placebo QW was administered for weeks in-between izokibep to maintain the blind.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 113,
+          "seriousNumAffected": 8,
+          "seriousNumAtRisk": 113,
+          "otherNumAffected": 78,
+          "otherNumAtRisk": 113
+        },
+        {
+          "id": "EG004",
+          "title": "Izokibep 160 mg QW",
+          "description": "Participants received izokibep 160 mg as a SC injection QW for up to Week 52.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 112,
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 112,
+          "otherNumAffected": 84,
+          "otherNumAtRisk": 112
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Atrial fibrillation",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Acute myocardial infarction",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Angina unstable",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Aortic valve incompetence",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Cardiac failure acute",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Coronary artery disease",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Supraventricular tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Crohn's disease",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Incarcerated umbilical hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Inguinal hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Inflammation",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Systemic inflammatory response syndrome",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Appendicitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Bursitis infective",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Cellulitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Device related infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Gastroenteritis viral",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Perirectal abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Periumbilical abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Psoas abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Hepatic enzyme increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Hyponatraemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Lumbar spinal stenosis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Osteoarthritis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Meningioma",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Prostate cancer",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Wernicke-Korsakoff syndrome",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Alcohol withdrawal syndrome",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Varicose vein",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Coronary artery disease",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Angina unstable",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Supraventricular tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 7,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 4,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 3,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Tooth disorder",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Injection site erythema",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 53,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 52,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 65,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Injection site pruritus",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 27,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 25,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 29,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Injection site swelling",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 13,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 13,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 13,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Injection site pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 8,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 8,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 8,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Injection site rash",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 8,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 3,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 7,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 2,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Swelling face",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 14,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 18,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 13,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 6,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 2,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 10,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 20,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "COVID-19",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 8,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 4,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Pharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 2,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 2,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Oral herpes",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 1,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 1,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Abscess limb",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Folliculitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Psoriatic arthropathy",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 0,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 3,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 6,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 2,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 4,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Prostate cancer",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 0,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 0,
+              "numAtRisk": 112
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 118
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 114
+            },
+            {
+              "groupId": "EG002",
+              "numAffected": 1,
+              "numAtRisk": 8
+            },
+            {
+              "groupId": "EG003",
+              "numAffected": 8,
+              "numAtRisk": 113
+            },
+            {
+              "groupId": "EG004",
+              "numAffected": 3,
+              "numAtRisk": 112
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Clinical Trials Information Desk",
+        "organization": "Acelyrin Inc.",
+        "email": "clinicaltrials@acelyrin.com",
+        "phone": "+18054564393"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2024-05-29",
+          "uploadDate": "2025-03-25T13:42",
+          "filename": "Prot_000.pdf",
+          "size": 3553073
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2024-01-09",
+          "uploadDate": "2025-03-25T13:42",
+          "filename": "SAP_001.pdf",
+          "size": 1533671
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "Puerto Rico"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015535",
+          "term": "Arthritis, Psoriatic"
+        },
+        {
+          "id": "D011565",
+          "term": "Psoriasis"
+        },
+        {
+          "id": "D001168",
+          "term": "Arthritis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D025242",
+          "term": "Spondylarthropathies"
+        },
+        {
+          "id": "D025241",
+          "term": "Spondylarthritis"
+        },
+        {
+          "id": "D013166",
+          "term": "Spondylitis"
+        },
+        {
+          "id": "D013122",
+          "term": "Spinal Diseases"
+        },
+        {
+          "id": "D001847",
+          "term": "Bone Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D007592",
+          "term": "Joint Diseases"
+        },
+        {
+          "id": "D017444",
+          "term": "Skin Diseases, Papulosquamous"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

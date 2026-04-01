@@ -1,0 +1,149 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05055999",
+      "orgStudyIdInfo": {
+        "id": "MATCH"
+      },
+      "organization": {
+        "fullName": "Hunan Province Tumor Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Tumor Microenvironment Surveillance on Simultaneous Liver Metastases Extensive Stage Small Cell Lung Cancer",
+      "officialTitle": "Tumor Microenvironment Surveillance on Simultaneous Liver Metastases Extensive Stage Small Cell Lung Cancer Who Treated With Atezolizumab Plus Etoposide and Platinum Based Chemotherapy"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-04-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-07-01",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-09-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-15",
+      "studyFirstSubmitQcDate": "2021-09-15",
+      "studyFirstPostDateStruct": {
+        "date": "2021-09-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-01-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-01-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Yongchang Zhang",
+        "investigatorTitle": "Director, Head of Medical Oncology, Principal Investigator, Clinical Professor",
+        "investigatorAffiliation": "Hunan Province Tumor Hospital"
+      },
+      "leadSponsor": {
+        "name": "Hunan Province Tumor Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the trial is to detect tumor microenvironment on Extensive Stage Small Cell Lung Cancer with simultaneous liver metastases who Treated with Atezolizumab plus Etoposide and Platinum Based Chemotherapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "FFPE: RNA-seq, WES, and Multi-immunofluorescence based IHC, Spatial transcriptomics Plasma+PBMC: Cytokine/chemokines and TCR-seq Fecal microbiota: Metabolomics and Metagenomic sequencing Fresh tissue Fresh tissue: RNA-seq? TCR? WES? Metabolomics? Single Cell Sequence"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "First line EC/EP+Atezolizumab",
+          "description": "Etoposide (100mg/㎡) Carboplatin (AUC=4) Atezolizumab(1200mg) ivgtt, every 21 day"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "PFS",
+          "description": "Progression free survival",
+          "timeFrame": "April 2019- July 2021"
+        },
+        {
+          "measure": "OS",
+          "description": "Overall survival",
+          "timeFrame": "April 2019- July 2021"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18， Extensive Stage Small Cell Lung Cancer Confirmed by Histopathology Treated with Atezolizumab plus Etoposide and Platinum Based Chemotherapy\n\nExclusion Criteria:\n\n\\- Patients with contraindication of chemotherapy Pregnant or breast feeding women",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Extensive Stage Small Cell Lung Cancer who Treated with Atezolizumab plus Etoposide and Platinum Based Chemotherapy",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Yongchang Zhang, MD",
+          "affiliation": "Hunan Cancer Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hunan Cancer Hospital",
+          "city": "Changsha",
+          "state": "Hunan",
+          "zip": "410013",
+          "country": "China",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    }
+  },
+  "hasResults": false
+}

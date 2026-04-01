@@ -1,0 +1,1361 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03151057",
+      "orgStudyIdInfo": {
+        "id": "J1633"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "IRB00157704",
+          "type": "OTHER",
+          "domain": "JHMIRB"
+        }
+      ],
+      "organization": {
+        "fullName": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+        "class": "OTHER"
+      },
+      "briefTitle": "Idelalisib Post Allogeneic Hematopoietic Stem Cell Transplant (HSCT) in B Cell Derived Malignancies",
+      "officialTitle": "Idelalisib Post Allogeneic Hematopoietic Stem Cell Transplant (HSCT) in B Cell Derived Malignancies: A Phase 1 Double Blinded Randomized Placebo Toxicity Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-08",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Safety endpointreached",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-07-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-20",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-07-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-03-29",
+      "studyFirstSubmitQcDate": "2017-05-10",
+      "studyFirstPostDateStruct": {
+        "date": "2017-05-12",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-08-15",
+      "resultsFirstSubmitQcDate": "2023-08-16",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-03-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-08-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-03-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Gilead Sciences",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a study to evaluate the safety of idelalisib as post-transplantation maintenance in patients with B cell hematologic malignancies undergoing a allogeneic hematopoietic stem cell transplant (HSCT). Safety will be evaluated through the assessment of cytopenias, effect on donor chimerism, effect on the incidence and severity of acute graft versus host disease, and gastro-intestinal tolerance.",
+      "detailedDescription": "Currently, to improve overall survival, the focus of the BMT program at JHH the introduction of anti-neoplastic therapy post transplantation: where the allo BMT serves as a platform to allowing a new intolerant immune system to interact with the post allo BMT intervention.\n\nThe importance of post BMT therapy has been made evident with tyrosine kinase inhibition (TKI) in Philadelphia chromosome positive acute lymphocytic leukemia (ALL) and chronic myeloid leukemia(CML), where patients who had disease progression while on TKI therapy pre-allo BMT enjoy marked improvement in overall survival when TKI is part of a maintenance program; the use of DNA hypomethylation agents after allo BMT for relapsed myeloid malignances; or the use of rituximab after allo BMT in follicular lymphoma.\n\nIdelalisib, an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K), is extremely effective in inducing partial responses to complete responses in many B-cell derived malignancies and should be studied in the post alloHSCT setting. Johns Hopkins Hospital has one of the world's largest experiences with alloHSCT. This study proposes a double blinded randomized phase I placebo trial where all patients who have undergone alloHSCT for a B-cell derived hematologic malignancy be offered either idelalisib 100mg or placebo twice daily for 180 days starting approximately 90 days after their HSCT."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "B Cells-Tumors",
+        "B Cell Chronic Lymphocytic Leukemia",
+        "Follicular Lymphoma",
+        "Mantle Cell Lymphoma",
+        "Large B-Cell Diffuse Lymphoma of Bone (Diagnosis)"
+      ],
+      "keywords": [
+        "Idelalisib",
+        "Zydelig",
+        "allo transplant",
+        "PI3K inhibitor",
+        "post transplant maintenance therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Idelalisib 100mg or placebo twice daily, starting day +90 (+-/ 10 days) after transplant until day +270.",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Participant, investigator",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Idelalisib 100mg",
+          "type": "EXPERIMENTAL",
+          "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant",
+          "interventionNames": [
+            "Drug: Idelalisib 100 MG"
+          ]
+        },
+        {
+          "label": "Placebo oral tablet",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant",
+          "interventionNames": [
+            "Drug: Placebo Oral Tablet"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Idelalisib 100 MG",
+          "description": "100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant.",
+          "armGroupLabels": [
+            "Idelalisib 100mg"
+          ],
+          "otherNames": [
+            "Zydelig"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo Oral Tablet",
+          "description": "placebo",
+          "armGroupLabels": [
+            "Placebo oral tablet"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Treatment-limiting Toxicities Will be Defined as Idelalisib Interruption for >14 Days, or Other >3 Adverse Events as Defined by CTCAE IV Not Captured in the Protocol for Dose De-escalation.",
+          "description": "The evaluation of the safety of Idelalisib as post-transplantation maintenance in patients with B cell hematologic malignancies",
+          "timeFrame": "Day 90 - Day 270 post transplant"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Event Free Survival at One Year.",
+          "description": "Impact of Idelalisib on aGVHD, relapse, and non-relapse mortality",
+          "timeFrame": "Beginning Day 90 post transplant until Day 360"
+        },
+        {
+          "measure": "Identify Potential Predictive Biomarker Candidates Based on Exploratory Gene Expression Analysis of Immune Biomarkers in Bone Marrow Aspirates and Whole or Targeted Exome Sequencing of Lymphoma Cells",
+          "description": "Search for Biomarkers which could better identify which patients would respond to treatment with Idelalisib in the post-transplant setting.",
+          "timeFrame": "Beginning Day 90 post transplant until Day 270"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "INCLUSION CRITERIA\n\n1. \\>18 years of age\n2. Has undergone allo HSCT to treat a B-cell derived hematologic malignancy: accepted alloHSCT regimens include: myeloablative or reduced intensity conditioning from any donor (matched, partially mismatched or cord) and any source (peripheral blood, bone marrow, or cord).\n3. T bili ≤ 1.5 mg/dL except for patients with Gilbert's syndrome or hemolysis\n4. AST, ALT and alk phos all \\< 2.5X ULN\n5. Karnofsky performance score ≥ 40\n6. ECOG ≤3\n7. For women of childbearing potential, a negative serum or urine pregnancy test with sensitivity less than 50 mIU/m within 72 hours before the start of study medication.\n8. Use of two forms of contraception with less than a 5% failure rate or abstinence by all transplanted patients for a minimum of 1 month after the last dose of Idelalisib. For the first 60 days post-transplant, transplant recipients should be encouraged to use non-hormonal contraceptives due to the potential adverse effect of hormones on bone marrow engraftment.\n9. Ability to receive oral medication.\n10. Ability to understand and provide informed consent.\n\nEXCLUSION CRITERIA\n\n1. ECOG \\>3 (Karnofsky \\<40%)\n2. ALT, AST \\>2.5 ULN or total bilirubin \\>1.5 ULN (not attributable to Gilbert's)\n3. Women who are pregnant or breastfeeding.\n4. Exclude if patient has cirrhosis or is currently being actively treated for hepatitis C.\n5. History of positive HIV-1 or HIV-2 serologies or nucleic acid test.\n6. Active hepatitis B infection as documented by positive Hepatitis B PCR assay\n7. Use of investigational drug, other than the study medications specified by the protocol, within 30 days of transplantation.\n8. Receipt of a live vaccine within 30 days of receipt of study therapy.\n9. ≥ Grade II aGVHD\n10. The presence of any medical condition that the Investigator deems incompatible with participation in the trial\n11. Subjects who are required to use a medication classified as a strong CYP3A inducer of inhibitor.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Douglas Gladstone, MD",
+          "affiliation": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21205",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "This was a double blinded randomized study with 2 participants randomized to idelalisib arm for every 1 randomized to placebo.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Idelalisib 100mg",
+          "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo Oral Tablet",
+          "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Idelalisib 100mg",
+          "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo Oral Tablet",
+          "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "9"
+            },
+            {
+              "groupId": "BG001",
+              "value": "7"
+            },
+            {
+              "groupId": "BG002",
+              "value": "16"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57.33",
+                      "lowerLimit": "28",
+                      "upperLimit": "71"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "58.00",
+                      "lowerLimit": "49",
+                      "upperLimit": "69"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "57.62",
+                      "lowerLimit": "28",
+                      "upperLimit": "71"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "6"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Treatment-limiting Toxicities Will be Defined as Idelalisib Interruption for >14 Days, or Other >3 Adverse Events as Defined by CTCAE IV Not Captured in the Protocol for Dose De-escalation.",
+          "description": "The evaluation of the safety of Idelalisib as post-transplantation maintenance in patients with B cell hematologic malignancies",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Day 90 - Day 270 post transplant",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Idelalisib 100mg",
+              "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo Oral Tablet",
+              "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Event Free Survival at One Year.",
+          "description": "Impact of Idelalisib on aGVHD, relapse, and non-relapse mortality",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Beginning Day 90 post transplant until Day 360",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Idelalisib 100mg",
+              "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo Oral Tablet",
+              "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "9"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "7"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Identify Potential Predictive Biomarker Candidates Based on Exploratory Gene Expression Analysis of Immune Biomarkers in Bone Marrow Aspirates and Whole or Targeted Exome Sequencing of Lymphoma Cells",
+          "description": "Search for Biomarkers which could better identify which patients would respond to treatment with Idelalisib in the post-transplant setting.",
+          "populationDescription": "Exploratory gene expression analysis of immune biomarkers in bone marrow aspirates and whole or targeted exome sequencing of lymphoma cells was not was not performed on any samples for this study. This study was terminated early due to safety concerns. Samples collected were not analyzed due to an initial lack of lab staffing during COVID then were destroyed after this sponsor/investigator left Johns Hopkins.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Beginning Day 90 post transplant until Day 270",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Idelalisib 100mg",
+              "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo Oral Tablet",
+              "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Up to 17 months",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Idelalisib 100mg",
+          "description": "Idelalisib is an orally-administered, selective inhibitor of Phosphoinositide 3 kinase (PI3K)-delta which has been shown to be extremely effective in inducing partial to complete responses in many B-cell derived malignancies.\n\nintervention: 100mg Idelalisib twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nIdelalisib 100 MG: 100mg BID beginning on day 90 (+/- 10days) and continuing until day 270 post transplant.",
+          "deathsNumAffected": 2,
+          "deathsNumAtRisk": 9,
+          "seriousNumAffected": 7,
+          "seriousNumAtRisk": 9,
+          "otherNumAffected": 9,
+          "otherNumAtRisk": 9
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo Oral Tablet",
+          "description": "Placebo to be taken twice daily beginning +90(+/- 10) days after allo HSCT and continued through Day 270 post transplant\n\nPlacebo Oral Tablet: placebo",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 7,
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 7,
+          "otherNumAffected": 7,
+          "otherNumAtRisk": 7
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Lung Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "CMV viremia",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Neutrophil Count Decreased",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "neutropenia",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "diarrhea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "increased Alanine transaminase (ALT)",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "increased Alanine transaminase increased at least 3x upper limit of normal value.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Increased Aspartate Transferase (AST)",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Aspartate Transferase (AST) increased at least 3x upper limit of normal value.",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Increased bilirubin",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Bilirubin increased at least 3x upper limit of normal",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "sepsis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "notes": "Systemic bacterial infection",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "dehydration",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "febrile neutropenia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Hemorrhagic cystitis",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Nausea and vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "syncope",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Decreased platelet count",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "idelalisib or placebo held for >14 days",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Graft versus host disease (GVHD)",
+          "organSystem": "Immune system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "Rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        },
+        {
+          "term": "fever",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "CTCAE (4.0)",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 9
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 7
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Dr. Douglas Gladstone",
+        "organization": "Northwell Health Cancer Institute",
+        "email": "msteve35@jhmi.edu",
+        "phone": "(516) 734-8900"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2020-02-03",
+          "uploadDate": "2020-05-28T16:30",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 755223
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015451",
+          "term": "Leukemia, Lymphocytic, Chronic, B-Cell"
+        },
+        {
+          "id": "D008224",
+          "term": "Lymphoma, Follicular"
+        },
+        {
+          "id": "D020522",
+          "term": "Lymphoma, Mantle-Cell"
+        },
+        {
+          "id": "D004194",
+          "term": "Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015448",
+          "term": "Leukemia, B-Cell"
+        },
+        {
+          "id": "D007945",
+          "term": "Leukemia, Lymphoid"
+        },
+        {
+          "id": "D007938",
+          "term": "Leukemia"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D008228",
+          "term": "Lymphoma, Non-Hodgkin"
+        },
+        {
+          "id": "D008223",
+          "term": "Lymphoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C552946",
+          "term": "idelalisib"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

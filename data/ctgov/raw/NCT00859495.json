@@ -1,0 +1,661 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00859495",
+      "orgStudyIdInfo": {
+        "id": "AAAB9658"
+      },
+      "organization": {
+        "fullName": "Columbia University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Trimodal Lung-Sparing Treatment of Pleural Mesothelioma",
+      "officialTitle": "Phase II, A Study of Lung-Sparing Combined Modality Protocol for the Treatment for Malignant Pleural Mesothelioma: The Columbia Protocol"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-08",
+      "overallStatus": "TERMINATED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2012-02",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2012-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-03-09",
+      "studyFirstSubmitQcDate": "2009-03-10",
+      "studyFirstPostDateStruct": {
+        "date": "2009-03-11",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2019-10-15",
+      "resultsFirstSubmitQcDate": "2020-08-12",
+      "resultsFirstPostDateStruct": {
+        "date": "2020-08-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-08-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-08-25",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Columbia University",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of the study is to determine the feasibility (as determined by lack of serious adverse events) and tolerability (as determined by patient's ability to complete the study) of a multimodal lung sparing regimen of surgery, interpleural and intravenous chemotherapy, and local P-32 irradiation for malignant pleural mesothelioma.",
+      "detailedDescription": "Current surgical and/or chemotherapeutic approaches for malignant pleural mesothelioma are unsatisfactory and have not been shown to significantly prolong survival, and often lead to worsened pulmonary function and quality of life. We will investigate whether a prospective trial of trimodal (surgery, pleural chemotherapy, and pleural radiation) therapy can improve the overall 1 year survival in patients with malignant pleural mesothelioma. The proposed treatment will include exploratory thoracoscopy, placement of Mediport catheters into the pleural space, intraoperative chemotherapy, repeated intraperitoneal chemotherapy, and intrapleural instillation of radioactive P32 to radiate the pleural surfaces. In addition, because this study is randomized, half the patients will receive an additional three intravenous systemic chemotherapy treatments of cisplatin and pemetrexed (Alimta) in tandem with their intrapleural chemotherapy (weeks 3, 6, and 9 only).\n\nThe potential significance of this research is that such treatment may render it less necessary to surgically remove the affected lungs in whole or in part, in order to achieve significant disease cytoreduction. We hope to alter the currently accepted paradigm that major lung surgery is an inescapable component of such treatment, and advance the concept that a combination of judicious preparative surgery, systemic chemotherapy, and locoregional drug treatment of the pleural surfaces may offer the best hope for prolongation of survival with intact lung function."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pleural Mesothelioma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Multimodal lung sparing regimen",
+          "type": "EXPERIMENTAL",
+          "description": "Intrapleural chemotherapy plus systemic chemotherapy:\n\nThoracoscopy to implant two intrapleural catheters followed by intrapleural chemotherapy with doxorubicin and cisplatin (weeks 1, 2, 4, 5, 7, and 8). Systemic chemotherapy treatments with cisplatin and pemetrexed during weeks 3, 6, and 9. Intrapleural radiotherapy with P-32 will be given 3 weeks after last dose of chemotherapy and 11 to 12 weeks after initial thoracoscopy.",
+          "interventionNames": [
+            "Drug: Doxorubicin",
+            "Drug: Cisplatin",
+            "Drug: Pemetrexed",
+            "Radiation: Radiotherapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Doxorubicin",
+          "description": "A medication used in cancer chemotherapy, derived by chemical semisynthesis from a bacterial species.",
+          "armGroupLabels": [
+            "Multimodal lung sparing regimen"
+          ],
+          "otherNames": [
+            "Doxil"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Cisplatin",
+          "description": "Platinum-based antineoplastic",
+          "armGroupLabels": [
+            "Multimodal lung sparing regimen"
+          ],
+          "otherNames": [
+            "Cisplatinum",
+            "Platinol"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Pemetrexed",
+          "description": "Folate Analog Metabolic Inhibitor",
+          "armGroupLabels": [
+            "Multimodal lung sparing regimen"
+          ],
+          "otherNames": [
+            "Alimta"
+          ]
+        },
+        {
+          "type": "RADIATION",
+          "name": "Radiotherapy",
+          "description": "Standard procedure given 3 weeks after last dose of chemotherapy",
+          "armGroupLabels": [
+            "Multimodal lung sparing regimen"
+          ],
+          "otherNames": [
+            "Intrapleural radiotherapy with P-32"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Subjects Who Were Able to Complete Trimodal Therapy (Combination of Surgery, Intrapleural and Systemic Chemotherapy and P-32 Radiotherapy).",
+          "description": "To determine the feasibility of multimodal lung sparing regimen. Intrapleural chemotherapy (12 weeks) will be administered within two weeks after surgery. Approximately 30 days post last dose of chemotherapy (+/- 14 days), the patient should be reassessed for resolution of any treatment-related toxicity which may have occurred during the course of study participation.",
+          "timeFrame": "20 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed malignant mesothelioma, \\< 20% sarcomatoid type\n* No radiographic or other imaging evidence of Stage IV (cardiac, mediastinal, peritoneal, other distant) disease.\n* Ineligible for other high priority national or institutional study.\n* Age \\>18 years \\[to physiologic 75 years\\].\n* Life expectancy \\> 3 months.\n* Performance status, PS 0-2 \\[Karnofsky Performance Status, KPS=70-100 %\\].\n* Prior therapy allowed (one prior systemic regimen) meeting the following parameters.\n* No prior chest radiation therapy within 6 weeks of treatment\n* No prior chemotherapy regimens within four weeks of treatment\n* Non pregnant, non-lactating. (serum HCG test will be performed in patients in whom there is a possibility of pregnancy.)\n* Required initial laboratory data/clinical parameters (see also Sec. 8.0) White cell count: \\>3000/ul. Platelet count: \\>100,000/ul. Creatinine clearance: ≥ 45 ml/min Bilirubin: \\< 2 x ULN SGOT or SGPT: \\< 2 x ULN\n* Informed Consent: Each patient must be completely aware of the nature of his/her disease process and must willingly give consent after being informed of the procedure to be followed, the experimental nature of the therapy, alternatives, potential benefits, side-effects, risks, and discomforts.\n* No other coexistent malignancy. However, curatively treated or fully controlled solid tumors (other than mesothelioma) may be eligible if in the judgement of the PI, the benefit of treatment outweighs the risk.\n* No serious medical or psychiatric illness preventing informed consent or intensive treatment (e.g., serious infection, congestive heart failure, angina pectoris, cardiac arrhythmia(s), or uncontrolled hypertension). HIV status or other severe illnesses will be assessed using medical records.\n\nExclusion Criteria:\n\n* If any of the inclusion criteria was not met.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Robert N Taub, MD, PhD",
+          "affiliation": "Columbia University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Columbia University Medical Center",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10032",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Multimodal Lung Sparing Regimen",
+          "description": "Intrapleural chemotherapy plus systemic chemotherapy:\n\nThoracoscopy to implant two intrapleural catheters followed by intrapleural chemotherapy with doxorubicin and cisplatin (weeks 1, 2, 4, 5, 7, and 8). Systemic chemotherapy treatments with cisplatin and pemetrexed during weeks 3, 6, and 9. Intrapleural radiotherapy with P-32 will be given 3 weeks after last dose of chemotherapy and 11 to 12 weeks after initial thoracoscopy.\n\nDoxorubicin: A medication used in cancer chemotherapy, derived by chemical semisynthesis from a bacterial species.\n\nCisplatin: Platinum-based antineoplastic\n\nPemetrexed: Folate Analog Metabolic Inhibitor\n\nRadiotherapy: Standard procedure given 3 weeks after last dose of chemotherapy"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "9"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "9"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Multimodal Lung Sparing Regimen",
+          "description": "Intrapleural chemotherapy plus systemic chemotherapy:\n\nThoracoscopy to implant two intrapleural catheters followed by intrapleural chemotherapy with doxorubicin and cisplatin (weeks 1, 2, 4, 5, 7, and 8). Systemic chemotherapy treatments with cisplatin and pemetrexed during weeks 3, 6, and 9. Intrapleural radiotherapy with P-32 will be given 3 weeks after last dose of chemotherapy and 11 to 12 weeks after initial thoracoscopy.\n\nDoxorubicin: A medication used in cancer chemotherapy, derived by chemical semisynthesis from a bacterial species.\n\nCisplatin: Platinum-based antineoplastic\n\nPemetrexed: Folate Analog Metabolic Inhibitor\n\nRadiotherapy: Standard procedure given 3 weeks after last dose of chemotherapy"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "9"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "18-65 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "> 65 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex/Gender, Customized",
+          "description": "Data were not collected.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Non-specific",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Caucasian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hispanic",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Subjects Who Were Able to Complete Trimodal Therapy (Combination of Surgery, Intrapleural and Systemic Chemotherapy and P-32 Radiotherapy).",
+          "description": "To determine the feasibility of multimodal lung sparing regimen. Intrapleural chemotherapy (12 weeks) will be administered within two weeks after surgery. Approximately 30 days post last dose of chemotherapy (+/- 14 days), the patient should be reassessed for resolution of any treatment-related toxicity which may have occurred during the course of study participation.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "20 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Multimodal Lung Sparing Regimen",
+              "description": "Intrapleural chemotherapy plus systemic chemotherapy:\n\nThoracoscopy to implant two intrapleural catheters followed by intrapleural chemotherapy with doxorubicin and cisplatin (weeks 1, 2, 4, 5, 7, and 8). Systemic chemotherapy treatments with cisplatin and pemetrexed during weeks 3, 6, and 9. Intrapleural radiotherapy with P-32 will be given 3 weeks after last dose of chemotherapy and 11 to 12 weeks after initial thoracoscopy.\n\nDoxorubicin: A medication used in cancer chemotherapy, derived by chemical semisynthesis from a bacterial species.\n\nCisplatin: Platinum-based antineoplastic\n\nPemetrexed: Folate Analog Metabolic Inhibitor\n\nRadiotherapy: Standard procedure given 3 weeks after last dose of chemotherapy"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "9"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "20 weeks",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Multimodal Lung Sparing Regimen",
+          "description": "Intrapleural chemotherapy plus systemic chemotherapy:\n\nThoracoscopy to implant two intrapleural catheters followed by intrapleural chemotherapy with doxorubicin and cisplatin (weeks 1, 2, 4, 5, 7, and 8). Systemic chemotherapy treatments with cisplatin and pemetrexed during weeks 3, 6, and 9. Intrapleural radiotherapy with P-32 will be given 3 weeks after last dose of chemotherapy and 11 to 12 weeks after initial thoracoscopy.\n\nDoxorubicin: A medication used in cancer chemotherapy, derived by chemical semisynthesis from a bacterial species.\n\nCisplatin: Platinum-based antineoplastic\n\nPemetrexed: Folate Analog Metabolic Inhibitor\n\nRadiotherapy: Standard procedure given 3 weeks after last dose of chemotherapy",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 9,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 9,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 9
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Study was terminated early due to the retirement of the study physician responsible for the P-32 radiotherapy, and the need for further funding."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Robert Taub, MD",
+        "organization": "Columbia University",
+        "email": "rntaubipod@gmail.com"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000086002",
+          "term": "Mesothelioma, Malignant"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D008654",
+          "term": "Mesothelioma"
+        },
+        {
+          "id": "D000236",
+          "term": "Adenoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D018301",
+          "term": "Neoplasms, Mesothelial"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D010997",
+          "term": "Pleural Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        },
+        {
+          "id": "C506643",
+          "term": "liposomal doxorubicin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D000068437",
+          "term": "Pemetrexed"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "C444654",
+          "term": "ING2 protein, human"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D006147",
+          "term": "Guanine"
+        },
+        {
+          "id": "D007042",
+          "term": "Hypoxanthines"
+        },
+        {
+          "id": "D011688",
+          "term": "Purinones"
+        },
+        {
+          "id": "D011687",
+          "term": "Purines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005971",
+          "term": "Glutamates"
+        },
+        {
+          "id": "D024342",
+          "term": "Amino Acids, Acidic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D000600",
+          "term": "Amino Acids, Dicarboxylic"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

@@ -1,0 +1,1038 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04258020",
+      "orgStudyIdInfo": {
+        "id": "1332767"
+      },
+      "organization": {
+        "fullName": "OhioHealth",
+        "class": "OTHER"
+      },
+      "briefTitle": "Postextubation Management in Patients at Risk for Extubation Failure",
+      "officialTitle": "Exploratory Trial to Improve Postextubation Management for Patients at Risk for Extubation Failure"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Significant impact of COVID pandemic on ability to conduct study",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-02-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-02-25",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-04-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-27",
+      "studyFirstSubmitQcDate": "2020-02-04",
+      "studyFirstPostDateStruct": {
+        "date": "2020-02-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-11-22",
+      "resultsFirstSubmitQcDate": "2022-01-04",
+      "resultsFirstPostDateStruct": {
+        "date": "2022-01-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-01-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-01-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "OhioHealth",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "At the time of weaning from mechanical ventilation, patients with heart and/or lung conditions will be given oxygen support with alternating bilevel positive airway pressure (BiPAP; oxygen via face mask) and heated high flow nasal cannula oxygen (HFNC; oxygen via nasal cannula) to see if this method reduces the likelihood of re-intubation.",
+      "detailedDescription": "It is clinically challenging to predict when patients can be successfully removed from mechanical ventilation (MV). Liberating high-risk patients such as the elderly and those with complex, chronic cardiac or pulmonary diseases from MV is particularly challenging.\n\nEvidence from randomized trials and meta-analyses suggests that the type of postextubation supportive care provided, such as oxygen delivery via nose or mouth, may affect the risk of reintubation. However, it is unclear which of many possible postextubation management protocols results in the best patient outcomes, particularly for this subset of high-risk patients.\n\nThe purpose of this study is therefore to assess a standardized combined protocol of postextubation oxygen delivery consisting of early, alternating BiPAP with HFNC over 24 hours following extubation. BiPAP and HFNC are both currently provided to patients as standard of care, based on clinician judgement; however, the timing and nature of the methods are variable."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ventilatory Failure"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Experimental: alternating BiPAP and HFNC",
+          "type": "EXPERIMENTAL",
+          "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation",
+          "interventionNames": [
+            "Device: BiPAP",
+            "Device: HFNC"
+          ]
+        },
+        {
+          "label": "Historical Control: standard of care",
+          "type": "NO_INTERVENTION",
+          "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "BiPAP",
+          "description": "Bilevel Positive Airway Pressure (BiPAP) oxygen administration",
+          "armGroupLabels": [
+            "Experimental: alternating BiPAP and HFNC"
+          ]
+        },
+        {
+          "type": "DEVICE",
+          "name": "HFNC",
+          "description": "Heated High Flow Nasal Cannula oxygen administration",
+          "armGroupLabels": [
+            "Experimental: alternating BiPAP and HFNC"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Re-intubation Within 72 Hours",
+          "description": "The number of patients who require re-intubation",
+          "timeFrame": "72 hours following extubation"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Re-intubation Within 1 Week",
+          "description": "The number of patients who require re-intubation",
+          "timeFrame": "1 week following extubation"
+        },
+        {
+          "measure": "Length of Stay",
+          "description": "Hospital length of stay",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days"
+        },
+        {
+          "measure": "Ventilator Time",
+          "description": "The total duration of time patients spend on a ventilator",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days"
+        },
+        {
+          "measure": "Mortality",
+          "description": "The proportion of patients who expire during the hospital stay",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days"
+        },
+        {
+          "measure": "Adverse Event Rate",
+          "description": "The proportion of patients experiencing an adverse event",
+          "timeFrame": "Through 1 week following extubation"
+        },
+        {
+          "measure": "30-day Readmission",
+          "description": "The proportion of patients who require re-admission within 30 days of discharge",
+          "timeFrame": "30 days following discharge"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented high-risk factors of interest \\[congestive heart failure (CHF), chronic obstructive pulmonary disease (COPD), and/or positive fluid balance\\]\n* The modified rapid shallow breathing index on day of extubation must be between 58-105 breaths per minute per liter (breaths/min/L)\n* Patient must successfully complete spontaneous breathing trial and be determined eligible for extubation\n* Only primary extubations will be included\n\nExclusion Criteria:\n\n* Undergoing terminal extubation or placed on comfort care\n* Home ventilator use\n* Any contraindication that would preclude the postextubation protocol (e.g., facial trauma, tracheotomy, or any other reason that would preclude use of BiPAP or HFNC)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Kiran Devulapally, MD",
+          "affiliation": "OhioHealth",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "OhioHealth Grant Medical Center",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Two participants in the experimental group withdrew from the study prior to intervention. One participant in the experimental group withdrew consent at time of regained capacity. Because the study was terminated (halted prematurely) no data were collected for the historical control group.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Experimental: Alternating BiPAP and HFNC",
+          "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+        },
+        {
+          "id": "FG001",
+          "title": "Historical Control: Standard of Care",
+          "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Because the prospective group was terminated, no data collection for the historical control was collected.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Experimental: Alternating BiPAP and HFNC",
+          "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+        },
+        {
+          "id": "BG001",
+          "title": "Historical Control: Standard of Care",
+          "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "3"
+            },
+            {
+              "groupId": "BG001",
+              "value": "0"
+            },
+            {
+              "groupId": "BG002",
+              "value": "3"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Re-intubation Within 72 Hours",
+          "description": "The number of patients who require re-intubation",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "72 hours following extubation",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Re-intubation Within 1 Week",
+          "description": "The number of patients who require re-intubation",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "1 week following extubation",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Length of Stay",
+          "description": "Hospital length of stay",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10.9",
+                      "spread": "1.91"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Ventilator Time",
+          "description": "The total duration of time patients spend on a ventilator",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.5",
+                      "spread": "1.33"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mortality",
+          "description": "The proportion of patients who expire during the hospital stay",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Through hospital discharge, an average of 10.9 ± 1.91 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Adverse Event Rate",
+          "description": "The proportion of patients experiencing an adverse event",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Through 1 week following extubation",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "30-day Readmission",
+          "description": "The proportion of patients who require re-admission within 30 days of discharge",
+          "populationDescription": "Because the study was terminated (halted prematurely), no historical control data were collected",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "30 days following discharge",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Experimental: Alternating BiPAP and HFNC",
+              "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration"
+            },
+            {
+              "id": "OG001",
+              "title": "Historical Control: Standard of Care",
+              "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Through hospital discharge, and average of 10.9 days.",
+      "description": "All patients were assessed for adverse events through hospital discharge",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Experimental: Alternating BiPAP and HFNC",
+          "description": "Patients will be placed on alternating BiPAP and HFNC for 24 hours following extubation\n\nBiPAP: Bilevel Positive Airway Pressure (BiPAP) oxygen administration\n\nHFNC: Heated High Flow Nasal Cannula oxygen administration",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 3,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 1,
+          "otherNumAtRisk": 3
+        },
+        {
+          "id": "EG001",
+          "title": "Historical Control: Standard of Care",
+          "description": "A historical control cohort will be composed of patients treated according to their physician's standard of care following removal from mechanical ventilation.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 0
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Dr. Kiran Devulapally",
+        "organization": "OhioHealth",
+        "email": "kiran.devulapally@ohiohealth.com",
+        "phone": "614-566-9143"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2020-09-23",
+          "uploadDate": "2021-11-22T14:44",
+          "filename": "Prot_SAP_001.pdf",
+          "size": 475314
+        },
+        {
+          "typeAbbrev": "ICF",
+          "hasProtocol": false,
+          "hasSap": false,
+          "hasIcf": true,
+          "label": "Informed Consent Form",
+          "date": "2020-09-23",
+          "uploadDate": "2022-01-04T11:21",
+          "filename": "ICF_002.pdf",
+          "size": 336318
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2021-12-21",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007040",
+          "term": "Hypoventilation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012131",
+          "term": "Respiratory Insufficiency"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

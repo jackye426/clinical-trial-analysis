@@ -1,0 +1,944 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02197221",
+      "orgStudyIdInfo": {
+        "id": "13 7045 01"
+      },
+      "organization": {
+        "fullName": "University Hospital, Toulouse",
+        "class": "OTHER"
+      },
+      "briefTitle": "Bortezomib-Melphalan Conditioning Regimen vs Melphalan for Frontline Transplant Eligible Patients With Multiple Myeloma",
+      "officialTitle": "IFM 2014-02 Study: A Randomized Phase III Study of Bortezomib-Melphalan 200 Conditioning Regimen Versus Melphalan 200 for Frontline Transplant Eligible Patients With Multiple Myeloma",
+      "acronym": "IFM2014-02"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2018-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2018-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2014-07-18",
+      "studyFirstSubmitQcDate": "2014-07-21",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-22",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2022-05-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Toulouse",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Ministry of Health, France",
+          "class": "OTHER_GOV"
+        },
+        {
+          "name": "Janssen, LP",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase III multicenter randomized, open-label study comparing the efficacy of a combined high dose chemotherapy using melphalan and bortezomib versus melphalan alone followed by stem cell transplant in frontline multiple myeloma patients, non-progressive after induction therapy."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Bortezomib-Melphalan",
+          "type": "EXPERIMENTAL",
+          "description": "Bortezomib will be administered on days: -6, -3 +1, +4. Melphalan will be administered on day -2. The PBSC will be injected on day 0.",
+          "interventionNames": [
+            "Drug: Bortezomib-Melphalan"
+          ]
+        },
+        {
+          "label": "Melphalan",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Melphalan will be administered on day -2. The PBSC will be injected on day 0.",
+          "interventionNames": [
+            "Drug: Melphalan"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bortezomib-Melphalan",
+          "description": "Bortezomib will be administered on days: -6, -3, +1, +4. Melphalan will be administered on day -2. The PBSC will be injected on day 0.",
+          "armGroupLabels": [
+            "Bortezomib-Melphalan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Melphalan",
+          "description": "Melphalan will be administered on day -2. The PBSC will be injected on day 0.",
+          "armGroupLabels": [
+            "Melphalan"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete Response rates (according to IMWG 2011 criteria)",
+          "timeFrame": "60 days post Autologous Stem Cells Transplantation"
+        },
+        {
+          "measure": "overall survival",
+          "timeFrame": "60 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Response rates (according to IMWG 2011 criteria)",
+          "description": "Compare response rate after ASCT and after the completion of consolidation therapy",
+          "timeFrame": "post ASCT and consolidation therapy"
+        },
+        {
+          "measure": "Serious adverse event",
+          "timeFrame": "End of study"
+        },
+        {
+          "measure": "progression-free survival between the two arms",
+          "timeFrame": "60 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Must have results from their initial diagnosis available at the time of screening to confirm all the following :\n\n  1. Diagnosis of multiple myeloma according to the diagnostic\n  2. Symptomatic de novo Multiple Myeloma\n* Be eligible for high-dose therapy with autologous stem cell transplantation\n* Autologous cell graft with a total number of CD 34 cells \\> or = 5 X 106/kg before freezing\n\nExclusion Criteria:\n\n* Progressive disease\n* Females participants pregnant or breast-feeding\n* A known infection by the human immunodeficiency virus\n* An active viral hepatitis B or C\n* Unstable angina or myocardial infarction within 4 months prior to inclusion, heart failure NYHA class III or IV angina, uncontrolled, history of severe coronary artery disease, an uncontrolled serious ventricular arrhythmia, a sick sinus syndrome, or electrocardiographic evidence of acute ischemia or conduction disturbances grade 3 unless the patient has a pacemaker\n* Uncontrolled hypertension or uncontrolled diabetes within 14 days before enrollment\n* A history of another malignancy. If cancer was diagnosed more than 10 years and considered as cured, an authorization may be requested on a case-by-case basis after discussion with the principal investigator\n* A significant neuropathy of grade 3-4 or grade 2 with pain in the 14 days prior to enrollment",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "65 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Michel ATTAL, MD, PhD",
+          "affiliation": "University Hospital, Toulouse",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "Murielle ROUSSEL, MD",
+          "affiliation": "University Hospital, Toulouse",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "ROYER, MD",
+          "affiliation": "CHU AMIENS",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "DIB, MD",
+          "affiliation": "University Hospital, Angers",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "CHAOUI, MD",
+          "affiliation": "CH ARGENTEUIL",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "ARAUJO, MD",
+          "affiliation": "CH BAYONNE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "FONTAN, MD",
+          "affiliation": "CH BESANCON",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "BRECHIGNAC, MD",
+          "affiliation": "HOPITAL AVICENNE BOBIGNY",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "MARIT, Pr",
+          "affiliation": "University Hospital, Bordeaux",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "EVEILLARD, MD",
+          "affiliation": "CHU BREST",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "MACRO, MD",
+          "affiliation": "CHU CAEN",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "MALFUSON, MD",
+          "affiliation": "CLAMART PERCY-Hôpital Instruction des Armées",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "CHALETEIX, MD",
+          "affiliation": "University Hospital, Clermont-Ferrand",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "HUMBRECHT-KRAUT, MD",
+          "affiliation": "Hopitaux Civils de Colmar",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "BELHADJ, MD",
+          "affiliation": "CHU Henri Mondor de Creteil",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "CAILLOT, MD",
+          "affiliation": "CHU DIJON",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "WETTERWALD, MD",
+          "affiliation": "CH DUNKERQUE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "PEGOURIE, MD",
+          "affiliation": "University Hospital, Grenoble",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "AGAPE, MD",
+          "affiliation": "CH LA REUNION-ST DENIS",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "ZUNIC, MD",
+          "affiliation": "CH LA REUNION SAINT PIERRE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "LELEU, MD",
+          "affiliation": "CHU LILLE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "JACCARD, MD",
+          "affiliation": "CHU LIMOGES",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "KARLIN, MD",
+          "affiliation": "Hospices Civils de Lyon",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "NICOLAS, MD",
+          "affiliation": "Centre Léon Bérard de LYON",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "STOPPA, MD",
+          "affiliation": "Institut Paoli Calmettes, Marseille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "DORVAUX, MD",
+          "affiliation": "CH METZ",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "EISENMANN, MD",
+          "affiliation": "CH Mulhouse",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "HULIN, MD",
+          "affiliation": "CHU NANCY",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "MOREAU, Pr",
+          "affiliation": "Nantes University Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "LEGROS, MD",
+          "affiliation": "CHU NICE",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "BENBRAHIM, MD",
+          "affiliation": "CH ORLEANS",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "BOUSCARY, MD",
+          "affiliation": "Hôpital Cochin Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "KUHNOWSKI, MD",
+          "affiliation": "Institut Curie Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "MOREL, MD",
+          "affiliation": "Hôpital la Pitié Salpêtrière Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "GARDERET, MD",
+          "affiliation": "Hôpital Saint Antoine Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "ARNULF, MD",
+          "affiliation": "Hôpital Saint Louis Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "LACOTTE, MD",
+          "affiliation": "CHU Poitiers",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "DELMER, Pr",
+          "affiliation": "CHU REIMS",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "ESCOFFRE, MD",
+          "affiliation": "CHU Rennes",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "LENAIN, MD",
+          "affiliation": "Centre Henri Becquerel de Rouen",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "GLAISNER, MD",
+          "affiliation": "Hôpital René Huguenin - St Cloud",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "AUGEL MEUNIER, MD",
+          "affiliation": "CHU ST PRIEST EN JAREZ",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "BENBOUBKER, MD",
+          "affiliation": "CHU Tours",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        },
+        {
+          "name": "RIGAUDEAU, MD",
+          "affiliation": "CH Versailles",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinique Universitaire Saint Luc",
+          "city": "Brussels",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Grand Hôpital de Charleroi - Site Notre-Dame",
+          "city": "Charleroi",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.41136,
+            "lon": 4.44448
+          }
+        },
+        {
+          "facility": "Chu Liege",
+          "city": "Liège",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "CHU Dinant-Godinne UCL Namur",
+          "city": "Yvoir",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.3279,
+            "lon": 4.88059
+          }
+        },
+        {
+          "facility": "Hôpital Felix Guyon",
+          "city": "Saint-Denis",
+          "state": "ILE de LA Reunion",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.93564,
+            "lon": 2.35387
+          }
+        },
+        {
+          "facility": "CH sud Réunion",
+          "city": "Saint-Pierre",
+          "state": "ILE de LA Reunion",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29282,
+            "lon": 5.40682
+          }
+        },
+        {
+          "facility": "CHU Amiens",
+          "city": "Amiens",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          }
+        },
+        {
+          "facility": "Chu Angers",
+          "city": "Angers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "CH Argenteuil Victor Dupouy",
+          "city": "Argenteuil",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.94788,
+            "lon": 2.24744
+          }
+        },
+        {
+          "facility": "CH Bayonne",
+          "city": "Bayonne",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.49316,
+            "lon": -1.473
+          }
+        },
+        {
+          "facility": "Hôpital Jean Minjoz",
+          "city": "Besançon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          }
+        },
+        {
+          "facility": "Hôpital Avicenne",
+          "city": "Bobigny",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.90982,
+            "lon": 2.45012
+          }
+        },
+        {
+          "facility": "Hôpital du Haut Lévêque",
+          "city": "Bordeaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CHU DE BREST Hôpital A.Morvan",
+          "city": "Brest",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "CHU CAEN",
+          "city": "Caen",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "Hôpital d'instruction des armées Percy",
+          "city": "Clamart",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80299,
+            "lon": 2.26692
+          }
+        },
+        {
+          "facility": "CHU d'Estaing",
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "Hôpitaux civils de Colmar",
+          "city": "Colmar",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.08078,
+            "lon": 7.35584
+          }
+        },
+        {
+          "facility": "CHU Henri Mondor",
+          "city": "Créteil",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        },
+        {
+          "facility": "CHRU Dijon - Hôpital des Enfants",
+          "city": "Dijon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          }
+        },
+        {
+          "facility": "Centre Hospitalier Général",
+          "city": "Dunkirk",
+          "country": "France",
+          "geoPoint": {
+            "lat": 51.0344,
+            "lon": 2.37681
+          }
+        },
+        {
+          "facility": "CHU Grenoble",
+          "city": "Grenoble",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "CHRU LILLE- Hôpital Claude Huriez",
+          "city": "Lille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Chu Limoges",
+          "city": "Limoges",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          }
+        },
+        {
+          "facility": "Centre Hospitalier Lyon sud",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Institut Paoli Calmettes",
+          "city": "Marseille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "Hôpital de Mercy - CHR Metz Thionville",
+          "city": "Metz",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.11911,
+            "lon": 6.17269
+          }
+        },
+        {
+          "facility": "Centre Hospitalier de Mulhouse",
+          "city": "Mulhouse",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          }
+        },
+        {
+          "facility": "Chu Nancy",
+          "city": "Nancy",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.68439,
+            "lon": 6.18496
+          }
+        },
+        {
+          "facility": "Hôtel Dieu",
+          "city": "Nantes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Hôpital Archet",
+          "city": "Nice",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "CH d'Orléans",
+          "city": "Orléans",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.90248,
+            "lon": 1.90407
+          }
+        },
+        {
+          "facility": "Hôpital Cochin",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Hôpital de la Pitié Salpêtrière",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Hôpital Saint-Louis",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Hôpital St-Antoine",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "CHU - Hôpital Jean Bernard",
+          "city": "Poitiers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.58261,
+            "lon": 0.34348
+          }
+        },
+        {
+          "facility": "CHU de Reims- Hôpital R.Debré",
+          "city": "Reims",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "Hôpital de Pontchaillou",
+          "city": "Rennes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "Centre Henri Becquerel",
+          "city": "Rouen",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "Hôpital René Huguenin",
+          "city": "Saint-Cloud",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.84598,
+            "lon": 2.20289
+          }
+        },
+        {
+          "facility": "Institut de Cancérologie de la Loire Lucien Neuwirth",
+          "city": "Saint-Priest-en-Jarez",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.4739,
+            "lon": 4.37678
+          }
+        },
+        {
+          "facility": "CHU de Toulouse",
+          "city": "Toulouse",
+          "zip": "31000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Chu Tours",
+          "city": "Tours",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "facility": "Centre Hospitalier de Versailles-Hôpital André Mignot",
+          "city": "Versailles",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80359,
+            "lon": 2.13424
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "35511184",
+          "type": "RESULT",
+          "citation": "Roussel M, Lauwers-Cances V, Macro M, Leleu X, Royer B, Hulin C, Karlin L, Perrot A, Touzeau C, Chretien ML, Rigaudeau S, Dib M, Nicolas-Virelizier E, Escoffre-Barbe M, Belhadj K, Mariette C, Stoppa AM, Araujo C, Doyen C, Fontan J, Kolb B, Garderet L, Brechignac S, Malfuson JV, Jaccard A, Lenain P, Borel C, Hebraud B, Benbrahim O, Dorvaux V, Manier S, Augeul-Meunier K, Vekemans MC, Randriamalala E, Chaoui D, Caers J, Chaleteix C, Benboubker L, Vincent L, Glaisner S, Zunic P, Slama B, Eveillard JR, Humbrecht-Kraut C, Morel V, Mineur P, Eisenmann JC, Demarquette H, Richez V, Vignon M, Caillot D, Facon T, Moreau P, Colin AL, Olivier P, Wuilleme S, Avet-Loiseau H, Corre J, Attal M. Bortezomib and high-dose melphalan conditioning regimen in frontline multiple myeloma: an IFM randomized phase 3 study. Blood. 2022 May 5;139(18):2747-2757. doi: 10.1182/blood.2021014635."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008558",
+          "term": "Melphalan"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D010649",
+          "term": "Phenylalanine"
+        },
+        {
+          "id": "D024322",
+          "term": "Amino Acids, Aromatic"
+        },
+        {
+          "id": "D000598",
+          "term": "Amino Acids, Cyclic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

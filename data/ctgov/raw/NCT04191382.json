@@ -1,0 +1,2600 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04191382",
+      "orgStudyIdInfo": {
+        "id": "ACT16106"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2019-002015-26",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "id": "U1111-1228-9473",
+          "type": "OTHER",
+          "domain": "UTN"
+        }
+      ],
+      "organization": {
+        "fullName": "Sanofi",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase 2 Window Study of SAR439859 (Amcenestrant) Versus Letrozole in Post-menopausal Patients With ER+, HER2- Pre-operative Post-menopausal Primary Breast Cancer",
+      "officialTitle": "Phase 2 Window Study of Two Dose Levels of Amcenestrant [SAR439859] (SERD) Versus Letrozole in Newly Diagnosed Pre-operative Post-menopausal Patients With ER Positive, HER2 Negative Primary Breast Cancer",
+      "acronym": "AMEERA-4"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "early discontinuation based on strategic sponsor decision not driven by any safety concerns",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-02-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-04-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-05-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-12-05",
+      "studyFirstSubmitQcDate": "2019-12-05",
+      "studyFirstPostDateStruct": {
+        "date": "2019-12-09",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2022-05-27",
+      "resultsFirstSubmitQcDate": "2022-06-27",
+      "resultsFirstPostDateStruct": {
+        "date": "2022-06-29",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2022-02-28",
+      "dispFirstSubmitQcDate": "2022-06-27",
+      "dispFirstPostDateStruct": {
+        "date": "2022-06-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Sanofi",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Primary Objective:\n\nTo determine whether amcenestrant given at 2 different doses improved the antiproliferative activity when compared to letrozole.\n\nSecondary Objectives:\n\n* To assess the proportion of participants with a relative decrease from Baseline in percentage of positive tumor cells tested by immunohistochemistry greater than or equal to (\\>=) 50 percent (%) (Ki67 \\>=50%) in the three treatment arms.\n* To assess estrogen receptor (ER) degradation in biopsies in participants in the three treatment arms.\n* To assess safety in the three treatment arms.",
+      "detailedDescription": "Duration of the study, per participant, would include screening period of up to 14 days before randomization, treatment period of 14 days and post-treatment safety follow-up period of 30±7 days after last investigational medicinal product (IMP) intake."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 105,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Amcenestrant 400 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received 4 capsules of 100 milligrams (mg) of amcenestrant once daily (QD) from Day 1 to Day 14.",
+          "interventionNames": [
+            "Drug: Amcenestrant (SAR439859)"
+          ]
+        },
+        {
+          "label": "Amcenestrant 200 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14.",
+          "interventionNames": [
+            "Drug: Amcenestrant (SAR439859)"
+          ]
+        },
+        {
+          "label": "Letrozole 2.5 mg",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14.",
+          "interventionNames": [
+            "Drug: Letrozole"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Amcenestrant (SAR439859)",
+          "description": "Pharmaceutical form: Capsules, Route of administration: Oral",
+          "armGroupLabels": [
+            "Amcenestrant 200 mg",
+            "Amcenestrant 400 mg"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Letrozole",
+          "description": "Pharmaceutical form: Tablets, Route of administration: Oral",
+          "armGroupLabels": [
+            "Letrozole 2.5 mg"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percent Change From Baseline in Ki67 Level at Day 15",
+          "description": "Tumor tissue collected through a core-cut biopsy at Baseline and Day 15 was used to determine Ki67 expression. Ki67 expression was defined as the percentage of positive tumor cells assessed by central reading. Ki67 percent change from Baseline for a given participant was defined as 100\\*(Ki67pre - Ki67post) / Ki67pre, where Ki67pre and Ki67post were pre-treatment and post-treatment Ki67 value of the participant. Adjusted geometric least square (LS) means and 95 percentage (%) confidence interval (CI) for the percent change were obtained from analysis of covariance (ANCOVA) model of the log proportional change i.e., log (Ki67post/ki67pre) with treatment and log-Ki67pre as fixed effect and converted by antilog transformation.",
+          "timeFrame": "Baseline, Day 15"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage of Participants With Percent Change From Baseline in Ki67 Greater Than or Equal to (>=) 50 Percent at Day 15",
+          "description": "Tumor tissue collected through a core-cut biopsy at Baseline and Day 15 was used to determine Ki67 expression. Ki67 expression was defined as the percentage of positive tumor cells assessed by central reading. Ki67 percent change from Baseline for a given participant was defined as 100\\*(Ki67pre - Ki67post) / Ki67pre, where Ki67pre and Ki67post were pre-treatment and post-treatment Ki67 value of the participant.",
+          "timeFrame": "Baseline, Day 15"
+        },
+        {
+          "measure": "Change From Baseline in Estrogen Receptor (ER) Expression as Measured by H-Score at Day 15",
+          "description": "Change from Baseline in ER expression was measured by H-Score. The H-score was calculated as the sum of the percent of cells staining positive (0 to 100) multiplied staining intensity level from 0 to 3 (0=none, 1=low, 2=moderate, 3=high). Total ER expression H-score ranged from 0 to 300, where higher score indicated stronger ER expression. Change from Baseline in H-Score equals H-scorepost minus H-scorepre; where H-scorepost and H-scorepre denoted post-treatment and pre-treatment H-scores, respectively. LS-means and 95% CI were obtained from an ANCOVA model for change from baseline with treatment and baseline as fixed effect.",
+          "timeFrame": "Baseline, Day 15"
+        },
+        {
+          "measure": "Number of Participants With Abnormalities: Hematological Parameters",
+          "description": "Hematology parameters covered by National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) and included: Hemoglobin, Lymphocyte, Neutrophils, Leukocytes (white blood cells), Anemia, Platelets, Eosinophils, and international normalized ratio (INR). An NCI-CTCAE Grades 1 to 5 were described as: Grade 1-Mild; asymptomatic/mild symptoms; Grade 2-Moderate; minimal, local or noninvasive intervention indicated; limiting age appropriate instrumental daily activities. Grade 3-Severe/medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; Grade 4-Life-threatening consequences; Grade 5-Death. Data for 'All Grades' were reported in this outcome measure.",
+          "timeFrame": "From first dose of study drug up to Day 14"
+        },
+        {
+          "measure": "Number of Participants With Abnormalities: Clinical Chemistry",
+          "description": "Clinical chemistry laboratory parameters covered by NCI-CTCAE and included: Glucose, Potassium, Sodium, Creatinine. An NCI-CTCAE Grades 1 to 5 were described as: Grade 1-Mild; asymptomatic or mild symptoms; Grade 2- Moderate; minimal, local or noninvasive intervention indicated; limiting age appropriate instrumental daily activities; Grade 3-Severe or medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; Grade 4-Life-threatening consequences; Grade 5-Death. Data for 'All Grades' were reported in this outcome measure.",
+          "timeFrame": "From first dose of study drug up to Day 14"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria :\n\n* Histological or cytological proven diagnosis of invasive breast adenocarcinoma.\n* Localized breast cancer eligible for upfront breast conservative surgery or upfront mastectomy: Stage I, Stage II or operable Stage III (excluded T4) as defined in American Joint Committee on Cancer (AJCC) Cancer Staging Manual 8th edition 2017.\n* Postmenopausal women as defined by one of the following:\n* Spontaneous cessation of menses greater than (\\>) 12 months.\n* or who had received hormonal replacement therapy but had discontinued the treatment and had follicle stimulating hormone (FSH) level in the postmenopausal range.\n* or with status post bilateral surgical oophorectomy.\n* or post bilateral ovarian ablation through pelvic radiotherapy.\n* Breast tumor size of at least 10 millimeters (mm) in greatest dimension measured by ultrasound.\n* Primary tumor had to be positive for Estrogen Receptors (ER+) and negative for HER2 (HER2-) receptor by immunohistochemistry.\n* Ki67 level of at least 15% at diagnosis from immunohistochemistry of the tumor.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1.\n\nExclusion criteria:\n\n* Medical history or ongoing gastrointestinal disorders potentially affecting the absorption of SAR439859 or letrozole.\n* Participants unable to swallow normally and to take capsules or tablets.\n* Participants with known active hepatitis A, B, C infection; or hepatic cirrhosis.\n* Participant with any other cancer; adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer or any other cancer from which the participant had been disease free for \\>3 years were allowed.\n* Evidence of metastatic spread by standard assessment according to local practice.\n* Treatment with strong Cytochrome P450 3A (CYP3A) inducers or drugs that had the potential to inhibit uridine diphosphate glucuronosyltransferase (UGT) within 2 weeks before first study treatment administration or 5 elimination half-lives whichever was longest.\n* Treatment with drugs that were sensitive substrates of P-glycoprotein (P-gp) or of breast cancer resistance protein (BCRP) within 2 weeks before first study treatment administration or 5 elimination half-lives whichever was longer.\n* Use of any investigational agent within 4 weeks prior to randomization.\n* Recent use of hormone replacement therapy (last dose less than or equal to \\[\\<=\\] 30 days prior to randomization).\n* Prior anti-cancer treatment was not allowed unless it was then completed at least 1 year prior to inclusion into this trial.\n* Previous systemic or local treatment for the new primary breast cancer currently under investigation (including surgery, radiotherapy, cytotoxic and endocrine treatments).\n* Inadequate hematological or renal function.\n* Prothrombin time/international normalized ratio (INR) \\>1.5 \\* upper limit of normal (ULN) or outside therapeutic range if received anticoagulation that would have had affected the prothrombin time/INR.\n* Any of the following abnormal liver function test results: Aspartate aminotransferase \\>1.5 \\* ULN; Alanine aminotransferase \\>1.5 \\* ULN; Total bilirubin \\>1.5 \\* ULN.\n* Participants were employees of the clinical study site or other individuals directly involved in the conduct of the study, or immediate family members of such individuals.\n* Sensitivity to any of the study interventions, or components thereof, or drug or other allergy that, in the opinion of the Investigator, contraindicates participation in the study.\n\nThe above information was not intended to contain all considerations relevant to a participant's potential participation in a clinical trial.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Clinical Sciences & Operations",
+          "affiliation": "Sanofi",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Investigational Site Number 8400014",
+          "city": "Tucson",
+          "state": "Arizona",
+          "zip": "85724",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400010",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90095",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400018",
+          "city": "Fort Wayne",
+          "state": "Indiana",
+          "zip": "46804",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.1306,
+            "lon": -85.12886
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400005",
+          "city": "Lincoln",
+          "state": "Nebraska",
+          "zip": "68506",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.8,
+            "lon": -96.66696
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400016",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400012",
+          "city": "Tacoma",
+          "state": "Washington",
+          "zip": "98405",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          }
+        },
+        {
+          "facility": "Investigational Site Number 0560001",
+          "city": "Leuven",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Investigational Site Number 0560002",
+          "city": "Namur",
+          "zip": "5000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.4669,
+            "lon": 4.86746
+          }
+        },
+        {
+          "facility": "Investigational Site Number 2500001",
+          "city": "Nantes",
+          "zip": "44093",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Investigational Site Number 2500004",
+          "city": "Paris",
+          "zip": "75010",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Investigational Site Number 2500002",
+          "city": "Saint-Cloud",
+          "zip": "92210",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.84598,
+            "lon": 2.20289
+          }
+        },
+        {
+          "facility": "Investigational Site Number 2500003",
+          "city": "Toulouse",
+          "zip": "31059",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3800004",
+          "city": "Meldola",
+          "zip": "47014",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.12775,
+            "lon": 12.0626
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3800002",
+          "city": "Milan",
+          "zip": "20132",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3800001",
+          "city": "Milan",
+          "zip": "20141",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3920002",
+          "city": "Osaka",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3920003",
+          "city": "Sapporo",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 43.06667,
+            "lon": 141.35
+          }
+        },
+        {
+          "facility": "Investigational Site Number 3920001",
+          "city": "Yokohama",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.43333,
+            "lon": 139.65
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8400007",
+          "city": "Hato Rey",
+          "zip": "00917",
+          "country": "Puerto Rico"
+        },
+        {
+          "facility": "Investigational Site Number 6430006",
+          "city": "Moscow",
+          "zip": "117186",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "facility": "Investigational Site Number 6430004",
+          "city": "Moscow",
+          "zip": "119991",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "facility": "Investigational Site Number 6430003",
+          "city": "Saint Petersburg",
+          "zip": "194156",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Investigational Site Number 6430007",
+          "city": "Saint Petersburg",
+          "zip": "195271",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Investigational Site Number 6430002",
+          "city": "Saint Petersburg",
+          "zip": "197758",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Investigational Site Number 7240005",
+          "city": "Barcelona",
+          "zip": "08003",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Investigational Site Number 7240003",
+          "city": "Córdoba",
+          "zip": "14004",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          }
+        },
+        {
+          "facility": "Investigational Site Number 7240001",
+          "city": "Madrid",
+          "zip": "28041",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Investigational Site Number 7240002",
+          "city": "Valencia",
+          "zip": "46010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8040004",
+          "city": "Kharkiv",
+          "zip": "61166",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 49.98177,
+            "lon": 36.25475
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8040001",
+          "city": "Uzhhorod",
+          "zip": "88000",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 48.6242,
+            "lon": 22.2947
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8040002",
+          "city": "Vinnytsia",
+          "zip": "21029",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 49.2322,
+            "lon": 28.46871
+          }
+        },
+        {
+          "facility": "Investigational Site Number 8040005",
+          "city": "Zaporizhzhya",
+          "zip": "69040",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 47.85167,
+            "lon": 35.11714
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "37950338",
+          "type": "DERIVED",
+          "citation": "Campone M, Bidard FC, Neven P, Wang L, Ling B, Dong Y, Paux G, Herold C, De Giorgi U. AMEERA-4: a randomized, preoperative window-of-opportunity study of amcenestrant versus letrozole in early breast cancer. Breast Cancer Res. 2023 Nov 10;25(1):141. doi: 10.1186/s13058-023-01740-2."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "ACT16106 Plain Language Results Summary",
+          "url": "https://www.trialsummaries.com/Study/StudyDetails?id=25188&tenant=MT_SNY_9011"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Qualified researchers may request access to patient level data and related study documents including the clinical study report, study protocol with any amendments, blank case report form, statistical analysis plan, and dataset specifications. Patient level data will be anonymized and study documents will be redacted to protect the privacy of trial participants. Further details on Sanofi's data sharing criteria, eligible studies, and process for requesting access can be found at: https://vivli.org"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "A total of 105 participants with early breast cancer were randomized in 1:1:1 ratio to receive treatment with amcenestrant 400 milligrams (mg), amcenestrant 200 mg, or letrozole 2.5 mg.",
+      "recruitmentDetails": "The study was conducted at 32 active sites in 8 countries. A total of 135 participants were screened from 04-February-2020 to 21-April-2021, of which 30 participants were screen failures mainly due to selection criteria not met.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Amcenestrant 400 mg",
+          "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+        },
+        {
+          "id": "FG001",
+          "title": "Amcenestrant 200 mg",
+          "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+        },
+        {
+          "id": "FG002",
+          "title": "Letrozole 2.5 mg",
+          "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "comment": "Randomized",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "34"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "35"
+                }
+              ]
+            },
+            {
+              "type": "Treated",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "33"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "35"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "33"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "36"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "35"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Analysis was performed on intent-to-treat (ITT) population that included all enrolled participants for whom there was a confirmation of successful allocation of a randomization number by interactive response technology (IRT) and were analyzed according to the treatment arm assigned at randomization.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Amcenestrant 400 mg",
+          "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+        },
+        {
+          "id": "BG001",
+          "title": "Amcenestrant 200 mg",
+          "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+        },
+        {
+          "id": "BG002",
+          "title": "Letrozole 2.5 mg",
+          "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+        },
+        {
+          "id": "BG003",
+          "title": "Total Title"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "34"
+            },
+            {
+              "groupId": "BG001",
+              "value": "36"
+            },
+            {
+              "groupId": "BG002",
+              "value": "35"
+            },
+            {
+              "groupId": "BG003",
+              "value": "105"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "105"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "62.4",
+                      "spread": "8.6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63.4",
+                      "spread": "8.4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "63.7",
+                      "spread": "8.5"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "63.2",
+                      "spread": "8.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "105"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "105"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "105"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "10"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "25"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "72"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ki67 expression at Baseline",
+          "description": "Tumor tissue collected through a core-cut biopsy at Baseline was used to determine Ki67 expression. Ki67 expression was defined as the percentage of positive tumor cells assessed by central reading.",
+          "populationDescription": "Here, 'Number analyzed' signifies participants with available data at Baseline for the specified Baseline measure.",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "percentage of positive tumor cells",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "36"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "100"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "33.8",
+                      "spread": "16.3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "31.2",
+                      "spread": "14.3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "32.6",
+                      "spread": "18.5"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "32.5",
+                      "spread": "16.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Percent Change From Baseline in Ki67 Level at Day 15",
+          "description": "Tumor tissue collected through a core-cut biopsy at Baseline and Day 15 was used to determine Ki67 expression. Ki67 expression was defined as the percentage of positive tumor cells assessed by central reading. Ki67 percent change from Baseline for a given participant was defined as 100\\*(Ki67pre - Ki67post) / Ki67pre, where Ki67pre and Ki67post were pre-treatment and post-treatment Ki67 value of the participant. Adjusted geometric least square (LS) means and 95 percentage (%) confidence interval (CI) for the percent change were obtained from analysis of covariance (ANCOVA) model of the log proportional change i.e., log (Ki67post/ki67pre) with treatment and log-Ki67pre as fixed effect and converted by antilog transformation.",
+          "populationDescription": "Analysis was performed on modified intent-to-treat (mITT) population that included all enrolled participants for whom there was a confirmation of successful allocation of a randomization number by IRT, who had taken at least one study drug, and who had both Baseline and post treatment available biopsies with Ki67 values.",
+          "reportingStatus": "POSTED",
+          "paramType": "GEOMETRIC_LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percent change",
+          "timeFrame": "Baseline, Day 15",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Amcenestrant 400 mg",
+              "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+            },
+            {
+              "id": "OG001",
+              "title": "Amcenestrant 200 mg",
+              "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+            },
+            {
+              "id": "OG002",
+              "title": "Letrozole 2.5 mg",
+              "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "31"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "35"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "29"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "75.9",
+                      "lowerLimit": "67.9",
+                      "upperLimit": "81.9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "68.2",
+                      "lowerLimit": "58.4",
+                      "upperLimit": "75.7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "77.7",
+                      "lowerLimit": "70.0",
+                      "upperLimit": "83.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG002"
+              ],
+              "groupDescription": "Geometric LS-means ratio of proportional change was the ratio of geometric LS-means of the proportional change between groups (Amcenestrant 400 mg versus Letrozole 2.5 mg).",
+              "nonInferiorityType": "OTHER",
+              "nonInferiorityComment": "Other descriptive analysis",
+              "paramType": "Ratio of Geometric Means",
+              "paramValue": "1.08",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.72",
+              "ciUpperLimit": "1.63"
+            },
+            {
+              "groupIds": [
+                "OG001",
+                "OG002"
+              ],
+              "groupDescription": "Geometric LS-means ratio of proportional change was the ratio of geometric LS-means of the proportional change between groups (Amcenestrant 200 mg versus Letrozole 2.5 mg).",
+              "nonInferiorityType": "OTHER",
+              "nonInferiorityComment": "Other descriptive analysis",
+              "paramType": "Ratio of Geometric Means",
+              "paramValue": "1.42",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.95",
+              "ciUpperLimit": "2.12"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With Percent Change From Baseline in Ki67 Greater Than or Equal to (>=) 50 Percent at Day 15",
+          "description": "Tumor tissue collected through a core-cut biopsy at Baseline and Day 15 was used to determine Ki67 expression. Ki67 expression was defined as the percentage of positive tumor cells assessed by central reading. Ki67 percent change from Baseline for a given participant was defined as 100\\*(Ki67pre - Ki67post) / Ki67pre, where Ki67pre and Ki67post were pre-treatment and post-treatment Ki67 value of the participant.",
+          "populationDescription": "Analysis was performed on mITT population.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "Baseline, Day 15",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Amcenestrant 400 mg",
+              "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+            },
+            {
+              "id": "OG001",
+              "title": "Amcenestrant 200 mg",
+              "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+            },
+            {
+              "id": "OG002",
+              "title": "Letrozole 2.5 mg",
+              "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "31"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "35"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "29"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "74.2",
+                      "lowerLimit": "55.4",
+                      "upperLimit": "88.1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "68.6",
+                      "lowerLimit": "50.7",
+                      "upperLimit": "83.1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "89.7",
+                      "lowerLimit": "72.6",
+                      "upperLimit": "97.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline in Estrogen Receptor (ER) Expression as Measured by H-Score at Day 15",
+          "description": "Change from Baseline in ER expression was measured by H-Score. The H-score was calculated as the sum of the percent of cells staining positive (0 to 100) multiplied staining intensity level from 0 to 3 (0=none, 1=low, 2=moderate, 3=high). Total ER expression H-score ranged from 0 to 300, where higher score indicated stronger ER expression. Change from Baseline in H-Score equals H-scorepost minus H-scorepre; where H-scorepost and H-scorepre denoted post-treatment and pre-treatment H-scores, respectively. LS-means and 95% CI were obtained from an ANCOVA model for change from baseline with treatment and baseline as fixed effect.",
+          "populationDescription": "Analysis was performed on mITT population. Here, 'overall number of participants analyzed' signifies participants with available data for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Day 15",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Amcenestrant 400 mg",
+              "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+            },
+            {
+              "id": "OG001",
+              "title": "Amcenestrant 200 mg",
+              "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+            },
+            {
+              "id": "OG002",
+              "title": "Letrozole 2.5 mg",
+              "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "28"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "32"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "28"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-176.7",
+                      "lowerLimit": "-201.4",
+                      "upperLimit": "-152.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-202.9",
+                      "lowerLimit": "-226.1",
+                      "upperLimit": "-179.7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "-32.5",
+                      "lowerLimit": "-57.2",
+                      "upperLimit": "-7.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Abnormalities: Hematological Parameters",
+          "description": "Hematology parameters covered by National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) and included: Hemoglobin, Lymphocyte, Neutrophils, Leukocytes (white blood cells), Anemia, Platelets, Eosinophils, and international normalized ratio (INR). An NCI-CTCAE Grades 1 to 5 were described as: Grade 1-Mild; asymptomatic/mild symptoms; Grade 2-Moderate; minimal, local or noninvasive intervention indicated; limiting age appropriate instrumental daily activities. Grade 3-Severe/medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; Grade 4-Life-threatening consequences; Grade 5-Death. Data for 'All Grades' were reported in this outcome measure.",
+          "populationDescription": "Analysis was performed on safety population that included all participants who were randomly assigned to study drug and who took at least 1 dose of study drug. Here, 'Number analyzed' signifies participants with available data for each specified category for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From first dose of study drug up to Day 14",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Amcenestrant 400 mg",
+              "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+            },
+            {
+              "id": "OG001",
+              "title": "Amcenestrant 200 mg",
+              "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+            },
+            {
+              "id": "OG002",
+              "title": "Letrozole 2.5 mg",
+              "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "33"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "35"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "White blood cell decreased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Neutrophil count decreased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anemia (hemoglobin decreased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hemoglobin increased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Platelet count decreased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Lymphocyte count decreased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "INR increased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "31"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Eosinophilia (eosinophils increased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Abnormalities: Clinical Chemistry",
+          "description": "Clinical chemistry laboratory parameters covered by NCI-CTCAE and included: Glucose, Potassium, Sodium, Creatinine. An NCI-CTCAE Grades 1 to 5 were described as: Grade 1-Mild; asymptomatic or mild symptoms; Grade 2- Moderate; minimal, local or noninvasive intervention indicated; limiting age appropriate instrumental daily activities; Grade 3-Severe or medically significant but not immediately life-threatening; hospitalization or prolongation of hospitalization indicated; disabling; Grade 4-Life-threatening consequences; Grade 5-Death. Data for 'All Grades' were reported in this outcome measure.",
+          "populationDescription": "Analysis was performed on safety population. Here, 'Number analyzed' signifies participants with available data for each specified category for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From first dose of study drug up to Day 14",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Amcenestrant 400 mg",
+              "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14."
+            },
+            {
+              "id": "OG001",
+              "title": "Amcenestrant 200 mg",
+              "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14."
+            },
+            {
+              "id": "OG002",
+              "title": "Letrozole 2.5 mg",
+              "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "33"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "36"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "35"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Hypernatremia (sodium increased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hyponatremia (sodium decreased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hyperkalemia (potassium increased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypokalemia (potassium decreased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Creatinine increased",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypoglycemia (glucose decreased)",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "35"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "From first dose up to 30 days following the last dose of study drug (up to 45 days)",
+      "description": "Reported adverse events (AEs) are treatment-emergent adverse events (TEAEs) i.e., AEs that developed, worsened, or became serious during the treatment period (time from the first dose of study drug up to 30 days after last dose of study drug). Analysis was performed on safety population.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Amcenestrant 400 mg",
+          "description": "Participants received 4 capsules of 100 mg of amcenestrant once daily (QD) from Day 1 to Day 14.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 33,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 33,
+          "otherNumAffected": 11,
+          "otherNumAtRisk": 33
+        },
+        {
+          "id": "EG001",
+          "title": "Amcenestrant 200 mg",
+          "description": "Participants received 2 capsules of 100 mg of amcenestrant QD from Day 1 to Day 14.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 36,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 36,
+          "otherNumAffected": 12,
+          "otherNumAtRisk": 36
+        },
+        {
+          "id": "EG002",
+          "title": "Letrozole 2.5 mg",
+          "description": "Participants received 2.5 mg of letrozole tablet QD from Day 1 to Day 14.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 35,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 35,
+          "otherNumAffected": 14,
+          "otherNumAtRisk": 35
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Wound Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Asthenia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Feeling Cold",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Procedural Pain",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Alanine Aminotransferase Increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Decreased Appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Arthralgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Anxiety",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Breast Pain",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 35
+            }
+          ]
+        },
+        {
+          "term": "Hot Flush",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA24.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 33
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 36
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 35
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "The study recruitment discontinued early based on strategic sponsor decision that was not driven by any safety concerns. No inferential statistical analysis was performed due to early termination."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "The Sponsor supports publication of clinical trial results but may request that investigators temporarily delay or alter publications in order to protect proprietary information. The Sponsor may also require that the results of multicenter studies be published only in their entirety and not as individual site data."
+      },
+      "pointOfContact": {
+        "title": "Trial Transparency Team",
+        "organization": "Sanofi aventis recherche & développement",
+        "email": "Contact-US@sanofi.com",
+        "phone": "800-633-1610",
+        "phoneExt": "6#"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2021-02-04",
+          "uploadDate": "2022-05-24T04:40",
+          "filename": "Prot_000.pdf",
+          "size": 879903
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2021-06-09",
+          "uploadDate": "2022-05-24T04:43",
+          "filename": "SAP_001.pdf",
+          "size": 712565
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "South Korea"
+      ],
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2022-06-23",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077289",
+          "term": "Letrozole"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009570",
+          "term": "Nitriles"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D014230",
+          "term": "Triazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

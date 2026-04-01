@@ -1,0 +1,301 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00848809",
+      "orgStudyIdInfo": {
+        "id": "2008.073"
+      },
+      "organization": {
+        "fullName": "Avera McKennan Hospital & University Health Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Pharmacokinetics of Vancomycin in the ICU in Renal Replacement Therapy",
+      "officialTitle": "Pharmacokinetics of Vancomycin in Various Modalities of Renal Replacement Therapy in the Intensive Care Unit"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-04",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "PI had difficult enrollment.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-12"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2009-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2009-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-02-19",
+      "studyFirstSubmitQcDate": "2009-02-19",
+      "studyFirstPostDateStruct": {
+        "date": "2009-02-20",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-04-21",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-04-22",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "oldNameTitle": "Bradley Beck, Pharm.D.",
+        "oldOrganization": "Avera McKennan Hospital and University Health Center"
+      },
+      "leadSponsor": {
+        "name": "Avera McKennan Hospital & University Health Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is an observational analysis that monitors the effect of different dialysis methods on vancomycin levels when patients are critically ill. No changes are made to therapy based on levels, but levels are checked more frequently than normal. The primary dialysis methods being studied are SLED (slow-low efficiency daily) dialysis and intermittent hemodialysis. Vancomycin is the only medication being evaluated in this study. This study will provide detailed information on how to dose vancomycin in patients that are on dialysis in the intensive care unit.",
+      "detailedDescription": "The proposed study will evaluate the pharmacokinetics of vancomycin in patients that are on being treated with various types of renal replacement therapy. The renal replacement therapies studied in this trial will be slow-low efficiency daily (SLED) dialysis and intermittent hemodialysis. This data will be collected and plotted for vancomycin for each dialysis mechanism utilized and plotted on drug concentration versus time graphs to determine drug clearance in each type of renal replacement therapy. Subjects will have blood samples drawn and sent to the laboratory according to the dialysis method studied (9 for SLED dialysis and 10 samples for intermittent hemodialysis). Serial levels will be drawn prior to the drug being administered and after the drug is infused to assess the clearance and distribution of vancomycin. Study drug levels will be drawn from blood that is already available in the laboratory when timing of such samples is appropriate, in order to limit the amount of blood that is drawn from each study subject. A total of 30 milliliters of blood will be collected from each subject for any one study arm they fit into. Blood will be collected no more than two times per week and only more than once in a particular patient if their dialysis regimen changes. A single particular subject will only be able to supply blood samples once for each dialysis regimen being studied. This study would allow for the data collection of vancomycin levels at several time points during renal replacement therapy to assess the pharmacokinetic parameters associated with vancomycin dosing in each specialized patient-dialysis combination."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Kidney Injury"
+      ],
+      "keywords": [
+        "Acute kidney injury",
+        "Vancomycin therapy",
+        "Slow-low efficiency daily dialysis",
+        "Intermittent Hemodialysis",
+        "Kidney",
+        "Vancomycin",
+        "Hemofiltration"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "NONE_RETAINED",
+        "description": "Whole blood"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "description": "Slow-low efficiency daily dialysis group",
+          "interventionNames": [
+            "Procedure: Blood sample"
+          ]
+        },
+        {
+          "label": "2",
+          "description": "Intermittent Hemodialysis group",
+          "interventionNames": [
+            "Procedure: Blood sample"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Blood sample",
+          "description": "9 blood samples will be sent to the laboratory for the subjects in the SLED cohort",
+          "armGroupLabels": [
+            "1"
+          ],
+          "otherNames": [
+            "Vancomycin level"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Blood sample",
+          "description": "10 blood samples will be collected and sent to the laboratory for the subjects in the intermittent hemodialysis cohort.",
+          "armGroupLabels": [
+            "2"
+          ],
+          "otherNames": [
+            "Vancomycin level"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To determine the effect of different types of renal replacement therapies on the elimination and volume of distribution of vancomycin.",
+          "timeFrame": "4 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* \\> 18 years of age\n* One of the following types of dialysis modalities implemented:\n\nSlow-low efficiency daily dialysis Intermittent hemodialysis\n\n* Use of study medication (vancomycin)\n\nExclusion Criteria:\n\n* Inability to give informed consent",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients must be admitted to the intensive care unit at Avera McKennan Hospital in Sioux Falls, SD.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Bradley Beck, Pharm.D.",
+          "affiliation": "Avera McKennan Hospital and University Health Center",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Avera McKennan Hospital and University Health Center",
+          "city": "Sioux Falls",
+          "state": "South Dakota",
+          "zip": "57117",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "16374156",
+          "type": "BACKGROUND",
+          "citation": "Kielstein JT, Czock D, Schopke T, Hafer C, Bode-Boger SM, Kuse E, Keller F, Fliser D. Pharmacokinetics and total elimination of meropenem and vancomycin in intensive care unit patients undergoing extended daily dialysis. Crit Care Med. 2006 Jan;34(1):51-6. doi: 10.1097/01.ccm.0000190243.88133.3f."
+        },
+        {
+          "pmid": "16163635",
+          "type": "BACKGROUND",
+          "citation": "Trotman RL, Williamson JC, Shoemaker DM, Salzer WL. Antibiotic dosing in critically ill adult patients receiving continuous renal replacement therapy. Clin Infect Dis. 2005 Oct 15;41(8):1159-66. doi: 10.1086/444500. Epub 2005 Sep 12."
+        },
+        {
+          "pmid": "15462252",
+          "type": "BACKGROUND",
+          "citation": "Pai AB, Pai MP. Vancomycin dosing in high flux hemodialysis: a limited-sampling algorithm. Am J Health Syst Pharm. 2004 Sep 1;61(17):1812-6. doi: 10.1093/ajhp/61.17.1812."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D058186",
+          "term": "Acute Kidney Injury"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D051437",
+          "term": "Renal Insufficiency"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001800",
+          "term": "Blood Specimen Collection"
+        },
+        {
+          "id": "D014640",
+          "term": "Vancomycin"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011677",
+          "term": "Punctures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D006020",
+          "term": "Glycopeptides"
+        },
+        {
+          "id": "D006001",
+          "term": "Glycoconjugates"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

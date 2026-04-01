@@ -1,0 +1,2534 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00628108",
+      "orgStudyIdInfo": {
+        "id": "A00423"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "RPCE08K2403"
+        },
+        {
+          "id": "2007-003458-28",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "UCB Pharma",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Safety Study of Levocetirizine Dihydrochloride Oral Liquid Formulation in Children Aged 6 Months to 11 Months",
+      "officialTitle": "A Multi-Center, Randomized, Double-Blind, Placebo-Controlled Parallel-Group Study of the Safety of Levocetirizine Dihydrochloride Oral Liquid Formulation in Children Aged 6 Months to 11 Months With Symptoms of Allergic Rhinitis or Chronic Urticaria.",
+      "acronym": "BALL"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2015-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-03"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-09",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-02-22",
+      "studyFirstSubmitQcDate": "2008-02-22",
+      "studyFirstPostDateStruct": {
+        "date": "2008-03-04",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2009-09-09",
+      "resultsFirstSubmitQcDate": "2009-09-09",
+      "resultsFirstPostDateStruct": {
+        "date": "2009-10-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-02-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2015-03-06",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "UCB Pharma",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To determine the safety of levocetirizine in children ages 6-11 months with symptoms of allergic rhinitis or chronic idiopathic urticaria."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Allergic Rhinitis",
+        "Chronic Urticaria"
+      ],
+      "keywords": [
+        "Xyzal",
+        "Levocetirizine",
+        "Allergy",
+        "Children",
+        "Seasonal Allergies"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 69,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Other: Placebo"
+          ]
+        },
+        {
+          "label": "Levocetirizine",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Levocetirizine 1.25 mg"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Levocetirizine 1.25 mg",
+          "description": "Levocetirizine dihydrochloride 1.25 mg (5 drops containing 5 mg/mL) dosed once a day for 2 weeks",
+          "armGroupLabels": [
+            "Levocetirizine"
+          ],
+          "otherNames": [
+            "Xyzal"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Placebo",
+          "description": "Placebo oral liquid once a day for two weeks",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Ventricular Rate (VR)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in RR Interval",
+          "description": "The RR interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in PR Interval",
+          "description": "The PR interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QRS Duration",
+          "description": "The QRS duration refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QT Interval",
+          "description": "The QT interval refers to the respective time in the Electrocardiogram (ECG)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Absolute Value of QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF) at Visit 3 (Day 7)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "7 days"
+        },
+        {
+          "measure": "Absolute Value of QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF) at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "timeFrame": "14 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Total Bilirubin",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Alanine Aminotransferase (ALT)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Aspartate Aminontransferase (AST)",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Blood Urea Nitrogen",
+          "timeFrame": "Baseline, 14 days"
+        },
+        {
+          "measure": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Blood Creatinine",
+          "timeFrame": "Baseline, 14 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Outpatient, male or female pediatric subject, aged from 6 to 11 months (6 months - \\< 1 year) at the randomization visit\n* The subject must present at least one symptom most commonly associated with allergic rhinitis or chronic idiopathic urticaria\n* Candidate for antihistamine treatment or received antihistamine in the past for similar symptoms as those presenting\n\nExclusion Criteria:\n\n* Any clinically significant medical condition or abnormality other than the primary diagnosis for which an antihistamine is indicated\n* Be initiating or changing the dose of an immunotherapy regimen during the course of the study (Visit 1 to Visit 4)\n* Any Electrocardiogram (ECG) parameters, including a QTcF interval \\> 443 msec measured by an ECG obtained at the Screening Visit, outside the normal reference ranges\n* Any clinical laboratory tests performed at Screening Visit, other than those related with the allergic condition, outside the reference ranges. Subjects having values outside the accepted reference range can be included if in the Investigator's opinion, they are of no clinical significance\n* Personal history of seizure, febrile seizure or sleep apnea\n* Below the lower 5th or above 95th percentile for body weight and/or height based upon CDC Growth Charts for Body Weight and Length\n* Allergy or intolerance to levocetirizine dihydrochloride or its excipients, or to any other piperazine derivatives, such as hydroxyzine, cetirizine, cyclizine, meclozine, buclizine\n* Current or past intake (including exposure through breast milk) of the following medications within the specified wash-out period before the Randomization Visit (V2):\n\n  * Systemic corticosteroids within the past 28 days\n  * Leukotriene-receptor antagonists (e.g. montelukast \\[Singulair\\] or zafirlukast \\[Accolate\\] within the past 7 days)\n  * Mast-cell stabilizers (e.g. cromolyn or nedocromil) within the past 7 days\n  * Other antihistamines or cough and cold preparations (with the exception of single ingredient guaifenesin products), or over-the-counter (OTC) sleep aid medications within the past 7 days\n  * Systemic antibiotics within the past 7 days\n  * Other concomitant medications that will interfere with the study, in the opinion of the investigator\n* Previous participation in another clinical/pharmacological trial within the past month prior to V1\n* Have already participated in this study or participated in this study at another site\n* Children of any member of the study site staff\n* Sibling with sleep apnea or sudden infant death syndrome (SIDS)\n* Exposure to other conditions known to be potential risk factors for SIDS, such as but not limited to (this should be determined on a case by case basis taking into account the subject's entire medical history and environmental living conditions):\n\n  * Mothers who smoked or abused drugs during pregnancy\n  * Extremely young mothers (defined as age 19 or younger when pregnant)\n  * Children currently exposed to a caregiver which is a heavy cigarette smoker (defined as smoking at least a pack of cigarettes per day)\n  * Babies who sleep regularly on their face or are not put to sleep on their backs\n  * Premature birth gestational age ≤ 37 weeks) or low birth weight (below 10 percentile for gestational age)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "6 Months",
+      "maximumAge": "11 Months",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "UCB Clinical Trial Call Center",
+          "affiliation": "+1 877 822 9493 (UCB)",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "city": "Birmingham",
+          "state": "Alabama",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "city": "Hot Springs",
+          "state": "Arkansas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.5037,
+            "lon": -93.05518
+          }
+        },
+        {
+          "city": "Jonesboro",
+          "state": "Arkansas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.8423,
+            "lon": -90.70428
+          }
+        },
+        {
+          "city": "Little Rock",
+          "state": "Arkansas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.74648,
+            "lon": -92.28959
+          }
+        },
+        {
+          "city": "Bakersfield",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.37329,
+            "lon": -119.01871
+          }
+        },
+        {
+          "city": "Crescent City",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.75595,
+            "lon": -124.20175
+          }
+        },
+        {
+          "city": "Huntington Beach",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.6603,
+            "lon": -117.99923
+          }
+        },
+        {
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "city": "Orange",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          }
+        },
+        {
+          "city": "Roseville",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.75212,
+            "lon": -121.28801
+          }
+        },
+        {
+          "city": "Stockton",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.9577,
+            "lon": -121.29078
+          }
+        },
+        {
+          "city": "Albany",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 31.57851,
+            "lon": -84.15574
+          }
+        },
+        {
+          "city": "Gainesville",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.29788,
+            "lon": -83.82407
+          }
+        },
+        {
+          "city": "Normal",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.5142,
+            "lon": -88.99063
+          }
+        },
+        {
+          "city": "Bridgeton",
+          "state": "Missouri",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.767,
+            "lon": -90.41151
+          }
+        },
+        {
+          "city": "Omaha",
+          "state": "Nebraska",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          }
+        },
+        {
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        },
+        {
+          "city": "Barnwell",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.24487,
+            "lon": -81.35872
+          }
+        },
+        {
+          "city": "Spartanburg",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.94957,
+            "lon": -81.93205
+          }
+        },
+        {
+          "city": "Kingsport",
+          "state": "Tennessee",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.54843,
+            "lon": -82.56182
+          }
+        },
+        {
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "city": "El Paso",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 31.75872,
+            "lon": -106.48693
+          }
+        },
+        {
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "city": "Sugarland",
+          "state": "Texas",
+          "country": "United States"
+        },
+        {
+          "city": "Richmond",
+          "state": "Virginia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "20819318",
+          "type": "DERIVED",
+          "citation": "Hampel F, Ratner P, Haeusler JM. Safety and tolerability of levocetirizine dihydrochloride in infants and children with allergic rhinitis or chronic urticaria. Allergy Asthma Proc. 2010 Jul-Aug;31(4):290-5. doi: 10.2500/aap.2010.31.3349."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "FDA Safety Alerts and Recalls",
+          "url": "http://www.fda.gov/Safety/MedWatch/SafetyInformation/default.htm"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "One subject was randomized to levocetirizine but received placebo; hence the number of subjects in both treatment groups in the Safety Population differs by 1 from the number of the subjects randomized (STARTED) to the respective treatment group. All results are presented for the safety population for which the subjects were analyzed as treated.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Placebo",
+          "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+        },
+        {
+          "id": "FG001",
+          "title": "Levocetirizine",
+          "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "23"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "One subject was randomized to levocetirizine but received placebo.",
+                  "numSubjects": "46"
+                }
+              ]
+            },
+            {
+              "type": "Safety Population",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "24"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "Subjects in the Safety Population were analyzed as treated.",
+                  "numSubjects": "45"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "22"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "43"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Placebo",
+          "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+        },
+        {
+          "id": "BG001",
+          "title": "Levocetirizine",
+          "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "24"
+            },
+            {
+              "groupId": "BG001",
+              "value": "45"
+            },
+            {
+              "groupId": "BG002",
+              "value": "69"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "69"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "months",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9.03",
+                      "spread": "1.80"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8.87",
+                      "spread": "1.63"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "8.93",
+                      "spread": "1.67"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "17"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "30"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "69"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Ventricular Rate (VR)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "beats per minute",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-7.6",
+                      "spread": "17.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.0",
+                      "spread": "16.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in RR Interval",
+          "description": "The RR interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "28.0",
+                      "spread": "63.9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.9",
+                      "spread": "58.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in PR Interval",
+          "description": "The PR interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.8",
+                      "spread": "11.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.1",
+                      "spread": "11.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QRS Duration",
+          "description": "The QRS duration refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.4",
+                      "spread": "6.4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.3",
+                      "spread": "5.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QT Interval",
+          "description": "The QT interval refers to the respective time in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.5",
+                      "spread": "21.1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.3",
+                      "spread": "18.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "20"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "38"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1.3",
+                      "spread": "20.9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-3.9",
+                      "spread": "17.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Absolute Value of QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF) at Visit 3 (Day 7)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "7 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "42"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "360.3",
+                      "spread": "15.2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "354.5",
+                      "spread": "21.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Absolute Value of QT Interval Corrected for Heart Rate Using Fridericia's Formula (QTcF) at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV)",
+          "description": "The QT interval refers to the respective time interval in the Electrocardiogram (ECG)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "milliseconds",
+          "timeFrame": "14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "23"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "39"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "355.3",
+                      "spread": "17.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "351.9",
+                      "spread": "18.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Total Bilirubin",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "micromole per liter [µmol/L]",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "35"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.000",
+                      "lowerLimit": "-1.71",
+                      "upperLimit": "1.71"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.000",
+                      "lowerLimit": "-3.42",
+                      "upperLimit": "3.42"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Alanine Aminotransferase (ALT)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "unit per liter [U/L]",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "34"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.0",
+                      "lowerLimit": "-27",
+                      "upperLimit": "15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-1.0",
+                      "lowerLimit": "-24",
+                      "upperLimit": "41"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Aspartate Aminontransferase (AST)",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "unit per liter [U/L]",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "34"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.0",
+                      "lowerLimit": "-15",
+                      "upperLimit": "21"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-1.0",
+                      "lowerLimit": "-36",
+                      "upperLimit": "23"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Blood Urea Nitrogen",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "millimole per liter [mmol/L]",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "36"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0000",
+                      "lowerLimit": "-0.714",
+                      "upperLimit": "2.856"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.0000",
+                      "lowerLimit": "-3.927",
+                      "upperLimit": "4.641"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Visit 4 (Day 14) or at Early Discontinuation Visit (EDV) in Blood Creatinine",
+          "populationDescription": "Safety Population; only non-missing values were analyzed",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "micromole per liter [μmol/L]",
+          "timeFrame": "Baseline, 14 days",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            },
+            {
+              "id": "OG001",
+              "title": "Levocetirizine",
+              "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV)."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "19"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "36"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.8840",
+                      "lowerLimit": "-9.724",
+                      "upperLimit": "20.332"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.8840",
+                      "lowerLimit": "-18.564",
+                      "upperLimit": "10.608"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Adverse Events were collected from Visit 1 (Day -2 to -28) over randomization and On-treatment Period up to the Follow-up Visit (Day 21±2).",
+      "description": "Adverse Events refer to the Safety Population including all subjects who were dispensed study medication at least once.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Placebo",
+          "description": "Placebo (5 drops) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV).",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 24,
+          "otherNumAffected": 17,
+          "otherNumAtRisk": 24
+        },
+        {
+          "id": "EG001",
+          "title": "Levocetirizine",
+          "description": "Levocetirizine dihydrochloride 1.25 mg oral drops (5 drops containing 5 mg/mL) dosed by mouth in the morning at breakfast time once a day for 2 weeks from Visit 2 (Day 0) to Visit 4 (Day 14) or the Early Discontinuation Visit (EDV).",
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 45,
+          "otherNumAffected": 29,
+          "otherNumAtRisk": 45
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Otitis media acute",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Acute sinusitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Sinus arrhythmia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Sinus bradycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Ear pruritus",
+          "organSystem": "Ear and labyrinth disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Eye discharge",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 6,
+              "numAffected": 6,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Teething",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Irritability",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Thirst",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Injection site pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Otitis media",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Sinusitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Viral infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Viral upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Gastroenteritis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Oral candidiasis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Bronchitis acute",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Skin infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Increased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Somnolence",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Productive cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Rhinorrhoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Asthma",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Wheezing",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Nasal congestion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Dermatitis atopic",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Dermatitis contact",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Dermatitis diaper",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Eczema",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Hyperkeratosis",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Heat rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Rash papular",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        },
+        {
+          "term": "Pruritus",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 9.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 24
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 45
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "UCB has \\> 60 days but \\<= 180 days to review results communications prior to public release and may delete information that compromises ongoing studies or is considered proprietary. This restriction is not intended to compromise the objective scientific integrity of the manuscript, it being understood that results shall be published regardless of outcome."
+      },
+      "pointOfContact": {
+        "title": "UCB Clinical Trial Call Center",
+        "organization": "UCB",
+        "phone": "+1 877 822 9493"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D065631",
+          "term": "Rhinitis, Allergic"
+        },
+        {
+          "id": "D000080223",
+          "term": "Chronic Urticaria"
+        },
+        {
+          "id": "D006967",
+          "term": "Hypersensitivity"
+        },
+        {
+          "id": "D006255",
+          "term": "Rhinitis, Allergic, Seasonal"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D012220",
+          "term": "Rhinitis"
+        },
+        {
+          "id": "D009668",
+          "term": "Nose Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012130",
+          "term": "Respiratory Hypersensitivity"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D006969",
+          "term": "Hypersensitivity, Immediate"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D014581",
+          "term": "Urticaria"
+        },
+        {
+          "id": "D017445",
+          "term": "Skin Diseases, Vascular"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C472067",
+          "term": "levocetirizine"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

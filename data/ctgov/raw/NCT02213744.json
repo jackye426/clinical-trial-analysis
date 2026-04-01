@@ -1,0 +1,1464 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02213744",
+      "orgStudyIdInfo": {
+        "id": "MM-302-02-02-03"
+      },
+      "organization": {
+        "fullName": "Merrimack Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "MM-302 Plus Trastuzumab vs. Chemotherapy of Physician's Choice Plus Trastuzumab in HER2-Positive Locally Advanced/Metastatic Breast Cancer Patients",
+      "officialTitle": "A Randomized, Multicenter, Open Label Study of MM-302 Plus Trastuzumab vs. Chemotherapy of Physician's Choice Plus Trastuzumab in Anthracycline Naive Patients With Locally Advanced/Metastatic HER2-Positive Breast Cancer",
+      "acronym": "HERMIONE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-01",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Felt not to show benefit over control per DMC and confirmed via futility analysis",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-07"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2016-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2017-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-08-06",
+      "studyFirstSubmitQcDate": "2014-08-07",
+      "studyFirstPostDateStruct": {
+        "date": "2014-08-11",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2017-01-04",
+      "lastUpdatePostDateStruct": {
+        "date": "2017-01-06",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Merrimack Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is an open label, randomized, multicenter trial of MM-302 plus trastuzumab. The trial is designed to demonstrate whether MM-302 plus trastuzumab is more effective than the chemotherapy of physician's choice (CPC) plus trastuzumab in locally advanced/metastatic HER2-positive breast cancer patients. Patients may not have been previously treated with an anthracycline in any setting. Patients must have received prior treatment with trastuzumab in any setting, have either progressed or are intolerant to ado-trastuzumab emtansine in the metastatic or locally advanced setting, have either progressed or are intolerant to pertuzumab in the metastatic or locally advanced setting or had disease recurrence within 12 months of pertuzumab treatment in the neoadjuvant or adjuvant setting."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Breast Cancer",
+        "HER2 Positive Breast Cancer"
+      ],
+      "keywords": [
+        "HER2-positive",
+        "HER2+",
+        "HER2",
+        "Locally Advanced Breast Cancer",
+        "Metastatic Breast Cancer",
+        "trastuzumab",
+        "Herceptin",
+        "pertuzumab",
+        "ado-trastuzumab emtansine",
+        "TDM-1",
+        "Perjeta",
+        "Kadcyla"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 113,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MM-302 + trastuzumab",
+          "type": "EXPERIMENTAL",
+          "description": "MM-302 + trastuzumab",
+          "interventionNames": [
+            "Drug: MM-302",
+            "Drug: Trastuzumab"
+          ]
+        },
+        {
+          "label": "Chemotherapy of Physician's Choice plus trastuzumab",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Chemotherapy limited to one of the following: Gemcitabine, Capecitabine or Vinorelbine",
+          "interventionNames": [
+            "Drug: Gemcitabine",
+            "Drug: Capecitabine",
+            "Drug: Vinorelbine",
+            "Drug: Trastuzumab"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "MM-302",
+          "armGroupLabels": [
+            "MM-302 + trastuzumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Gemcitabine",
+          "armGroupLabels": [
+            "Chemotherapy of Physician's Choice plus trastuzumab"
+          ],
+          "otherNames": [
+            "Gemzar"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Capecitabine",
+          "armGroupLabels": [
+            "Chemotherapy of Physician's Choice plus trastuzumab"
+          ],
+          "otherNames": [
+            "Xeloda"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Vinorelbine",
+          "armGroupLabels": [
+            "Chemotherapy of Physician's Choice plus trastuzumab"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Trastuzumab",
+          "armGroupLabels": [
+            "Chemotherapy of Physician's Choice plus trastuzumab",
+            "MM-302 + trastuzumab"
+          ],
+          "otherNames": [
+            "Herceptin"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Independently assessed progression-free survival according to modified Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+          "timeFrame": "Approximately 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Locally assessed progression-free survival according to Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Overall Survival",
+          "timeFrame": "Approximately 3 years"
+        },
+        {
+          "measure": "Time to Treatment Failure",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Objective Response Rate based on independent and investigator review of tumor assessments",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Duration of Response (DoR) based on independent and investigator review of tumor assessments",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Safety",
+          "description": "We will look specifically at the Number of Participants with Adverse Events related to MM-302 as compared to the control arm",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "measure": "Pharmacokinetic exposure of MM-302",
+          "description": "Area Under Curve (AUC) Time Frame: Cycles 1 and 2 - pre-infusion, post-infusion, and 168 hours post-dose. An optional timepoint at 8-96 hours post infusion is included during both cycles as well.",
+          "timeFrame": "Approximately 2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically or cytologically confirmed invasive cancer of the breast\n* Patients must have documented locally advanced/metastatic disease, defined by the investigator, which is not amenable to resection with curative intent.\n* Patients must have HER2-positive breast cancer as defined by ASCO/CAP 2013 guidelines that is confirmed by a Sponsor-designated central laboratory\n* Patients must have progressed on, or be intolerant to pertuzumab in the LABC/MBC setting or had disease recurrence within 12 months of pertuzumab treatment in the neoadjuvant or adjuvant setting.\n* Patients must have progressed on, or be intolerant to ado-trastuzumab emtansine in the LABC/MBC setting\n* Patients must have been previously treated with trastuzumab in any setting (which may have been previously administered with or without pertuzumab)\n* ECOG Performance Status of 0 or 1\n\nExclusion Criteria:\n\n* Patients who have previously been treated with doxorubicin, liposomal doxorubicin, epirubicin, mitoxantrone, or any other anthracycline derivative\n* Subjects with central nervous system (CNS) metastases, unless they have been treated and are stable without symptoms for 4 weeks after completion of treatment and must be off steroids for at least 4 weeks prior to enrollment\n* Patients with any class of New York Heart Association (NYHA) CHF or heart failure with preserved ejection fraction (HFPEF)\n* Patients with a history of known coronary artery disease or a myocardial infarction within the last 12 months\n* Patients with a known history of serious cardiac arrhythmias requiring treatment (exception: controlled atrial fibrillation, paroxysmal supraventricular tachycardia)\n* Patients who previously discontinued trastuzumab due to unacceptable cardiac toxicity\n* Patients with a history of LVEF decline to below 50% during or after prior trastuzumab/lapatinib or other HER2 directed therapy.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Palo Verde Cancer Center",
+          "city": "Glendale",
+          "state": "Arizona",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.53865,
+            "lon": -112.18599
+          }
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "city": "Scottsdale",
+          "state": "Arizona",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          }
+        },
+        {
+          "facility": "University of Arizona Cancer Center",
+          "city": "Tucson",
+          "state": "Arizona",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "St. Jude Heritage Healthcare",
+          "city": "Fullerton",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.87029,
+            "lon": -117.92534
+          }
+        },
+        {
+          "facility": "UC San Diego Moores Cancer Center",
+          "city": "La Jolla",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          }
+        },
+        {
+          "facility": "Ronald Reagan UCLA Medical Center",
+          "city": "Los Angeles",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Cancer Care Associates Medical Group",
+          "city": "Redondo Beach",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.84918,
+            "lon": -118.38841
+          }
+        },
+        {
+          "facility": "UCSF Medical Center",
+          "city": "San Francisco",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "Sansum Clinic",
+          "city": "Santa Barbara",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.42083,
+            "lon": -119.69819
+          }
+        },
+        {
+          "facility": "Kaiser Permanent Medical Center",
+          "city": "Vallejo",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.10409,
+            "lon": -122.25664
+          }
+        },
+        {
+          "facility": "University of Colorado Cancer Center",
+          "city": "Aurora",
+          "state": "Colorado",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "facility": "Rocky Mountain Cancer Centers",
+          "city": "Littleton",
+          "state": "Colorado",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.61332,
+            "lon": -105.01665
+          }
+        },
+        {
+          "facility": "Smilow Cancer Hospital at Yale New Haven Hospital",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          }
+        },
+        {
+          "facility": "Washington Cancer Institute",
+          "city": "Washington D.C.",
+          "state": "District of Columbia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          }
+        },
+        {
+          "facility": "Florida Cancer Specialists & Research Institute",
+          "city": "Fort Meyers",
+          "state": "Florida",
+          "country": "United States"
+        },
+        {
+          "facility": "Memorial Regional Hospital",
+          "city": "Hollywood",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.0112,
+            "lon": -80.14949
+          }
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "city": "Jacksonville",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          }
+        },
+        {
+          "facility": "Sarah Cannon Research Institute",
+          "city": "New Port Richey",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.24418,
+            "lon": -82.71927
+          }
+        },
+        {
+          "facility": "UF Health Cancer Center at Orlando Health",
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          }
+        },
+        {
+          "facility": "Florida Cancer Research Institute",
+          "city": "Plantation",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.13421,
+            "lon": -80.23184
+          }
+        },
+        {
+          "facility": "University of Miami Comprehensive Cancer Center",
+          "city": "Plantation",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.13421,
+            "lon": -80.23184
+          }
+        },
+        {
+          "facility": "Southeastern Regional Medical Center",
+          "city": "Newnan",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.38067,
+            "lon": -84.79966
+          }
+        },
+        {
+          "facility": "Northwestern University- Robert H. Lurie Comprehensive Cancer Center",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Rush University Medical Center",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Chicago",
+          "city": "Chicago",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Joliet Oncology-Hematology Associates",
+          "city": "Joliet",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.52519,
+            "lon": -88.0834
+          }
+        },
+        {
+          "facility": "Midwestern Regional Medical Center",
+          "city": "Zion",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.44613,
+            "lon": -87.83285
+          }
+        },
+        {
+          "facility": "Indiana University Melvin and Bren Simon Cancer Center",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "McFarland Clinic PC",
+          "city": "Ames",
+          "state": "Iowa",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.03471,
+            "lon": -93.61994
+          }
+        },
+        {
+          "facility": "Johns Hopkins Medicine- The Sidney Kimmel Comprehensive Cancer Center",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Dana-Farber Cancer Institute",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "St. Joseph Mercy Hospital",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        },
+        {
+          "facility": "University of Michigan Health System",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        },
+        {
+          "facility": "Minnesota Oncology Hematology",
+          "city": "Coon Rapids",
+          "state": "Minnesota",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 45.11997,
+            "lon": -93.28773
+          }
+        },
+        {
+          "facility": "University of Minnesota- Masonic Cancer Center",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Mayo Clinic Cancer Center",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "facility": "Saint Luke's Hospital",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "Barnes-Jewish West County Hospital",
+          "city": "St Louis",
+          "state": "Missouri",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "Hackensack University Medical Center",
+          "city": "Hackensack",
+          "state": "New Jersey",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          }
+        },
+        {
+          "facility": "New Mexico Cancer Care Alliance",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "facility": "New York Oncology Hematology, P.C.",
+          "city": "Albany",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          }
+        },
+        {
+          "facility": "North Shore Hematology Oncology Associates",
+          "city": "East Setauket",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.94149,
+            "lon": -73.10594
+          }
+        },
+        {
+          "facility": "Morton Coleman MD",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "NYU Langone Medical Center",
+          "city": "New York",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Montefiore Medical Center",
+          "city": "The Bronx",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          }
+        },
+        {
+          "facility": "Office of Carey K. Anders",
+          "city": "Chapel Hill",
+          "state": "North Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          }
+        },
+        {
+          "facility": "Duke Cancer Institute",
+          "city": "Durham",
+          "state": "North Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          }
+        },
+        {
+          "facility": "Oncology Hematology Care",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Ohio State University Hospital",
+          "city": "Columbus",
+          "state": "Ohio",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        },
+        {
+          "facility": "St. Charles Health System",
+          "city": "Bend",
+          "state": "Oregon",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.05817,
+            "lon": -121.31531
+          }
+        },
+        {
+          "facility": "Magee-Womens Hospital of UPMC",
+          "city": "Pittsburgh",
+          "state": "Pennsylvania",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          }
+        },
+        {
+          "facility": "Bon Secours Saint Francis Hospital Cancer Center",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          }
+        },
+        {
+          "facility": "Greenville Health System Cancer Institute",
+          "city": "Greenville",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          }
+        },
+        {
+          "facility": "Tennessee Oncology",
+          "city": "Chattanooga",
+          "state": "Tennessee",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          }
+        },
+        {
+          "facility": "The Sarah Cannon Research Institute",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "Vanderbilt University Medical Center",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "Texas Oncology- Central Austin Cancer Center",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "Texas Oncology - Baylor Charles A. Sammons Cancer Center",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "Texas Oncology- Medical City",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "Texas Oncology",
+          "city": "El Paso",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 31.75872,
+            "lon": -106.48693
+          }
+        },
+        {
+          "facility": "The Center for Cancer and Blood Disorders",
+          "city": "Fort Worth",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.72541,
+            "lon": -97.32085
+          }
+        },
+        {
+          "facility": "Texas Oncology-Houston Memorial City",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "The University of Texas- MD Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Cancer Care Centers of South Texas",
+          "city": "San Antonio",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Texas Oncology",
+          "city": "Tyler",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.35126,
+            "lon": -95.30106
+          }
+        },
+        {
+          "facility": "Huntsman Cancer Institute",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          }
+        },
+        {
+          "facility": "Virginia Oncology Associate",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.84681,
+            "lon": -76.28522
+          }
+        },
+        {
+          "facility": "Swedish Medical Center",
+          "city": "Issaquah",
+          "state": "Washington",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.5301,
+            "lon": -122.03262
+          }
+        },
+        {
+          "facility": "Northwest Medical Specialties",
+          "city": "Tacoma",
+          "state": "Washington",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          }
+        },
+        {
+          "facility": "Medizinische Universitat Innsbruck",
+          "city": "Innsbruck",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 47.26266,
+            "lon": 11.39454
+          }
+        },
+        {
+          "facility": "AKh Allgemeines Krankenhaus der Stadt Linz",
+          "city": "Linz",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.30639,
+            "lon": 14.28611
+          }
+        },
+        {
+          "facility": "Medical University of Vienna",
+          "city": "Vienna",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "GZA Ziekenhuizen - Campus Sint-Augustinus",
+          "city": "Antwerp",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.22047,
+            "lon": 4.40026
+          }
+        },
+        {
+          "facility": "University Hospital Antwerp",
+          "city": "Antwerp",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.22047,
+            "lon": 4.40026
+          }
+        },
+        {
+          "facility": "Cliniques Universitaires Saint-Luc",
+          "city": "Brussels",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Clinique Saint-Joseph",
+          "city": "Liège",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "London Regional Cancer Center",
+          "city": "London",
+          "state": "Ontario",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 42.98339,
+            "lon": -81.23304
+          }
+        },
+        {
+          "facility": "Sunnybrook Health Sciences Centre",
+          "city": "Toronto",
+          "state": "Ontario",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.70643,
+            "lon": -79.39864
+          }
+        },
+        {
+          "facility": "University of Alberta- Cross Cancer Institute",
+          "city": "Edmonton",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          }
+        },
+        {
+          "facility": "McGill University Health Center",
+          "city": "Québec",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          }
+        },
+        {
+          "facility": "Motol University Hospital",
+          "city": "Prague",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Institut de Cancerologie de l'Ouest site Paul Papin",
+          "city": "Angers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "Centre Léon Bérard",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Hopital de l'Institut Curie",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Institut de Cancerologie de l'Ouest",
+          "city": "Saint-Herblain",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          }
+        },
+        {
+          "facility": "Institut Claudius Regaud",
+          "city": "Toulouse",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Universitatsklinikum des Saarlandes",
+          "city": "Homburg",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.32637,
+            "lon": 7.33867
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Schleswig-Holstein",
+          "city": "Lübeck",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.86893,
+            "lon": 10.68729
+          }
+        },
+        {
+          "facility": "Interdisziplinares Onkologisches Zentrum",
+          "city": "Munich",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.13743,
+            "lon": 11.57549
+          }
+        },
+        {
+          "facility": "Istituto Clinico Humanitas",
+          "city": "Rozzano",
+          "state": "Milan",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          }
+        },
+        {
+          "facility": "Centro Riferimento Oncologico, IRCCS, Istituto Nazionale Tumori",
+          "city": "Aviano",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 46.07056,
+            "lon": 12.59472
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliero-Universitaria di Bologna",
+          "city": "Bologna",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.49381,
+            "lon": 11.33875
+          }
+        },
+        {
+          "facility": "Azienda Socio Sanitaria Territoriale di Cremona",
+          "city": "Cremina",
+          "country": "Italy"
+        },
+        {
+          "facility": "Oncology Unit Macerata Hospital",
+          "city": "Macerata",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.29789,
+            "lon": 13.45293
+          }
+        },
+        {
+          "facility": "Istituto Europeo di Oncologia",
+          "city": "Milan",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          }
+        },
+        {
+          "facility": "Istituto Nazionale Tumori, IRCCS Fondazione G. Pascale",
+          "city": "Naples",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "facility": "Instituto Oncologico Veneto IRCCS",
+          "city": "Padua",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.40797,
+            "lon": 11.88586
+          }
+        },
+        {
+          "facility": "Azienda Ospedaliero S. Maria di Terni",
+          "city": "Terni",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 42.56335,
+            "lon": 12.64329
+          }
+        },
+        {
+          "facility": "Hospital Universitario Vall d'Hebron",
+          "city": "Barcelona",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital San Pedro de Alcantara",
+          "city": "Cáceres",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47649,
+            "lon": -6.37224
+          }
+        },
+        {
+          "facility": "Hospital Universitario Reina Sofía",
+          "city": "Córdoba",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          }
+        },
+        {
+          "facility": "Hospital Universitario Arnau de Vilanova",
+          "city": "Lleida",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.61674,
+            "lon": 0.62218
+          }
+        },
+        {
+          "facility": "Hospital Clinico San Carlos",
+          "city": "Madrid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital General Universitario Gregorio Marañón",
+          "city": "Madrid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "city": "Madrid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "H.U.Son Espases",
+          "city": "Palma de Mallorca",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.56939,
+            "lon": 2.65024
+          }
+        },
+        {
+          "facility": "Hospital de Navarra",
+          "city": "Pamplona",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 42.81687,
+            "lon": -1.64323
+          }
+        },
+        {
+          "facility": "Hospital Universitario Virgen de la Macarena",
+          "city": "Seville",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "27259714",
+          "type": "DERIVED",
+          "citation": "Miller K, Cortes J, Hurvitz SA, Krop IE, Tripathy D, Verma S, Riahi K, Reynolds JG, Wickham TJ, Molnar I, Yardley DA. HERMIONE: a randomized Phase 2 trial of MM-302 plus trastuzumab versus chemotherapy of physician's choice plus trastuzumab in patients with previously treated, anthracycline-naive, HER2-positive, locally advanced/metastatic breast cancer. BMC Cancer. 2016 Jun 3;16:352. doi: 10.1186/s12885-016-2385-z."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000624282",
+          "term": "gancotamab"
+        },
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D000069287",
+          "term": "Capecitabine"
+        },
+        {
+          "id": "D000077235",
+          "term": "Vinorelbine"
+        },
+        {
+          "id": "D000068878",
+          "term": "Trastuzumab"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D005472",
+          "term": "Fluorouracil"
+        },
+        {
+          "id": "D014498",
+          "term": "Uracil"
+        },
+        {
+          "id": "D011744",
+          "term": "Pyrimidinones"
+        },
+        {
+          "id": "D003853",
+          "term": "Deoxyribonucleosides"
+        },
+        {
+          "id": "D009705",
+          "term": "Nucleosides"
+        },
+        {
+          "id": "D009706",
+          "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+        },
+        {
+          "id": "D014748",
+          "term": "Vinca Alkaloids"
+        },
+        {
+          "id": "D046948",
+          "term": "Secologanin Tryptamine Alkaloids"
+        },
+        {
+          "id": "D026121",
+          "term": "Indole Alkaloids"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D054836",
+          "term": "Indolizidines"
+        },
+        {
+          "id": "D007212",
+          "term": "Indolizines"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,657 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00089128",
+      "orgStudyIdInfo": {
+        "id": "CDR0000378047"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "MUSC-100615"
+        },
+        {
+          "id": "PHARMACIA-440EONCO020298"
+        },
+        {
+          "id": "MUSC-HR-10212"
+        }
+      ],
+      "organization": {
+        "fullName": "Medical University of South Carolina",
+        "class": "OTHER"
+      },
+      "briefTitle": "Gemcitabine and Irinotecan in Treating Patients With Locally Advanced or Metastatic Bladder Cancer",
+      "officialTitle": "Phase II Study Of Gemcitabine And CPT-11 (Irinotecan) In Locally Advanced Or Metastatic Bladder Cancer"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2018-06",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Low accrual",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2001-11"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-11",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2004-08-04",
+      "studyFirstSubmitQcDate": "2004-08-04",
+      "studyFirstPostDateStruct": {
+        "date": "2004-08-05",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2018-05-04",
+      "resultsFirstSubmitQcDate": "2018-06-13",
+      "resultsFirstPostDateStruct": {
+        "date": "2018-07-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-06-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-07-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Medical University of South Carolina",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy, such as gemcitabine and irinotecan, work in different ways to stop tumor cells from dividing so they stop growing or die. Combining more than one drug may kill more tumor cells.\n\nPURPOSE: This phase II trial is studying how well giving gemcitabine together with irinotecan works in treating patients with locally advanced or metastatic bladder cancer.",
+      "detailedDescription": "OBJECTIVES:\n\nPrimary\n\n* Determine response in patients with locally advanced or metastatic transitional cell carcinoma of the bladder treated with gemcitabine and irinotecan.\n\nSecondary\n\n* Determine the duration of response in patients treated with this regimen.\n* Determine the tolerance to and toxicity of this regimen in these patients.\n* Determine the median and progression-free survival of patients treated with this regimen.\n\nOUTLINE: Patients receive gemcitabine IV over 30 minutes and irinotecan IV over 90 minutes on days 1 and 8. Courses repeat every 21 days in the absence of disease progression or unacceptable toxicity. Patients with responding disease receive 2 additional courses beyond best response.\n\nPatients are followed every 3 months for 1 year, every 6 months for 2 years, and then annually thereafter.\n\nPROJECTED ACCRUAL: A total of 25 patients will be accrued for this study within 24 months."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Bladder Cancer"
+      ],
+      "keywords": [
+        "transitional cell carcinoma of the bladder",
+        "recurrent bladder cancer",
+        "stage III bladder cancer",
+        "stage IV bladder cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Gemcitabine and Irnotecan",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: gemcitabine hydrochloride",
+            "Drug: irinotecan hydrochloride"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "gemcitabine hydrochloride",
+          "armGroupLabels": [
+            "Gemcitabine and Irnotecan"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "irinotecan hydrochloride",
+          "armGroupLabels": [
+            "Gemcitabine and Irnotecan"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response Proportion",
+          "timeFrame": "From registration until time of complete response or partial response"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Duration of Response",
+          "timeFrame": "From registration until disease progression among patients who had at least a partial response."
+        },
+        {
+          "measure": "Frequency of Adverse Events as Assessed by NCI CTC Version 2.0",
+          "timeFrame": "From the day of first dose until the end of study, an average of 6 months"
+        },
+        {
+          "measure": "Progression-free Survival",
+          "timeFrame": "Time between registration and disease progression or death, whichever comes first."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically confirmed transitional cell carcinoma of the bladder\n\n  * Locally advanced or metastatic disease\n* Unidimensionally measurable disease by physical exam or imaging study\n\n  * The following are not considered measurable disease:\n\n    * Bone only disease\n    * Pleural or peritoneal effusions\n    * CNS lesions\n    * Irradiated lesions unless disease progression was documented after radiotherapy\n* Not amenable to surgery\n\nPATIENT CHARACTERISTICS:\n\nAge\n\n* Over 18\n\nPerformance status\n\n* ECOG 0-2\n\nLife expectancy\n\n* Not specified\n\nHematopoietic\n\n* Granulocyte count ≥ 1,500/mm\\^3\n* Platelet count ≥ 100,000/mm\\^3\n\nHepatic\n\n* Bilirubin ≤ 2.0 mg/dL\n\nRenal\n\n* Creatinine ≤ 2.0 mg/dL\n\nGastrointestinal\n\n* No active inflammatory bowel disease\n* No significant bowel obstruction\n* No chronic diarrhea\n\nOther\n\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception\n* No other active malignancy except nonmelanoma skin cancer\n* No mental incapacitation or psychiatric illness that would preclude giving informed consent\n* No other severe disease that would preclude study participation\n\nPRIOR CONCURRENT THERAPY:\n\nBiologic therapy\n\n* No concurrent prophylactic filgrastim (G-CSF) or sargramostim (GM-CSF)\n\nChemotherapy\n\n* No more than 1 prior platinum-based chemotherapy regimen\n* At least 4 weeks since prior chemotherapy\n* No prior irinotecan or gemcitabine\n* No other concurrent chemotherapy\n\nEndocrine therapy\n\n* No concurrent hormones except steroids for adrenal failure, hormones for non-disease-related conditions (e.g., insulin for diabetes), and intermittent dexamethasone as an antiemetic\n\nRadiotherapy\n\n* See Disease Characteristics\n* At least 4 weeks since prior radiotherapy\n* No concurrent palliative radiotherapy\n\nSurgery\n\n* Not specified\n\nOther\n\n* No concurrent participation in another clinical trial",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "120 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Uzair B. Chaudhary, MD",
+          "affiliation": "Medical University of South Carolina",
+          "role": "STUDY_CHAIR"
+        },
+        {
+          "name": "Gustavo Leone",
+          "affiliation": "Medical University of South Carolina, Hollings Cancer Center",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hollings Cancer Center at Medical University of South Carolina",
+          "city": "Charleston",
+          "state": "South Carolina",
+          "zip": "29425",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Gemcitabine and Irnotecan",
+          "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Gemcitabine and Irnotecan",
+          "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "16"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Response Proportion",
+          "populationDescription": "Data for this endpoint was not collected",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From registration until time of complete response or partial response",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Gemcitabine and Irnotecan",
+              "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Duration of Response",
+          "populationDescription": "Data for this endpoint was not collected",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From registration until disease progression among patients who had at least a partial response.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Gemcitabine and Irnotecan",
+              "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Frequency of Adverse Events as Assessed by NCI CTC Version 2.0",
+          "populationDescription": "data for this endpoint was not collected",
+          "reportingStatus": "POSTED",
+          "timeFrame": "From the day of first dose until the end of study, an average of 6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Gemcitabine and Irnotecan",
+              "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Progression-free Survival",
+          "populationDescription": "data for this endpoint was not collected",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Time between registration and disease progression or death, whichever comes first.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Gemcitabine and Irnotecan",
+              "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "from start of treatment until end of study, an average of 6 months",
+      "description": "The data for this endpoint was not collected",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Gemcitabine and Irnotecan",
+          "description": "On day 1 and day 8 of each 21 day cycle:\n\ngemcitabine hydrochloride 1,000 mg/m2 IV over 30 minutes\n\nirinotecan hydrochloride 100mg/m2 IV over 90 minutes",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Kate Anderton",
+        "organization": "Medical University of South Carolina",
+        "email": "anderton@musc.edu",
+        "phone": "843-792-2708"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001749",
+          "term": "Urinary Bladder Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014571",
+          "term": "Urologic Neoplasms"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D001745",
+          "term": "Urinary Bladder Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

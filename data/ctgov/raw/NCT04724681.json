@@ -1,0 +1,301 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04724681",
+      "orgStudyIdInfo": {
+        "id": "H-20025357"
+      },
+      "organization": {
+        "fullName": "University Hospital Bispebjerg and Frederiksberg",
+        "class": "OTHER"
+      },
+      "briefTitle": "Continuous Wireless Monitoring of Vital Signs and Automated Alerts of Patient Deterioration in Patients Admitted With COVID-19 Infection",
+      "officialTitle": "Continuous Wireless Monitoring of Vital Signs and Automated Alerts of Patient Deterioration in Patients Admitted With COVID-19 Infection",
+      "acronym": "WARD COVID-19"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2023-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-11-03",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-10-21",
+      "studyFirstSubmitQcDate": "2021-01-24",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-05-29",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-06-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Katja Kjær Grønbæk",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "University Hospital Bispebjerg and Frederiksberg"
+      },
+      "leadSponsor": {
+        "name": "University Hospital Bispebjerg and Frederiksberg",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Rigshospitalet, Denmark",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "For patients admitted with COVID-19 infection, it is often difficult to predict if or when their clinical condition will deteriorate. However subtle changes in vital signs are usually present 8 to 24 hours before a life-threatening event such as respiratory failure leading to ICU admission, or unanticipated cardiac arrest. Such adverse trends in clinical observations can be missed, misinterpreted or not appreciated as urgent. New continuous and wearable 24/7 clinical vital parameter monitoring systems offer a unique possibility to identify clinical deterioration before patients condition progress beyond the point-of-no-return, where adverse events are inevitable. The primary aim of this study is to test the effect of continuous wireless vital signs monitoring with generation of real-time alerts through a purpose-built GUI, compared to standard EWS monitoring on the cumulative duration of any severely deviating vital signs"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Clinical Deterioration"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "A prospective controlled cohort study",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 97,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Monitoring arm",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Patients in this arm will have their vital signs monitored with continuous wireless devices and patients in this arm will be monitored with standard Early Warning Score",
+          "interventionNames": [
+            "Device: WARD CSS"
+          ]
+        },
+        {
+          "label": "standard Early Warning Score arm",
+          "type": "NO_INTERVENTION",
+          "description": "Patients in this arm will be monitored with standard Early Warning Score"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "WARD CSS",
+          "description": "Wireless devices monitor vital signs continuously and transmit real-time data to an app that notifies clinical personnel when relevant deviations in vital signs occur This group will be monitored with standard Early Warning Score as well",
+          "armGroupLabels": [
+            "Monitoring arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Cumulative duration of deviating vital signs: SpO2 < 85% min-1",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● SpO2 \\< 85% min-1",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of deviating vital signs, respiratory rate ≤ 5 min-1",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● Respiratory rate ≤ 5 min-1",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of deviating vital signs, respiratory rate > 24 min-1",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● Respiratory rate \\> 24 min-1",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of deviating vital signs, heart rate > 130 min-1",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● Heart rate \\> 130 min-1",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of deviating vital signs, heart rate ≤ 30 min-1",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● Heart rate ≤ 30 min-1",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of deviating vital signs, ScO2",
+          "description": "Cumulative duration in minutes of the following deviations in vital signs during the monitoring period:\n\n● Lowest ScO2 (mean for ≥ 5 mins) min-1",
+          "timeFrame": "up to 16 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Frequency of predefined microevents (deviating vital signs)",
+          "description": "The frequency of micro events (deviating vital signs), measured by continuous vital sign monitoring and as measured by EWS in the control group\n\nThe microevents are defined as follows, and the the outcome are frequency of these\n\n* RR ≤5 bpm AND HR \\>20 bpm\n* RR ≥24 bpm\n* RR \\<11 bpm AND SpO2 \\<88 %\n* SpO2 \\<80%\n* SpO2 \\<85%\n* SpO2 \\<88%\n* SpO2 \\<92%\n* HR \\>130 bpm\n* HR ≥111 bpm\n* HR \\<30 bpm\n* HR = 30-40 bpm\n* Atrialflutter",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Change in vital parameters",
+          "description": "Change in vital parameters one hour following an alarm as defined below\n\nDesaturation\n\n• Change in SpO2 60 minutes after an alarm has been triggered. (SpO2 \\< 85 % for more than 5 minutes, SpO2 \\< 80 % for more than 1 minutes, SpO2 \\< 88 % for more than 10 minutes )\n\nTachypnea\n\n• Change in RR 60 minutes after an alarm has been triggered. (RR \\>24 bpm for more than 5 minutes)\n\nBradypnea/apnea • Change in RR and HR 60 minutes after an alarm has been triggered (RR ≤5 bpm AND HR \\>20 bpm for more than one minute)\n\nHypoventilation • Change in RR and SpO2 60 minutes after an alarm has been triggered. (RR \\<11 bpm AND SpO2 \\<88% for more than 5 minutes )\n\nTachycardia\n\n• Change in HR 60 minutes after an alarm has been triggered. (HR \\>130 for more than 30 minutes, HR \\>111 for more than 60 minutes)\n\nBradycardia\n\n• Change in HR 60 minutes after an alarm has been triggered. (HR \\<30 bpm for more than 1 minutes, HR 30-40 bpm for more than 5 minutes)",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "The frequency of events with desaturation as defined below and the simultaneous values of ScO2",
+          "description": "The frequency of events with desaturation as defined below and the simultaneous values of ScO2\n\n* SpO2 \\<80% \\>1 min\n* SpO2 \\<85% \\> 5 min\n* SpO2 \\<88% \\> 10 min\n* SpO2 \\<92% \\> 60 min",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Events with ScO2 < 60% for ≥ 1 min",
+          "description": "The frequency of events with ScO2 \\< 60% for ≥ 1 min and the simultaneous measured SpO2 values",
+          "timeFrame": "up to 16 days"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Duration of vital sign deviation",
+          "description": "Duration of each of the following vital sign deviations\n\n* SpO2 \\< 85%\n* Respiratory rate ≤ 5 min-1\n* Respiratory rate \\> 24 min-1\n* Heart rate \\> 130 min-1\n* Heart rate ≤ 30 min-1\n* Lowest ScO2 (mean for ≥ 5 mins)",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "ECG pattern after alarm",
+          "description": "ECG pattern one hour following an AFLI alarm. (analysed with paired statistics within the continuously monitored group). The ECG pattern one hour following an alarm can be classified as either normal sinusrythm or AFLI",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Adverse clinical ooutcomes",
+          "description": "Any adverse clinical outcomes as defined in the protocol",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Response to an alarm",
+          "description": "Staff response time to an alarm (stratified according to time of day)",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Contact to the attending doctor on call",
+          "description": "number of times that the attending doctor on call is contacted during admission",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Contact to intensive care physician on call",
+          "description": "number of times that the intensive care physician on call is contacted during admission",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Activation of Emergency Response Team",
+          "description": "number of times that the Emergency Response Teams is activated during admission",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Invasive ventilation",
+          "description": "The frequency of invasive ventilation during admission",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "ICU admissions",
+          "description": "The frequency of ICU admissions during admission",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Length of stay",
+          "description": "Length of stay (LOS) in days",
+          "timeFrame": "up to 16 days"
+        },
+        {
+          "measure": "Cumulative duration of ScO2 <60 % during admission",
+          "description": "Cumulative duration of ScO2 \\< 60 % related to the total time of NIRS monitoring",
+          "timeFrame": "up to 16 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria\n\n* Adult patients (≥18 years).\n* Inclusion possible within 72 hours of admission, OR within 48 hours of discharge from an ICU to a medical ward\n* At least one expected overnight stay.\n* Patient admitted with confirmed COVID-19 infection\n\nExclusion criteria\n\n* Patient expected not to cooperate with study procedures.\n* Allergy to plaster or silicone.\n* Patients admitted for palliative care only (i.e. no active treatment).\n* Patients previously enrolled in the studies WARD-COPD (H-18026653) or WARD-Surgery (H-17033535).\n* Inability to give informed consent.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Katja Grønbæk, MD, PhD-student",
+          "affiliation": "Bispebjerg Hospital",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Bispebjerg and Frederiksberg Hospital",
+          "city": "Copenhagen",
+          "zip": "2400",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000075902",
+          "term": "Clinical Deterioration"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018450",
+          "term": "Disease Progression"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

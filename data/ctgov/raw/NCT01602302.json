@@ -1,0 +1,405 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01602302",
+      "orgStudyIdInfo": {
+        "id": "2011-5; V2"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2011-005204-15",
+          "type": "EUDRACT_NUMBER"
+        }
+      ],
+      "organization": {
+        "fullName": "Medical University of Graz",
+        "class": "OTHER"
+      },
+      "briefTitle": "Ultrasound and Withdrawal of Biological DMARDs in Rheumatoid Arthritis",
+      "officialTitle": "Ultrasound as Biomarker for Withdrawal of Biological DMARDs in Rheumatoid Arthritis",
+      "acronym": "RA-BioStop"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "low recruitment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2012-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2020-11-19",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2020-11-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2012-05-16",
+      "studyFirstSubmitQcDate": "2012-05-17",
+      "studyFirstPostDateStruct": {
+        "date": "2012-05-18",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2020-11-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Dejaco Christian, MD",
+        "investigatorTitle": "PD, Dr.",
+        "investigatorAffiliation": "Medical University of Graz"
+      },
+      "leadSponsor": {
+        "name": "Medical University of Graz",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "biological DMARDs may be stopped in Rheumatoid Arthritis (RA) patients treated with a combination of synthetic DMARD plus bDMARDs which are in persistent clinical remission. The research question of this study is, whether musculoskeletal sonography is a useful biomarker predicting a disease flare after cessation of bDMARD therapy.",
+      "detailedDescription": "Rheumatoid arthritis (RA) is the most common inflammatory joint disease. It is usually treated with synthetic and biologic disease modifying antirheumatic drugs (DMARDs). Up to 35% of patients can achieve clinical remission by the combination these therapies; however, there is considerable uncertainty regarding the management of patients once this clinical state is achieved. The discontinuation of biological agents in patients with persistent clinical remission may be beneficial for the patients and the health care system reducing the risks of long term adverse events and saving costs, respectively. Up to 60% of patients were reported to flare after cessation of anti-tumor necrosis factor alpha (TNF alpha) therapy despite continuation of synthetic DMARDs and up to now there exist no validated biomarkers that predict which patients will suffer a flare and which patients will remain in remission.\n\nSonography is more and more used as a biomarker in RA. Subclinical inflammation was previously associated with an increased risk for short term clinical relapse and structural deterioration.\n\nThe hypothesis of this prospective study is that ultrasound verified subclinical inflammation at the time of bDMARD withdrawal predicts a disease flare at week 16. The investigators plan to recruit RA-patients with persistent clinical remission according to SDAI and no current corticosteroid therapy. At baseline, bDMARD is stopped, synthetic DMARDs are continued. Patients undergo 9 study visits within 52 weeks. Ultrasound examinations of 14 joints as well as clinical and laboratory assessments with calculation of SDAI scores are performed at each visit. Patients are considered to have a disease flare if disease status changes from remission to active disease according to clinical scores. Patients with a flare of the disease are excluded from the active phase of the study and are treated according to current guidelines."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "keywords": [
+        "rheumatoid arthritis",
+        "ultrasound",
+        "remission",
+        "biological DMARD"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "single arm ( bDMARD withdrawal )",
+          "type": "EXPERIMENTAL",
+          "description": "single arm (bDMARD withdrawal)",
+          "interventionNames": [
+            "Drug: bDMARD withdrawal (etanercept, adalimumab, infliximab, certolizumab, golimumab, tozilizumab, abatacept)"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "bDMARD withdrawal (etanercept, adalimumab, infliximab, certolizumab, golimumab, tozilizumab, abatacept)",
+          "description": "bDMARDS (etanercept, adalimumab, infliximab, certolizumab, golimumab, tocilizumab, abatacept) will be discontinued after baseline visit in all participants",
+          "armGroupLabels": [
+            "single arm ( bDMARD withdrawal )"
+          ],
+          "otherNames": [
+            "Enbrel",
+            "Humira",
+            "Remicade",
+            "Cimzia",
+            "Simponi",
+            "Roactemra",
+            "Orencia"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "PD-signals predict relapse at week 16",
+          "description": "Active inflammation at the time of bDMARD withdrawal indicated by the presence of a PD-score ≥1 in at least one joint out of a sonographic 14-joint count predicts relapse rate at week 16.",
+          "timeFrame": "16 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "PD-signals predict relapse at week 24",
+          "description": "Active inflammation at the time of bDMARD withdrawal indicated by the presence of a PD-score ≥1 in at least one joint out of a sonographic 14-joint count predicts relapse rate at week 24",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "PD-signals predict relapse at week 52",
+          "description": "Active inflammation at the time of bDMARD withdrawal indicated by the presence of a PD-score ≥1 in at least one joint out of a sonographic 14-joint count predicts relapse rate at week 52",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "PD-scores at time of relapse",
+          "description": "RA-patients have higher PD-scores at time of a clinical flare compared to patients with maintained clinical remission",
+          "timeFrame": "24 weeks"
+        },
+        {
+          "measure": "Increment of PD-scores precede flare",
+          "description": "An increment of PD-scores at follow-up compared to baseline visits precedes a clinical flare",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "PD scores better predict a relapse than residual swollen joints",
+          "description": "PD scores better predict a relapse at week 16, 24 and 52 than the presence of residual swollen joints",
+          "timeFrame": "16, 24, 52 weeks"
+        },
+        {
+          "measure": "PD score at baseline correlates with relapse risk",
+          "description": "The higher the PD score at baseline, the more likely is a relapse at weeks 16, 24 and/or 52",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "7. Patients converting from a rheumatoid factor (RF) positive to a RF negative status are less likely to experience a relapse at weeks 16, 24 and 52 than patients remaining seropositive",
+          "description": "7\\. Patients converting from a rheumatoid factor (RF) positive to a RF negative status are less likely to experience a relapse at weeks 16, 24 and 52 than patients remaining seropositive",
+          "timeFrame": "16, 24, 52 weeks"
+        },
+        {
+          "measure": "8. Blood biomarkers predict the time to flare after bDMARD withdrawal",
+          "description": "8\\. Blood biomarkers predict the time to flare after bDMARD withdrawal"
+        },
+        {
+          "measure": "9. Blood biomarkers predict the time to re-achieve remission after flare and re-induction of bDMARD treatment",
+          "description": "9\\. Blood biomarkers predict the time to re-achieve remission after flare and re-induction of bDMARD treatment"
+        },
+        {
+          "measure": "PD-scores and blood biomarkers at baseline predict radiographic progression at week 52",
+          "description": "PD-scores and blood biomarkers at baseline predict radiographic progression at week 52",
+          "timeFrame": "52"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female patient ≥18 years and \\<90 years of age\n* Classification of RA according to the ACR/EULAR 2010 criteria\n* Persistent clinical remission as defined by the ACR/EULAR remission criteria for at least 6 months (documented at ≥2 visits)\n* Written informed consent\n* Current treatment with a single csDMARD or a combination of csDMARDs plus a stable dose and administration interval (for the last 6 months) of a TNF-alpha inhibitor\n* No current systemic corticosteroid treatment (stopped for at least 4 weeks), no corticosteroid injection within 4 weeks\n* Stable dose of NSAIDs for at least 1 week\n\nExclusion Criteria:\n\n* • Current treatment with any investigational drug\n* Current administration interval of the anti-TNF-alpha agent of \\>11 weeks\n* Complete destruction of any joint to be investigated by sonography\n* Current RA-related vasculitis or other active systemic (i.e. extraarticular) RA- manifestation with the exception of rheumatoid nodules\n* Initial arthritis manifestations before the age of 17 years\n* Planned surgery within the study period or history of surgery of any of the joints to be investigated clinically or by sonography\n* Current severe medical illness requiring hospitalization\n* Active infection or active malignancy at screening or infection during the past 4 weeks requiring (even temporary) discontinuation of the anti-TNF-alpha agent\n* Pregnancy or lactation\n* Inability of the patient to follow the protocol\n* Current treatment with Rituximab (MabThera®)",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "90 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Christian Dejaco, MD, PhD",
+          "affiliation": "Medical University of Graz",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Medical University Graz",
+          "city": "Graz",
+          "zip": "8036",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 47.06733,
+            "lon": 15.44197
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001172",
+          "term": "Arthritis, Rheumatoid"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001168",
+          "term": "Arthritis"
+        },
+        {
+          "id": "D007592",
+          "term": "Joint Diseases"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        },
+        {
+          "id": "D012216",
+          "term": "Rheumatic Diseases"
+        },
+        {
+          "id": "D003240",
+          "term": "Connective Tissue Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000068800",
+          "term": "Etanercept"
+        },
+        {
+          "id": "D000068879",
+          "term": "Adalimumab"
+        },
+        {
+          "id": "D000069285",
+          "term": "Infliximab"
+        },
+        {
+          "id": "D000068582",
+          "term": "Certolizumab Pegol"
+        },
+        {
+          "id": "C529000",
+          "term": "golimumab"
+        },
+        {
+          "id": "D000069594",
+          "term": "Abatacept"
+        },
+        {
+          "id": "C502936",
+          "term": "tocilizumab"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007141",
+          "term": "Immunoglobulin Fc Fragments"
+        },
+        {
+          "id": "D007128",
+          "term": "Immunoglobulin Fragments"
+        },
+        {
+          "id": "D010446",
+          "term": "Peptide Fragments"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D007127",
+          "term": "Immunoglobulin Constant Regions"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D018124",
+          "term": "Receptors, Tumor Necrosis Factor"
+        },
+        {
+          "id": "D018121",
+          "term": "Receptors, Cytokine"
+        },
+        {
+          "id": "D011971",
+          "term": "Receptors, Immunologic"
+        },
+        {
+          "id": "D011956",
+          "term": "Receptors, Cell Surface"
+        },
+        {
+          "id": "D008565",
+          "term": "Membrane Proteins"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D011092",
+          "term": "Polyethylene Glycols"
+        },
+        {
+          "id": "D011108",
+          "term": "Polymers"
+        },
+        {
+          "id": "D046911",
+          "term": "Macromolecular Substances"
+        },
+        {
+          "id": "D007140",
+          "term": "Immunoglobulin Fab Fragments"
+        },
+        {
+          "id": "D018796",
+          "term": "Immunoconjugates"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

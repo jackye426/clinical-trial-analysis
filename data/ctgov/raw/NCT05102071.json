@@ -1,0 +1,293 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05102071",
+      "orgStudyIdInfo": {
+        "id": "1245-0262"
+      },
+      "organization": {
+        "fullName": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Clinical Outcomes and Healthcare Cost and Resource Utilization (HCRU) in Patients With Type 2 Diabetes and Cardiovascular Disease on 2nd Line Empagliflozin Versus 2nd Line Sulfonylureas",
+      "officialTitle": "Clinical and Economic Impact of 2nd Line Initiation of Empagliflozin After Metformin, as Compared to 2nd Line Initiation of Sulfonylurea After Metformin in Patients With Type 2 Diabetes and Cardiovascular Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-05",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Study was canceled because database sample size was inadequate.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-11-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-15",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2022-06-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-10-28",
+      "studyFirstSubmitQcDate": "2021-10-28",
+      "studyFirstPostDateStruct": {
+        "date": "2021-11-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-06-01",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Boehringer Ingelheim",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Evaluation of clinical outcomes (specifically cardiovascular outcomes like hospitalization for heart failure), and healthcare cost, and resource utilization, among patients on empagliflozin as an add-on therapy to metformin versus patients on sulfonylureas as an add-on therapy to metformin in patients with Type 2 Diabetes (T2D) and Cardiovascular Disease (CVD)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus, Type 2",
+        "Cardiovascular Diseases"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment with empagliflozin",
+          "description": "as add-on therapy with metformin",
+          "interventionNames": [
+            "Drug: empagliflozin",
+            "Drug: metformin"
+          ]
+        },
+        {
+          "label": "Treatment with a sulfonylurea",
+          "description": "as add-on therapy with metformin",
+          "interventionNames": [
+            "Drug: metformin",
+            "Drug: sulfonylurea"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "empagliflozin",
+          "description": "empagliflozin",
+          "armGroupLabels": [
+            "Treatment with empagliflozin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "metformin",
+          "description": "metformin",
+          "armGroupLabels": [
+            "Treatment with a sulfonylurea",
+            "Treatment with empagliflozin"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "sulfonylurea",
+          "description": "sulfonylurea",
+          "armGroupLabels": [
+            "Treatment with a sulfonylurea"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Occurrence of first hospitalization for congestive heart failure (HHF)",
+          "timeFrame": "up to 5 years and 3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Hospitalizations",
+          "timeFrame": "up to 5 years and 3 months"
+        },
+        {
+          "measure": "Emergency department (ED) visits",
+          "timeFrame": "up to 5 years and 3 months"
+        },
+        {
+          "measure": "Length of stay",
+          "timeFrame": "up to 5 years and 3 months"
+        },
+        {
+          "measure": "Number of filled drugs",
+          "timeFrame": "up to 5 years and 3 months"
+        },
+        {
+          "measure": "Outpatient visits",
+          "timeFrame": "up to 5 years and 3 months"
+        },
+        {
+          "measure": "All cause cost",
+          "description": "total cost of care, divided by medical (inpatient costs, outpatient costs, emergency costs) and pharmacy costs (all reported in Per Patient Per Month (PPPM) costs)",
+          "timeFrame": "up to 5 years and 3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Prevalent metformin use + initiation of empagliflozin OR prevalent metformin use + initiation of sulfonylurea\n* ≥18 years of age at index date during study observation\n* ≥1 inpatient and/or ≥ 2 outpatient claims denoting T2D diagnosis (in any position) in the 12 months prior to index date\n* ≥1 inpatient and/or ≥2 outpatient claims denoting CVD (in any position) diagnosis in the 12 months prior to index date\n* ≥2 months post-index date\n* ≥12 months of no exposure to T2D medications in the pre-index period (excluding metformin in both arms)\n* ≥12 months of continuous enrolment prior to index date\n\nExclusion criteria:\n\n* Diagnosis of Type 1 Diabetes, secondary, or gestational diabetes in the 12 months prior to index date\n* Diagnosis of severe comorbidities including malignancy, end-stage renal disease, human immunodeficiency virus, Hepatitis C infection, or organ transplant in the 12 months prior to index date\n* Admission to nursing home in the 12 months prior to index date",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with Type 2 Diabetes (T2D) and Cardiovascular Disease (CVD).",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Boehringer Ingelheim Pharmaceuticals Inc",
+          "city": "Ridgefield",
+          "state": "Connecticut",
+          "zip": "06879",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.28148,
+            "lon": -73.49818
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Related Info",
+          "url": "http://www.mystudywindow.com"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "Clinical studies sponsored by Boehringer Ingelheim, phases I to IV, interventional and non-interventional, are in scope for sharing of the raw clinical study data and clinical study documents. Exceptions might apply, e.g. studies in products where Boehringer Ingelheim is not the license holder; studies regarding pharmaceutical formulations and associated analytical methods, and studies pertinent to pharmacokinetics using human biomaterials; studies conducted in a single center or targeting rare diseases (in case of low number of patients and therefore limitations with anonymization).\n\nFor more details refer to: https://www.mystudywindow.com/msw/datatransparency"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C570240",
+          "term": "empagliflozin"
+        },
+        {
+          "id": "D008687",
+          "term": "Metformin"
+        },
+        {
+          "id": "D013453",
+          "term": "Sulfonylurea Compounds"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001645",
+          "term": "Biguanides"
+        },
+        {
+          "id": "D006146",
+          "term": "Guanidines"
+        },
+        {
+          "id": "D000578",
+          "term": "Amidines"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D014508",
+          "term": "Urea"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D013450",
+          "term": "Sulfones"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

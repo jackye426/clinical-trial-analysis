@@ -1,0 +1,261 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03462147",
+      "orgStudyIdInfo": {
+        "id": "HDS study"
+      },
+      "organization": {
+        "fullName": "Ziekenhuis Oost-Limburg",
+        "class": "OTHER"
+      },
+      "briefTitle": "Efficacy of Spinal Cord Stimulation in Patients With a Failed Back Surgery Syndrome.",
+      "officialTitle": "The Efficacy of Spinal Cord Stimulation in Patients With a Failed Back Surgery Syndrome.",
+      "acronym": "HDS"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-05-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-04-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-03-01",
+      "studyFirstSubmitQcDate": "2018-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2018-03-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Dieter Mesotten",
+        "investigatorTitle": "MD",
+        "investigatorAffiliation": "Ziekenhuis Oost-Limburg"
+      },
+      "leadSponsor": {
+        "name": "Ziekenhuis Oost-Limburg",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "When patients suffer from chronic pain after multiple back surgeries, this is denominated as the 'failed back surgery syndrome'. A possible treatment for these patients is spinal cord stimulation. This is an invasive treatment where no other treatment options (medication, minimal invasive treaments) can offer progress to the patients' health status. In spinal cord stimulation, an electrode will be placed at the spinal cord under local anaesthesia whereas via a battery a painless electrical stimulation will arise. Clinical research have demonstrated that a new way of spinal cord stimulation can improve back and leg pain significantly. This will lead to a better quality of life for the patients and a decreased use of medications. In Ziekenhuis Oost-Limburg, different manners of spinal cord stimulation will be compared to each other.",
+      "detailedDescription": "The patients in our pain centre are implanted with Medtronic material. This material cannot deliver the 10kHz frequency but can deliver up to 5000 Hz (hereinafter referred to as high density stimulation). This also delivers high energy to the spinal cord without palpable paresthesia, with a beneficial effect on the pain.\n\nWe wish to include patients who, in accordance with Belgian regulations, have undergone a normal evaluation period with an external battery and who have subsequently had a definitive system implanted. The implant procedure, evaluation period and the material used are identical to patients outside the study context.\n\nWe wish to compare different stimulation modes within a patient population in which an epidural electrode for failed back surgery syndrome (FBSS) has been implanted, in order to evaluate the effectiveness. We will evaluate the modality \"high-density\", conventional stimulation and sham stimulation in the same patient. This can be easily adjusted by reprogramming the implanted battery. For this study we want to use a relatively new study design, namely: single case design (N-of-1 trial). In this, many variables will be evaluated with a limited number of study subjects in order to determine an effect. We want to investigate to what extent the patient experiences the different stimulation modes and to what extent he can compare or prefer these stimulation modes. The stimulation that the patient prefers as most pleasant can be continued afterwards. If the patient does not experience pain reduction during a certain stimulation mode, he can always fall back on his own pain medication."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Back Pain",
+        "Spinal Cord Stimulation"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "We wish to compare different stimulation modes within a patient population in which an epidural electrode for FBSS has been implanted, in order to evaluate the effectiveness. We will evaluate the modality \"high-density\", conventional stimulation and sham stimulation in the same patient. This can be easily adjusted by reprogramming the implanted battery.",
+        "primaryPurpose": "DEVICE_FEASIBILITY",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SHAM",
+          "type": "SHAM_COMPARATOR",
+          "description": "No stimulation will be given",
+          "interventionNames": [
+            "Device: Spinal cord stimulation"
+          ]
+        },
+        {
+          "label": "High Density Stimulation",
+          "type": "EXPERIMENTAL",
+          "description": "New way of spinal cord stimulation",
+          "interventionNames": [
+            "Device: Spinal cord stimulation"
+          ]
+        },
+        {
+          "label": "Conventional stimulation",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "the most used stimulation of the spinal cord",
+          "interventionNames": [
+            "Device: Spinal cord stimulation"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Spinal cord stimulation",
+          "description": "Spinal cord stimulation will be given according to the arms of the group (no stimulation, high density stimulation of conventional stimulation)",
+          "armGroupLabels": [
+            "Conventional stimulation",
+            "High Density Stimulation",
+            "SHAM"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluation of pain",
+          "description": "Pain will be evaluated in the different groups according to a pain scale varying from 1 to 11 with 0 no pain and 11 a lot of pain",
+          "timeFrame": "28 days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Need of medication",
+          "description": "The difference in medication in the different groups will be assessed using a questionnaire",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Quality of life and functional outcome",
+          "description": "Quality of life will be assessed according to a questionnaire",
+          "timeFrame": "28 days"
+        },
+        {
+          "measure": "Quality of sleep",
+          "description": "Quality of sleep will be assessed according to a questionnaire",
+          "timeFrame": "28 days"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with an implanted neurostimulation system met een FBSS met geïmplanteerd\n\nExclusion Criteria:\n\n* no knowledge of the Dutch language\n* Addicted to drugs",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Martine Puylaert, MD PhD",
+          "affiliation": "Ziekenhuis Oost-Limburg",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Ziekenhuis Oost-Limburg",
+          "city": "Genk",
+          "zip": "3600",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.965,
+            "lon": 5.50082
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "34854473",
+          "type": "DERIVED",
+          "citation": "O'Connell NE, Ferraro MC, Gibson W, Rice AS, Vase L, Coyle D, Eccleston C. Implanted spinal neuromodulation interventions for chronic pain in adults. Cochrane Database Syst Rev. 2021 Dec 2;12(12):CD013756. doi: 10.1002/14651858.CD013756.pub2."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001416",
+          "term": "Back Pain"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D062187",
+          "term": "Spinal Cord Stimulation"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004599",
+          "term": "Electric Stimulation Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D026741",
+          "term": "Physical Therapy Modalities"
+        },
+        {
+          "id": "D012046",
+          "term": "Rehabilitation"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

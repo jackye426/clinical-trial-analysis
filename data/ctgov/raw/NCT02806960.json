@@ -1,0 +1,1821 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02806960",
+      "orgStudyIdInfo": {
+        "id": "16493"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "I8R-MC-IGBH",
+          "type": "OTHER",
+          "domain": "Eli Lilly and Company"
+        },
+        {
+          "id": "AMG110",
+          "type": "OTHER",
+          "domain": "AMG Medical Inc"
+        },
+        {
+          "id": "AMG-P4-459",
+          "type": "OTHER",
+          "domain": "AMG Medical Inc"
+        }
+      ],
+      "organization": {
+        "fullName": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of Single and Repeated Doses of Glucagon Administered to Participants With Diabetes",
+      "officialTitle": "A Single Center, Randomized, 4-Period Study to Evaluate the Pharmacokinetics, Pharmacodynamics and Safety of Single or Repeated 3 mg Doses of Intranasally Administered Glucagon in Adults With Type 1 or Type 2 Diabetes"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-11",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Drug delivery was below target dose due to partial obstruction by aggregated particles.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2014-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2014-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2014-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-05-26",
+      "studyFirstSubmitQcDate": "2016-06-17",
+      "studyFirstPostDateStruct": {
+        "date": "2016-06-21",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2019-08-14",
+      "resultsFirstSubmitQcDate": "2019-11-25",
+      "resultsFirstPostDateStruct": {
+        "date": "2019-12-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-11-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-12-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Locemia Solutions ULC",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will investigate how the body processes nasal glucagon and the effect of nasal glucagon on the body. After an 8-hour overnight fast and 4 hours after the start of a low-carbohydrate breakfast, the study drug will be delivered into the participant's nostril(s) (intranasally) once or twice in each of four study periods. The study is open to adults with type 1 or type 2 diabetes and is expected to last about 50 days for each participant."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus, Type 1",
+        "Diabetes Mellitus, Type 2"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 12,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment 1",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment 1, single nasal glucagon (NG) dose of 3 milligram (mg).",
+          "interventionNames": [
+            "Drug: Nasal Glucagon"
+          ]
+        },
+        {
+          "label": "Treatment 2",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment 2, NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later.",
+          "interventionNames": [
+            "Drug: Nasal Glucagon"
+          ]
+        },
+        {
+          "label": "Treatment 3",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment 3, NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later.",
+          "interventionNames": [
+            "Drug: Nasal Glucagon"
+          ]
+        },
+        {
+          "label": "Treatment 4",
+          "type": "EXPERIMENTAL",
+          "description": "Treatment 4, NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril.",
+          "interventionNames": [
+            "Drug: Nasal Glucagon"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nasal Glucagon",
+          "description": "Administered intranasally.",
+          "armGroupLabels": [
+            "Treatment 1",
+            "Treatment 2",
+            "Treatment 3",
+            "Treatment 4"
+          ],
+          "otherNames": [
+            "LY900018",
+            "AMG 504-1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pharmacokinetics (PK): Area Under the Concentration Versus Time Curve From Time Zero to T (AUC[0-tlast]) of Baseline Adjusted Glucagon",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        },
+        {
+          "measure": "PK: Area Under the Curve Extrapolated to Infinity (AUC[0-inf]) of Baseline Adjusted Glucagon",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        },
+        {
+          "measure": "PK: Time to Maximum Concentration (Tmax) of Baseline Adjusted Glucagon",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        },
+        {
+          "measure": "PK: Maximum Change From Baseline Concentration (Cmax) of Glucagon",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        },
+        {
+          "measure": "Pharmacodynamics (PD): Area Under the Effect Concentration Time Curve (AUEC₀-₁.₅) of Blood Glucose (BG)",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, and 1.5 hours post dose for each treatment"
+        },
+        {
+          "measure": "PD: Time to Maximum Concentration (Tmax) of Baseline-Adjusted Glucose",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        },
+        {
+          "measure": "PD: Baseline-Adjusted Glucose Maximum Concentration (BGmax)",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Males or females with a history of Type 1 or Type 2 insulin-using diabetes of at least 1 year duration (basal only, basal bolus, meal-time only, or twice a day pre-mixed insulin)\n* A female participant must meet one of the following criteria:\n\n  * Participant is of childbearing potential and agrees to use one of the accepted contraceptive regimens from at least 28 days prior to the first administration of the study drug, during the study and for at least 30 days after the last dose of the study drug.\n  * Participant is of non-childbearing potential, defined as surgically sterile (i.e. has undergone complete hysterectomy, bilateral oophorectomy, or tubal ligation) or in a menopausal state (at least 1 year without menses)\n* Participants with a body mass index (BMI) greater than or equal to 18.50 kilograms per square meter (kg/m²) and below 35.00 kg/m²\n* Light-, non- or ex-smokers\n* In good general health with no conditions that could influence the outcome of the trial, and in the judgment of the Investigator is a good candidate for the study based on review of available medical history, physical examination and clinical laboratory evaluations\n\nExclusion Criteria:\n\n* Females who are pregnant, actively attempting to get pregnant, or are lactating\n* History of significant hypersensitivity to glucagon or any related products as well as severe hypersensitivity reactions (such as angioedema) to any drugs\n* Presence of significant gastrointestinal, liver or kidney disease, or any other conditions which in the judgment of the Investigator could interfere with the absorption, distribution, metabolism or excretion of drugs, or could potentiate or predispose to undesired effects\n* Suicidal tendency, history of or disposition to seizures, state of confusion, clinically relevant psychiatric diseases\n* Known presence of rare hereditary problems of galactose and /or lactose intolerance\n* Known presence or history of pheochromocytoma (i.e. adrenal gland tumor) or insulinoma (i.e. insulin secreting pancreas tumor) Presence of clinically significant findings on nasal examination or bilateral anterior rhinoscopy, such as structural abnormalities, nasal polyps, marked septal deviation, nasal tumors\n* Nasal surgery in the previous 28 days before Day 1 of this study\n* Daily use of a systemic beta-blocker drug, indomethacin, warfarin or anticholinergic drugs in the previous 28 days before Day 1 of this study\n* Any other concomitant maintenance therapy that would influence the outcome of the trial or compromise the safety of the participant, at the discretion of the Investigator and the Sponsor, in the previous 28 days before Day 1 of this study\n* Significant history of drug dependency or alcohol abuse\n* Any clinically significant illness in the previous 28 days before Day 1 of this study\n* Any history of tuberculosis and/or prophylaxis for tuberculosis\n* Positive urine screening of alcohol and/or drugs of abuse\n* Concurrent participation or intention of participating in another clinical trial during this study\n* Participants who took an Investigational Product (in another clinical trial) in the previous 28 days before Day 1 of this study or who have already participated in this clinical study\n* Participants who donated 50 milliliters (mL) or more of blood in the previous 28 days before Day 1 of this study\n* Donation of 500 mL or more of blood (Canadian Blood Services, Hema-Quebec, clinical studies, etc.) in the previous 56 days before Day 1 of this study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 9 AM - 5 PM Eastern time (UTC/GMT - 5 hours, EST)",
+          "affiliation": "Eli Lilly and Company",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "city": "Mount Royal",
+          "state": "Quebec",
+          "zip": "H3P 3P1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.51675,
+            "lon": -73.64918
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "recruitmentDetails": "4-period, 4 sequence, repeated single dose design with 7 days washout period between each dose.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Sequence 1 (Treatment 1, 2, 3 and 4)",
+          "description": "The intranasal (IN) glucagon formulation was randomly administered in the morning after a 8-hour overnight fast and 4 hours after the start of a low-carbohydrate breakfast, as per below sequence:\n\nPeriod 1: Single 3 mg dose of Nasal glucagon (NG).\n\nPeriod 2: Single 3 mg dose of Nasal Glucagon at time 0, followed by a second 3 mg dose of Nasal Glucagon 15 minutes later in the same nostril (for a total of 6 mg of glucagon).\n\nPeriod 3: Single 3 mg dose of Nasal Glucagon at time 0, followed by a second 3 mg dose of Nasal Glucagon 15 minutes later in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 4: Single 3 mg dose of Nasal Glucagon at time 0, followed by a second 3 mg dose of Nasal Glucagon immediately after (within 1 minute) in the opposite nostril (for a total of 6 mg of glucagon)."
+        },
+        {
+          "id": "FG001",
+          "title": "Sequence 2 (Treatment 2, 3, 4 and 1)",
+          "description": "The Intranasal glucagon formulation was randomly administered in the morning after a 8-hour overnight fast and 4 hours after the start of a low-carbohydrate breakfast, as per below sequence:\n\nPeriod 1: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the same nostril (for a total of 6 mg of glucagon).\n\nPeriod 2: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 3: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG immediately after (within 1 minute) in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 4: Single 3 mg dose of NG."
+        },
+        {
+          "id": "FG002",
+          "title": "Sequence 3 (Treatment 3, 4, 1 and 2)",
+          "description": "The IN glucagon formulation was randomly administered in the morning after a 8-hour overnight fast and 4 hours after the start of a low-carbohydrate breakfast, as per below sequence:\n\nPeriod 1: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 2: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG immediately after (within 1 minute) in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 3: Single 3 mg dose of NG.\n\nPeriod 4: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the same nostril (for a total of 6 mg of glucagon)."
+        },
+        {
+          "id": "FG003",
+          "title": "Sequence 4 (Treatment 4, 1, 2 and 3)",
+          "description": "The IN glucagon formulation was randomly administered in the morning after a 8-hour overnight fast and 4 hours after the start of a low-carbohydrate breakfast, as per below sequence:\n\nPeriod 1: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG immediately after (within 1 minute) in the opposite nostril (for a total of 6 mg of glucagon).\n\nPeriod 2: Single 3 mg dose of NG.\n\nPeriod 3: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the same nostril (for a total of 6 mg of glucagon).\n\nPeriod 4: Single 3 mg dose of NG at time 0, followed by a second 3 mg dose of NG 15 minutes later in the opposite nostril (for a total of 6 mg of glucagon)."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Period 1",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Study Terminated (withdrawn by sponsor)",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Period 2",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Period 3",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Period 4",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG003",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "All enrolled participants.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "All Participants",
+          "description": "A minimum dose of 3 mg NG was administered."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "12"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "41",
+                      "spread": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "9"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "title": "Canada",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Pharmacokinetics (PK): Area Under the Concentration Versus Time Curve From Time Zero to T (AUC[0-tlast]) of Baseline Adjusted Glucagon",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "PK: Area Under the Curve Extrapolated to Infinity (AUC[0-inf]) of Baseline Adjusted Glucagon",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "PK: Time to Maximum Concentration (Tmax) of Baseline Adjusted Glucagon",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "PK: Maximum Change From Baseline Concentration (Cmax) of Glucagon",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Pharmacodynamics (PD): Area Under the Effect Concentration Time Curve (AUEC₀-₁.₅) of Blood Glucose (BG)",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, and 1.5 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "PD: Time to Maximum Concentration (Tmax) of Baseline-Adjusted Glucose",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "PD: Baseline-Adjusted Glucose Maximum Concentration (BGmax)",
+          "populationDescription": "Zero participants analyzed due to the limited number of samples and the delivery of a potential sub-target dosing dose.",
+          "reportingStatus": "POSTED",
+          "timeFrame": "Day 1: -0.5, -0.25, 0, 0.08, 0.17, 0.33, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2, 2.5, and 3 hours post dose for each treatment",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Treatment 1",
+              "description": "Single NG dose of 3 mg"
+            },
+            {
+              "id": "OG001",
+              "title": "Treatment 2",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later"
+            },
+            {
+              "id": "OG002",
+              "title": "Treatment 3",
+              "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later"
+            },
+            {
+              "id": "OG003",
+              "title": "Treatment 4",
+              "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "0"
+                },
+                {
+                  "groupId": "OG003",
+                  "value": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "First dose of study drug (Day 1) until study discontinuation (Day 10)",
+      "description": "All enrolled participants.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Treatment 1",
+          "description": "Single NG dose of 3 mg.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 3
+        },
+        {
+          "id": "EG001",
+          "title": "Treatment 2",
+          "description": "NG dose of 3 mg plus 3 mg NG dose in same nostril 15 minutes later.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 3
+        },
+        {
+          "id": "EG002",
+          "title": "Treatment 3",
+          "description": "NG dose of 3 mg plus 3 mg NG dose in the opposite nostril 15 minutes later.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 3
+        },
+        {
+          "id": "EG003",
+          "title": "Treatment 4",
+          "description": "NG dose of 3 mg then immediately 3 mg NG dose in the opposite nostril.",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 3,
+          "otherNumAffected": 3,
+          "otherNumAtRisk": 3
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Eye pain",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Lacrimation increased",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Dry mouth",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Asthenia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Hypoglycaemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Dysgeusia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Parosmia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Sinus headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Tremor",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Nasal congestion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Sneezing",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Hyperhidrosis",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            }
+          ]
+        },
+        {
+          "term": "Hot flush",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 18.0",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "The study drug was discovered to be delivering a potential sub-target dosing to some participants, due to partial obstruction of the delivery device by aggregation of particles. The study was terminated early with no safety concern for participants."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "GT60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Chief Medical Officer",
+        "organization": "Eli Lilly and Company",
+        "email": "ClinicalTrials.gov@lilly.com",
+        "phone": "800-545-5979"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003922",
+          "term": "Diabetes Mellitus, Type 1"
+        },
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

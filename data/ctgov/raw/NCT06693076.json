@@ -1,0 +1,239 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06693076",
+      "orgStudyIdInfo": {
+        "id": "2024-06020-02"
+      },
+      "organization": {
+        "fullName": "Region Östergötland",
+        "class": "OTHER"
+      },
+      "briefTitle": "Benchmarks in Acute Laparoscopic Cholecystectomy",
+      "officialTitle": "Benchmarks in Acute Laparoscopic Cholecystectomy - a National Registry Study"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2015-01-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-11-14",
+      "studyFirstSubmitQcDate": "2024-11-14",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-12-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-12-31",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Ebba Kihlstedt Pasquier",
+        "investigatorTitle": "MD",
+        "investigatorAffiliation": "Region Östergötland"
+      },
+      "leadSponsor": {
+        "name": "Region Östergötland",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this observational cohort study is to define peri- and postoperative reference values for acute laparoscopic cholecystectomy, using the achievable benchmarks of care methodology (ABC™). Another aim is to develop adjusted reference values for groups with a risk factor of severe postoperative complications. The goal is to spur quality improvement initiatives.",
+      "detailedDescription": "The data source is the Swedish patient registry GallRiks, a prospective quality registry for gallbladder surgery and endoscopic retrograde cholangio-pancreatography (ERCP). The time frame will be 2015-2023. Register variables related to surgical quality will be analyzed, such as postoperative complications, perioperative adverse events, surgical duration and length of stay. The study will analyze data for the time of surgery and up to 30 days afterwards. As the researchers do not yet have the data available, the exact number of enrolled participants can not yet be given."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Gallbladder",
+        "Gall Stones (&Amp; [Calculus - Gall Bladder])",
+        "Gall Stone",
+        "Gallbladder Inflammation"
+      ],
+      "keywords": [
+        "laparoscopic cholecystectomy",
+        "benchmarking",
+        "surgical outcomes",
+        "reference values",
+        "quality improvement"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "30 Days",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "OTHER"
+      },
+      "enrollmentInfo": {
+        "count": 40000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Acute laparoscopic cholecystectomy",
+          "description": "Patients with gallbladder inflammation. ERCP may be involved if a gallstone is detected in the common bile duct perioperatively.",
+          "interventionNames": [
+            "Procedure: Laparoscopic cholecystectomy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Laparoscopic cholecystectomy",
+          "description": "The intervention in this study is urgent, not elective. The conditions for the surgery are therefore different: any time of day, the surgeon on shift, the state of the patients.",
+          "armGroupLabels": [
+            "Acute laparoscopic cholecystectomy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Benchmark values of acute laparoscopic cholecystectomy",
+          "description": "The study will use the ABC methodology to identify reference values of surgical duration (minutes), perioperative cholangiography, conversion to open surgery and adverse events",
+          "timeFrame": "Day of surgery"
+        },
+        {
+          "measure": "Postoperative benchmark values of acute laparoscopic cholecystectomy",
+          "description": "The study will use the ABC methodology to identify reference values of postoperative variables: hospital length of stay (days), abscess/infection, bleeding, biliary leakage, readmission, reoperation",
+          "timeFrame": "0-30 days after surgery"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Adjusted benchmarks for severe complications",
+          "description": "Univariable and multivariable logistic regression analysis will be performed to detect any risk factor for severe complications after acute laparoscopic cholecystectomy. The factors to be investigated are body mass index (kg/m2), age (years), gender, smoking, cardiovascular disease, pulmonary disease, diabetes, immunosuppressive treatment, and treatment with anticoagulants. Adjusted benchmarks will be calculated for factor(s) that in multivariable logistic regression analysis are identified as individual risk factor(s).",
+          "timeFrame": "0-30 days after surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* adults ≥ 18 years of age\n* laparoscopic acute cholecystectomy\n\nExclusion Criteria:\n\n* other indications than acute cholecystitis will be excluded\n* cholecystectomy due to malignancy\n* other organ surgery performed at the same occasion\n* previous upper gastrointestinal surgery\n* single port access\n* robotic surgery\n* no data concerning surgical intervention",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Adults with gallbladder inflammation.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D042882",
+          "term": "Gallstones"
+        },
+        {
+          "id": "D002764",
+          "term": "Cholecystitis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002769",
+          "term": "Cholelithiasis"
+        },
+        {
+          "id": "D001660",
+          "term": "Biliary Tract Diseases"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D041761",
+          "term": "Cholecystolithiasis"
+        },
+        {
+          "id": "D005705",
+          "term": "Gallbladder Diseases"
+        },
+        {
+          "id": "D002137",
+          "term": "Calculi"
+        },
+        {
+          "id": "D020763",
+          "term": "Pathological Conditions, Anatomical"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D017081",
+          "term": "Cholecystectomy, Laparoscopic"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002763",
+          "term": "Cholecystectomy"
+        },
+        {
+          "id": "D001662",
+          "term": "Biliary Tract Surgical Procedures"
+        },
+        {
+          "id": "D013505",
+          "term": "Digestive System Surgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D010535",
+          "term": "Laparoscopy"
+        },
+        {
+          "id": "D004724",
+          "term": "Endoscopy"
+        },
+        {
+          "id": "D019060",
+          "term": "Minimally Invasive Surgical Procedures"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

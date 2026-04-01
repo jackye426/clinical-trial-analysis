@@ -1,0 +1,1078 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04536038",
+      "orgStudyIdInfo": {
+        "id": "842681"
+      },
+      "organization": {
+        "fullName": "University of Pennsylvania",
+        "class": "OTHER"
+      },
+      "briefTitle": "Framing Clinical Trial Enrollment for Patients With Peripheral Artery Disease",
+      "officialTitle": "The Effect of opt-in Versus Opt-out Framing on Clinical Trial Enrollment Among Patients With Peripheral Artery Disease"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-10-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-05-31",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-01-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-08-27",
+      "studyFirstSubmitQcDate": "2020-08-27",
+      "studyFirstPostDateStruct": {
+        "date": "2020-09-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-10-08",
+      "resultsFirstSubmitQcDate": "2025-12-19",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-12-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University of Pennsylvania",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "It is uncertain whether opt-out framing will increase participation in a clinical trial intended to promote physical activity in patients with peripheral artery disease (PAD). This study will test whether opt-in or opt-out framing of study participation upon initial contact affects the proportion of patients who ultimately enroll in the study and the demographic characteristics of enrolled patients.",
+      "detailedDescription": "The GAMEPAD study is a two-arm randomized controlled trial aimed at evaluating whether a home-based walking program with automated coaching augmented with gamification and behavioral economic principles improves functional capacity in patients with PAD. GAMEPAD will be conducted using the Way to Health platform, and patients will enroll and consent for participation online, with available help from a study coordinator by telephone. The present study will leverage the GAMEPAD enrollment process to test whether opt-in or opt-out framing of study participation upon initial contact affects the proportion of patients who ultimately enroll in the GAMEPAD study and the demographic characteristics of enrolled patients.\n\nEligible patients will be contacted via email to determine their interest in participation in the GAMEPAD study. Patients will be randomized 3:1 to an email message framing trial participation in a standard opt-in manner versus an email message framing trial participation in an opt-out manner.\n\nPatients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the GAME PAD study, or to call or email the study coordinator with questions or for assistance in enrolling. Patients randomized to opt-out framing will be informed that a study coordinator will be calling them in the coming days to discuss enrollment in the study.\n\nBaseline characteristics of patients randomized to each framing method will be abstracted from the electronic health record and Penn Data Store, and will include age, sex, race/ethnicity, and medical comorbidities. Whether contacted patients created an account on the Way to Health website and/or ultimately consented for enrollment in the study will be captured.\n\nFor all outcomes, we will compare patients initially presented with study participation via opt-in framing versus opt-out framing. The primary outcome will be the proportion of patients that enroll in the GAMEPAD study. We will also report the proportion of enrolled patients that failed to complete the GAMEPAD study among those patients that ultimately enrolled."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Peripheral Artery Disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 5176,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Opt-in",
+          "type": "NO_INTERVENTION",
+          "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling."
+        },
+        {
+          "label": "Opt-out",
+          "type": "EXPERIMENTAL",
+          "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.",
+          "interventionNames": [
+            "Behavioral: Opt-out"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Opt-out",
+          "description": "A study coordinator will call the patient unless they opt-out. See arm description for more details.",
+          "armGroupLabels": [
+            "Opt-out"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Enrollment in GAMEPAD Intervention Study",
+          "description": "The proportion of patients that enroll in the GAMEPAD intervention study",
+          "timeFrame": "Enrollment (period of approximately 6 months)"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Participants That Fail to Complete Study",
+          "description": "The proportion of patients enrolled in GAMEPAD that failed to complete the study",
+          "timeFrame": "through the end of the 24-week study period"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* At least 18 years of age\n* Have been seen in the University of Pennsylvania Health System\n* Have an ICD-10 code consistent with peripheral artery disease (I70.2x, I70.3x-I70.7x, I73.9) or peripheral artery disease on their problem list\n* Have an email address on file with the University of Pennsylvania Health System\n\nExclusion Criteria:\n\n* Previously indicated unwillingness to be contacted by email for participation in research studies",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Alexander Fanaroff, MD, MHS",
+          "affiliation": "University of Pennsylvania",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Opt-in",
+          "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling."
+        },
+        {
+          "id": "FG001",
+          "title": "Opt-out",
+          "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.\n\nOpt-out: A study coordinator will call the patient unless they opt-out. See arm description for more details."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3909"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1267"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3909"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1267"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Opt-in",
+          "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling."
+        },
+        {
+          "id": "BG001",
+          "title": "Opt-out",
+          "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.\n\nOpt-out: A study coordinator will call the patient unless they opt-out. See arm description for more details."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "3909"
+            },
+            {
+              "groupId": "BG001",
+              "value": "1267"
+            },
+            {
+              "groupId": "BG002",
+              "value": "5176"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "69.6",
+                      "spread": "12.3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "69.7",
+                      "spread": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "69.6",
+                      "spread": "12.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1589"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "523"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2112"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2320"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "744"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3064"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "White",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2622"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "882"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3504"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Black",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "916"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "289"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1205"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asian",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "62"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "77"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hispanic",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "94"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "22"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "116"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "215"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "59"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "274"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "BMI",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg/m^2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "29.1",
+                      "spread": "6.5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "29",
+                      "spread": "6.5"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "29.1",
+                      "spread": "6.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of myocardial infarction",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "751"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "204"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "955"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of congestive heart failure",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1353"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "430"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1783"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of stroke or cerebrovascular event",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1421"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "496"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1917"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of dementia",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "101"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "46"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "147"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of pulmonary disease",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1408"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "425"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1833"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of Diabetes without complications",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1620"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "508"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2128"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of Diabetes with complications",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "818"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "248"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1066"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "History of renal disease",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1139"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "367"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1506"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Enrollment in GAMEPAD Intervention Study",
+          "description": "The proportion of patients that enroll in the GAMEPAD intervention study",
+          "populationDescription": "The number of participants reported in the Participant Flow are participants that were active in the GAMEPAD trial. Participants Analyzed above are all the participants randomized to either opt in or opt out recruitment style that was contacted to be a part of the GAMEPAD Study.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Enrollment (period of approximately 6 months)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Opt-in",
+              "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling."
+            },
+            {
+              "id": "OG001",
+              "title": "Opt-out",
+              "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.\n\nOpt-out: A study coordinator will call the patient unless they opt-out. See arm description for more details."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "3909"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "1267"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "39"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "45"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "OTHER_PRE_SPECIFIED",
+          "title": "Participants That Fail to Complete Study",
+          "description": "The proportion of patients enrolled in GAMEPAD that failed to complete the study",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "proportion of participants",
+          "timeFrame": "through the end of the 24-week study period",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Opt-in",
+              "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling."
+            },
+            {
+              "id": "OG001",
+              "title": "Opt-out",
+              "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.\n\nOpt-out: A study coordinator will call the patient unless they opt-out. See arm description for more details."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "39"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "45"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": ".154"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": ".067"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "24 weeks",
+      "description": "Adverse events were collected via participant reports through study surveys at 16 weeks, and 24-weeks or participant reports to study staff through text, email or phone call.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Opt-in",
+          "description": "Patients randomized to opt-in framing will be instructed to visit the Way to Health website to enroll in the study, or to call or email the study coordinator with questions or for assistance in enrolling.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 3909,
+          "seriousNumAffected": 1,
+          "seriousNumAtRisk": 3909,
+          "otherNumAffected": 14,
+          "otherNumAtRisk": 3909
+        },
+        {
+          "id": "EG001",
+          "title": "Opt-out",
+          "description": "Patients randomized to opt-out framing will receive an email that frames participation in the study as part of the standard of care, and will be informed that a study coordinator will be calling them in the coming days to start enrollment in the study unless they opt out of participation.\n\nOpt-out: A study coordinator will call the patient unless they opt-out. See arm description for more details.",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 1267,
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 1267,
+          "otherNumAffected": 11,
+          "otherNumAtRisk": 1267
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Orthopedic",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Cardiovascular",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Fitbit-related",
+          "organSystem": "Product Issues",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Other",
+          "organSystem": "General disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 1267
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Orthopedic",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 9,
+              "numAffected": 8,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Cardiovascular",
+          "organSystem": "Cardiac disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Fitbit-related",
+          "organSystem": "Product Issues",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 1267
+            }
+          ]
+        },
+        {
+          "term": "Other",
+          "organSystem": "General disorders",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 11,
+              "numAffected": 8,
+              "numAtRisk": 3909
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 1267
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": true
+      },
+      "pointOfContact": {
+        "title": "Alexander C. Fanaroff, MD, MHS",
+        "organization": "Hospital of the University of Pennsylvania",
+        "email": "alexander.fanaroff@pennmedicine.upenn.edu",
+        "phone": "2156157674"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot_SAP",
+          "hasProtocol": true,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Study Protocol and Statistical Analysis Plan",
+          "date": "2020-11-09",
+          "uploadDate": "2025-10-28T12:59",
+          "filename": "Prot_SAP_000.pdf",
+          "size": 209655
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D058729",
+          "term": "Peripheral Arterial Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D050197",
+          "term": "Atherosclerosis"
+        },
+        {
+          "id": "D001161",
+          "term": "Arteriosclerosis"
+        },
+        {
+          "id": "D001157",
+          "term": "Arterial Occlusive Diseases"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D016491",
+          "term": "Peripheral Vascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

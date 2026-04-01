@@ -1,0 +1,929 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04974528",
+      "orgStudyIdInfo": {
+        "id": "MKC-TI-155 Part 2"
+      },
+      "organization": {
+        "fullName": "Mannkind Corporation",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Afrezza® INHALE-1 Study in Pediatrics",
+      "officialTitle": "INHALE-1: A 26-week Primary Treatment Phase, With 26-week Extension, Open-label, Randomized Clinical Trial Evaluating the Efficacy and Safety of Afrezza® Versus Rapid-acting Insulin Analog Injections, Both in Combination With a Basal Insulin, in Pediatric Subjects With Type 1 or Type 2 Diabetes Mellitus",
+      "acronym": "INHALE-1"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-09-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-10-03",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2025-04-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-22",
+      "studyFirstSubmitQcDate": "2021-07-13",
+      "studyFirstPostDateStruct": {
+        "date": "2021-07-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-05",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-05-06",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Mannkind Corporation",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Jaeb Center for Health Research",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "INHALE-1 is a Phase 3, open-label, randomized clinical study evaluating the efficacy and safety of Afrezza in combination with a basal insulin (i.e., the Afrezza group) versus insulin aspart, insulin lispro or insulin glulisine in combination with a basal insulin (i.e., the Rapid-acting Insulin Analog \\[RAA\\] injection group) in pediatric subjects with type 1 or type 2 diabetes mellitus. Following 26 weeks of randomized treatment (i.e., Afrezza or RAA injection combined with a basal insulin), all subjects will enter a treatment extension where subjects will receive Afrezza until Week 52. The purpose of the treatment extension is to assess safety and efficacy with continued use of Afrezza.\n\nPediatric subjects ≥4 and \\<18 years of age will be enrolled in this study. Subjects will be randomly assigned in a 1:1 ratio to either the Afrezza group or the RAA injection group.\n\nThe study is composed of:\n\n* Up to 5-week screening/run-in period\n* 26 week randomized treatment period\n* 26-week treatment extension\n* 4-week follow-up period"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabetes Mellitus, Type 1",
+        "Diabetes Mellitus, Type 2"
+      ],
+      "keywords": [
+        "Diabetes Mellitus",
+        "Insulin",
+        "Inhaled",
+        "Afrezza",
+        "Technosphere",
+        "Pediatric"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 319,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Afrezza (Technosphere Insulin) + Basal Insulin",
+          "type": "EXPERIMENTAL",
+          "description": "Individualized dose of Afrezza (Technosphere Insulin) for each patient before each meal (breakfast, lunch, and dinner) for 26 weeks.\n\nIndividualized basal insulin (insulin degludec, insulin glargine or insulin detemir) for each patient.",
+          "interventionNames": [
+            "Biological: Afrezza",
+            "Biological: Basal Insulin"
+          ]
+        },
+        {
+          "label": "RAA Injection + Basal Insulin",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Individualized dose of RAA injection (insulin aspart, insulin lispro or insulin glulisine) for each patient for 26 weeks.\n\nIndividualized basal insulin (insulin degludec, insulin glargine or insulin detemir) for each patient.",
+          "interventionNames": [
+            "Biological: Rapid-acting Insulin Analog",
+            "Biological: Basal Insulin"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Afrezza",
+          "description": "Pharmaceutical form: powder\n\nRoute of administration: inhalation",
+          "armGroupLabels": [
+            "Afrezza (Technosphere Insulin) + Basal Insulin"
+          ],
+          "otherNames": [
+            "Technosphere Insulin"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Rapid-acting Insulin Analog",
+          "description": "Pharmaceutical form: clear and colorless solution for injection\n\nRoute of administration: subcutaneous",
+          "armGroupLabels": [
+            "RAA Injection + Basal Insulin"
+          ],
+          "otherNames": [
+            "insulin aspart",
+            "insulin lispro",
+            "insulin glulisine",
+            "Novolog®",
+            "Fiasp®",
+            "Humalog®",
+            "Admelog®",
+            "Apidra®"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Basal Insulin",
+          "description": "Pharmaceutical form: solution for injection\n\nRoute of administration: subcutaneous",
+          "armGroupLabels": [
+            "Afrezza (Technosphere Insulin) + Basal Insulin",
+            "RAA Injection + Basal Insulin"
+          ],
+          "otherNames": [
+            "insulin glargine",
+            "insulin degludec",
+            "insulin detemir",
+            "Lantus®",
+            "Abasaglar®",
+            "Basaglar®",
+            "Semglee®",
+            "Toujeo®",
+            "Tresiba®",
+            "Levemir®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in HbA1c",
+          "description": "Change in HbA1c from baseline to Week 26, for noninferiority assessment",
+          "timeFrame": "26 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in Fasting Plasma Glucose (FPG)",
+          "description": "Change in FPG from baseline to Week 26, for superiority assessment",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Event rate of pooled level 2 and level 3 hypoglycemia",
+          "description": "Event rate of pooled level 2 and level 3 hypoglycemia (SMBG \\< 54 mg/dL and/or severe hypoglycemic events reported on the adverse event CRF) during the 26 -week randomized treatment period, for superiority assessment.",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in HbA1c",
+          "description": "Change in HbA1c from baseline to Week 26, for superiority assessment",
+          "timeFrame": "26 weeks"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Event rate of level 1 hypoglycemia (SMBG <70 mg/dL)",
+          "description": "Event rate of level 1 hypoglycemia during the 26-week randomized treatment period",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in percent Time In Range (glucose 70 - 180 mg/dL)",
+          "description": "Change in percent Time In Range from baseline to Week 26, using Continuous Glucose Monitoring (CGM)-derived data collected over the preceding 30 days for the 24-hour, daytime and nocturnal time periods",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in percent time with glucose <54 mg/dL",
+          "description": "Change in percent time with glucose \\<54 mg/dL from baseline to Week 26, using CGM-derived data collected over the preceding 30 days for the 24-hour, daytime and nocturnal time periods",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in percent Time Below Range (glucose <70 mg/dL)",
+          "description": "Change in percent Time Below Range from baseline to Week 26, using CGM-derived data collected over the preceding 30 days for the 24-hour, daytime and nocturnal time periods",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in percent Time Above Range (glucose >180 mg/dL)",
+          "description": "Change in percent Time Above Range from baseline to Week 26, using CGM-derived data collected over the preceding 30 days for the 24-hour, daytime and nocturnal time periods",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Percentage of subjects with HbA1c <7.0%",
+          "description": "Percentage of subjects with HbA1c \\<7.0% at Week 26",
+          "timeFrame": "At Week 26"
+        },
+        {
+          "measure": "Score of Diabetes Treatment Satisfaction Questionnaire (DTSQ) Change (c)-Teen",
+          "description": "Score of DTSQ(c)-Teen at Week 26 in the Afrezza group (score ranges from -24 to 24, with higher score means greater satisfaction)",
+          "timeFrame": "At Week 26"
+        },
+        {
+          "measure": "Score of Diabetes Treatment Satisfaction Questionnaire (DTSQ) Change (c)-Parent",
+          "description": "Score of DTSQ(c)-Parent at Week 26 in the Afrezza group (score ranges from -30 to 30, with higher score means greater satisfaction)",
+          "timeFrame": "At Week 26"
+        },
+        {
+          "measure": "Change in scores of DTSQ Status (s)-Teen",
+          "description": "Change in scores of DTSQ(s)-Teen from baseline to Week 26 (change in score ranges from -48 to 48, with higher score means greater satisfaction)",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in scores of DTSQ Status (s)-Parent",
+          "description": "Change in scores of DTSQ(s)-Parent from baseline to Week 26 (change in scores ranges from -60 to 60, with higher score means greater satisfaction)",
+          "timeFrame": "26 weeks"
+        },
+        {
+          "measure": "Change in HbA1c",
+          "description": "Change in HbA1c from baseline to Week 52 (and change from Week 26 to Week 52 if required) in subjects who switch from treatment with RAA injections to Afrezza at Week 26",
+          "timeFrame": "52 weeks (and 26 weeks if required)"
+        },
+        {
+          "measure": "Change in FPG",
+          "description": "Change in FPG from baseline to Week 52 (and change from Week 26 to Week 52 if required) in subjects who switch from treatment with RAA injections to Afrezza at Week 26",
+          "timeFrame": "52 weeks (and 26 weeks if required)"
+        },
+        {
+          "measure": "Change in percent Time In Range, Time Below Range and Time Above Range",
+          "description": "Change in percent Time In Range, Time Below Range and Time Above Range from baseline to Week 52 (and change from Week 26 to Week 52 if required) in subjects who switch from treatment with RAA injections to Afrezza at Week 26; using CGM-derived data collected over the preceding 30 days for the 24-hour, daytime, and nocturnal periods",
+          "timeFrame": "52 weeks (and 26 weeks if required)"
+        },
+        {
+          "measure": "Change in HbA1c",
+          "description": "Change in HbA1c from baseline to Week 52 in subjects who receive Afrezza in both the randomized treatment period and the treatment extension",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Change in FPG",
+          "description": "Change in FPG from baseline to Week 52 in subjects who receive Afrezza in both the randomized treatment period and the treatment extension",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Change in percent Time In Range, Time Below Range and Time Above Range",
+          "description": "Change in percent Time In Range, Time Below Range and Time Above Range from baseline to Week 52 in subjects who receive Afrezza in both the randomized treatment period and the treatment extension; using CGM-derived data collected over the preceding 30 days for the 24-hour, daytime, and nocturnal periods",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Score of DTSQ(c)-Teen at Week 52",
+          "description": "Score of DTSQ(c)-Teen at Week 52 (after 6 months of Afrezza treatment) in subjects who switch from RAA injections to Afrezza (score ranges from -24 to 24, with higher score means greater satisfaction)",
+          "timeFrame": "At Week 52"
+        },
+        {
+          "measure": "Score of DTSQ(c)-Parent at Week 52",
+          "description": "Score of DTSQ(c)-Parent at Week 52 (after 6 months of Afrezza treatment) in subjects who switch from RAA injections to Afrezza (score ranges from -30 to 30, with higher score means greater satisfaction)",
+          "timeFrame": "At Week 52"
+        },
+        {
+          "measure": "Change in scores of DTSQ(s)-Teen",
+          "description": "Change in scores of DTSQ(s)-Teen from baseline to Week 52 (changes in score ranges from -48 to 48, with higher score means greater satisfaction)",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Change in scores of DTSQ(s)-Parent",
+          "description": "Change in scores of DTSQ(s)-Parent from baseline to Week 52 (change in scores ranges from -60 to 60, with higher score means greater satisfaction)",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Event rates of hypoglycemic events",
+          "description": "Event rates and incidence of total, nocturnal, and severe hypoglycemic events from baseline to Week 52",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Incidence of hypoglycemic events",
+          "description": "Incidence of total, nocturnal, and severe hypoglycemic events from baseline to Week 52",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Incidence and severity of Treatment Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "description": "Incidence and severity of TEAEs and SAEs from baseline to Week 52",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Incidence and severity of Adverse Events of Special Interest (AESIs)",
+          "description": "Incidence and severity of AESIs (i.e., acute bronchospasm, clinically relevant decline in pulmonary function \\[\\>15% decline from baseline percent predicted FEV1 accompanied by respiratory symptoms\\], hypersensitivity reactions \\[including anaphylaxis\\], use of asthma reliever medication, initiation or use of asthma controller medication, use of corticosteroid bursts, asthma exacerbations, hospitalization for asthma exacerbation, events of level 3 hypoglycemia, and diabetic ketoacidosis \\[DKA\\]) as well as the number of subjects with AESIs and number of individual events",
+          "timeFrame": "52 weeks"
+        },
+        {
+          "measure": "Change in percent predicted Forced Expiratory Volume in 1 Second (FEV1)",
+          "description": "Change from baseline to Weeks 13, 26, 39, 52, and 56 in percent predicted FEV1",
+          "timeFrame": "56 weeks"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Assent from the pediatric subject, as appropriate, and fully informed consent from the parent(s) or legal guardian, as required by both state and federal laws and the local Institutional Review Board (IRB)\n* Subjects ≥4 and \\<18 years of age\n* Clinical diagnosis of type 1 diabetes mellitus (T1DM) or type 2 diabetes mellitus (T2DM) per the Investigator and have been using insulin for at least 6 months for T1DM, or at least 3 months for T2DM\n* Treatment with basal-bolus insulin therapy delivered by multiple daily injections for at least 2 weeks\n* Bolus insulins are restricted to the RAAs insulin lispro, insulin aspart or insulin glulisine, including biosimilar products\n* Basal insulins are restricted to insulin glargine, insulin degludec or insulin detemir, including biosimilar products\n* Access to stable WiFi connection\n* HbA1c ≥7.0% and ≤11%\n* Average prandial dose of insulin ≥2 units per meal\n* Utilized CGM for ≥70% of the time over a consecutive 14-day period preceding randomization\n\nExclusion Criteria:\n\n* History of recent blood transfusions (within previous 3 months), hemoglobinopathies, or any other conditions that affect HbA1c measurements\n* Recent history of asthma (defined as using any medications to treat within the last year), any other clinically important pulmonary disease (e.g., cystic fibrosis or bronchopulmonary dysplasia), or significant congenital or acquired cardiopulmonary disease\n* History of serious complications of diabetes (e.g., active proliferative retinopathy or symptomatic autonomic neuropathy), or likely need for specific treatment for diabetic retinopathy (laser photocoagulation, vitrectomy, other) in the next year\n* FEV1 and FEV1/forced vital capacity (FVC) ≤80% of predicted Global Lung Function Initiative (GLI) value\n* Inability to achieve an acceptable FEV1 and FVC reading for subjects ≥8 years of age would make the subject ineligible\n* For subjects \\<8 years of age who are unable to achieve an acceptable FVC reading, FEV1 only may be assessed; inability to achieve an acceptable FEV1 would make the subject ineligible\n* Respiratory tract infection within 14 days before screening (subject may return 14 days after resolution of symptoms for rescreening)\n* Inability or unwillingness to perform study procedures\n* Exposure to any investigational product(s), including drugs or devices, in the past 30 days\n* Any disease other than diabetes or exposure to any medication that, in the judgment of the Investigator, may impact glucose metabolism and current or anticipated acute uses of glucocorticoids or weight loss medications, with the exception of metformin and/or GLP-1 agonists (if GLP-1 agonists used for at least the 3 months prior to enrollment) in subjects with T2DM\n* Use of antiadrenergic drugs (e.g., clonidine)\n* Any concurrent illness (other than diabetes mellitus) not controlled by a stable therapeutic regimen\n* Current uncontrolled eating disorder (e.g., anorexia or bulimia nervosa)\n* Current drug or alcohol abuse or a history of drug or alcohol abuse that, in the opinion of the Investigator or the Sponsor, would make the subject an unsuitable candidate for participation in the study\n* Smoking (includes cigarettes, cigars, pipes, marijuana, and vaping devices) for the preceding 6 months and/or positive urine cotinine test\n* Female subject who is pregnant, breast-feeding, intends to become pregnant, or is of child-bearing potential, sexually active and not using adequate contraceptive methods as required by local regulation or practice\n* An event of severe hypoglycemia, as judged by the Investigator, within the last 90 days prior to screening\n* An episode of DKA requiring hospitalization within the last 90 days prior to screening",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "4 Years",
+      "maximumAge": "17 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Kevin Kaiserman",
+          "affiliation": "Mannkind Corporation",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Children's Hospital Los Angeles",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90027",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Children's Hospital of Orange County",
+          "city": "Orange",
+          "state": "California",
+          "zip": "92868",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          }
+        },
+        {
+          "facility": "Stanford University",
+          "city": "Palo Alto",
+          "state": "California",
+          "zip": "94304",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.44188,
+            "lon": -122.14302
+          }
+        },
+        {
+          "facility": "Sutter Institute for Medical Research (formerly Center of Excellence in Diabetes and Endocrinology)",
+          "city": "Sacramento",
+          "state": "California",
+          "zip": "95821",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          }
+        },
+        {
+          "facility": "University of California San Diego, Rady Children's Hospital",
+          "city": "San Diego",
+          "state": "California",
+          "zip": "92123",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.71571,
+            "lon": -117.16472
+          }
+        },
+        {
+          "facility": "University of California San Francisco",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94158",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "Yale New Haven Hospital",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "zip": "06511",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          }
+        },
+        {
+          "facility": "Nemours Children's Hospital, Delaware",
+          "city": "Wilmington",
+          "state": "Delaware",
+          "zip": "19803",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.74595,
+            "lon": -75.54659
+          }
+        },
+        {
+          "facility": "University of Florida",
+          "city": "Gainesville",
+          "state": "Florida",
+          "zip": "32610",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          }
+        },
+        {
+          "facility": "Joe DiMaggio Children's Hospital",
+          "city": "Hollywood",
+          "state": "Florida",
+          "zip": "33021",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.0112,
+            "lon": -80.14949
+          }
+        },
+        {
+          "facility": "Advent Health Orlando",
+          "city": "Orlando",
+          "state": "Florida",
+          "zip": "32803",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          }
+        },
+        {
+          "facility": "University of South Florida",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "facility": "Emory University, Children's Healthcare of Atlanta",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30329",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "Rocky Mountain Clinical Research",
+          "city": "Idaho Falls",
+          "state": "Idaho",
+          "zip": "83404",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.46658,
+            "lon": -112.03414
+          }
+        },
+        {
+          "facility": "Indiana University",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "University of Iowa",
+          "city": "Iowa City",
+          "state": "Iowa",
+          "zip": "52242",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          }
+        },
+        {
+          "facility": "Iowa Diabetes Research, IDR",
+          "city": "West Des Moines",
+          "state": "Iowa",
+          "zip": "50265",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.57721,
+            "lon": -93.71133
+          }
+        },
+        {
+          "facility": "University of Louisville, Norton Children's Hospital",
+          "city": "Louisville",
+          "state": "Kentucky",
+          "zip": "40202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          }
+        },
+        {
+          "facility": "Dr. Barry J. Reiner",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Johns Hopkins University",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21287",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Joslin Diabetes Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Michigan Pediatric Endocrine and Diabetes Services",
+          "city": "Livonia",
+          "state": "Michigan",
+          "zip": "48152",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.36837,
+            "lon": -83.35271
+          }
+        },
+        {
+          "facility": "University of Minnesota",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55455",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Children's Mercy Hospital",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "zip": "64111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "The DOCS",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "zip": "89113",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          }
+        },
+        {
+          "facility": "Atlantic Health",
+          "city": "Morristown",
+          "state": "New Jersey",
+          "zip": "07960",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.79677,
+            "lon": -74.48154
+          }
+        },
+        {
+          "facility": "UBMD Pediatrics Buffalo",
+          "city": "Buffalo",
+          "state": "New York",
+          "zip": "14203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.88645,
+            "lon": -78.87837
+          }
+        },
+        {
+          "facility": "NYU Langone, Hassenfeld Children's Hospital",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Cincinnati Children's Hospital",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "University Hospitals Cleveland Medical Center",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Oklahoma Children's Hospital",
+          "city": "Oklahoma City",
+          "state": "Oklahoma",
+          "zip": "73104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          }
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "AM Diabetes and Endocrinology Center",
+          "city": "Bartlett",
+          "state": "Tennessee",
+          "zip": "38133",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.20453,
+            "lon": -89.87398
+          }
+        },
+        {
+          "facility": "UT Southwestern",
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75390",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "DHR Health",
+          "city": "Edinburg",
+          "state": "Texas",
+          "zip": "78539",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.30174,
+            "lon": -98.16334
+          }
+        },
+        {
+          "facility": "Diabetes & Glandular Disease Clinic, DGD",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78229",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "Virginia Commonwealth University",
+          "city": "Richmond",
+          "state": "Virginia",
+          "zip": "23298",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          }
+        },
+        {
+          "facility": "Seattle Children's",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98105",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003922",
+          "term": "Diabetes Mellitus, Type 1"
+        },
+        {
+          "id": "D003924",
+          "term": "Diabetes Mellitus, Type 2"
+        },
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D007333",
+          "term": "Insulin Resistance"
+        },
+        {
+          "id": "D053120",
+          "term": "Respiratory Aspiration"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        },
+        {
+          "id": "D006946",
+          "term": "Hyperinsulinism"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007328",
+          "term": "Insulin"
+        },
+        {
+          "id": "D061266",
+          "term": "Insulin, Short-Acting"
+        },
+        {
+          "id": "D061267",
+          "term": "Insulin Aspart"
+        },
+        {
+          "id": "D061268",
+          "term": "Insulin Lispro"
+        },
+        {
+          "id": "C479079",
+          "term": "insulin glulisine"
+        },
+        {
+          "id": "D000069036",
+          "term": "Insulin Glargine"
+        },
+        {
+          "id": "C571886",
+          "term": "insulin degludec"
+        },
+        {
+          "id": "D000069057",
+          "term": "Insulin Detemir"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011384",
+          "term": "Proinsulin"
+        },
+        {
+          "id": "D061385",
+          "term": "Insulins"
+        },
+        {
+          "id": "D010187",
+          "term": "Pancreatic Hormones"
+        },
+        {
+          "id": "D036361",
+          "term": "Peptide Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D049528",
+          "term": "Insulin, Long-Acting"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

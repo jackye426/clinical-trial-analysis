@@ -1,0 +1,281 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01941368",
+      "orgStudyIdInfo": {
+        "id": "MTI2013-CS03"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "13-257",
+          "type": "OTHER",
+          "domain": "University of Central Florida"
+        }
+      ],
+      "organization": {
+        "fullName": "Metabolic Technologies Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "The Effects of β-Hydroxy-β-methylbutyrate Free Acid and High-Intensity Interval Training",
+      "officialTitle": "The Effects of β-Hydroxy-β-methylbutyrate Free Acid Gel and High-Intensity Interval Training on Quadriceps Muscle Architecture and Quality, Neuromuscular Economy, and Metabolic Performance in Recreationally Trained Individuals"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2013-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-12",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2013-09-04",
+      "studyFirstSubmitQcDate": "2013-09-09",
+      "studyFirstPostDateStruct": {
+        "date": "2013-09-13",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-03-14",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-03-17",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Metabolic Technologies Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Objectives: 1) Determine the effect of 4-weeks of high intensity interval training (HIIT) and free acid form β-Hydroxy-β-methylbutyrate (HMB-FA) on VO2peak, lactate threshold, critical power, anaerobic working capacity and neuromuscular economy in a population of endurance trained individuals. 2) Determine the effect of 4-weeks of HIIT and HMB-FA on changes in skeletal muscle physiological cross-sectional area (PCSA=Volume/Fascicle length) and muscle quality (MQ=echo intensity) in the rectus femoris and vastus lateralis.\n\nSubjects: Fifty males and females between the ages of 18 - 35 will be recruited to participate in this study. Subject will be randomized to one of three groups: a control group (CTL), an HIIT only group (HIIT) or a group which will take the amino acid metabolite HMB and perform HIIT (HMB-HIIT). Individuals assigned to CTL will undergo baseline testing. They will then be asked to continue their normal exercise routine for 4 weeks and will undergo post-testing after this time period.\n\nStudy Protocol: Two testing sessions, on nonconsecutive days, will occur at least 72 hours prior to the start of the training period. The same testing protocols will be repeated at the end of the 4-week training period. Testing protocols include performance testing (VO2peak, lactate threshold, critical power, anaerobic working capacity and neuromuscular economy) and anthropometric measures (physiological cross-sectional area and muscle quality). The training protocol for individuals in the experimental groups will consist of 4-weeks of high intensity interval training with three sessions per week on an electronically braked cycle ergometer. Individual work -loads will be calculated based on the outcomes from each participant's preliminary testing."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Exercise"
+      ],
+      "keywords": [
+        "Performance",
+        "Aerobic Exercise"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Control",
+          "type": "NO_INTERVENTION",
+          "description": "Individuals assigned to Control Group will undergo baseline testing and then be asked to continue their normal exercise routine for 4 weeks and will undergo post-testing (visits 16 and 17) after this time period."
+        },
+        {
+          "label": "Placebo + High-Intesnity Interval Training (HIIT)",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "On training days, individuals will consume 1 gram of placebo 30 min prior to training, 1gram placebo 1 hour post training, and 1gram placebo 3 hours post training. On non-training days, individuals will consume placebo 3 times per day (8am, 12pm and 4pm).",
+          "interventionNames": [
+            "Dietary Supplement: Placebo",
+            "Procedure: High Intensity Interval Training"
+          ]
+        },
+        {
+          "label": "HMB-FA + HIIT",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "On training days, individuals will consume 1 gram HMB-FA 30 min prior to training, 1gram HMB-FA 1 hour post training, and 1gram HMB-FA 3 hours post training. On non-training days, individuals will consume HMB-FA 3 times per day (8am, 12pm and 4pm).",
+          "interventionNames": [
+            "Dietary Supplement: HMB-FA",
+            "Procedure: High Intensity Interval Training"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "Placebo",
+          "armGroupLabels": [
+            "Placebo + High-Intesnity Interval Training (HIIT)"
+          ]
+        },
+        {
+          "type": "DIETARY_SUPPLEMENT",
+          "name": "HMB-FA",
+          "armGroupLabels": [
+            "HMB-FA + HIIT"
+          ],
+          "otherNames": [
+            "beta-hydroxy-beta-methylbutyrate free acid (HMB-FA)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "High Intensity Interval Training",
+          "armGroupLabels": [
+            "HMB-FA + HIIT",
+            "Placebo + High-Intesnity Interval Training (HIIT)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "VO2peak/Ventilatory Threshold/fatigue threshold",
+          "description": "A continuous graded exercise test will be performed on an electronically-braked cycle ergometer to determine maximal oxygen consumption (VO2peak) and the peak power output (PPO) in watts (W) at VO2peak.",
+          "timeFrame": "Change from baseline after four weeks of high intensity interval training"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "EMG Activity Assessment",
+          "description": "To assess EMG activity, a bipolar surface electrode arrangement will be placed over the muscles of the quadriceps. The EMG signals will be expressed as root mean square (RMS) amplitude values. During the leg extensor trial, electromyography (EMG) root mean square (RMS) amplitude values will be recorded",
+          "timeFrame": "Change from baseline after four weeks of high intensity interval training"
+        }
+      ],
+      "otherOutcomes": [
+        {
+          "measure": "Ultrasonography",
+          "description": "Skeletal muscle images will be collected of the thigh muscles. These images will provide an ability to rate the quality of the leg muscles and determine the physiological cross-sectional area of the muscle",
+          "timeFrame": "Change from baseline after four weeks of high intensity interval training"
+        },
+        {
+          "measure": "Three-minute Critical Power test",
+          "description": "The participant will have 60 seconds of unloaded cycling at 90 rpm, followed by an all-out three-minute effort with resistance being set as a function of pedaling rate.",
+          "timeFrame": "Change from baseline four weeks of high intensity interval training"
+        },
+        {
+          "measure": "Maximal Isometric Strength",
+          "description": "To obtain the maximum isometric strength (kilograms) participants will be positioned in a BioDex S4 isometric dynamometer in a seated position. The participants will then be instructed to exert their maximum strength when trying to extend the knee and to produce the strength as fast as possible.",
+          "timeFrame": "Change from baseline after four weeks of high intensity interval training"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Recreationally-trained individuals with a VO2peak\\>40 ml∙kg-1∙min-1.\n* Free of any physical limitations as determined by the Confidential Medical and Activity questionnaire and/or PAR-Q\n* Between the ages of 18 and 35\n\nExclusion Criteria:\n\n* Inability to perform physical exercise, as determined by the Confidential Medical and Activity questionnaire and/or PAR-Q\n* Any chronic illness that causes continuous medical care",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "35 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Jeffery Stout, PhD",
+          "affiliation": "University of Central Florida",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Central Florida, Sport and Exercise Science",
+          "city": "Orlando",
+          "state": "Florida",
+          "zip": "32816",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "24782684",
+          "type": "DERIVED",
+          "citation": "Robinson EH 4th, Stout JR, Miramonti AA, Fukuda DH, Wang R, Townsend JR, Mangine GT, Fragala MS, Hoffman JR. High-intensity interval training and beta-hydroxy-beta-methylbutyric free acid improves aerobic power and metabolic thresholds. J Int Soc Sports Nutr. 2014 Apr 26;11:16. doi: 10.1186/1550-2783-11-16. eCollection 2014."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009043",
+          "term": "Motor Activity"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000072696",
+          "term": "High-Intensity Interval Training"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D064797",
+          "term": "Physical Conditioning, Human"
+        },
+        {
+          "id": "D015444",
+          "term": "Exercise"
+        },
+        {
+          "id": "D009043",
+          "term": "Motor Activity"
+        },
+        {
+          "id": "D009068",
+          "term": "Movement"
+        },
+        {
+          "id": "D009142",
+          "term": "Musculoskeletal Physiological Phenomena"
+        },
+        {
+          "id": "D055687",
+          "term": "Musculoskeletal and Neural Physiological Phenomena"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

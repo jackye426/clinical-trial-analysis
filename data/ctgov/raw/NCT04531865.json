@@ -1,0 +1,385 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04531865",
+      "orgStudyIdInfo": {
+        "id": "FRSDRM"
+      },
+      "organization": {
+        "fullName": "Children's Hospital of Fudan University",
+        "class": "OTHER"
+      },
+      "briefTitle": "Randomized Trial Evaluating Mycophenolate Mofetil in Children With Nephrotic Syndrome After Rituximab Treatment",
+      "officialTitle": "Efficacy and Safety of Mycophenolate Mofetil as Maintenance Therapy After Rituximab Treatment in Childhood-onset, Frequently-relapsing or Steroid-dependent Nephrotic Syndrome: a Multicenter Double-blind, Randomized, Placebo-controlled Trial"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2020-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "lack of funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-01",
+        "type": "ESTIMATED"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-09-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2022-10-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-08-26",
+      "studyFirstSubmitQcDate": "2020-08-26",
+      "studyFirstPostDateStruct": {
+        "date": "2020-08-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-12-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-29",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Children's Hospital of Fudan University",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Xinhua Hospital, Shanghai Jiao Tong University School of Medicine",
+          "class": "OTHER"
+        },
+        {
+          "name": "Shanghai Children's Medical Center",
+          "class": "OTHER"
+        },
+        {
+          "name": "Shanghai Children's Hospital",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this study is to evaluate the efficacy and safety of maintenance Mycophenolate Mofetil following single course of Rituximab in maintaining remission over 12 months among Children with frequently-relapsing or steroid-dependent nephrotic syndrome",
+      "detailedDescription": "The results of multiple observational studies and randomized control trials have shown that Rituximab, a chimeric monoclonal antibody against the cluster of differentiation antigen 20 (CD20) antigen on B cells, is safe and effective for children with complicated steroid-dependent/ frequently-relapsing nephrotic syndrome (SDFRNS) without corticosteroid or immunosuppressive therapy. Single rituximab infusion has been shown to be efficacious for 6 to 12 months, the reported median relapse-free period was 9 months. Our previous study found that Mycophenolate mofetil can further improve the sustained remission time.\n\nAll patients will be treated with 2 doses of Rituximab 375 mg/m2 iv at time 0 and 7 days. Addition of Maintenance Mycophenolate Mofetil or placebo from 4 Month onwards. The expected duration of the follow-up is 12 months, consisting of 12 visits."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Frequently Relapsing Nephrotic Syndrome",
+        "Steroid-Dependent Nephrotic Syndrome"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Rituximab and Mycophenolate Mofetil",
+          "type": "EXPERIMENTAL",
+          "description": "First course Course Rituximab at Randomization. Addition of Maintenance Mycophenolate Mofetil from 4 Month onwards.",
+          "interventionNames": [
+            "Drug: Rituximab",
+            "Drug: Mycophenolate Mofetil"
+          ]
+        },
+        {
+          "label": "Rituximab Only",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "First course Course Rituximab at Randomization. Addition of Maintenance Placebo tablets matching Mycophenolate mofetil from 4 Month onwards.",
+          "interventionNames": [
+            "Drug: Rituximab",
+            "Drug: Placebo tablets matching Mycophenolate Mofetil"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Rituximab",
+          "description": "Rituximab: 375 mg/m2 intravenously on day 0 and day 7",
+          "armGroupLabels": [
+            "Rituximab Only",
+            "Rituximab and Mycophenolate Mofetil"
+          ],
+          "otherNames": [
+            "Rituximab Biosimilar HLX01"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Mycophenolate Mofetil",
+          "description": "Addition of Maintenance Mycophenolate Mofetil from 4 Month onwards. Dose: 20\\~30mg/kg/day，BID. Total duration : 8 months.",
+          "armGroupLabels": [
+            "Rituximab and Mycophenolate Mofetil"
+          ],
+          "otherNames": [
+            "Mycophenolate Mofetil Dispersible tablets（CYCOPIN®）"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo tablets matching Mycophenolate Mofetil",
+          "description": "Addition of Maintenance Placebo tablets matching Mycophenolate Mofetil from 4 Month onwards. Dose: 20\\~30mg/kg/day，BID. Total duration : 8 months.",
+          "armGroupLabels": [
+            "Rituximab Only"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "1-year relapse-free survival rate",
+          "description": "The rate of no relapse within 1 year",
+          "timeFrame": "1-year period after randomization"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The concentration for MPA-area under curve(AUC)",
+          "description": "Blood concentrations of mycophenolic acid (MPA)",
+          "timeFrame": "At 48 weeks"
+        },
+        {
+          "measure": "Proportion of patients with a relapse",
+          "description": "The proportion of patients with relapse",
+          "timeFrame": "6 months period after randomization"
+        },
+        {
+          "measure": "Time to relapse (days)",
+          "description": "Number of days from randomization to occurrence of first relapse",
+          "timeFrame": "1-year period after randomization"
+        },
+        {
+          "measure": "B-Cell Recovery Time",
+          "description": "Time to the first detection of CD19+ cells above 1% of total CD45+ lymphocytes after CD19+ cell depletion",
+          "timeFrame": "1-year period after randomization"
+        },
+        {
+          "measure": "Change in growth velocity",
+          "description": "The standard deviation scores (SDS) for height at 12th month minus that of randomization.",
+          "timeFrame": "1-year period after randomization"
+        },
+        {
+          "measure": "adverse events",
+          "description": "It is a binary variable (1/0). The varibale would be setted as \"1\" if any adverse events occours including early infusion termination, acute infusion reaction Infection, pulmonary fibrosis, encephalopathy, neutropenia. Adverse events graded according to Common Terminology Criteria For Adverse Events (NCI-CTCAE v4.03)",
+          "timeFrame": "1-year period after randomization"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Children between 1 and 16 years with Frequently-relapsing or Steroid-dependent Nephrotic Syndrome\n2. Estimated glomerular filtration rate (eGFR) ≥90 ml/min per 1.73 m2 at study entry.\n3. Remission at study entry\n4. Patients in whom ≥5 CD20-positive cells/μL are observed in the peripheral blood.\n5. Parents willing to give informed written and audiovisual consent.\n\nExclusion Criteria:\n\n1. Patients who have been diagnosed with nephritic- NS, such as immunoglobulin A(IgA) nephropathy, prior to assignment or in whom secondary NS is suspected.\n2. Patients showing one of the following abnormal clinical laboratory values:\n\n1\\) Leukocytes \\< 3000/μL. 2) Neutrophils \\< 1500/μL. 3) Platelets \\< 50,000/μL. 4) Alanine aminotransferase (ALT) \\> 2.5× upper limit of normal value. 5) Aspartate aminotransferase (AST) \\> 2.5× upper limit of normal value. 6) Positive for hepatitis B surface (HBs) antigen, HBs antibody, hepatitis B core (HBc) antibody, or hepatitis C virus (HCV) antibody. 7) Positive for HIV antibody.\n\n3\\. Patients meeting one of the following infection criteria:\n\n1\\) Presence or history of severe infections within 6 months prior to assignment.2) Presence or history of opportunistic infections within 6 months prior to assignment.3) Presence of active tuberculosis.4) Patients with a history of tuberculosis or in whom tuberculosis is suspected.5) Presence or history of active hepatitis B or hepatitis C or hepatitis B virus carrier.6) Presence of human immunodeficiency virus (HIV) infection.\n\n4\\. Presence or history of angina pectoris, cardiac failure, myocardial infarction, or serious arrhythmia (findings observed under Grade 4 of the Common Terminology Criteria for Adverse Events (CTCAE)).\n\n5\\. Presence or history of autoimmune diseases or vascular purpura.\n\n6\\. Presence or history of malignant tumor.\n\n7\\. History of organ transplantation.\n\n8\\. History of drug allergies to methylprednisolone, acetaminophen, cetirizine, mycophenolate mofetil,rituximab, or any of the above drugs\n\n9\\. Uncontrollable hypertension.\n\n10\\. Having received a live vaccine within 4 weeks prior to enrollment.\n\n11\\. Patients who do not agree with contraception during the study period.\n\n12\\. Judged inappropriate for this study by the treating or study physicians.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "1 Year",
+      "maximumAge": "16 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Xu Hong, PhD.MD.",
+          "affiliation": "Children's Hospital of Fudan University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Children's hospital of Fudan university",
+          "city": "Shanghai",
+          "state": "Shanghai Municipality",
+          "zip": "200000",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Shanghai Children's Hospital",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Shanghai Children's Medical Center",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        },
+        {
+          "facility": "Xinhua Hospital, Shanghai Jiaotong University School of Medicine",
+          "city": "Shanghai",
+          "country": "China",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009404",
+          "term": "Nephrotic Syndrome"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009401",
+          "term": "Nephrosis"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000069283",
+          "term": "Rituximab"
+        },
+        {
+          "id": "D009173",
+          "term": "Mycophenolic Acid"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D058846",
+          "term": "Antibodies, Monoclonal, Murine-Derived"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D002208",
+          "term": "Caproates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D005227",
+          "term": "Fatty Acids"
+        },
+        {
+          "id": "D008055",
+          "term": "Lipids"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,261 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00038038",
+      "orgStudyIdInfo": {
+        "id": "ID93-028"
+      },
+      "organization": {
+        "fullName": "M.D. Anderson Cancer Center",
+        "class": "OTHER"
+      },
+      "briefTitle": "Assessment of Head and Neck Tumor Hypoxia Using 18F-Fluoromisonidazole",
+      "officialTitle": "Assessment of Head and Neck Tumor Hypoxia Using 18F-Fluoromisonidazole"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2012-07",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "No participants enrolled, study terminated.",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "1994-01"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2003-06",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2003-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2002-05-24",
+      "studyFirstSubmitQcDate": "2002-05-24",
+      "studyFirstPostDateStruct": {
+        "date": "2002-05-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-07-31",
+      "lastUpdatePostDateStruct": {
+        "date": "2012-08-01",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "M.D. Anderson Cancer Center",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this clinical research study is to answer the following questions using 18F-fluoromisonidazole as an imaging agent:\n\n1. Do cells exist in human tumors that are at very low oxygen levels (hypoxic cells)?\n2. If hypoxic cells exist in human tumors, do they effect the ability of radiotherapy to control human tumors?\n3. Can Positron Emission Tomography (PET scanning) detect hypoxic cells in human tumors?",
+      "detailedDescription": "Hypoxic (low oxygen) cells have long been known to exist in animal tumors. It is also known that hypoxic cells are more difficult to eliminate with radiotherapy than tumor cells at normal levels of oxygen (normoxic cells). However, the extent to which hypoxic cells limit the curability of human tumors is uncertain. To determine if hypoxic cells exist in human tumors and how hypoxic cells might influence the efficacy of radiotherapy, this study involves direct measurements of oxygen levels in human tumors compared to the tumor uptake of the experimental drug, 18F-fluoromisonidazole (18F-FMISO), visualized with PET scanning. 18F-fluoromisonidazole has been used with PET imaging to tell the difference between growing tumors which have high and low oxygen content.\n\nBefore beginning radiotherapy, a PET scan (series of pictures, 20 min. scan) will be performed at 2 hours after an intravenous injection of a small amount of radioactive traces drug, 18F-fluoromisonidazole (18F-FMISO) to observe the active hypoxia tumors areas. Upon completion of the 18F-FMISO PET scan, direct oxygen measurements will be obtained by placing a small needle into the tumor under computer tomographic (CT) guidance. The PET scan and needle measurements will be repeated every 4 weeks into the course of radiotherapy and again after the completion of radiotherapy. The measurement obtained by 18F-FMISO PET scanning (non-invasive technique) and by direct needle measurements (invasive technique) will be correlated with the eventual treatment outcome for future use."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Squamous Cell Carcinoma",
+        "Head and Neck Neoplasms",
+        "Metastases, Neoplasm"
+      ],
+      "keywords": [
+        "Squamous cell carcinoma of head and neck"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "PET + 18F-fluoromisonidazole",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: 18F-fluoromisonidazole",
+            "Procedure: PET scan"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "18F-fluoromisonidazole",
+          "description": "Small amount of radioactive traces drug given by intravenous injection prior to PET Scan",
+          "armGroupLabels": [
+            "PET + 18F-fluoromisonidazole"
+          ],
+          "otherNames": [
+            "18F-FMISO"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "PET scan",
+          "description": "Series of pictures using 20 minute scan performed 2 hours after an 18F-fluoromisonidazole injection",
+          "armGroupLabels": [
+            "PET + 18F-fluoromisonidazole"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Direct Oxygen Measurements",
+          "timeFrame": "PET scan and needle measurements will be repeated every 4 weeks into the course of radiotherapy and again after the completion of radiotherapy."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically proven squamous cell carcinoma of head and neck wth metastatic neck nodes greater than or equal to 2cm\n* Karnofsky performance status greater or equal to 60%\n\nExclusion Criteria:\n\n* No prior irradiation or surgery to head/neck area\n* No prior chemotherapy within 1 month of participation and have recovered from associated related effects\n* Not pregnant\n* Any intercurrent medical or physiologic disorder which would prevent informed consent\n* Underlying medical problems which would compromise technical ability to deliver a \"standard course\" of radiation therapy\n* Patients with PT or PTT over 1.5 times normal",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Donald A Podoloff, M.D.",
+          "affiliation": "UT MD Anderson Cancer Center",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University of Texas M. D. Anderson Cancer Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77030",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "UT MD Anderson Cancer Center website",
+          "url": "http://www.mdanderson.org"
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D006258",
+          "term": "Head and Neck Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D000077195",
+          "term": "Squamous Cell Carcinoma of Head and Neck"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C031843",
+          "term": "fluoromisonidazole"
+        },
+        {
+          "id": "D009682",
+          "term": "Magnetic Resonance Spectroscopy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

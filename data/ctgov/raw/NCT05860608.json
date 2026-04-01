@@ -1,0 +1,202 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05860608",
+      "orgStudyIdInfo": {
+        "id": "2023-001"
+      },
+      "organization": {
+        "fullName": "Montreal Heart Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Multidisciplinary Approach for High-risk Patients Leading to Early Diagnosis of Canadians With Heart Failure",
+      "officialTitle": "Multidisciplinary Approach for High-risk Patients Leading to Early Diagnosis of Canadians With Heart Failure.",
+      "acronym": "MAPLE-CHF"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-11",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "already submitted on NCT05859048",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-11-20",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-11-20",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-11-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-05-08",
+      "studyFirstSubmitQcDate": "2023-05-08",
+      "studyFirstPostDateStruct": {
+        "date": "2023-05-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Anique Ducharme",
+        "investigatorTitle": "MD, MSc. Professor of Medicine, Université de Montréal. Department of Medicine, Montreal Heart Institute",
+        "investigatorAffiliation": "Montreal Heart Institute"
+      },
+      "leadSponsor": {
+        "name": "Montreal Heart Institute",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "In the MAPLE-CHF trial, patients will be screened for HF risk factors using electronic medical records of participating family physicians to identify patients with potentially undiagnosed HF. Participants will then undergo a diagnostic evaluation using a blood sample for a hormone specific to the heart, the natriuretic peptide or NT-proBNP; if elevated, a portable cardiac ultrasound (ECHO) with artificial intelligence (AI) interpretation will be done; both NT-proBNP and ECHO are required for diagnosis in patients with signs and symptoms suggestive of HF. This screening ECHO coupled with AI reading from Us2.ai provides a fast, reliable, and inexpensive report, which is particularly important in our context, where waiting lists for such examinations can reach up to one year."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Heart Failure"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "ACTIVE investigational arm (NT-proBNP + AI-ECHO)",
+          "type": "EXPERIMENTAL",
+          "description": "NT-proBNP will be performed in all individuals randomized to the ACTIVE arm at the same visit as informed consent; those with elevated NT-proBNP (≥125pg/ml) will undergo an Us2.ai (AI-enabled report) handheld echocardiogram within one month of NT-proBNP testing. A standard echocardiographic study will be performed if the AI-echo is non-diagnostic.",
+          "interventionNames": [
+            "Device: Us2.ai (AI-enabled report) handheld echocardiogram"
+          ]
+        },
+        {
+          "label": "CONTROL routine care arm",
+          "type": "OTHER",
+          "description": "Patients randomized to usual care will undergo standard clinical follow-up, with NT-proBNP and conventional echocardiography prescribed only as per usual practice.",
+          "interventionNames": [
+            "Device: Us2.ai (AI-enabled report) handheld echocardiogram"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "Us2.ai (AI-enabled report) handheld echocardiogram",
+          "description": "NT-proBNP will be performed in all individuals randomized to the ACTIVE arm at the same visit as informed consent, and those with elevated NT-proBNP (≥125pg/ml) will be invited to attend a visit for an Us2.ai (AI-enabled) echocardiogram which will be controlled with a standard echocardiographic study if the AI-echo is non-diagnostic.",
+          "armGroupLabels": [
+            "ACTIVE investigational arm (NT-proBNP + AI-ECHO)",
+            "CONTROL routine care arm"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Primary endpoint",
+          "description": "In both arms the diagnosis of HF will be determined by the occurrence of one or more of the following (defined in Appendix 4):\n\n* An outpatient diagnosis of heart failure according to the ESC 2021 Heart Failure Guidelines.\n* Outpatient heart failure visit.\n* Urgent heart failure visit.\n* Heart failure hospitalisation.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Secondary endpoints",
+          "description": "Diagnosis of HFrEF within 6 months.\n\n• Patients diagnosed with HFrEF receiving GDMT within 6 months. Guideline-directed medical therapy is defined as simultaneously receiving the 4 drugs with a Class I guideline recommendation for HFrEF (unless not tolerated or contraindicated): Angiotensin receptor neprilysin inhibitor, beta blockers, mineralocorticoid receptor antagonists, sodium-glucose cotransporter-2 inhibitors.",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nMale or female ≥40 years of age informed consent and at least two additional risk factors for HF: coronary artery disease \\[either a previous documented type 1 myocardial infarction or coronary artery bypass grafting or percutaneous coronary intervention or documented stenosis or an epicardial coronary artery (50% left main stem or \\>70% left anterior descending, circumflex or right coronary artery) diabetes type 1 or type 2, persistent or permanent atrial fibrillation, previous ischemic or embolic stroke peripheral arterial disease (previous surgical or percutaneous revascularization or documented stenosis \\>50% of major peripheral arterial vessel), chronic kidney disease (estimated glomerular filtration rate \\<60mL/min/1.73m2 or eGFR 60-90mL/min/1.73m2 and UACR \\>300mg/g), regular loop diuretic use for \\>30 days within 12 months COPD (evidenced by one of the following: PFTs showing airway obstruction diagnosis by respiratory physician CT scan reporting presence of emphysema, or treatment with national guideline COPD therapy).\n\nExclusion Criteria:\n\nInability to give informed consent e.g., due to significant cognitive impairment, previous diagnosis of heart failure (this is any diagnosis of heart failure with any ejection fraction of any cause) renal replacement therapy, anyone who, in the investigators' opinion, is not suitable to participate in the trial for other reasons e.g., a diagnosis which may compromise survival over the study period.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "40 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of British Columbia",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "zip": "V5Z 1M9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        },
+        {
+          "facility": "Montreal Heart Institute",
+          "city": "Montreal",
+          "state": "Quebec",
+          "zip": "H1T 1C8",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006333",
+          "term": "Heart Failure"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D006331",
+          "term": "Heart Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

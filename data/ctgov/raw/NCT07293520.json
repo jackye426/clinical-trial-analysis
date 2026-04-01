@@ -1,0 +1,247 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07293520",
+      "orgStudyIdInfo": {
+        "id": "202511065"
+      },
+      "organization": {
+        "fullName": "Washington University School of Medicine",
+        "class": "OTHER"
+      },
+      "briefTitle": "Improving Consent Experiences in Clinical Trials",
+      "officialTitle": "Improving Consent Experiences in Clinical Trials at Siteman Cancer Center"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Did not receive funding",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-11-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-12-05",
+      "studyFirstSubmitQcDate": "2025-12-05",
+      "studyFirstPostDateStruct": {
+        "date": "2025-12-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Washington University School of Medicine",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a study to evaluate the impact of evidence-based visual key information (VKI) pages on participant's experiences with informed consent for research, enrollment in high-accruing studies that choose to use VKIs as part of their consent process, and research team perceptions of the implementation potential of VKIs in studies. Unlike in previous pilots conducted at Siteman Cancer Center, this study will assess changes in outcomes before and after a VKI is implemented in a study consent process."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Cancer"
+      ],
+      "keywords": [
+        "Informed Consent",
+        "Key information",
+        "Research Ethics"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "HEALTH_SERVICES_RESEARCH",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Standard consent forms",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "The approved standard consent form will be used during the consent processes.",
+          "interventionNames": [
+            "Behavioral: Standard Consent Form"
+          ]
+        },
+        {
+          "label": "Standard consent forms with a visual key information (VKI) page",
+          "type": "EXPERIMENTAL",
+          "description": "The approved standard consent form with a VKI page will be used during the consent processes.",
+          "interventionNames": [
+            "Behavioral: Standard Consent Form",
+            "Behavioral: Visual Key Information (VKI) page"
+          ]
+        },
+        {
+          "label": "Research Team Members",
+          "type": "EXPERIMENTAL",
+          "description": "Members of the parent study's research team will complete the research team survey to assess opinions on consent process.",
+          "interventionNames": [
+            "Behavioral: Standard Consent Form",
+            "Behavioral: Visual Key Information (VKI) page"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Standard Consent Form",
+          "description": "The IRB-approved consent form will be used by research team staff during consenting process of participants for parent studies.",
+          "armGroupLabels": [
+            "Research Team Members",
+            "Standard consent forms",
+            "Standard consent forms with a visual key information (VKI) page"
+          ]
+        },
+        {
+          "type": "BEHAVIORAL",
+          "name": "Visual Key Information (VKI) page",
+          "description": "A VKI page will be designed for each parent study based on study materials and current consent document. The VKI will be implemented in the consent material for the study.",
+          "armGroupLabels": [
+            "Research Team Members",
+            "Standard consent forms with a visual key information (VKI) page"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Patient's knowledge of consent",
+          "description": "Knowledge of consent will be measured by patient's responses to 6-items on the patient consent experience survey. The 6-items are customized for each parent study and have three answers for patient to choose: true, false, and unsure. Responses will be reported via descriptive statistics and between group differences will be examined via chi-square tests.",
+          "timeFrame": "Time of consent completion for parent study (day 1)"
+        },
+        {
+          "measure": "Patient's anxiety about enrolling",
+          "description": "Anxiety about enrolling will be captured by patient's answers to a single item on the patient consent experience survey adapted from the Amsterdam Preoperative Anxiety and Information Scale (APAIS). The item is measured by a 5-point Likert scale as follows: Not at all, A little, Somewhat, A lot, and Extremely. Responses be will scored as appropriate for the validated measure and between group differences will be examined via t-tests.",
+          "timeFrame": "Time of consent completion for parent study (day 1)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Patient's trust in information",
+          "description": "Patient's trust in information will be measured by a single-item on the patient consent experience survey adapted from the Health Information National Trends Survey (HINTS) from the National Cancer Institute. The item is a 5-point scale with answers as follows: Not at all, Slightly, Moderately, Very, and Extremely. Responses will be scored as appropriate for the validated measure and between group differences will be examined via t-tests.",
+          "timeFrame": "Time of consent completion for parent study (day 1)"
+        },
+        {
+          "measure": "Patient's perceptions of patient centered care",
+          "description": "Perception of patient-centered care (PCC) will be measured by three items on the patient consent experience survey which are adapted from the Health Information National Trends Survey (HINTS) from the National Cancer Institute. The items are a 4-point scale as follows: Always, Usually, Sometimes, and Never. Responses will be scored as appropriate for the validated measure and between group differences will be examined via t-tests.",
+          "timeFrame": "Time of consent completion for parent study (day 1)"
+        },
+        {
+          "measure": "Parent study enrollment rates",
+          "description": "Enrollment rates will be measured by total number of patients enrolled in each parent study. Responses will be reported via descriptive statistics and between group differences will be examined via t-tests.",
+          "timeFrame": "Completion of enrollment (estimated total time is 9-13 months)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Patient Eligibility Criteria:\n\n* Patient must be 18 years or older\n* Patients must be English-speaking\n* Able to understand an IRB-approved written consent document\n* Must go through the consent process for one of the parent studies\n\nResearch Team Eligibility Criteria:\n\n* Member of a parent study research team\n* Engaged in the study consent processes, including creating and reviewing consents or enrolling participants",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mary C Politi, PhD",
+          "affiliation": "Washington University in St. Louis School of Public Health",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Alvin J. Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine",
+          "url": "http://siteman.wustl.edu"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "removedCountries": [
+        "United States"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004591",
+          "term": "Electrophoresis, Polyacrylamide Gel"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004586",
+          "term": "Electrophoresis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D055664",
+          "term": "Electrochemical Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,266 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00573599",
+      "orgStudyIdInfo": {
+        "id": "P06-050"
+      },
+      "organization": {
+        "fullName": "United States Naval Medical Center, Portsmouth",
+        "class": "FED"
+      },
+      "briefTitle": "Prochlorperazine vs Imitrex for Acute Migraine in the Emergency Department",
+      "officialTitle": "Prochlorperazine vs Imitrex for Acute Migraine in the Emergency Department"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-08",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "unable to recruit participants",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2007-02",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2007-05",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2007-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2007-12-13",
+      "studyFirstSubmitQcDate": "2007-12-13",
+      "studyFirstPostDateStruct": {
+        "date": "2007-12-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2025-08-13",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "United States Naval Medical Center, Portsmouth",
+        "class": "FED"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "ED patients with acute migraine will be randomized to either prochlorperazine and Bendaryl OR imitrex. VAS for pain will be monitored, along with side effects. Primary outcome measure is improvement in pain scales between the groups."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Acute Migraine Headache"
+      ],
+      "keywords": [
+        "Migraine",
+        "Emergency",
+        "imitrex",
+        "prochlorperazine",
+        "Acute Migraine Headache in the Emergency Department"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "prochlorperazine and benadryl IV, saline subQ",
+          "interventionNames": [
+            "Drug: prochlorperazine and benadryl IV"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "imitrex SubQ, saline IV",
+          "interventionNames": [
+            "Drug: Imitrex SubQ, saline IV"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "prochlorperazine and benadryl IV",
+          "description": "prochlorperazine and benadryl IV, saline subQ",
+          "armGroupLabels": [
+            "1"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Imitrex SubQ, saline IV",
+          "description": "Imitrex SubQ, saline IV",
+          "armGroupLabels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Difference in pain measured by VAS",
+          "timeFrame": "80 min"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Degree of sedation, nausea, akathisia",
+          "timeFrame": "80 min"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Acute migraine headache\n\nExclusion Criteria:\n\n* Pregnant\n* Hypertension\n* Chest pain\n* \\< 18\n* Allergy to any of the meds",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Frank Gutierrez, MD",
+          "affiliation": "US Navy",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Naval Medical Center Portsmouth",
+          "city": "Portsmouth",
+          "state": "Virginia",
+          "zip": "23708",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.83543,
+            "lon": -76.29827
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008881",
+          "term": "Migraine Disorders"
+        },
+        {
+          "id": "D004630",
+          "term": "Emergencies"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D051270",
+          "term": "Headache Disorders, Primary"
+        },
+        {
+          "id": "D020773",
+          "term": "Headache Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011346",
+          "term": "Prochlorperazine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010640",
+          "term": "Phenothiazines"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D006575",
+          "term": "Heterocyclic Compounds, 3-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

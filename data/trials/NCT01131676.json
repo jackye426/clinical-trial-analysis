@@ -1,0 +1,150 @@
+{
+  "trial_id": "NCT01131676",
+  "title": "BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME).",
+  "sponsor": "Boehringer Ingelheim",
+  "funding_type": "industry",
+  "phase": "3",
+  "indication": null,
+  "year": 2015,
+  "source_links": [
+    "https://clinicaltrials.gov/study/NCT01131676"
+  ],
+  "data_availability": "CT.gov results posted",
+  "funnel_counts": {
+    "interest": null,
+    "contacted": null,
+    "screened": null,
+    "eligible": null,
+    "consented": null,
+    "enrolled": 7064,
+    "completed": 5240
+  },
+  "primary_failure_node": "enrolled_to_completed",
+  "primary_failure_reason": "Patients discontinued due to adverse events, consent withdrawal, and loss to follow-up during the active treatment phase.",
+  "failure_type": "medical_uncontrollable",
+  "predictable_upstream": false,
+  "intake_ownership": "site_level",
+  "recruitment_model": [
+    "referral_required",
+    "clinic_referred"
+  ],
+  "pathway_friction": {
+    "requires_labs_pre_enrollment": true,
+    "requires_imaging_pre_enrollment": false,
+    "requires_run_in": true,
+    "requires_in_person_visit_pre_eligibility": true,
+    "requires_app_or_diary": false,
+    "requires_diagnosis_confirmation": true,
+    "requires_biomarker_or_central_testing": false
+  },
+  "burden_profile": {
+    "visit_burden": "high",
+    "compliance_burden": "high",
+    "tech_requirement": "no",
+    "procedure_burden": "high"
+  },
+  "dropout_reasons": [
+    {
+      "stage": "enrolled_to_completed",
+      "category": "unknown",
+      "count": 12,
+      "source_text": "Study drug stopped, reason missing"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "unknown",
+      "count": 8,
+      "source_text": "Not treated"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "unknown",
+      "count": 12,
+      "source_text": "Lack of Efficacy"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "diary_noncompliance",
+      "count": 42,
+      "source_text": "Non compliant with protocol"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lost_to_follow_up",
+      "count": 30,
+      "source_text": "Lost to Follow-up"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "consent_refusal",
+      "count": 412,
+      "source_text": "Refusal to continue, not due to AE"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "unknown",
+      "count": 429,
+      "source_text": "Other than those specified"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "adverse_event",
+      "count": 843,
+      "source_text": "Adverse Event"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lab_fail",
+      "count": 83,
+      "source_text": "Consent withdrawn: Final VS available"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lab_fail",
+      "count": 19,
+      "source_text": "Consent withdrawn:Final VS not available"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lab_fail",
+      "count": 60,
+      "source_text": "Site closure: Final VS available"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lab_fail",
+      "count": 21,
+      "source_text": "Site closure:Final VS not available (NA)"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "lab_fail",
+      "count": 18,
+      "source_text": "Lost to FU for 3PMACE:Final VS available"
+    },
+    {
+      "stage": "enrolled_to_completed",
+      "category": "unknown",
+      "count": 10,
+      "source_text": "Lost to FU for 3P-MACE:Final VS NA"
+    }
+  ],
+  "value_opportunity": {
+    "category": "low_or_no_value",
+    "strength": "low"
+  },
+  "derived": {
+    "screen_rate": null,
+    "eligibility_rate": null,
+    "consent_rate": null,
+    "enrollment_rate": null,
+    "completion_rate": 0.7418,
+    "enrollment_over_interest": null,
+    "completion_over_interest": null,
+    "pre_enrollment_loss_pct": null,
+    "total_attrition_pct": null,
+    "biggest_loss_stage": "enrolled_to_completed",
+    "predictable_failure_flag": false,
+    "pre_enrollment_failure_flag": false
+  }
+}

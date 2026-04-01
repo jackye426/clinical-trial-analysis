@@ -1,0 +1,214 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06767215",
+      "orgStudyIdInfo": {
+        "id": "H24-03992"
+      },
+      "organization": {
+        "fullName": "University of British Columbia",
+        "class": "OTHER"
+      },
+      "briefTitle": "Dysphonia Pain Perception Following Botulinum Toxin Injections",
+      "officialTitle": "Spasmodic Dysphonia Patients' Perception of Pain With Botulinum Toxin Injections"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-02",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-03-04",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2025-12-24",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2026-01-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-01-06",
+      "studyFirstSubmitQcDate": "2025-01-06",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "PRINCIPAL_INVESTIGATOR",
+        "investigatorFullName": "Amanda Hu",
+        "investigatorTitle": "Principal Investigator",
+        "investigatorAffiliation": "University of British Columbia"
+      },
+      "leadSponsor": {
+        "name": "University of British Columbia",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Spasmodic dysphonia (SD) is a chronic voice disorder which can cause a significant decrease in voice related quality of life with no cure. The most common treatment is botox injections in the larynx, with the effect lasting for about 3 months. The procedure is performed in awake, unsedated conditions therefore patients experience pain which in turn affects the tolerance of the procedure. The investigators seek to study whether applying ice compress immediately before the injection would decrease SD patients' perception of pain with botulinum toxin injection. This will be achieved by giving the patients pain questionnaires to complete 10 minutes after the procedure.",
+      "detailedDescription": "Purpose: To determine if ice compress would decrease spasmodic dysphonia patients' perception of pain with botulinum toxin injection.\n\nHypothesis: Patients will perceive lower levels of pain with applying ice compress.\n\nJustification: There is a lack of data in the available literature on patients' pain perception with botulinum toxin injections and interventions used to decrease pain perception. Applying ice compress (cryotherapy) has strong short-term analgesic effects for various painful conditions, especially in the musculoskeletal system, like acute sports injury, post-op orthopaedic surgery, and dental conditions. However, cryotherapy has not been used much in otolaryngology. This study will provide insights on possible use of cryotherapy in this field.\n\nObjectives: The investigators aim to evaluate if there is any significant difference in pain perception of patients who undergo botulinum injection with application of ice compress prior to the injection.\n\nResearch Design: This will be a prospective unblinded randomized controlled study with cross over design. Adductor SD patients will be recruited from the UBC Pacific Voice Clinic run by PI, Dr. Amanda Hu. Interested patients will be provided more information regarding the study and will be consented during their clinic visit. Recruited patients will receive transcutaneous transcricothyroid injection of botulinum toxin with alternating use of no anesthesia (control) or ice compress (intervention) in two consecutive laryngeal injections, which most patients receive every 3-4 months. Intervention for the purpose of this study will be applying ice compress to neck for 5 minutes prior to botulinum toxin injection. Ten minutes after the procedure, patients will complete the short form McGill Pain Questionnaire. Pain scores will be compared for each participant with ice compress and without the ice compress. the investigators will also collect other factors that may affect pain from the medical charts as follows: Age, gender, body mass index, employment status (employed vs unemployed), Voice Handicap Index, opioid usage (yes/no), psychiatric medications (yes/no), chronic pain history (yes/no), duration of diagnosis, botox injection dose, bilateral/unilateral, first injection vs subsequent injection, professional voice user (yes/no), ever smoker (current and former vs never), completion of procedure (yes/no). The investigators will asses if there is a significant relationship between any of these factors and SD patients' pain perception."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Spasmodic Dysphonia"
+      ],
+      "keywords": [
+        "spamodic dysphonia",
+        "pain perception",
+        "ice compress"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 116,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Botulinium injection with ice compress",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Other: Ice Compress"
+          ]
+        },
+        {
+          "label": "Botulium injection without ice compress",
+          "type": "ACTIVE_COMPARATOR",
+          "interventionNames": [
+            "Other: No ice compress"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Ice Compress",
+          "description": "Ice compress will be applied 5 minutes before butulinium injection",
+          "armGroupLabels": [
+            "Botulinium injection with ice compress"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "No ice compress",
+          "description": "No ice compress will be applied .",
+          "armGroupLabels": [
+            "Botulium injection without ice compress"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pain score",
+          "description": "Patients will be asked to complete Short Form McGill Questionnaire (SF-MPQ) pain questionnaire that has a visual acuity pain (VAS) score integrated in it to obtain pain level. The minimum and maximum levels of scale are 0 and 100 and higher scores mean worse pain levels.",
+          "timeFrame": "10 min after the injection."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nAdult patients (18 years old and older) with adductor spasmodic dysphonia who present to the UBC Pacific Voice clinic for botulinum toxin injections.\n\nExclusion Criteria:\n\n1. Patients with abductor or mixed spasmodic dysphonia\n2. Patients who do not speak English\n3. Patients without the mental capacity to complete the study\n4. Patients less than 18 years of age",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Dimond Healthcare Center",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055154",
+          "term": "Dysphonia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014832",
+          "term": "Voice Disorders"
+        },
+        {
+          "id": "D007818",
+          "term": "Laryngeal Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D010038",
+          "term": "Otorhinolaryngologic Diseases"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

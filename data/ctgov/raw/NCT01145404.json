@@ -1,0 +1,433 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01145404",
+      "orgStudyIdInfo": {
+        "id": "NCT-2008-11-01-1015"
+      },
+      "organization": {
+        "fullName": "National Center for Tumor Diseases, Heidelberg",
+        "class": "OTHER"
+      },
+      "briefTitle": "Trial of Lapatinib Versus Lapatinib With Capecitabine in Her2+ Metastatic Gastro-Esophageal Cancer",
+      "officialTitle": "Lapatinib Versus Lapatinib With Capecitabine as Second-line Treatment in Her2-Overexpressing Metastatic Gastro-Esophageal Cancer: A Randomized Phase II Trial",
+      "acronym": "GastroLap"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2014-07",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Changes of SoC for third line therapy resulting in poor recruitment",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-06"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-02",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-05-21",
+      "studyFirstSubmitQcDate": "2010-06-15",
+      "studyFirstPostDateStruct": {
+        "date": "2010-06-16",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-07-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-07-02",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "National Center for Tumor Diseases, Heidelberg",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "Combining Erb inhibitors, such lapatinib, and TS inhibitors, such as capecitabine, may be a beneficial contribution to current treatment paradigms since preclinical data suggest that lapatinib alone can decrease TS mRNA and is synergistic with capecitabine in some cell lines, which may contribute to clinical benefit. The study described in this protocol has been designed to establish the anti-tumor activity of Lapatinib with or without capecitabine in the treatment of Her2 overexpressing metastatic gastric- and gastro-esophageal cancer, and to search for molecular correlates that may be associated with response to this compound.\n\nThe majority of patients with metastatic gastric and gastro-esophageal cancer undergo first-line combined chemotherapy (e.g. platin derivates and fluoropyrimidines, sometimes combined to a taxane), but the role of second-line chemotherapy has not yet been defined. Therefore, progression during or shortly after first-line chemotherapy is a medical condition no standard medical approach exists. The overexpression of EGFR and Her2 in gastric and gastroesophageal cancer make these indications prime candidate for treatment with the dual ErbB1/2 tyrosine kinase inhibitor (TKI) Lapatinib."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "GastroEsophageal Cancer"
+      ],
+      "keywords": [
+        "Her2 Gastro Gastric Esophageal Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 76,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Arm A: Lapatinib",
+          "type": "EXPERIMENTAL",
+          "description": "Lapatinib (Tyverb) po 1500mg daily d1-21, new cycle will be started on day 22 until progression.",
+          "interventionNames": [
+            "Drug: Lapatinib"
+          ]
+        },
+        {
+          "label": "Arm B",
+          "type": "EXPERIMENTAL",
+          "description": "Lapatinib po 1250mg daily d1-21; new cycle will be started on day 22 until progression",
+          "interventionNames": [
+            "Drug: Lapatinib plus capecitabine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Lapatinib",
+          "description": "Lapatinib (Tyverb) po 1500mg daily d1-21, new cycle will be started on day 22 until progression.",
+          "armGroupLabels": [
+            "Arm A: Lapatinib"
+          ],
+          "otherNames": [
+            "Tyverb"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Lapatinib plus capecitabine",
+          "description": "Lapatinib po 1250mg daily d1-21; new cycle will be started on day 22 until progression",
+          "armGroupLabels": [
+            "Arm B"
+          ],
+          "otherNames": [
+            "Tyverb, Xeloda"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective response rate (ORR)",
+          "description": "Objective response rate (ORR, complete and partial remission according to RECIST criteria\n\n\\- all to be confirmed by at least two consecutive tumor response assessments within no shorter than 4 weeks)",
+          "timeFrame": "about 10 month (until progression)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to tumor progression",
+          "description": "Time to tumor progression",
+          "timeFrame": "about 10 month (until tumor progression)"
+        },
+        {
+          "measure": "Overall survival",
+          "description": "Overall survival",
+          "timeFrame": "about 16 month (6 month after progression)"
+        },
+        {
+          "measure": "Safety and tolerability of study treatment (for parameters see description)",
+          "description": "recording of AEs/SAEs, vital signs, ECG, LVEF, physical exams, lab values",
+          "timeFrame": "about 10 month (until progression)"
+        },
+        {
+          "measure": "Biomarker analysis",
+          "description": "the definition of biomarkers that are associated with response or resistance to treatment",
+          "timeFrame": "1 month (during screening period)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed adenocarcinoma of the stomach, including adenocarcinoma of the gastroesophageal junction and esophagus\n* Metastatic disease\n* Measurable disease (according to RECIST criteria)\n* At least one prior chemotherapy for metastatic disease with progression during or no later than 6 months after last administration of chemotherapy. Chemotherapy must have contained a platinum compound (cisplatin or oxaliplatin)\n* Her2 overexpression measured by FISH (amplification or increased gene copy number). Immunohistochemistry (ICH) 3+ can be included in case of an uncertain FISH test.\n* Patient willing to allow for biomarker analyses on his tumor tissue.\n* Written informed consent given prior to any protocol specific procedures according to the local regulatory requirements\n* Age \\>= 18 years\n* Eastern Cooperative Oncology Group Performance Status (ECOG-PS) \\<= 2\n* Life expectancy \\> 3 months\n* Adequate hematological, hepatic and renal function defined by: Hematology: Neutrophils \\>1.5x109/L; Platelets \\>100x109/L; Hemoglobin \\>8g/dL Hepatic function: Total bilirubin \\<=1.5xULN; ASAT (SGOT) and ALAT (SGPT) \\<= 2.5xULN; Alkaline phosphatase \\<5xULN. Renal function: The calculated creatinine clearance should be .60 mL/min\n* Eligibility of patients receiving medications or substances known to affect, or with the potential to affect the activity or pharmacokinetics of lapatinib will be determined following review of their use by the local Principal Investigator. A list of medications and substances known or with the potential to interact with CYP450 isoenzymes is provided in: Cytochrome P-450 Enzymes and Drug metabolism. In: Lacy CF, Armstrong LL, Goldman MP, Lance LL eds. Drug Information Handbook 8TH ed. Hudson, OH; LexiComp Inc. 2000: 1364-1371\n* Able to swallow and retain oral medication\n* Negative pregnancy test (urine or serum) within 28 days prior to randomization for all women of childbearing potential (has to be verified within 7 days prior to randomization and during the study according the judgement of the investigator)\n* Willingness to perform double-barrier contraception during study and 6 months after end of treatment\n* Ability to understand and the willingness to sign a written informed consent document\n* Willing and able to comply with scheduled visits, treatment plan, laboratory tests, and other study procedures.\n\nExclusion Criteria:\n\n* Previous non curatively treated malignant disease other than the current gastroesophageal cancer with a disease-free survival of less than 5 years\n* History of significant neurological or psychiatric disorders including psychotic disorders, dementia or seizures that would prohibit the understanding and giving of informed consent\n* History of active Hepatitis B or C or history of an HIV infection\n* Active uncontrolled infection\n* Treatment within any other clinical trial parallel to the treatment phase of the current study within 30 days prior to randomisation.\n* Concurrent treatment with any other anti-cancer drug. Presence of other medication that may interfere with study treatment or the action of the investigational product or confuse the assessment of study results\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to lapatinib or to any excipients\n* History of allergic reactions attributed to compounds of similar chemical composition to capecitabine, fluorouracil or to any excipients\n* Known DPD deficiency\n* Concomitant requirement for medication classified as CYP3A4 inducers or inhibitors\n* Current active hepatic or biliary disease (with exception of patients with Gilbert's syndrome, asymptomatic gallstones, liver metastases or stable chronic liver disease per investigator assessment)\n* Active cardiac disease, defined as:\n\n  * History of uncontrolled or symptomatic angina\n  * History of arrhythmias requiring medications, or clinically significant, with the exception of asymptomatic atrial fibrillation requiring anticoagulation\n\n    * Myocardial infarction \\< 6 months from randomization\n    * Uncontrolled or symptomatic congestive heart failure (\\> New York Heart Association score 2)\n    * Ejection fraction below the institutional normal limit\n    * Any other cardiac condition, which in the opinion of the treating physician, would make this protocol unreasonably hazardous for the patient\n* Pregnancy and lactation\n* History of hypersensitivity to the investigational medicinal product or to any drug with similar chemical structure or to any excipient present in the pharmaceutical form of the investigational medicinal product",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Florian Lordick, MD",
+          "affiliation": "Academic Teaching Hospital Braunschweig",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHARITÉ CAMPUS, VIRCHOW-KLINIKUM, UNIVERSITÄTSMEDIZIN BERLIN, Centrum 14, Medizinische Klinik mit Schwerpunkt Hämatologie und Onkologie",
+          "city": "Berlin",
+          "zip": "13353",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "facility": "Evangelisches Krankenhaus Bielefeld gGmbH, Klinik für Innere Medizin, Hämatologie/Onkologie und Palliativmedizin",
+          "city": "Bielefeld",
+          "zip": "33611",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.03333,
+            "lon": 8.53333
+          }
+        },
+        {
+          "facility": "Medizinische Uniklinik, Knappschaftskrankenhaus Bochum",
+          "city": "Bochum",
+          "zip": "44892",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.48165,
+            "lon": 7.21648
+          }
+        },
+        {
+          "facility": "Evangelische Kliniken Bonn gGmbH, Johanniter-Krankenhaus",
+          "city": "Bonn",
+          "zip": "53113",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.73438,
+            "lon": 7.09549
+          }
+        },
+        {
+          "facility": "Städtisches Klinikum Braunschweig gGmbH",
+          "city": "Braunschweig",
+          "zip": "38114",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.26594,
+            "lon": 10.52673
+          }
+        },
+        {
+          "facility": "Kliniken Essen Mitte, Department of Medical Oncology and Hematology",
+          "city": "Essen",
+          "zip": "45136",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Klinikum Esslingen, Klinik für Allgemeine Innere Medizin, Onkologie und Gastroenterologie",
+          "city": "Esslingen am Neckar",
+          "zip": "73730",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.73961,
+            "lon": 9.30473
+          }
+        },
+        {
+          "facility": "Krankenhaus Nord West",
+          "city": "Frankfurt",
+          "zip": "60488",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.68333,
+            "lon": 10.53333
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Halle, Klinik für Innere Medizin IV",
+          "city": "Halle",
+          "zip": "06120",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          }
+        },
+        {
+          "facility": "OncoResearch Lerchenfeld UG",
+          "city": "Hamburg",
+          "zip": "22081",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          }
+        },
+        {
+          "facility": "Medizinische Hochschule Hannover, Klinik für Gastroenterologie, Hepatologie, Endokrinologie",
+          "city": "Hanover",
+          "zip": "30625",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.37052,
+            "lon": 9.73322
+          }
+        },
+        {
+          "facility": "NCT Heidelberg",
+          "city": "Heidelberg",
+          "zip": "69120",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          }
+        },
+        {
+          "facility": "I. Med. Klinik und Poliklinik, Universitätsmedizin der Johannes Gutenberg-Universität",
+          "city": "Mainz",
+          "zip": "55101",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.98185,
+            "lon": 8.28008
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Gießen und Marburg GmbH",
+          "city": "Marburg",
+          "zip": "35043",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.80904,
+            "lon": 8.77069
+          }
+        },
+        {
+          "facility": "Klinikum rechts der Isar",
+          "city": "München",
+          "zip": "81675",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Klinikum Regensburg, Klinik und Poliklinik für Innere Medizin I",
+          "city": "Regensburg",
+          "zip": "93042",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 49.01513,
+            "lon": 12.10161
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25694417",
+          "type": "DERIVED",
+          "citation": "Lorenzen S, Riera Knorrenschild J, Haag GM, Pohl M, Thuss-Patience P, Bassermann F, Helbig U, Weissinger F, Schnoy E, Becker K, Stocker G, Ruschoff J, Eisenmenger A, Karapanagiotou-Schenkel I, Lordick F. Lapatinib versus lapatinib plus capecitabine as second-line treatment in human epidermal growth factor receptor 2-amplified metastatic gastro-oesophageal cancer: a randomised phase II trial of the Arbeitsgemeinschaft Internistische Onkologie. Eur J Cancer. 2015 Mar;51(5):569-76. doi: 10.1016/j.ejca.2015.01.059. Epub 2015 Feb 16."
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000077341",
+          "term": "Lapatinib"
+        },
+        {
+          "id": "D000069287",
+          "term": "Capecitabine"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011799",
+          "term": "Quinazolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D005472",
+          "term": "Fluorouracil"
+        },
+        {
+          "id": "D014498",
+          "term": "Uracil"
+        },
+        {
+          "id": "D011744",
+          "term": "Pyrimidinones"
+        },
+        {
+          "id": "D003853",
+          "term": "Deoxyribonucleosides"
+        },
+        {
+          "id": "D009705",
+          "term": "Nucleosides"
+        },
+        {
+          "id": "D009706",
+          "term": "Nucleic Acids, Nucleotides, and Nucleosides"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

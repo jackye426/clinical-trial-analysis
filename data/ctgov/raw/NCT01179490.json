@@ -1,0 +1,2625 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT01179490",
+      "orgStudyIdInfo": {
+        "id": "2010002"
+      },
+      "organization": {
+        "fullName": "SymBio Pharmaceuticals",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Efficacy and Safety Study of SyB L-0501 for Patients With Multiple Myeloma",
+      "officialTitle": "A Multicenter, Open-Label, Phase 2 Study of SyB L-0501 (Bendamustine Hydrochloride) for Patients With Multiple Myeloma"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2013-03",
+      "overallStatus": "TERMINATED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2010-09"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2011-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2010-08-02",
+      "studyFirstSubmitQcDate": "2010-08-09",
+      "studyFirstPostDateStruct": {
+        "date": "2010-08-11",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-12-02",
+      "resultsFirstSubmitQcDate": "2013-03-15",
+      "resultsFirstPostDateStruct": {
+        "date": "2013-03-18",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-03-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2013-03-18",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "SymBio Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The study objectives of this study are to determine the effects, safety, and pharmacokinetics of bendamustine for multiple myeloma to a regimen of bendamustine and prednisolone.",
+      "detailedDescription": "The study objectives of this study are to determine the effects, safety, and pharmacokinetics of bendamustine for untreated and maladjustment to hematopoietic stem cell transplantation (HSCT) multiple myeloma to a regimen of bendamustine and prednisolone."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Multiple Myeloma"
+      ],
+      "keywords": [
+        "Multiple Myeloma"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SyB L-0501 + prednisolone",
+          "type": "EXPERIMENTAL",
+          "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days.",
+          "interventionNames": [
+            "Drug: SyB L-0501",
+            "Drug: prednisolone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "SyB L-0501",
+          "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible).",
+          "armGroupLabels": [
+            "SyB L-0501 + prednisolone"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "prednisolone",
+          "description": "Prednisolone will be administered (60 mg/m2/day) orally for 4 consecutive days and the course will be observed for the next 24 days.",
+          "armGroupLabels": [
+            "SyB L-0501 + prednisolone"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete Response (CR) Rate [Based on the Modified Southwest Oncology Group (SWOG) Criteria]",
+          "description": "The proportion of subjects evaluated as CR was calculated.\n\nCR (modified SWOG) requires all of the followings:\n\n1. Decline in serum myeloma protein by ≥75% to ≤25 g/L\n2. Reduction in 24 h urinary protein by ≥90% to ≤200 mg/24 h\n3. No increase in skeletal destruction\n4. Serum calcium within normal range\n5. No blood transfusion required in the previous 3 months",
+          "timeFrame": "Up to 36 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "CR Rate [Based on the International Myeloma Working Group (IMWG) Criteria]",
+          "description": "The proportion of subjects evaluated as CR \\[strict CR (sCR) + CR\\] was calculated.\n\nsCR (IMWG): CR as defined below plus Normal FLC ratio and absence of clonal cells in bone marrow by immunohistochemistry or immunofluorescence\n\nCR (IMWG): Negative immunofixation on the serum and urine and disappearance of any soft tissue plasmacytomas and \\<5% plasma cells in bone marrow",
+          "timeFrame": "Up to 36 weeks"
+        },
+        {
+          "measure": "Response Rate (Based on the IMWG Criteria)",
+          "description": "The proportion of subjects evaluated as response \\[sCR + CR + very good partial response (VGPR) + Partial Response (PR)\\] was calculated.\n\nVGPR (IMWG): Serum and urine M-protein detectable by immunofixation but not on electrophoresis or 90% or greater reduction in serum M-protein plus urine M-protein level \\<100mg per 24 h\n\nPR (IMWG): ≥50% reduction of serum M-protein and reduction in 24 h urinary M-protein by ≥90% or to \\<200mg per 24 h",
+          "timeFrame": "Up to 36 weeks"
+        },
+        {
+          "measure": "CR Rate Based on the (Bladé) Criteria",
+          "description": "The proportion of subjects evaluated as CR was calculated.\n\nCR (Bladé) requires all of the followings:\n\n1. Absence of the original monoclonal paraprotein in serum and urine by immunofixation, maintained for a minimum of 6 weeks. The presence of oligoclonal bands consistent with oligoclonal immune reconstitution does not exclude CR.\n2. \\<5% plasma cells in a bone marrow aspirate and also on trephine bone biopsy, if biopsy is performed. If absence of monoclonal protein is sustained for 6 weeks it is not necessary to repeat the bone marrow, except in patients with non-secretory myeloma where the marrow examination must be repeated after an interval of at least 6 weeks to confirm CR.\n3. No increase in size or number of lytic bone lesions (development of a compression fracture does not exclude response)\n4. Disappearance of soft tissue plasmacytomas",
+          "timeFrame": "Up to 36 weeks"
+        },
+        {
+          "measure": "Response Rate (Based on the Bladé Criteria)",
+          "description": "The proportion of subjects evaluated as response (CR + PR) was calculated.\n\nPR (Bladé) requires 1. or all of the others:\n\n1. Some, but not all, of the criteria for CR are fulfilled\n2. ≥50% reduction in the level of the serum monoclonal paraprotein, maintained for a minimum of 6 weeks.\n3. Reduction in 24 h urinary light chain excretion either by ≥90% or to \\<200 mg, maintained for a minimum of 6 weeks.\n4. For patients with non-secretory myeloma only, ≥50% reduction in plasma cells in a bone marrow aspirate and on trephine biopsy, if biopsy is performed, maintained for a minimum of 6 weeks.\n5. ≥50% reduction in the size of soft tissue plasmacytomas (by radiography or clinical examination).\n6. No increase in size or number of lytic bone lesions (development of a compression fracture does not exclude response).",
+          "timeFrame": "Up to 36 weeks"
+        },
+        {
+          "measure": "Response Rate (Based on the Modified SWOG Criteria)",
+          "description": "The proportion of subjects evaluated as response (CR + PR) was calculated.\n\nPR (SWOG) requires the followings:\n\n1. Decline in myeloma protein of ≥25%-\\<74% in serum myeloma protein\n2. Reduction in 24h urinary myeloma protein of ≥25%-\\<89%\n3. No increase in skeletal destruction\n4. Serum calcium within normal range",
+          "timeFrame": "Up to 36 weeks"
+        },
+        {
+          "measure": "Progression-Free Survival (PFS)",
+          "description": "PFS is the period from patient registration to either the date of recurrence, exacerbation, progression or death.\n\nRecurrence, exacerbation, progression were assessed from serum M-protein, urine M-protein, serum free light chain (FLC), the percentage of marrow plasma cells, disappearance of clonal plasma cells, plasma cell tumor in soft tissue, and bone lesion.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Time to Treatment Failure (TTF)",
+          "description": "TTF is the period from patient registration to either the date of recurrence, exacerbation, progression, death or discontinuation of treatment.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Duration of Response (DOR)",
+          "description": "DOR is the period from the date of achieving CR or PR to either the date of recurrence, exacerbation, progression or death.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "OS is the period from the date of patient registration to the date of death.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Subjects With Adverse Event, Related Adverse Event, Serious Adverse Event, and Related Serious Adverse Event",
+          "description": "Adverse events were evaluated using Common Terminology Criteria for Adverse Events (CTCAE) v4.02, Japan Clinical Oncology Group/Japan Society of Clinical Oncology (JCOG/JSCO) version, and were encoded using Medical Dictionary for Regulatory Activities (MedDRA).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Adverse Events, Related Adverse Events, Serious Adverse Events, and Related Serious Adverse Events",
+          "description": "Adverse events were evaluated using Common Terminology Criteria for Adverse Events (CTCAE) v4.02, Japan Clinical Oncology Group/Japan Society of Clinical Oncology (JCOG/JSCO) version, and were encoded using Medical Dictionary for Regulatory Activities (MedDRA).",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Subjects With Abnormality (Grade ≥3) in Laboratory Test Values",
+          "description": "Abnormalities in laboratory test values in overall study period were analyzed. Severity of abnormalities were evaluated using CTCAE.\n\ngrade 1 : mild\n\ngrade 2 : moderate\n\ngrade 3 : severe or medically significant but not immediately life-threatening\n\ngrade 4 : life threatening or disabling\n\ngrade 5 : death related to AE",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Abnormalities (Grade ≥3) in Laboratory Test Values",
+          "description": "Abnormalities in laboratory test values in overall study period were analyzed. Severity of abnormalities were evaluated using CTCAE.",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Pharmacokinetic Parameters (Cmax)",
+          "description": "Plasma pharmacokinetics (Cmax) of unchanged bendamustine",
+          "timeFrame": "On Day 1 only"
+        },
+        {
+          "measure": "Pharmacokinetic Parameters (Tmax)",
+          "description": "Plasma pharmacokinetics (tmax) of unchanged bendamustine",
+          "timeFrame": "On Day 1 only"
+        },
+        {
+          "measure": "Pharmacokinetic Parameters (AUC)",
+          "description": "Plasma pharmacokinetics (AUC) of unchanged bendamustine",
+          "timeFrame": "On Day 1 only"
+        },
+        {
+          "measure": "Pharmacokinetic Parameters (t1/2)",
+          "description": "Plasma pharmacokinetics (t1/2) of unchanged bendamustine",
+          "timeFrame": "On Day 1 only"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPatients are included in the study if all of the following criteria are met: Patients confirmed to have multiple myeloma (symptomatic myeloma) defined in the diagnostic criteria of the International Myeloma Working Group (IMWG).\n\n* Patients with measurable lesions\n* Patients with no history of treatment (no history of chemotherapy or radiotherapy)\n* Patients should not be considered candidates for high dose therapy/autologous stem cell transplantation due to coexistent medical conditions, advanced age, poor performance status, refusal of high dose chemotherapy, or other reasons as judged by the patient and/or physician.\n* Expected survival of at least 3 months\n* Patients aged between 20 and 79 years (at the time of provisional registration)\n* Performance status (P.S.) grade 0-2. P.S. 3 possible only for osteolytic lesions\n* Patients with adequately maintained organ function (e.g., bone marrow, heart, lungs, liver, kidneys,)\n* Patients from whom written consent to participate in this study has been obtained.\n\nExclusion Criteria:\n\nPatients are excluded from participating in the study if 1 or more of the following criteria are met:\n\n* Patients with apparent infections (including viral infections)\n* Patients with serious complications (hepatic failure, renal failure, or diabetes with insulin administration)\n* Patients with complications or a medical history of serious cardiac disease (e.g., myocardial infarction, ischemic heart disease) within 2 years before preliminary registration. Patients with arrhythmia requiring treatment.\n* Patients with serious gastrointestinal symptoms (profound or serious nausea / vomiting or diarrhea, etc.)\n* Patients who were hepatitis B virus antigen (HBsAG)-positive, hepatitis C virus (HCV) antibody-positive or human immunodeficiency virus (HIV) antibody-positive\n* Patients with a serious bleeding tendency \\[e.g., Disseminated intravascular coagulation (DIC)\\]\n* Patients with interstitial pneumonia, pulmonary fibrosis or pulmonary emphysema requiring treatment, or such diseases in the past\n* Patients with apparent amyloidosis as a complication\n* Patients with clinical symptoms of invasion or suspected invasion of the central nervous system.\n* Patients with active multiple cancers\n* Patients who have or previously had autoimmune hemolytic anemia.\n* Patients administered this investigational drug in the past\n* Patients who received hematopoietic stem cell transplantation in the past.\n* Patients who received cytokines such as granulocyte colony stimulating factor (G-CSF) or erythropoietin or a blood transfusion within 1 week before the screening examination prior to preliminary registration for this study\n* Patients who were administered an investigational drug during a clinical study or an unapproved drug within 3 months prior to preliminary registration in this study\n* Patients with prior allergies to medications similar to the investigational drug (e.g., alkylating agents, or purine nucleotide analogs), mannitol or prednisolone\n* Patients with drug addiction, narcotic addiction or alcoholism.\n* Patients who were pregnant, breastfeeding women or who had a possibility to be pregnant\n* Patients who do not agree to contraception during the following periods. For males, during or for 6 months after completion of administration of the investigational drug. For females, during or for 3 months after completion of administration of the investigational drug\n* Patients whom the investigator or the sub-investigators considered to be inappropriate for the study",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "20 Years",
+      "maximumAge": "79 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Shinsuke Iida, MD, Ph D",
+          "affiliation": "Nagoya City University Graduate School of Medical Sciences",
+          "role": "STUDY_CHAIR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Research site",
+          "city": "Nagoya",
+          "state": "Aichi-ken",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.18147,
+            "lon": 136.90641
+          }
+        },
+        {
+          "facility": "Research site",
+          "city": "Fukuoka",
+          "state": "Fukuoka",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 33.6,
+            "lon": 130.41667
+          }
+        },
+        {
+          "facility": "Research site",
+          "city": "Isehara",
+          "state": "Kanagawa",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.39932,
+            "lon": 139.31019
+          }
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "SyB L-0501 + Prednisolone",
+          "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "SyB L-0501 + Prednisolone",
+          "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "5"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Year",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "69.0",
+                      "spread": "2.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Customized",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "20-29 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "30-39 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "40-49 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "50-59 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "60-69 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "70-84 years",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Condition with symptoms of Multiple Myeloma",
+          "description": "Condition with symptoms of Multiple Myeloma (Development of hyperviscosity syndrome, amyloidosis, Bacterial infection twice or more in a year)",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Previous treatment of multiple myeloma",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reason for not eligible for hematopoietic stem cell transplantation",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Age 66 years or older",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Presence of cardiopulmonary dysfunction",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Renal dysfunction",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Other",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Performance status (P.S.)",
+          "description": "0: Asymptomatic 1: Symptomatic but completely ambulatory 2: Symptomatic, \\<50% in bed during the day 3: Symptomatic, \\>50% in bed, but not bedbound",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "0",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clinical stage [International staging system (ISS) category]",
+          "description": "Stage I: Serum β2-microglobulin (β2M) \\< 3.5 mg/L and serum albumin ≥ 3.5 g/dL)\n\nStage II: Serum β2M ≥3.5 - \\< 5.5 mg/L; or serum β2M \\< 3.5 mg/L and serum albumin \\< 3.5 g/dL)\n\nStage III: (Serum β2M ≥ 5.5 mg/L)",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Stage I",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage II",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stage III",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Previous history of multiple myeloma",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Associated symptom of the primary disease",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complications of multiple myeloma",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "No",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Yes",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Serum β2M in clinical stage",
+          "paramType": "MEDIAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "mg/L",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5.00",
+                      "spread": "1.48"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Height",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "cm",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "151.40",
+                      "spread": "8.53"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Weight",
+          "paramType": "MEDIAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "kg",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "52.40",
+                      "spread": "10.41"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Body surface area",
+          "paramType": "MEDIAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "m2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1.470",
+                      "spread": "0.185"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Complete Response (CR) Rate [Based on the Modified Southwest Oncology Group (SWOG) Criteria]",
+          "description": "The proportion of subjects evaluated as CR was calculated.\n\nCR (modified SWOG) requires all of the followings:\n\n1. Decline in serum myeloma protein by ≥75% to ≤25 g/L\n2. Reduction in 24 h urinary protein by ≥90% to ≤200 mg/24 h\n3. No increase in skeletal destruction\n4. Serum calcium within normal range\n5. No blood transfusion required in the previous 3 months",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40.0",
+                      "lowerLimit": "5.3",
+                      "upperLimit": "85.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "CR Rate [Based on the International Myeloma Working Group (IMWG) Criteria]",
+          "description": "The proportion of subjects evaluated as CR \\[strict CR (sCR) + CR\\] was calculated.\n\nsCR (IMWG): CR as defined below plus Normal FLC ratio and absence of clonal cells in bone marrow by immunohistochemistry or immunofluorescence\n\nCR (IMWG): Negative immunofixation on the serum and urine and disappearance of any soft tissue plasmacytomas and \\<5% plasma cells in bone marrow",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "lowerLimit": "0.0",
+                      "upperLimit": "52.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Response Rate (Based on the IMWG Criteria)",
+          "description": "The proportion of subjects evaluated as response \\[sCR + CR + very good partial response (VGPR) + Partial Response (PR)\\] was calculated.\n\nVGPR (IMWG): Serum and urine M-protein detectable by immunofixation but not on electrophoresis or 90% or greater reduction in serum M-protein plus urine M-protein level \\<100mg per 24 h\n\nPR (IMWG): ≥50% reduction of serum M-protein and reduction in 24 h urinary M-protein by ≥90% or to \\<200mg per 24 h",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "60.0",
+                      "lowerLimit": "14.7",
+                      "upperLimit": "94.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "CR Rate Based on the (Bladé) Criteria",
+          "description": "The proportion of subjects evaluated as CR was calculated.\n\nCR (Bladé) requires all of the followings:\n\n1. Absence of the original monoclonal paraprotein in serum and urine by immunofixation, maintained for a minimum of 6 weeks. The presence of oligoclonal bands consistent with oligoclonal immune reconstitution does not exclude CR.\n2. \\<5% plasma cells in a bone marrow aspirate and also on trephine bone biopsy, if biopsy is performed. If absence of monoclonal protein is sustained for 6 weeks it is not necessary to repeat the bone marrow, except in patients with non-secretory myeloma where the marrow examination must be repeated after an interval of at least 6 weeks to confirm CR.\n3. No increase in size or number of lytic bone lesions (development of a compression fracture does not exclude response)\n4. Disappearance of soft tissue plasmacytomas",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.0",
+                      "lowerLimit": "0.0",
+                      "upperLimit": "52.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Response Rate (Based on the Bladé Criteria)",
+          "description": "The proportion of subjects evaluated as response (CR + PR) was calculated.\n\nPR (Bladé) requires 1. or all of the others:\n\n1. Some, but not all, of the criteria for CR are fulfilled\n2. ≥50% reduction in the level of the serum monoclonal paraprotein, maintained for a minimum of 6 weeks.\n3. Reduction in 24 h urinary light chain excretion either by ≥90% or to \\<200 mg, maintained for a minimum of 6 weeks.\n4. For patients with non-secretory myeloma only, ≥50% reduction in plasma cells in a bone marrow aspirate and on trephine biopsy, if biopsy is performed, maintained for a minimum of 6 weeks.\n5. ≥50% reduction in the size of soft tissue plasmacytomas (by radiography or clinical examination).\n6. No increase in size or number of lytic bone lesions (development of a compression fracture does not exclude response).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "60.0",
+                      "lowerLimit": "14.7",
+                      "upperLimit": "94.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Response Rate (Based on the Modified SWOG Criteria)",
+          "description": "The proportion of subjects evaluated as response (CR + PR) was calculated.\n\nPR (SWOG) requires the followings:\n\n1. Decline in myeloma protein of ≥25%-\\<74% in serum myeloma protein\n2. Reduction in 24h urinary myeloma protein of ≥25%-\\<89%\n3. No increase in skeletal destruction\n4. Serum calcium within normal range",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of participants",
+          "timeFrame": "Up to 36 weeks",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "60.0",
+                      "lowerLimit": "14.7",
+                      "upperLimit": "94.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Progression-Free Survival (PFS)",
+          "description": "PFS is the period from patient registration to either the date of recurrence, exacerbation, progression or death.\n\nRecurrence, exacerbation, progression were assessed from serum M-protein, urine M-protein, serum free light chain (FLC), the percentage of marrow plasma cells, disappearance of clonal plasma cells, plasma cell tumor in soft tissue, and bone lesion.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "205.0",
+                      "lowerLimit": "38",
+                      "upperLimit": "274"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Treatment Failure (TTF)",
+          "description": "TTF is the period from patient registration to either the date of recurrence, exacerbation, progression, death or discontinuation of treatment.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "205.0",
+                      "lowerLimit": "38",
+                      "upperLimit": "274"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Duration of Response (DOR)",
+          "description": "DOR is the period from the date of achieving CR or PR to either the date of recurrence, exacerbation, progression or death.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "162.0",
+                      "lowerLimit": "99",
+                      "upperLimit": "252"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Survival (OS)",
+          "description": "OS is the period from the date of patient registration to the date of death.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "205.0",
+                      "lowerLimit": "38",
+                      "upperLimit": "330"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Subjects With Adverse Event, Related Adverse Event, Serious Adverse Event, and Related Serious Adverse Event",
+          "description": "Adverse events were evaluated using Common Terminology Criteria for Adverse Events (CTCAE) v4.02, Japan Clinical Oncology Group/Japan Society of Clinical Oncology (JCOG/JSCO) version, and were encoded using Medical Dictionary for Regulatory Activities (MedDRA).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Subjects with adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Subjects with related adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Subjects with serious adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Subjects with related serious adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Adverse Events, Related Adverse Events, Serious Adverse Events, and Related Serious Adverse Events",
+          "description": "Adverse events were evaluated using Common Terminology Criteria for Adverse Events (CTCAE) v4.02, Japan Clinical Oncology Group/Japan Society of Clinical Oncology (JCOG/JSCO) version, and were encoded using Medical Dictionary for Regulatory Activities (MedDRA).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Events",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Adverse events",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "166"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Related adverse events",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "155"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Serious adverse events",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Related serious adverse events",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Subjects With Abnormality (Grade ≥3) in Laboratory Test Values",
+          "description": "Abnormalities in laboratory test values in overall study period were analyzed. Severity of abnormalities were evaluated using CTCAE.\n\ngrade 1 : mild\n\ngrade 2 : moderate\n\ngrade 3 : severe or medically significant but not immediately life-threatening\n\ngrade 4 : life threatening or disabling\n\ngrade 5 : death related to AE",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Subjects with Grade 3 abnormality",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Subjects with Grade 4 abnormality",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Subjects with Grade 5 abnormality",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Abnormalities (Grade ≥3) in Laboratory Test Values",
+          "description": "Abnormalities in laboratory test values in overall study period were analyzed. Severity of abnormalities were evaluated using CTCAE.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Events",
+          "timeFrame": "Up to 2 years",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Grade 3 abnormalities",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "33"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Grade 4 abnormalities",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "39"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Grade 5 abnormalities",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Pharmacokinetic Parameters (Cmax)",
+          "description": "Plasma pharmacokinetics (Cmax) of unchanged bendamustine",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "ng/mL",
+          "timeFrame": "On Day 1 only",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8795.769",
+                      "spread": "3907.460"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Pharmacokinetic Parameters (Tmax)",
+          "description": "Plasma pharmacokinetics (tmax) of unchanged bendamustine",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "h",
+          "timeFrame": "On Day 1 only",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.00",
+                      "spread": "0.00"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Pharmacokinetic Parameters (AUC)",
+          "description": "Plasma pharmacokinetics (AUC) of unchanged bendamustine",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "ng・h/mL",
+          "timeFrame": "On Day 1 only",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12315.992",
+                      "spread": "7900.579"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Pharmacokinetic Parameters (t1/2)",
+          "description": "Plasma pharmacokinetics (t1/2) of unchanged bendamustine",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "h",
+          "timeFrame": "On Day 1 only",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "SyB L-0501 + Prednisolone",
+              "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.44",
+                      "spread": "0.152"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "timeFrame": "Up to 2 years",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "SyB L-0501 + Prednisolone",
+          "description": "SyB L-0501 (150 mg/m2/day) will be administered by intravenous drip infusion for 60 min for 2 consecutive days and the course will be observed for the next 26 days. This is taken as one cycle and administration is repeated for 2-9 cycles (when a plateau is not reached after nine cycles, administration of up to an additional three cycles for a maximum of 12 cycles is possible. Prednisolone (60 mg/m2/day) will be administered orally for 4 consecutive days and the course will be observed for the next 24 days.",
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 5,
+          "otherNumAffected": 5,
+          "otherNumAtRisk": 5
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Septic shock",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia bacterial",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Acute respiratory distress syndrome",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Febrile neutropenia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Abdominal distension",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Proctalgia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Stomatitis",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Malaise",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Oedema",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Oedema peripheral",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Hepatic function abnormal",
+          "organSystem": "Hepatobiliary disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Pharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Excoriation",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Aspartate aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood albumin decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood creatinine increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood lactate dehydrogenase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood potassium increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood sodium decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood urea increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood uric acid decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood uric acid increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "C-reactive protein increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "CD4 lymphocytes decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Gamma-glutamyltransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Haemoglobin decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Lymphocyte count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Neutrophil count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Neutrophil count increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Platelet count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Protein total decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Weight increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "White blood cell count decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "White blood cell count increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Blood alkaline phosphatase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Diabetes mellitus",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Hypokalaemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Tumour lysis syndrome",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Decreased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Rhinorrhoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Dry skin",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Erythema",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Rash",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Scab",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Toxic skin eruption",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        },
+        {
+          "term": "Circulatory collapse",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA (14.1)",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 5
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Toshihiko Nagase",
+        "organization": "Symbio Pharmaceuticals",
+        "email": "tnagase.331@symbiopharma.com",
+        "phone": "81-3-5472-1127"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009101",
+          "term": "Multiple Myeloma"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D054219",
+          "term": "Neoplasms, Plasma Cell"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D010265",
+          "term": "Paraproteinemias"
+        },
+        {
+          "id": "D001796",
+          "term": "Blood Protein Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D008232",
+          "term": "Lymphoproliferative Disorders"
+        },
+        {
+          "id": "D007160",
+          "term": "Immunoproliferative Disorders"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011239",
+          "term": "Prednisolone"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D011246",
+          "term": "Pregnadienetriols"
+        },
+        {
+          "id": "D011245",
+          "term": "Pregnadienes"
+        },
+        {
+          "id": "D011278",
+          "term": "Pregnanes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

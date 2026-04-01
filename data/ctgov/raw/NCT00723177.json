@@ -1,0 +1,866 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00723177",
+      "orgStudyIdInfo": {
+        "id": "#5725"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "P50DA009236",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/P50DA009236"
+        }
+      ],
+      "organization": {
+        "fullName": "New York State Psychiatric Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Phase IIa Study of AV411, a Glial Activation Inhibitor, for Opioid Withdrawal",
+      "officialTitle": "The Safety, Tolerability and Preliminary Efficacy of AV411, a Glial Activation Inhibitor, in Heroin Abusers Under Conditions of Morphine Maintenance and Withdrawal",
+      "acronym": "AV411"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2016-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2008-10"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2012-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-07-24",
+      "studyFirstSubmitQcDate": "2008-07-24",
+      "studyFirstPostDateStruct": {
+        "date": "2008-07-28",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-03-23",
+      "resultsFirstSubmitQcDate": "2016-10-11",
+      "resultsFirstPostDateStruct": {
+        "date": "2016-12-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-10-11",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-12-05",
+        "type": "ESTIMATED"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "New York State Psychiatric Institute",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "National Institute on Drug Abuse (NIDA)",
+          "class": "NIH"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Repeated use and/or abuse of opioid medications is generally associated with a characteristic withdrawal syndrome that develops after cessation of drug administration. The present study is designed to evaluate the effectiveness of AV411 to alter opioid-induced withdrawal symptoms.",
+      "detailedDescription": "Opioid-induced cytokine release and glial activation has been proposed to directly contribute to the affective and physiological aspects of withdrawal. Furthermore, cytokine release following opioid administration has been hypothesized to be a limiting factor in both the duration and magnitude of opioid-induced analgesia. The two primary goals of our study are to assess AV411's ability to 1) reduce the opioid-withdrawal syndrome and 2) increase and prolong the analgesic effects of the mu-opioid agonist, oxycodone. To explore whether AV411 decreases opioid-induced glial cell activation, some participants assigned to the placebo and high dose AV411 groups (n = 6 for each dose condition) will be studied twice with \\[11C\\]PK11195, a positron emission tomography (PET) radiotracer used to measure the peripheral benzodiazepine receptor (PBR) in the human brain. The PBR is a receptor located on the mitochondria of the microglia and can be used to examine microglial activation in various brain regions."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Opioid-Related Disorders"
+      ],
+      "keywords": [
+        "opioid withdrawal, analgesia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "This group will receive placebo drug",
+          "interventionNames": [
+            "Drug: Placebo (PCB)"
+          ]
+        },
+        {
+          "label": "Low-dose AV411",
+          "type": "EXPERIMENTAL",
+          "description": "This group will receive a low dose of AV411",
+          "interventionNames": [
+            "Drug: AV411"
+          ]
+        },
+        {
+          "label": "High-dose AV411",
+          "type": "EXPERIMENTAL",
+          "description": "This group will receive a high dose of AV411",
+          "interventionNames": [
+            "Drug: AV411"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AV411",
+          "description": "Low (20 mg), and high dose (40 mg) of AV411 will be administered orally twice a day (BID) for two consecutive weeks",
+          "armGroupLabels": [
+            "High-dose AV411",
+            "Low-dose AV411"
+          ],
+          "otherNames": [
+            "ibudilast"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo (PCB)",
+          "description": "Placebo drug will be administered orally twice a day (BID) for two consecutive weeks",
+          "armGroupLabels": [
+            "Placebo"
+          ],
+          "otherNames": [
+            "PCB or 0 mg"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Subjective Opioid Withdrawal Scale Score (SOWS)",
+          "description": "Measures severity of opioid withdrawal in opioid dependent populations (0-64). Larger values indicate more severe withdrawal.",
+          "timeFrame": "Measured at the end of each two-week maintenance period (i.e., Placebo, Low AV411, High AV411)."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The Effects of AV411 on the Analgesic Effects of Oxycodone.",
+          "description": "The McGill Pain Questionnaire (Melzack, 1987) was used to assess pain experience immediately following the immersion of the hand in 4 degree Celsius water. Scores were added across all 15 items to generate a sum score, which ranged between 15 and 60. Larger scores indicate greater pain levels.",
+          "timeFrame": "Measured at the end of each AV411 of the three two-week maintenance periods"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults between the ages of 21 and 45\n* Current dependence on heroin according to (Diagnostic and Statistical Manual) DSM-IV criteria\n* Non-treatment seeking\n\nExclusion Criteria:\n\n* Female participants who are currently pregnant or breastfeeding. Lack of effective birth control 10 days before Study Day 1 (15 days prior to the first PET scan)\n* Self-reported use of methadone, buprenorphine, or levo-alpha-acetylmethadol (LAAM) in the past 14 days\n* Participants who have a positive history of neurological illness (including epilepsy) or those who have received anti-convulsant therapy during the past 5 years\n* Liver disease requiring medication or medical treatment, and/or aspartate or alanine aminotransferase levels greater than 3 times the upper limit of normal\n* Gastrointestinal or renal disease that would significantly impair absorption, metabolism or excretion of study drug, or require medication or medical treatment\n* Neurological or psychiatric disorders including psychosis, bipolar disorder, organic brain disease, any seizure history or other disorders that require treatment or that could make study compliance difficult\n* Positive tuberculosis (PPD) TB skin test along with a clinical history and chest X-ray indicative of active tuberculosis. (Individuals who have a positive PPD test and have a negative chest X-ray, are not symptomatic for tuberculosis, and do not require anti-tuberculosis therapy will be eligible to participate. Participants will be asked if they ever tested positive for tuberculosis. If so, they will not be given a PPD and a chest X-ray and clinical history will be used for evaluation purposes).\n* Presence or positive history of severe medical illness or any cardiovascular disease or heart abnormality, such as low hemoglobin (Hb \\< 13 g/dL in males, Hb \\< 11 g/dL in females), or BP \\> 150/90.\n* Requirement for any of the following medications (current or within the past 4 weeks): psychotropics (including sedative/hypnotics, antidepressants, neuroleptics), anticonvulsants, antihypertensives, antiarrhythmics, or antiretroviral medications,. Participants on any current psychoactive prescription medications will be excluded.\n* Current dependence (by DSM-IV criteria) on methadone, LAAM, or buprenorphine\n* Participants for whom detoxification is not \"clinically recommended\" such as those with a significant history of overdose following detoxification\n* Participation in an investigational drug study within the past 3 months\n* Hypersensitivity to any of the medications used in this study\n* Participants who are positive for HIV or chronic active hepatitis\n* Metal implants or paramagnetic objects contained within the body which may interfere with the MRI scan, as determined in consultation with a neuroradiologist and according to the guidelines set forth in the following reference book commonly used by neuroradiologists: \"Guide to MR procedures and metallic objects\" Shellock Frank G., Lippincott Williams \\& Wilkins Healthcare, Philadelphia, 2001.\n* Lifetime exposure to radiation in the workplace, or participation in nuclear medicine procedures, including research protocols, in the past year\n* Positive Allen Test indicating lack of collateral blood flow to hand\n* History of Reynaud's syndrome",
+      "healthyVolunteers": true,
+      "sex": "ALL",
+      "minimumAge": "21 Years",
+      "maximumAge": "45 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Sandra D Comer, PhD",
+          "affiliation": "New York State Psychiatric Institute and Columbia University",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "New York State Psychiatric Institute/Columbia University",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10032",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "25975386",
+          "type": "RESULT",
+          "citation": "Cooper ZD, Johnson KW, Pavlicova M, Glass A, Vosburg SK, Sullivan MA, Manubay JM, Martinez DM, Jones JD, Saccone PA, Comer SD. The effects of ibudilast, a glial activation inhibitor, on opioid withdrawal symptoms in opioid-dependent volunteers. Addict Biol. 2016 Jul;21(4):895-903. doi: 10.1111/adb.12261. Epub 2015 May 14."
+        },
+        {
+          "pmid": "25175864",
+          "type": "DERIVED",
+          "citation": "Jacobsen JH, Watkins LR, Hutchinson MR. Discovery of a novel site of opioid action at the innate immune pattern-recognition receptor TLR4 and its role in addiction. Int Rev Neurobiol. 2014;118:129-63. doi: 10.1016/B978-0-12-801284-0.00006-3."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Data have been published in a peer-reviewed journal."
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Placebo",
+          "description": "This group received placebo AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally twice a day for two consecutive weeks"
+        },
+        {
+          "id": "FG001",
+          "title": "Low-dose AV411",
+          "description": "This group will receive a low dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally twice a day for two consecutive weeks"
+        },
+        {
+          "id": "FG002",
+          "title": "High-dose AV411",
+          "description": "This group will receive a high dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally twice a day for two consecutive weeks"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "14"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "10"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG002",
+                  "numSubjects": "5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Placebo",
+          "description": "This group will receive placebo AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+        },
+        {
+          "id": "BG001",
+          "title": "Low-dose AV411",
+          "description": "This group will receive a low dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+        },
+        {
+          "id": "BG002",
+          "title": "High-dose AV411",
+          "description": "This group will receive a high dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+        },
+        {
+          "id": "BG003",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "15"
+            },
+            {
+              "groupId": "BG001",
+              "value": "14"
+            },
+            {
+              "groupId": "BG002",
+              "value": "15"
+            },
+            {
+              "groupId": "BG003",
+              "value": "44"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "44"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Year",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "39",
+                      "spread": "4.5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "38",
+                      "spread": "5.3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "38",
+                      "spread": "4.3"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "38",
+                      "spread": "4.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "4"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": "United States",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "14"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG003",
+                      "value": "44"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Subjective Opioid Withdrawal Scale Score (SOWS)",
+          "description": "Measures severity of opioid withdrawal in opioid dependent populations (0-64). Larger values indicate more severe withdrawal.",
+          "populationDescription": "Only 30 of the total number of 44 enrolled completed the study .",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Measured at the end of each two-week maintenance period (i.e., Placebo, Low AV411, High AV411).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "This group will receive placebo AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            },
+            {
+              "id": "OG001",
+              "title": "Low-dose AV411",
+              "description": "This group will receive a low dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            },
+            {
+              "id": "OG002",
+              "title": "High-dose AV411",
+              "description": "This group will receive a high dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "10"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "10"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16",
+                      "spread": "4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4",
+                      "spread": "2"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "24",
+                      "spread": "10"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "The Effects of AV411 on the Analgesic Effects of Oxycodone.",
+          "description": "The McGill Pain Questionnaire (Melzack, 1987) was used to assess pain experience immediately following the immersion of the hand in 4 degree Celsius water. Scores were added across all 15 items to generate a sum score, which ranged between 15 and 60. Larger scores indicate greater pain levels.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "units on a scale",
+          "timeFrame": "Measured at the end of each AV411 of the three two-week maintenance periods",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo",
+              "description": "This group will receive placebo AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            },
+            {
+              "id": "OG001",
+              "title": "Low-dose AV411",
+              "description": "This group will receive a low dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            },
+            {
+              "id": "OG002",
+              "title": "High-dose AV411",
+              "description": "This group will receive a high dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "10"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "10"
+                },
+                {
+                  "groupId": "OG002",
+                  "value": "10"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40",
+                      "spread": "5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "42",
+                      "spread": "7"
+                    },
+                    {
+                      "groupId": "OG002",
+                      "value": "38",
+                      "spread": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "We assessed for adverse events daily throughout the study and at 1 and 3 month follow-up time points. If a serious adverse events was experienced, it would have been reported to the appropriate oversight authorities within 24-48 hours.",
+      "description": "An adverse event (AE) is any symptom, sign, illness or experience that develops or worsens in severity during the course of the study. A serious adverse event is any AE that is: Fatal, Life-threatening, Requires or prolongs inpatient stay, Results in persistent or significant disability or incapacity.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Placebo",
+          "description": "This group will receive placebo AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 15,
+          "otherNumAffected": 5,
+          "otherNumAtRisk": 15
+        },
+        {
+          "id": "EG001",
+          "title": "Low-dose AV411",
+          "description": "This group will receive a low dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 14,
+          "otherNumAffected": 2,
+          "otherNumAtRisk": 14
+        },
+        {
+          "id": "EG002",
+          "title": "High-dose AV411",
+          "description": "This group will receive a high dose of AV411\n\nAV411: Placebo, low, and high dose of AV411 will be administered orally BID for two consecutive weeks",
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 15,
+          "otherNumAffected": 5,
+          "otherNumAtRisk": 15
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "GI upset and Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 15
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 2,
+              "numAtRisk": 14
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 15
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Social circumstances",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 15
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 14
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 5,
+              "numAffected": 3,
+              "numAtRisk": 15
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Sandra Comer PhD",
+        "organization": "NYSPI/Columbia University",
+        "email": "SDC10@columbia.edu",
+        "phone": "646 774-6146"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009293",
+          "term": "Opioid-Related Disorders"
+        },
+        {
+          "id": "D000377",
+          "term": "Agnosia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000079524",
+          "term": "Narcotic-Related Disorders"
+        },
+        {
+          "id": "D019966",
+          "term": "Substance-Related Disorders"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D010468",
+          "term": "Perceptual Disorders"
+        },
+        {
+          "id": "D019954",
+          "term": "Neurobehavioral Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C038366",
+          "term": "ibudilast"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

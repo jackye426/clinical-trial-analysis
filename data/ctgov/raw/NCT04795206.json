@@ -1,0 +1,239 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04795206",
+      "orgStudyIdInfo": {
+        "id": "US-CHM-11761"
+      },
+      "organization": {
+        "fullName": "Biogen",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Natural Disease Progression in Participants With Choroideremia",
+      "officialTitle": "A Retrospective Cohort Analysis of the Natural Disease Progression of Patients With Choroideremia in Real-World Clinical Practice"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-09",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2020-08-26",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2021-05-07",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2021-08-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-03-09",
+      "studyFirstSubmitQcDate": "2021-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-09-07",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-09-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Biogen",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of this study is to quantify disease progression measured by best corrected visual acuity (BCVA) in the real-world setting among Choroideremia (CHM) participants. The secondary objectives are to describe demographic and baseline clinical characteristics among CHM participants and to match CHM participants in the Intelligent Research in Sight (IRIS®) Registry to Biogen's investigator sponsored trial (IST) study population using propensity score matching.",
+      "detailedDescription": "This study is a retrospective cohort study of CHM eyes and participants which will include all eligible participants and eyes with the first documented diagnosis of CHM from July 1st, 2013 to December 31st, 2019 that meet the study criteria. This study will be conducted using data from American Academy of Ophthalmology's (AAO) IRIS® Registry which captures CHM participant's demographics, clinical characteristics and clinical outcomes from 2013."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Choroideremia"
+      ],
+      "keywords": [
+        "X-linked inherited retinal disorder",
+        "Rare disease",
+        "Bilateral disease"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 1178,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Cohort 1: Main Cohort",
+          "description": "All eligible participants with CHM in IRIS Registry will be included.",
+          "interventionNames": [
+            "Other: No Intervention"
+          ]
+        },
+        {
+          "label": "Cohort 2: Trial-Matched Cohort",
+          "description": "Only male participants with CHM from Cohort 1 to match Biogen's IST study population using propensity score matching will be included.",
+          "interventionNames": [
+            "Other: No Intervention"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "No Intervention",
+          "description": "Administered as specified in the treatment arm.",
+          "armGroupLabels": [
+            "Cohort 1: Main Cohort",
+            "Cohort 2: Trial-Matched Cohort"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage of Participants with Progression of Best Corrected Visual Acuity (BCVA) in Relation to Age",
+          "timeFrame": "Up to 6 years"
+        },
+        {
+          "measure": "Percentage of Participants with Progression of BCVA Over Time After the Baseline BCVA",
+          "timeFrame": "Up to 6 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Percentage of Participants with Demographics Described at Baseline",
+          "description": "The demographics will include age, sex, race, geographic region and treating provider specialty.",
+          "timeFrame": "Up to 6 years"
+        },
+        {
+          "measure": "Matching Participants with CHM in the IRIS® Registry to Biogen's IST Study Population Using Propensity Score (PS) Matching",
+          "description": "A propensity score matching approach will be performed to select eligible male CHM participants from IRIS Registry to match Biogen's IST study population. With the approach, the probability of participating in the IST study given the observed baseline participant characteristics will be estimated for each participant. Propensity score will be estimated using logistic regression and pre-specified baseline covariates including participants demographics and clinical characteristics. The propensity match will be considered adequate if all the variables between the PS-matched CHM cohort and IST study cohort have an absolute value of the standardized mean difference (SMD) in PS-score that is less than 0.1.",
+          "timeFrame": "Up to 6 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\nCohort 1: All CHM Participants\n\n* Participants with a documented diagnosis of CHM identified by the presence of International Classification of Diseases (ICD)-9/10 or SNOMED coding:\n\n  1. ICD-9: 363.55\n  2. ICD-10: H31.2\n  3. SNOMED-CT: 75241009\n\nCohort 2: Trial-Matched CHM Participants\n\n* Male participants with a documented diagnosis of CHM identified by the presence of ICD-9/10 or SNOMED coding:\n\n  1. ICD-9: 363.55\n  2. ICD-10: H31.21\n  3. SNOMED-CT: 75241009\n\nKey Exclusion Criteria:\n\n* N/A\n\nNOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "10 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Main cohort will include all eligible CHM participants in IRIS registry. Trial-matched cohort will include only male CHM participants from Cohort 1 to match Biogen's IST study population using propensity score matching.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Medical Director",
+          "affiliation": "Biogen",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Research Site",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94107",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "In accordance with Biogen's Clinical Trial Transparency and Data Sharing Policy on http://clinicalresearch.biogen.com/",
+      "url": "https://vivli.org/"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015794",
+          "term": "Choroideremia"
+        },
+        {
+          "id": "D035583",
+          "term": "Rare Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D015785",
+          "term": "Eye Diseases, Hereditary"
+        },
+        {
+          "id": "D005128",
+          "term": "Eye Diseases"
+        },
+        {
+          "id": "D015862",
+          "term": "Choroid Diseases"
+        },
+        {
+          "id": "D014603",
+          "term": "Uveal Diseases"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D040181",
+          "term": "Genetic Diseases, X-Linked"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

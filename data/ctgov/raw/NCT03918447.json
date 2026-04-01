@@ -1,0 +1,4445 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03918447",
+      "orgStudyIdInfo": {
+        "id": "402-C-1808"
+      },
+      "organization": {
+        "fullName": "Biogen",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Trial of Bardoxolone Methyl in Patients With ADPKD - FALCON",
+      "officialTitle": "A Phase 3 Trial of the Efficacy and Safety of Bardoxolone Methyl in Patients With Autosomal Dominant Polycystic Kidney Disease",
+      "acronym": "FALCON"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-05",
+      "overallStatus": "TERMINATED",
+      "whyStopped": "Discontinuation of all bardoxolone chronic kidney disease programs",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2019-05-29",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-08-08",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-08-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-04-12",
+      "studyFirstSubmitQcDate": "2019-04-16",
+      "studyFirstPostDateStruct": {
+        "date": "2019-04-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-26",
+      "resultsFirstSubmitQcDate": "2024-06-10",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-06-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-05-22",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-06-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Biogen",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This international, multi-center, randomized, double-blind, placebo-controlled Phase 3 trial will study the safety, tolerability, and efficacy of bardoxolone methyl in qualified patients with ADPKD. Approximately 850 patients will be enrolled.",
+      "detailedDescription": "This international, multi-center, randomized, double-blind, placebo-controlled Phase 3 trial will study the safety, tolerability, and efficacy of bardoxolone methyl in qualified patients with ADPKD.\n\nPatients will be randomized 1:1 to either bardoxolone methyl or placebo. Patients receiving bardoxolone methyl will start with once-daily dosing at 5 mg and will dose-escalate to 10 mg at Week 2, to 20 mg at Week 4, and then to 30 mg at Week 6 (only if baseline ACR \\>300 mg/g) unless contraindicated clinically and approved by the medical monitor. Dose de-escalation is permitted during the study if indicated clinically, and subsequent dose re-escalation is also permitted to meet the dosing objective of the highest tolerated dose.\n\nAll patients in the study will follow the same visit and assessment schedule. Patients will continue to receive study drug or placebo through Week 100 and will not receive study drug or placebo during a 12-week off-treatment period between Weeks 100 and 112."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Autosomal Dominant Polycystic Kidney",
+        "ADPKD"
+      ],
+      "keywords": [
+        "Bardoxolone Methyl",
+        "RTA 402",
+        "Autosomal Dominant Polycystic Kidney Disease",
+        "ADPKD"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 667,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Maximum bardoxolone methyl dose of 20 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Patients randomized to receive bardoxolone methyl with a baseline ACR less than or equal to 300 mg/g will be titrated to a maximum dose of 20 mg. Patients will begin once-daily dosing with bardoxolone methyl capsules at 5 mg and will dose escalate to 10 mg at Week 2 and 20 mg at Week 4.\n\nPatients will continue to receive study drug through Week 100, and will not receive study drug during a 12-week off-treatment period between Weeks 100 and 112.",
+          "interventionNames": [
+            "Drug: Bardoxolone methyl oral capsule"
+          ]
+        },
+        {
+          "label": "Maximum bardoxolone methyl dose 30 mg",
+          "type": "EXPERIMENTAL",
+          "description": "Patients randomized to receive bardoxolone methyl with a baseline ACR greater than 300 mg/g will be titrated to a maximum dose of 30 mg. Patients will begin once-daily dosing with bardoxolone methyl capsules at 5 mg and will dose escalate to 10 mg at Week 2, 20 mg at Week 4 and 30 mg at Week 6.\n\nPatients will continue to receive study drug through Week 100, and will not receive study drug during a 12-week off-treatment period between Weeks 100 and 112.",
+          "interventionNames": [
+            "Drug: Bardoxolone methyl oral capsule"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Patients randomized to placebo will remain on placebo capsules throughout the study, undergoing sham titration.\n\nPatients will continue to receive placebo capsules through Week 100, and will not receive capsules during a 12-week off-treatment period between Weeks 100 and 112.",
+          "interventionNames": [
+            "Drug: Placebo oral capsule"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Bardoxolone methyl oral capsule",
+          "description": "Bardoxolone methyl capsules dose escalated from 5 mg to a maximum of 20 or 30 mg, depending on baseline proteinuria status.",
+          "armGroupLabels": [
+            "Maximum bardoxolone methyl dose 30 mg",
+            "Maximum bardoxolone methyl dose of 20 mg"
+          ],
+          "otherNames": [
+            "RTA 402"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo oral capsule",
+          "description": "Capsule containing an inert placebo",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Off-treatment Period: Change From Baseline in Estimated Glomerular Filtration Rate (eGFR) at Week 108",
+          "description": "Estimated Glomerular filtration rate (eGFR) is a measure of kidney function assessed through blood/serum. eGFR was measured in milliliters per minute per 1.73 meters square (mL/min/1.73 m\\^2). Higher eGFRs represent better/improved kidney function. Lower eGFRs represent poorer/decreased kidney function. Negative change from baseline in eGFR indicates worsened kidney function.",
+          "timeFrame": "Baseline, Week 108"
+        },
+        {
+          "measure": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Serious TEAEs",
+          "description": "AE:any untoward medical occurrence in a participant regardless of its causal relationship to study drug.AE can be any unfavorable \\& unintended sign,symptom/disease temporally associated with use of study drug,whether considered to be study-drug related/not.This includes clinically significant abnormal laboratory test result,any newly occurring events/previous conditions that have increased in severity/frequency since administration of study drug. SAE:any AE that at any dose results in death,life-threatening,requires hospitalization/prolongation of existing hospitalisation,substantial disruption of ability to conduct normal life functions,congenital anomaly or is an important medical event. AEs \\& SAEs that occurred during treatment and within 30 days after last dose were considered TE.",
+          "timeFrame": "From first dose of the study drug up to end of follow-up (up to Week 112)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Treatment Period: Change From Baseline in eGFR at Week 100",
+          "description": "eGFR is a measure of kidney function assessed through blood/serum. eGFR was measured in mL/min/1.73 m\\^2. Higher eGFRs represent better/improved kidney function. Lower eGFRs represent poorer/decreased kidney function. A negative change from baseline in eGFR indicates worsened kidney function.",
+          "timeFrame": "Baseline, Week 100"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male and female patients 12 ≤ age ≤ 70 upon study consent;\n* Diagnosis of ADPKD by modified Pei-Ravine criteria (for adults 18≤ age ≤70 years): 1) at least 3 cysts per kidney by sonography or at least 5 cysts by CT or MRI with family history of ADPKD or 2) at least 10 cysts per kidney by any radiologic method and exclusion of other cystic kidney diseases if without family history;\n* Screening eGFR (average of Screen A and Screen B eGFR values) ≥ 30 to≤ 90 mL/min/1.73 m2 (12 to 55 years) or ≥ 30 to ≤ 44 mL/min/1.73 m2 (56 to 70 years):\n\n  1\\) Patients with either screening eGFR ≥ 60 to ≤ 90 mL/min/1.73 m2 or age 56 to 70 years, must have evidence of ADPKD progression (i.e., eGFR decline of ≥ 2.0 mL/min/1.73 m2 per year, based on historical eGFR data and medical monitor discretion); 2)The two eGFR values collected at Screen A and Screen B visits used to determine eligibility must have a percent difference ≤ 25%;\n* Albumin to creatinine ratio (ACR) ≤ 2500 mg/g at Screen B visit;\n* Systolic blood pressure ≤ 140 mmHg and diastolic blood pressure ≤ 90 mmHg at Screen A or B visit after a period of rest.\n\nExclusion Criteria:\n\n* History of administration of polycystic kidney disease-modifying agents (somatostatin analogues) within 2 months prior to the Screen A visit;\n* B-type natriuretic peptide (BNP) level \\> 200 pg/mL at Screen A visit;\n* Uncontrolled diabetes (HbA1c \\> 11.0%) at Screen A visit;\n* Serum albumin \\< 3 g/dL at Screen A visit;\n* History of intracranial aneurysms;\n* Kidney or any other solid organ transplant recipient or a planned transplant during the study;\n* Acute dialysis or acute kidney injury within 12 weeks prior to Screen A visit or during Screening;\n* History of clinically significant left-sided heart disease and/or clinically significant cardiac disease;\n* Systolic BP \\< 90 mm Hg at Screen A visit after a period of rest;\n* BMI \\< 18.5 kg/m2 at the Screen A visit;\n* History of malignancy within 5 years prior to Screen A visit, with the exception of localized skin or cervical carcinomas;\n* Systemic immunosuppression for more than 2 weeks, cumulatively, within the 12 weeks prior to randomization or anticipated need for immunosuppression during the study;\n* Untreated or uncontrolled active bacterial, fungal, or viral infection;\n* Participation in other interventional clinical studies within 30 days prior to Day 1;\n* Unwilling to practice acceptable methods of birth control (both males who have partners of child-bearing potential and females of childbearing potential) during Screening, while taking study drug, and for at least 30 days after the last dose of study drug is ingested;\n* Women who are pregnant or breastfeeding;\n* Concomitant use of tolvaptan is excluded. Patients previously treated with tolvaptan must have discontinued drug for at least 2 months prior to Screen A visit",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "12 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "University of Alabama at Birmingham",
+          "city": "Birmingham",
+          "state": "Alabama",
+          "zip": "35294",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          }
+        },
+        {
+          "facility": "Nephrology Associates PC",
+          "city": "Homewood",
+          "state": "Alabama",
+          "zip": "35209",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.47177,
+            "lon": -86.80082
+          }
+        },
+        {
+          "facility": "Nephrology Consultants, LLC",
+          "city": "Huntsville",
+          "state": "Alabama",
+          "zip": "35805",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.7304,
+            "lon": -86.58594
+          }
+        },
+        {
+          "facility": "AKDHC",
+          "city": "Glendale",
+          "state": "Arizona",
+          "zip": "85306",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.53865,
+            "lon": -112.18599
+          }
+        },
+        {
+          "facility": "Aventiv Research, Inc",
+          "city": "Mesa",
+          "state": "Arizona",
+          "zip": "85210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.42227,
+            "lon": -111.82264
+          }
+        },
+        {
+          "facility": "University of Arizona",
+          "city": "Tucson",
+          "state": "Arizona",
+          "zip": "85719",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          }
+        },
+        {
+          "facility": "Rancho Research Institute",
+          "city": "Downey",
+          "state": "California",
+          "zip": "90242",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.94001,
+            "lon": -118.13257
+          }
+        },
+        {
+          "facility": "California Institute Renal Research",
+          "city": "La Mesa",
+          "state": "California",
+          "zip": "91942",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.76783,
+            "lon": -117.02308
+          }
+        },
+        {
+          "facility": "University of California, Los Angeles",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90025",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Keck USC/LAC",
+          "city": "Los Angeles",
+          "state": "California",
+          "zip": "90033",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          }
+        },
+        {
+          "facility": "Amicis Research Center",
+          "city": "Northridge",
+          "state": "California",
+          "zip": "91324",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.22834,
+            "lon": -118.53675
+          }
+        },
+        {
+          "facility": "Stanford University",
+          "city": "Palo Alto",
+          "state": "California",
+          "zip": "94304",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.44188,
+            "lon": -122.14302
+          }
+        },
+        {
+          "facility": "Apex Research of Riverside",
+          "city": "Riverside",
+          "state": "California",
+          "zip": "92505",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.95335,
+            "lon": -117.39616
+          }
+        },
+        {
+          "facility": "University of California San Francisco",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94143",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "Western Nephrology",
+          "city": "Arvada",
+          "state": "Colorado",
+          "zip": "80002",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.80276,
+            "lon": -105.08748
+          }
+        },
+        {
+          "facility": "University of Colorado Anschutz Medical Center",
+          "city": "Aurora",
+          "state": "Colorado",
+          "zip": "80045",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          }
+        },
+        {
+          "facility": "Kidney Associates of Colorado",
+          "city": "Denver",
+          "state": "Colorado",
+          "zip": "80210",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          }
+        },
+        {
+          "facility": "Denver Nephrologist, PC",
+          "city": "Denver",
+          "state": "Colorado",
+          "zip": "80230",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          }
+        },
+        {
+          "facility": "Western Nephrology and Mineral Bone Disease, PC",
+          "city": "Westminster",
+          "state": "Colorado",
+          "zip": "80031",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.83665,
+            "lon": -105.0372
+          }
+        },
+        {
+          "facility": "Yale University School of Medicine",
+          "city": "New Haven",
+          "state": "Connecticut",
+          "zip": "06520",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          }
+        },
+        {
+          "facility": "University of Miami",
+          "city": "Miami",
+          "state": "Florida",
+          "zip": "33136",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          }
+        },
+        {
+          "facility": "Pro-Care Research Center, Corp.",
+          "city": "Miami Gardens",
+          "state": "Florida",
+          "zip": "33014",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.94204,
+            "lon": -80.2456
+          }
+        },
+        {
+          "facility": "Discovery Medical Research Group",
+          "city": "Ocala",
+          "state": "Florida",
+          "zip": "34471",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.1872,
+            "lon": -82.14009
+          }
+        },
+        {
+          "facility": "Innovation Medical Research Center, Inc",
+          "city": "Palmetto Bay",
+          "state": "Florida",
+          "zip": "33157",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 25.62177,
+            "lon": -80.32477
+          }
+        },
+        {
+          "facility": "Volunteer Medical Research",
+          "city": "Port Charlotte",
+          "state": "Florida",
+          "zip": "33952",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.97617,
+            "lon": -82.09064
+          }
+        },
+        {
+          "facility": "University of South Florida",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33606",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "facility": "Florida Premier Research Institute, LLC",
+          "city": "Winter Park",
+          "state": "Florida",
+          "zip": "32789",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.6,
+            "lon": -81.33924
+          }
+        },
+        {
+          "facility": "Emory University",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "zip": "30322",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "Georgia Nephrology, LLC",
+          "city": "Lawrenceville",
+          "state": "Georgia",
+          "zip": "30046",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.95621,
+            "lon": -83.98796
+          }
+        },
+        {
+          "facility": "Boise Kidney & Hypertension, PLLC",
+          "city": "Caldwell",
+          "state": "Idaho",
+          "zip": "83605",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.66294,
+            "lon": -116.68736
+          }
+        },
+        {
+          "facility": "Boise Kidney & Hypertension, PLLC",
+          "city": "Meridian",
+          "state": "Idaho",
+          "zip": "83642",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.61211,
+            "lon": -116.39151
+          }
+        },
+        {
+          "facility": "Northwestern University",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60611",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "University of Chicago",
+          "city": "Chicago",
+          "state": "Illinois",
+          "zip": "60617",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          }
+        },
+        {
+          "facility": "Loyola University Chicago",
+          "city": "Maywood",
+          "state": "Illinois",
+          "zip": "60153",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.8792,
+            "lon": -87.84312
+          }
+        },
+        {
+          "facility": "University of Kansas Medical Center",
+          "city": "Kansas City",
+          "state": "Kansas",
+          "zip": "66224",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.11417,
+            "lon": -94.62746
+          }
+        },
+        {
+          "facility": "Cotton O'Neil Clinical Research Center",
+          "city": "Topeka",
+          "state": "Kansas",
+          "zip": "66606",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.04833,
+            "lon": -95.67804
+          }
+        },
+        {
+          "facility": "Ascension Via Christi Research",
+          "city": "Wichita",
+          "state": "Kansas",
+          "zip": "67214",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          }
+        },
+        {
+          "facility": "Kansas Nephrology Research Institute, LLC",
+          "city": "Wichita",
+          "state": "Kansas",
+          "zip": "67214",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          }
+        },
+        {
+          "facility": "Renal Associates of Baton Rouge",
+          "city": "Baton Rouge",
+          "state": "Louisiana",
+          "zip": "70808",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.44332,
+            "lon": -91.18747
+          }
+        },
+        {
+          "facility": "Northwest Louisiana Nephrology",
+          "city": "Shreveport",
+          "state": "Louisiana",
+          "zip": "71101",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.52515,
+            "lon": -93.75018
+          }
+        },
+        {
+          "facility": "University of Maryland School of Medicine",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21201",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "The Johns Hopkins University",
+          "city": "Baltimore",
+          "state": "Maryland",
+          "zip": "21287",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          }
+        },
+        {
+          "facility": "Tufts Medical Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Beth Israel Deaconess Medical Center",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "KidneyCare and Tranplant Services of New England",
+          "city": "Springfield",
+          "state": "Massachusetts",
+          "zip": "01104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.10148,
+            "lon": -72.58981
+          }
+        },
+        {
+          "facility": "Renal and Transplant Associates of New England, PC",
+          "city": "Springfield",
+          "state": "Massachusetts",
+          "zip": "01107",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.10148,
+            "lon": -72.58981
+          }
+        },
+        {
+          "facility": "Paragon Health PC d/b/a Nephrology Center PC",
+          "city": "Kalamazoo",
+          "state": "Michigan",
+          "zip": "49007",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.29171,
+            "lon": -85.58723
+          }
+        },
+        {
+          "facility": "Michigan Kidney Consultants",
+          "city": "Pontiac",
+          "state": "Michigan",
+          "zip": "48341",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.63892,
+            "lon": -83.29105
+          }
+        },
+        {
+          "facility": "Mayo Clinic",
+          "city": "Rochester",
+          "state": "Minnesota",
+          "zip": "55905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          }
+        },
+        {
+          "facility": "Clinical Research Consultants, LLC",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "zip": "64111",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "Washington University in St. Louis",
+          "city": "St Louis",
+          "state": "Missouri",
+          "zip": "63110",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          }
+        },
+        {
+          "facility": "KSOSN",
+          "city": "Las Vegas",
+          "state": "Nevada",
+          "zip": "89129",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          }
+        },
+        {
+          "facility": "Nephrology Associates, P.C.",
+          "city": "Flushing",
+          "state": "New York",
+          "zip": "11355",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.76538,
+            "lon": -73.81736
+          }
+        },
+        {
+          "facility": "Division of Kidney Diseases and Hypertension",
+          "city": "Great Neck",
+          "state": "New York",
+          "zip": "11021",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.80066,
+            "lon": -73.72846
+          }
+        },
+        {
+          "facility": "NYU Winthrop Hospital",
+          "city": "Mineola",
+          "state": "New York",
+          "zip": "11501",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.74927,
+            "lon": -73.64068
+          }
+        },
+        {
+          "facility": "Mountain Kidney & Hypertension Associates",
+          "city": "Asheville",
+          "state": "North Carolina",
+          "zip": "28801",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.60095,
+            "lon": -82.55402
+          }
+        },
+        {
+          "facility": "Metrolina Nephrology Associates",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "zip": "28204",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22709,
+            "lon": -80.84313
+          }
+        },
+        {
+          "facility": "North Carolina Nephrology, P.A. 2nd Floor",
+          "city": "Raleigh",
+          "state": "North Carolina",
+          "zip": "27609",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.7721,
+            "lon": -78.63861
+          }
+        },
+        {
+          "facility": "Brookview Hills Research Associates, LLC",
+          "city": "Winston-Salem",
+          "state": "North Carolina",
+          "zip": "27103",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          }
+        },
+        {
+          "facility": "Cincinnati VA Medical Center",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45220",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "University of Cincinnati College of Medicine",
+          "city": "Cincinnati",
+          "state": "Ohio",
+          "zip": "45267",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          }
+        },
+        {
+          "facility": "Cleveland Clinic",
+          "city": "Cleveland",
+          "state": "Ohio",
+          "zip": "44195",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          }
+        },
+        {
+          "facility": "Remington-Davis Clinical Research",
+          "city": "Columbus",
+          "state": "Ohio",
+          "zip": "43215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          }
+        },
+        {
+          "facility": "Northeast Clinical Research Center",
+          "city": "Bethlehem",
+          "state": "Pennsylvania",
+          "zip": "18017",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.62593,
+            "lon": -75.37046
+          }
+        },
+        {
+          "facility": "University of Pennsylvania",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19014",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Children's Hospital of Philadelphia",
+          "city": "Philadelphia",
+          "state": "Pennsylvania",
+          "zip": "19104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          }
+        },
+        {
+          "facility": "Columbia Nephrology Associates, PA",
+          "city": "Columbia",
+          "state": "South Carolina",
+          "zip": "29203",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.00071,
+            "lon": -81.03481
+          }
+        },
+        {
+          "facility": "Nephrology Associates, P.C.",
+          "city": "Nashville",
+          "state": "Tennessee",
+          "zip": "37205",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          }
+        },
+        {
+          "facility": "TTUHSC",
+          "city": "Amarillo",
+          "state": "Texas",
+          "zip": "79106",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.222,
+            "lon": -101.8313
+          }
+        },
+        {
+          "facility": "Arlington Nephrology, PA",
+          "city": "Arlington",
+          "state": "Texas",
+          "zip": "76015",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.73569,
+            "lon": -97.10807
+          }
+        },
+        {
+          "facility": "Research Management, Inc.",
+          "city": "Austin",
+          "state": "Texas",
+          "zip": "78751",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "Research Management, Inc.",
+          "city": "Austin",
+          "state": "Texas",
+          "zip": "78758",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "Liberty Research Center",
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75230",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "Renal Disease Research Institute",
+          "city": "Dallas",
+          "state": "Texas",
+          "zip": "75235",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "Davita Clinical Research",
+          "city": "El Paso",
+          "state": "Texas",
+          "zip": "79925",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 31.75872,
+            "lon": -106.48693
+          }
+        },
+        {
+          "facility": "DaVita Med Center",
+          "city": "Houston",
+          "state": "Texas",
+          "zip": "77004",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          }
+        },
+        {
+          "facility": "Clinical Advancement Center",
+          "city": "San Antonio",
+          "state": "Texas",
+          "zip": "78215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          }
+        },
+        {
+          "facility": "University of Vermont Medical Center",
+          "city": "Burlington",
+          "state": "Vermont",
+          "zip": "05401",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.47588,
+            "lon": -73.21207
+          }
+        },
+        {
+          "facility": "University of Virginia",
+          "city": "Charlottesville",
+          "state": "Virginia",
+          "zip": "22908",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.02931,
+            "lon": -78.47668
+          }
+        },
+        {
+          "facility": "Nephrology Associates of Northern Virginia, Inc.",
+          "city": "Fairfax",
+          "state": "Virginia",
+          "zip": "22033",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          }
+        },
+        {
+          "facility": "Swedish Medical Center",
+          "city": "Seattle",
+          "state": "Washington",
+          "zip": "98052",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          }
+        },
+        {
+          "facility": "Medical College of Wisconsin",
+          "city": "Milwaukee",
+          "state": "Wisconsin",
+          "zip": "53226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          }
+        },
+        {
+          "facility": "Milwaukee Nephrologists, SC",
+          "city": "Wauwatosa",
+          "state": "Wisconsin",
+          "zip": "53226",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.04946,
+            "lon": -88.00759
+          }
+        },
+        {
+          "facility": "Renal Research",
+          "city": "Gosford",
+          "state": "New South Wales",
+          "zip": "2250",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.4244,
+            "lon": 151.34399
+          }
+        },
+        {
+          "facility": "John Hunter Hospital",
+          "city": "New Lambton",
+          "state": "New South Wales",
+          "zip": "2305",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -32.92838,
+            "lon": 151.7085
+          }
+        },
+        {
+          "facility": "Westmead Hospital",
+          "city": "Sydney",
+          "state": "New South Wales",
+          "zip": "2145",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.86785,
+            "lon": 151.20732
+          }
+        },
+        {
+          "facility": "Sunshine Coast University Hospital",
+          "city": "Birtinya",
+          "state": "Queensland",
+          "zip": "4575",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -26.74322,
+            "lon": 153.11913
+          }
+        },
+        {
+          "facility": "Royal Brisbane and Women's Hospital",
+          "city": "Herston",
+          "state": "Queensland",
+          "zip": "4029",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.44453,
+            "lon": 153.01852
+          }
+        },
+        {
+          "facility": "Royal Adelaide Hospital",
+          "city": "Adelaide",
+          "state": "South Australia",
+          "zip": "5000",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -34.92866,
+            "lon": 138.59863
+          }
+        },
+        {
+          "facility": "Monash Health",
+          "city": "Clayton",
+          "state": "Victoria",
+          "zip": "3168",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.91667,
+            "lon": 145.11667
+          }
+        },
+        {
+          "facility": "Melbourne Health",
+          "city": "Parkville",
+          "state": "Victoria",
+          "zip": "3050",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.78333,
+            "lon": 144.95
+          }
+        },
+        {
+          "facility": "Melbourne Renal Research Group",
+          "city": "Reservoir",
+          "state": "Victoria",
+          "zip": "3073",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.71667,
+            "lon": 145.0
+          }
+        },
+        {
+          "facility": "Fiona Stanley Hospital",
+          "city": "Murdoch",
+          "state": "Western Australia",
+          "zip": "6150",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -32.06987,
+            "lon": 115.83757
+          }
+        },
+        {
+          "facility": "Nephrology, Cliniques U St-Luc",
+          "city": "Brussels",
+          "zip": "1200",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Universitair Ziekenhuis Brussel (VUB)",
+          "city": "Brussels",
+          "zip": "B-1090",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "University Hospitals Leuven, Dept. of Nephrology, Dialysis and Renal Transplantation",
+          "city": "Leuven",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Chu Liege",
+          "city": "Liège",
+          "zip": "4000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          }
+        },
+        {
+          "facility": "FN Brno",
+          "city": "Brno",
+          "zip": "62500",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          }
+        },
+        {
+          "facility": "Nephrology Dept., General Teaching Hospital",
+          "city": "Prague",
+          "zip": "12808",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "IKEM",
+          "city": "Prague",
+          "zip": "14021",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "University Hospital La Cavale Blanche",
+          "city": "Brest",
+          "zip": "29200",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "Chu Grenoble Alpes",
+          "city": "Grenoble",
+          "zip": "38043",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "facility": "Hospital Henri-Mondor AP-HP",
+          "city": "Le Kremlin-Bicêtre",
+          "zip": "94270",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.81471,
+            "lon": 2.36073
+          }
+        },
+        {
+          "facility": "CHU de Nantes",
+          "city": "Nantes",
+          "zip": "44093",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Hopital Necker, Universite Paris Descartes",
+          "city": "Paris",
+          "zip": "75015",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Essen",
+          "city": "Essen",
+          "zip": "45147",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Medizinische Hochschule Hannover",
+          "city": "Hanover",
+          "zip": "30625",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.37052,
+            "lon": 9.73322
+          }
+        },
+        {
+          "facility": "Klinikum rechts der Isar der TU München",
+          "city": "München",
+          "zip": "81675",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Renal Division, ASST Santi Paolo e Carlo",
+          "city": "Milan",
+          "zip": "20153",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          }
+        },
+        {
+          "facility": "Università di Modena e Reggio Emilia",
+          "city": "Modena",
+          "zip": "41124",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.64783,
+            "lon": 10.92539
+          }
+        },
+        {
+          "facility": "ICS Maugeri SpA SB",
+          "city": "Pavia",
+          "zip": "27100",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.19205,
+            "lon": 9.15917
+          }
+        },
+        {
+          "facility": "Fondazione Policlinico Gemelli",
+          "city": "Roma",
+          "zip": "168",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "facility": "Hokkaido University Hospital",
+          "city": "Hokkaido",
+          "zip": "060-8648",
+          "country": "Japan"
+        },
+        {
+          "facility": "Toranomon Hospital Kajigaya",
+          "city": "Kanagawa",
+          "zip": "213-8587",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 37.58333,
+            "lon": 139.91667
+          }
+        },
+        {
+          "facility": "Japan Community Healthcare Organization Sendai Hospital",
+          "city": "Miyagi",
+          "zip": "981-8501",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 26.62566,
+            "lon": 128.18236
+          }
+        },
+        {
+          "facility": "Niigata University Medical & Dental Hospital",
+          "city": "Niigata",
+          "zip": "951-8520",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 37.92259,
+            "lon": 139.04125
+          }
+        },
+        {
+          "facility": "Local Incorporated Administrative Agency Osaka City Hospital Organization Osaka City General Hospital",
+          "city": "Osaka",
+          "zip": "534-0021",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Osaka City University Hospital",
+          "city": "Osaka",
+          "zip": "545-8586",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Osaka University Hospital",
+          "city": "Osaka",
+          "zip": "565-0871",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Toranomon Hospital",
+          "city": "Tokyo",
+          "zip": "105-8470",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          }
+        },
+        {
+          "facility": "Juntendo University Hospital",
+          "city": "Tokyo",
+          "zip": "113-8431",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          }
+        },
+        {
+          "facility": "Tokyo Women's Medical University Hospital",
+          "city": "Tokyo",
+          "zip": "162-8666",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          }
+        },
+        {
+          "facility": "Hospital Universitario de Badajoz",
+          "city": "Badajoz",
+          "zip": "6070",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 38.87789,
+            "lon": -6.97061
+          }
+        },
+        {
+          "facility": "Hospital Del Mar",
+          "city": "Barcelona",
+          "zip": "8003",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Fundacio Puigvert",
+          "city": "Barcelona",
+          "zip": "8025",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital Universitario Reina Sofía",
+          "city": "Córdoba",
+          "zip": "14004",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          }
+        },
+        {
+          "facility": "Hospital Universitario Virgen de las Nieves",
+          "city": "Granada",
+          "zip": "18012",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.18817,
+            "lon": -3.60667
+          }
+        },
+        {
+          "facility": "Hospital Lucus Augusti",
+          "city": "Lugo",
+          "zip": "27003",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.00992,
+            "lon": -7.55602
+          }
+        },
+        {
+          "facility": "Fundación Jiménez Díaz",
+          "city": "Madrid",
+          "zip": "28040",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital Universitario La Paz",
+          "city": "Madrid",
+          "zip": "28046",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital de Getafe",
+          "city": "Madrid",
+          "zip": "28905",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Hospital Universitario Marques de Valdecilla",
+          "city": "Santander",
+          "zip": "39008",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.46589,
+            "lon": -3.80493
+          }
+        },
+        {
+          "facility": "Hospital Universitario Dr Peset",
+          "city": "Valencia",
+          "zip": "46017",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "North Bristol NHS Trust",
+          "city": "Bristol",
+          "zip": "BS10 5NB",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.45523,
+            "lon": -2.59665
+          }
+        },
+        {
+          "facility": "Manchester University NHS Foundation Trust",
+          "city": "Manchester",
+          "zip": "M13 9WL",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        },
+        {
+          "facility": "Nottingham University Hospitals",
+          "city": "Nottingham",
+          "zip": "NG5 1PB",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 52.9536,
+            "lon": -1.15047
+          }
+        },
+        {
+          "facility": "Morriston Hospital",
+          "city": "Swansea",
+          "zip": "SA66NL",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.62079,
+            "lon": -3.94323
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "39356039",
+          "type": "DERIVED",
+          "citation": "St Pierre K, Cashmore BA, Bolignano D, Zoccali C, Ruospo M, Craig JC, Strippoli GF, Mallett AJ, Green SC, Tunnicliffe DJ. Interventions for preventing the progression of autosomal dominant polycystic kidney disease. Cochrane Database Syst Rev. 2024 Oct 2;10(10):CD010294. doi: 10.1002/14651858.CD010294.pub3."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "In accordance with Biogen's Clinical Trial Transparency and Data Sharing Policy on https://www.biogentrialtransparency.com/",
+      "url": "https://vivli.org/"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "A total of 667 participants were enrolled and randomized 1:1 to receive either bardoxolone methyl or placebo during the treatment period (up to Week 100) and continued to be assessed in the off-treatment period for 12 weeks (up to Week 112).",
+      "recruitmentDetails": "Participants were enrolled at the investigative sites in the United States, Australia, Belgium, Czech Republic, France, Germany, Italy, Japan, Spain, and United Kingdom beginning on 29 May 2019. The study completion date was 8 August 2023.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Bardoxolone Methyl",
+          "description": "During the treatment period, the participants received bardoxolone methyl capsules, once daily (QD) at a starting dose of 5 milligrams (mg), followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility urine albumin to creatinine ratio (UACR) was \\>300 milligrams per gram (mg/g), the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112."
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo",
+          "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "334"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "333"
+                }
+              ]
+            },
+            {
+              "type": "Safety Analysis Set",
+              "comment": "Participants who received 1 dose of bardoxolone methyl were classified in the bardoxolone methyl group. Participants who received at least 1 dose of placebo and no dose of bardoxolone methyl were classified in the placebo group.",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "335"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "331"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "106"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "112"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "228"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "221"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "13"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "17"
+                }
+              ]
+            },
+            {
+              "type": "Study Terminated by Sponsor",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "195"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "197"
+                }
+              ]
+            },
+            {
+              "type": "Reason not Specified",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "Intent-to-Treat (ITT) population included all enrolled participants categorized by their randomized treatment group (whether or not they received study drug).",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Bardoxolone Methyl",
+          "description": "During the treatment period, the participants received bardoxolone methyl capsules, QD at a starting dose of 5 mg, followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility UACR was \\>300 mg/g, the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112."
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo",
+          "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "334"
+            },
+            {
+              "groupId": "BG001",
+              "value": "333"
+            },
+            {
+              "groupId": "BG002",
+              "value": "667"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "48.6",
+                      "spread": "9.46"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "48.3",
+                      "spread": "9.58"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "48.4",
+                      "spread": "9.51"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "188"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "173"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "361"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "146"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "160"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "306"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "29"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "64"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "305"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "298"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "603"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race/Ethnicity, Customized",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Race",
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "2"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "34"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "79"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "18"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "41"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "269"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "261"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "530"
+                    }
+                  ]
+                },
+                {
+                  "title": "Other",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Off-treatment Period: Change From Baseline in Estimated Glomerular Filtration Rate (eGFR) at Week 108",
+          "description": "Estimated Glomerular filtration rate (eGFR) is a measure of kidney function assessed through blood/serum. eGFR was measured in milliliters per minute per 1.73 meters square (mL/min/1.73 m\\^2). Higher eGFRs represent better/improved kidney function. Lower eGFRs represent poorer/decreased kidney function. Negative change from baseline in eGFR indicates worsened kidney function.",
+          "populationDescription": "ITT population included all enrolled participants categorized by their randomized treatment group (whether or not they received study drug). 'Overall number of participants analyzed' indicates the number of participants with data available for this outcome measure.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "mL/min/1.73 m^2",
+          "timeFrame": "Baseline, Week 108",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bardoxolone Methyl",
+              "description": "During the treatment period, the participants received bardoxolone methyl capsules, QD at a starting dose of 5 mg, followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility UACR was \\>300 mg/g, the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "70"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "79"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-4.59",
+                      "spread": "0.817"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-5.56",
+                      "spread": "0.769"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "ANCOVA model with baseline eGFR as a covariate, and treatment group as fixed effects.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "=0.3886",
+              "statisticalMethod": "ANCOVA",
+              "paramType": "Least Square Means Difference",
+              "paramValue": "0.97",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-1.25",
+              "ciUpperLimit": "3.19",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "1.122"
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Number of Participants With Treatment-emergent Adverse Events (TEAEs) and Serious TEAEs",
+          "description": "AE:any untoward medical occurrence in a participant regardless of its causal relationship to study drug.AE can be any unfavorable \\& unintended sign,symptom/disease temporally associated with use of study drug,whether considered to be study-drug related/not.This includes clinically significant abnormal laboratory test result,any newly occurring events/previous conditions that have increased in severity/frequency since administration of study drug. SAE:any AE that at any dose results in death,life-threatening,requires hospitalization/prolongation of existing hospitalisation,substantial disruption of ability to conduct normal life functions,congenital anomaly or is an important medical event. AEs \\& SAEs that occurred during treatment and within 30 days after last dose were considered TE.",
+          "populationDescription": "Safety population included all enrolled participants who had received at least 1 dose of study drug. Participants who received 1 dose of bardoxolone methyl were classified in the bardoxolone methyl group. Participants who received at least 1 dose of placebo and no dose of bardoxolone methyl were classified in the placebo group.",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "From first dose of the study drug up to end of follow-up (up to Week 112)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bardoxolone Methyl",
+              "description": "During the treatment period, the participants received bardoxolone methyl capsules, QD at a starting dose of 5 mg, followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility UACR was \\>300 mg/g, the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "335"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "331"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "314"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "296"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Serious TEAEs",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "38"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "26"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Treatment Period: Change From Baseline in eGFR at Week 100",
+          "description": "eGFR is a measure of kidney function assessed through blood/serum. eGFR was measured in mL/min/1.73 m\\^2. Higher eGFRs represent better/improved kidney function. Lower eGFRs represent poorer/decreased kidney function. A negative change from baseline in eGFR indicates worsened kidney function.",
+          "populationDescription": "ITT included all enrolled participants categorized by their randomized treatment group (whether or not they received study drug). 'Overall number of participants analyzed' indicates the number of participants with an eGFR assessment at Week 100.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "mL/min/1.73 m^2",
+          "timeFrame": "Baseline, Week 100",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Bardoxolone Methyl",
+              "description": "During the treatment period, the participants received bardoxolone methyl capsules, QD at a starting dose of 5 mg, followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility UACR was \\>300 mg/g, the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112."
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo",
+              "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "168"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "167"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.31",
+                      "spread": "0.550"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-6.64",
+                      "spread": "0.549"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Mixed model repeated measure (MMRM) model used baseline eGFR as a covariate, and the following fixed factors: treatment group, time (Week 1 to 100, excluding Week 52), and the interaction between treatment and time. Within-participant errors are modeled using an unstructured covariance matrix.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "MMRM",
+              "paramType": "Least Square Means Difference",
+              "paramValue": "7.94",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "6.41",
+              "ciUpperLimit": "9.47",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.777"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "From first dose of the study drug up to end of follow-up (up to Week 112)",
+      "description": "Safety population included all enrolled participants who had received at least 1 dose of study drug. Participants who received 1 dose of bardoxolone methyl were classified in the bardoxolone methyl group. Participants who received at least 1 dose of placebo and no dose of bardoxolone methyl were classified in the placebo group.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Bardoxolone Methyl",
+          "description": "During the treatment period, the participants received bardoxolone methyl capsules, QD at a starting dose of 5 mg, followed by dose-escalation to 10 mg at Week 2, and to 20 mg at Week 4. If the eligibility UACR was \\>300 mg/g, the dose was increased to 30 mg starting from Week 6 until Week 100. Participants continued to be assessed during the off-treatment period up to Week 112.",
+          "deathsNumAffected": 1,
+          "deathsNumAtRisk": 335,
+          "seriousNumAffected": 38,
+          "seriousNumAtRisk": 335,
+          "otherNumAffected": 299,
+          "otherNumAtRisk": 335
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "description": "During the treatment period, participants received bardoxolone methyl matching-placebo capsules, orally, QD up to Week 100, with sham titration to maintain the blinding. Participants did not receive a bardoxolone methyl matching placebo capsule during the off-treatment period between Weeks 100 and 112.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 331,
+          "seriousNumAffected": 26,
+          "seriousNumAtRisk": 331,
+          "otherNumAffected": 255,
+          "otherNumAtRisk": 331
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Splenic cyst",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Retinal detachment",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Macular degeneration",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain upper",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Acute abdomen",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Gastrooesophageal reflux disease",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Haemorrhoids",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hiatus hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Incarcerated umbilical hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Inguinal hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Umbilical hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Cyst rupture",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Incarcerated hernia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Systemic inflammatory response syndrome",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Biliary colic",
+          "organSystem": "Hepatobiliary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hepatic cyst",
+          "organSystem": "Hepatobiliary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pyelonephritis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Renal cyst infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 2,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia viral",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Sepsis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Corona virus infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Bacteraemia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Gastrointestinal infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Liver abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Urosepsis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Brain abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Breast abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Cellulitis streptococcal",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Labyrinthitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pyelonephritis acute",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Post procedural haemorrhage",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Accident",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Anastomotic ulcer",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Ankle fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Aortic injury",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Colon injury",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pelvic fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Rib fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Traumatic renal injury",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Tendon rupture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hepatic enzyme increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Oxygen saturation decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Obesity",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Gout",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Musculoskeletal chest pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Arthralgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Osteoarthritis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Breast cancer",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Prostate cancer",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Syncope",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Facial paresis",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Transient ischaemic attack",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Intracranial aneurysm",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Epilepsy",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Transient global amnesia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Renal cyst ruptured",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Calculus urinary",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Renal colic",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Renal cyst haemorrhage",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hydronephrosis",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Nephrolithiasis",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Menorrhagia",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Ovarian cyst",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pelvic haematoma",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Nasal septum deviation",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pharyngeal inflammation",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pneumonitis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 0,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 0,
+              "numAtRisk": 331
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 49,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 40,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 38,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 16,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 35,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 31,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 32,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 21,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 23,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 9,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Abdominal distension",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 22,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 9,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 47,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 29,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Oedema peripheral",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 27,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 35,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 22,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 19,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Corona virus infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 76,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 89,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 39,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 31,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 26,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 13,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 24,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 21,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Alanine aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 76,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Aspartate aminotransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 47,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hepatic enzyme increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 46,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 1,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "N-terminal prohormone brain natriuretic peptide increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 32,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 23,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Brain natriuretic peptide increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 31,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 16,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Weight decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 28,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 4,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Gamma-glutamyltransferase increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 24,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 3,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Decreased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 26,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 12,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hypomagnesaemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 19,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 5,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Muscle spasms",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 164,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 53,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Flank pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 43,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 21,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 39,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 36,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Arthralgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 35,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 15,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Pain in extremity",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 23,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 14,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Myalgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 17,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 12,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 55,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 41,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 25,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 13,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Renal pain",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 12,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 18,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 26,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 19,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Oropharyngeal pain",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 18,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 9,
+              "numAtRisk": 331
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA21.1",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 25,
+              "numAtRisk": 335
+            },
+            {
+              "groupId": "EG001",
+              "numAffected": 34,
+              "numAtRisk": 331
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "Due to discontinuation of all bardoxolone chronic kidney disease programs, study was terminated early."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "Our agreement is subject to confidentiality but generally the PI can publish, for noncommercial purposes only, results and methods of the trial, but no other Sponsor Confidential Information. PI must give Sponsor no less than 60 days to review any manuscript for a proposed publication and must delay publication for up to an additional 90 days thereafter if Sponsor needs to file any patent application to protect any of Sponsor's intellectual property contained in the proposed publication."
+      },
+      "pointOfContact": {
+        "title": "US Biogen Clinical Trial Center",
+        "organization": "Biogen",
+        "email": "clinicaltrials@biogen.com",
+        "phone": "866-633-4636"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2022-05-25",
+          "uploadDate": "2024-06-10T02:43",
+          "filename": "Prot_002.pdf",
+          "size": 21028673
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2023-07-27",
+          "uploadDate": "2024-06-10T02:43",
+          "filename": "SAP_003.pdf",
+          "size": 1113317
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31",
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-05-22",
+            "type": "ACTUAL"
+          }
+        }
+      }
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016891",
+          "term": "Polycystic Kidney, Autosomal Dominant"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D007690",
+          "term": "Polycystic Kidney Diseases"
+        },
+        {
+          "id": "D052177",
+          "term": "Kidney Diseases, Cystic"
+        },
+        {
+          "id": "D007674",
+          "term": "Kidney Diseases"
+        },
+        {
+          "id": "D014570",
+          "term": "Urologic Diseases"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D000015",
+          "term": "Abnormalities, Multiple"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D000072661",
+          "term": "Ciliopathies"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C445068",
+          "term": "bardoxolone methyl"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

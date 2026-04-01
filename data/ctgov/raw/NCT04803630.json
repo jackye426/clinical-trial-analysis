@@ -1,0 +1,251 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04803630",
+      "orgStudyIdInfo": {
+        "id": "I 79318"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "NCI-2021-01102",
+          "type": "REGISTRY",
+          "domain": "CTRP (Clinical Trial Reporting Program)"
+        },
+        {
+          "id": "I 79318",
+          "type": "OTHER",
+          "domain": "Roswell Park Cancer Institute"
+        }
+      ],
+      "organization": {
+        "fullName": "Roswell Park Cancer Institute",
+        "class": "OTHER"
+      },
+      "briefTitle": "Thermal Therapy for the Treatment of Depression in Cancer Survivors, the S-WARM Study",
+      "officialTitle": "Survivor Warming to Alter Mood (S-WARM)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-05",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Awaiting grant funding for next phase of study",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-05-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-05-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-05-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-03-15",
+      "studyFirstSubmitQcDate": "2021-03-15",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-06",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-12",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Roswell Park Cancer Institute",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "This early phase I trial evaluates the effect of thermal therapy on depression with or without sleep disturbance in cancer survivors. Thermal therapy may help improve quality of life, physical capacity, fatigue, and enhance positive mood and sleep quality. The purpose of this study is to evaluate the potential of thermal therapy to improve patient's quality of life by reducing symptoms of depression, sleep disruption, fatigue and anxiety in cancer survivors.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To evaluate the potential of thermal therapy to improve quality of life by reducing symptoms of depression in cancer survivors.\n\nSECONDARY OBJECTIVE:\n\nI. To evaluate the potential of thermal therapy to improve quality of life by reducing symptoms of sleep disruption in cancer survivors.\n\nEXPLORATORY OBJECTIVE:\n\nI. To evaluate the potential of thermal therapy to improve quality of life by reducing symptoms of fatigue, anxiety and other generally debilitating aspects of increased stress in cancer survivors.\n\nOUTLINE:\n\nPatients undergo thermal therapy over 2.5 hours.\n\nAfter completion of study treatment, patients are followed up at weeks 1 or 2, 3 or 4, and then monthly for months 2-4."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Hematopoietic and Lymphoid Cell Neoplasm",
+        "Malignant Solid Neoplasm"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Treatment of depression (thermal therapy)",
+          "type": "EXPERIMENTAL",
+          "description": "Patients undergo thermal therapy over 2.5 hours.",
+          "interventionNames": [
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration",
+            "Procedure: Thermotherapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Quality-of-Life Assessment",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment of depression (thermal therapy)"
+          ],
+          "otherNames": [
+            "Quality of Life Assessment"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire Administration",
+          "description": "Ancillary studies",
+          "armGroupLabels": [
+            "Treatment of depression (thermal therapy)"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Thermotherapy",
+          "description": "Undergo thermal therapy",
+          "armGroupLabels": [
+            "Treatment of depression (thermal therapy)"
+          ],
+          "otherNames": [
+            "Heat Therapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Change in depression",
+          "description": "Measured by the Hamilton Depression Rating Scale.",
+          "timeFrame": "Baseline to 1 or 2 weeks after completion of therapy"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Durability of and variability in the response over time",
+          "description": "Hypothesis tests of mixed effect model fixed effect slope parameters representing the population averaged changes in HDRS over time will be used to investigate whether the thermal intervention effects are durable over the course of the study.",
+          "timeFrame": "Up to 4 months after completion of therapy"
+        },
+        {
+          "measure": "Change in Pittsburgh Sleep Quality Index scores",
+          "description": "A 19 self-rated questionnaire. Each item is weighted on a 0-3 interval scale where lower scores denote a healthier sleep quality.",
+          "timeFrame": "Baseline, up to 4 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who have had therapy for malignancy\n* Age \\>= 18 years\n* Have an Eastern Cooperative Oncology Group (ECOG) performance status of =\\< 2\n* Patient or legal representative must understand the investigational nature of this study and sign an Independent Ethics Committee/Institutional Review Board approved written informed consent form prior to receiving any study related procedure\n* Patient denies current pregnancy\n* Patients who screen positive on the depression/anxiety domain will be given the Hamilton Depression Rating Scale. Those with a score of 16 or more on this scale will be eligible for intervention\n\nExclusion Criteria:\n\n* History of prior myocardial infarction. These patients may be allowed with clearance from a cardiologist\n* History of any condition deemed by the principal investigator to be a contraindication to S-WARM therapy (e.g., skin reaction, dysregulation of thermoregulation, etc.)\n* All patients with transdermal patches (e.g.; fentanyl, Lidoderm, scopolamine, etc.)\n* Unwilling or unable to follow protocol requirements\n* Any condition which in the Investigator's opinion deems the patient an unsuitable candidate to receive S-WARM\n* Received an investigational agent within 30 days prior to enrollment\n* Uncontrolled concurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Patients on dialysis",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Anurag K Singh",
+          "affiliation": "Roswell Park Cancer Institute",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Roswell Park Cancer Institute",
+          "city": "Buffalo",
+          "state": "New York",
+          "zip": "14263",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.88645,
+            "lon": -78.87837
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-03-31"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019337",
+          "term": "Hematologic Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006979",
+          "term": "Hyperthermia, Induced"
+        },
+        {
+          "id": "D003972",
+          "term": "Diathermy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}
