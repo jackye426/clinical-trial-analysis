@@ -163,6 +163,8 @@ def map_ctgov_to_trial(raw: dict) -> Trial:
     flow_mod = results.get("participantFlowModule", {})
 
     nct_id = ident.get("nctId", "UNKNOWN")
+    if not re.fullmatch(r"NCT[0-9]+", nct_id if isinstance(nct_id, str) else ""):
+        raise ValueError(f"Invalid ClinicalTrials.gov nctId: {nct_id!r}")
     title = ident.get("briefTitle") or ident.get("officialTitle", "")
 
     # Sponsor / funding
